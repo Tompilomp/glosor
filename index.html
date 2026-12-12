@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1557c0">
+<meta name="theme-color" content="#c60b1e">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -12,18 +12,27 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1428);--ink:light-dark(#0d1b33,#eef3ff);--red:light-dark(#1557c0,#0f3f8c);--yel:#ff6a3d;--card:light-dark(#f3f7fe,#13213d);--line:light-dark(#d3e0f5,#2a3c63);--mut:light-dark(#4a5a78,#a9b8d6);--ok:light-dark(#137a3e,#5fd08d);--bad:light-dark(#d23a1a,#ff8a6b)}
+:root{color-scheme:light dark;--bg:light-dark(#fff6dc,#1d0a0d);--ink:light-dark(#2a0c10,#fff3d6);--red:light-dark(#c60b1e,#a8091a);--yel:#ffc400;--card:light-dark(#ffffff,#2c1216);--line:light-dark(#f1d79a,#4e2228);--mut:light-dark(#7a4f2c,#e0c48e);--ok:light-dark(#137a3e,#5fd08d);--bad:light-dark(#c60b1e,#ff7b8a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
 header{background:var(--red);color:#fff;padding:calc(22px + env(safe-area-inset-top,0px)) max(16px,5vw) 18px;position:relative;overflow:hidden}
-header svg.deco{position:absolute;right:-40px;top:-10px;width:200px;transform:rotate(8deg);pointer-events:none}
-h1{font-size:clamp(32px,7vw,48px);line-height:1.05;margin:0 0 6px;font-weight:800;max-width:70%}
-.tema{margin:0;font-size:17px;max-width:75%}
-.days{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
-.day{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;background:rgba(255,255,255,.18);color:#fff}
-.day.on{background:var(--yel);color:#fff}
+header{border-bottom:14px solid var(--yel)}
+.paco{position:absolute;right:max(10px,4vw);top:calc(10px + env(safe-area-inset-top,0px));width:clamp(96px,24vw,150px);text-align:center}
+.paco svg{width:100%;height:auto;display:block}
+.bub{background:#fff;color:#2a0c10;font-weight:700;font-size:13px;border-radius:14px;padding:5px 8px;margin-bottom:4px;position:relative}
+.bub::after{content:"";position:absolute;left:50%;bottom:-7px;margin-left:-7px;border:7px solid transparent;border-top-color:#fff;border-bottom:0}
+.react{display:flex;align-items:center;gap:12px;margin-top:14px}
+.react .mini{width:64px;flex:none}
+.react .mini svg{width:100%;height:auto;display:block}
+.react .fb{margin:0}
+@media (prefers-reduced-motion:no-preference){.hop{animation:hop .5s ease}.shake{animation:shake .4s ease}@keyframes hop{0%,100%{transform:translateY(0)}40%{transform:translateY(-12px)}}@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}}
+h1{font-size:clamp(32px,7vw,48px);line-height:1.05;margin:0 0 6px;font-weight:800;max-width:62%}
+.tema{margin:0;font-size:17px;max-width:62%}
+.days{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap;max-width:62%}
+.day{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;background:rgba(255,255,255,.18);color:#fff}
+.day.on{background:var(--yel);color:#2a0c10}
 .day.now{outline:3px solid #fff;outline-offset:2px}
 .note{font-size:14px;margin:10px 0 0;opacity:.95}
 nav{display:flex;gap:8px;overflow-x:auto;padding:14px max(16px,5vw);border-bottom:1px solid var(--line);scrollbar-width:none}
@@ -46,7 +55,7 @@ main{padding:18px max(16px,5vw) 40px;max-width:760px;margin:0 auto}
 .primary{background:var(--red);border-color:var(--red);color:#fff}
 .flash{min-height:230px;display:grid;place-items:center;text-align:center;border-radius:18px;background:var(--bg);border:2px dashed var(--line);padding:18px;cursor:pointer}
 .flash .ex{font-style:italic}
-.tag{display:inline-block;background:var(--yel);color:#fff;border-radius:10px;padding:2px 10px;font-size:13px;font-weight:700;margin:4px 0}
+.tag{display:inline-block;background:var(--yel);color:#2a0c10;border-radius:10px;padding:2px 10px;font-size:13px;font-weight:700;margin:4px 0}
 .pairs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 .pairs button{border-radius:14px;min-height:56px;padding:8px 10px;font-size:15px;line-height:1.25}
 .pairs button.sel{border-color:var(--yel);background:color-mix(in srgb,var(--yel) 25%,var(--card))}
@@ -64,8 +73,8 @@ footer{font-size:13px;color:var(--mut);text-align:center;padding:0 16px 30px}
 </head>
 <body>
 <header>
-<svg class="deco" viewBox="0 0 220 200" aria-hidden="true"><g transform="translate(70 10)"><rect width="140" height="140" rx="10" fill="#fff"/><rect x="8" y="8" width="124" height="124" rx="6" fill="none" stroke="#1557c0" stroke-width="4"/><circle cx="70" cy="70" r="22" fill="#ff6a3d"/><g fill="#1557c0"><ellipse cx="70" cy="30" rx="10" ry="16"/><ellipse cx="70" cy="110" rx="10" ry="16"/><ellipse cx="30" cy="70" rx="16" ry="10"/><ellipse cx="110" cy="70" rx="16" ry="10"/><path d="M8 8h22L8 30zM132 8h-22l22 22zM8 132h22L8 110zM132 132h-22l22-22z"/></g><circle cx="70" cy="70" r="8" fill="#fff"/></g></svg>
-<h1>Veckans glosor</h1>
+<div class="paco"><div class="bub" id="hbub">¡Hola! Soy Paco.</div><div id="hbull"></div></div>
+<h1>¡Glosas!</h1>
 <p class="tema" id="tema"></p>
 <div class="days" id="days" aria-label="Veckans dagar"></div>
 <p class="note" id="note"></p>
@@ -95,6 +104,22 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/^(el|la|los|las)\s+/,'').replace(/[¡!¿?.,]/g,'').replace(/\s+/g,' ').trim();
 const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const pick = a => a[Math.floor(Math.random() * a.length)];
+const bull = (m = 'ok') => {
+  const happy = m === 'happy' || m === 'cheer', sad = m === 'sad';
+  const eyes = happy
+    ? '<path d="M218 250 q12 -16 24 0 M270 250 q12 -16 24 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>'
+    : `<circle cx="230" cy="248" r="12" fill="#fff"/><circle cx="282" cy="248" r="12" fill="#fff"/><circle cx="${sad ? 230 : 232}" cy="${sad ? 252 : 250}" r="6.5" fill="#1b1416"/><circle cx="${sad ? 282 : 280}" cy="${sad ? 252 : 250}" r="6.5" fill="#1b1416"/><circle cx="234" cy="246" r="2.2" fill="#fff"/><circle cx="283" cy="246" r="2.2" fill="#fff"/>`;
+  const brows = sad ? 'M212 226 L240 218 M300 226 L272 218' : happy ? 'M212 222 L240 216 M300 222 L272 216' : 'M212 226 L240 232 M300 226 L272 232';
+  const mouth = happy ? '<path d="M230 342 q26 26 52 0 z" fill="#c60b1e" stroke="#0d0809" stroke-width="3"/>'
+    : sad ? '<path d="M236 352 q20 -14 40 0" stroke="#0d0809" stroke-width="5" fill="none" stroke-linecap="round"/>'
+    : '<path d="M240 346 q16 8 32 0" stroke="#0d0809" stroke-width="5" fill="none" stroke-linecap="round"/>';
+  const extra = (happy ? '<ellipse cx="214" cy="282" rx="12" ry="7" fill="#e85a6a" opacity=".7"/><ellipse cx="298" cy="282" rx="12" ry="7" fill="#e85a6a" opacity=".7"/>' : '')
+    + (sad ? '<path d="M296 262 q6 12 0 18 q-6 -6 0 -18z" fill="#7fc4ff"/>' : '')
+    + (m === 'cheer' ? '<g fill="#ffc400"><path d="M150 110 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6z"/><path d="M364 104 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z"/></g>' : '');
+  return `<svg viewBox="128 96 256 290" aria-hidden="true"><g stroke="#1b1416" stroke-width="5" stroke-linejoin="round"><path d="M224 198 C188 198 156 184 146 148 C144 138 148 128 154 126 C160 158 190 172 228 176 Z" fill="#f6efe1"/><path d="M288 198 C324 198 356 184 366 148 C368 138 364 128 358 126 C352 158 322 172 284 176 Z" fill="#f6efe1"/></g><ellipse cx="178" cy="222" rx="36" ry="17" transform="rotate(${sad ? 18 : -18} 178 222)" fill="#1b1416"/><ellipse cx="334" cy="222" rx="36" ry="17" transform="rotate(${sad ? -18 : 18} 334 222)" fill="#1b1416"/><path d="M256 166 C302 166 320 190 318 222 C316 260 302 290 298 314 C296 342 282 356 256 356 C230 356 216 342 214 314 C210 290 196 260 194 222 C192 190 210 166 256 166 Z" fill="#1b1416"/><path d="M236 172 C244 160 250 176 256 164 C262 176 268 160 276 172 C268 184 244 184 236 172 Z" fill="#c60b1e"/><path d="${brows}" stroke="#4a3436" stroke-width="7" stroke-linecap="round"/>${eyes}<ellipse cx="256" cy="320" rx="44" ry="26" fill="#3a2a2c"/><ellipse cx="239" cy="318" rx="7" ry="10" fill="#0d0809"/><ellipse cx="273" cy="318" rx="7" ry="10" fill="#0d0809"/>${mouth}<circle cx="256" cy="300" r="0"/>${extra}<path d="M222 186 q34 -18 68 0" stroke="#ffc400" stroke-width="0"/></svg>`;
+};
+const cheers = { ok: ['¡Olé!', '¡Muy bien!', '¡Eso es!', '¡Qué crack!', '¡Perfecto!'], bad: ['¡Casi! Venga, otra.', 'Tranquilo, la próxima sale.', '¡Ánimo, tú puedes!'] };
+const say = ok => pick(ok ? cheers.ok : cheers.bad);
 
 const hm = location.hash.match(/^#datum-(\d{4}-\d{2}-\d{2})(?:-(\d{2})(\d{2}))?$/);
 const parts = Object.fromEntries(new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Stockholm', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hourCycle:'h23'}).formatToParts(new Date()).map(p => [p.type, p.value]));
@@ -115,6 +140,8 @@ $('note').textContent = unlocked === 0
   : dayNum > 7 ? 'Veckans nya ord har inte kommit än, så du övar på förra veckans ord.'
   : `${unlocked} av 7 ord upplåsta. Nästa ord kommer ${unlocked < 7 ? 'i morgon' : 'med nästa veckas lista'} kl 07:30.`;
 
+$('hbull').innerHTML = bull(unlocked ? 'happy' : 'ok');
+if (!unlocked) $('hbub').textContent = '¡Hasta el lunes!';
 $('list').innerHTML = items.length ? items.map(w => `<div class="w"><b>${esc(w.es)}</b><span>${esc(w.sv)}</span></div>`).join('') : '<p class="sub">Inga ord än.</p>';
 
 let best = 0;
@@ -146,13 +173,16 @@ G.kort = () => {
 
 const choice = (prompt, sub, right, wrongs, explain) => {
   const opts = shuf([right, ...shuf(wrongs).slice(0, 2)]);
-  st.innerHTML = head() + `<p class="sub">${esc(sub)}</p><div class="big">${esc(prompt)}</div><div class="opts">${opts.map((o, i) => `<button data-i="${i}">${esc(o)}</button>`).join('')}</div><p class="fb" id="fb"></p><div class="row"><button class="primary" id="nx" hidden>Nästa</button></div>`;
+  st.innerHTML = head() + `<p class="sub">${esc(sub)}</p><div class="big">${esc(prompt)}</div><div class="opts">${opts.map((o, i) => `<button data-i="${i}">${esc(o)}</button>`).join('')}</div><div class="react"><div class="mini" id="mini"></div><p class="fb" id="fb"></p></div><div class="row"><button class="primary" id="nx" hidden>Nästa</button></div>`;
+  $('mini').innerHTML = bull('ok');
   st.querySelectorAll('.opts button').forEach(b => b.onclick = () => {
     if (st.dataset.done) return; st.dataset.done = 1;
     const ok = opts[b.dataset.i] === right; bump(ok);
     b.classList.add(ok ? 'ok' : 'bad');
     st.querySelectorAll('.opts button').forEach(x => { if (opts[x.dataset.i] === right) x.classList.add('ok'); });
-    const fb = $('fb'); fb.className = 'fb ' + (ok ? 'ok' : 'bad'); fb.textContent = (ok ? 'Rätt! ' : 'Inte riktigt. ') + explain;
+    const fb = $('fb'); fb.className = 'fb ' + (ok ? 'ok' : 'bad'); fb.textContent = say(ok) + ' ' + (ok || explain.includes(right) ? '' : 'Rätt svar: ' + right + '. ') + explain;
+    const mi = $('mini'); mi.innerHTML = bull(ok ? (S.streak >= 3 ? 'cheer' : 'happy') : 'sad'); mi.className = 'mini ' + (ok ? 'hop' : 'shake');
+    $('hbull').innerHTML = bull(ok ? 'happy' : 'sad'); $('hbub').textContent = ok ? (S.streak >= 3 ? `¡${S.streak} seguidas!` : '¡Olé!') : '¡Ánimo!';
     st.querySelector('.score').outerHTML = head();
     $('nx').hidden = false; $('nx').focus();
   });
@@ -189,6 +219,7 @@ G.par = () => {
     sel.classList.remove('sel'); sel = null;
     st.querySelector('.score').outerHTML = head();
     const fb = $('fb'); fb.className = 'fb ok'; fb.textContent = left ? '' : '¡Perfecto! Alla par klara.';
+    if (!left) { $('hbull').innerHTML = bull('cheer'); $('hbub').textContent = '¡Olé, olé!'; }
   });
 };
 
