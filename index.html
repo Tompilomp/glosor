@@ -97,6 +97,8 @@ footer{font-size:13px;color:var(--mut);text-align:center;padding:0 16px 30px}
 .yr .cal{gap:2px}.yr .cal .c{border-radius:3px;font-size:0}.yr .cal .c.out{visibility:hidden}
 .tile{flex-wrap:wrap}.tile>span:first-child{flex:1 1 150px}
 .legend{display:flex;align-items:center;gap:4px;font-size:12px;color:var(--mut);margin:14px 0 4px;flex-wrap:wrap}.legend span{width:18px;height:14px;border-radius:4px;display:inline-block}
+.cal .c.full{place-items:start;padding:1px 5px;font-size:11px}.cb{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:66%}.cb svg,.hb svg,.wb svg{width:100%;height:auto;display:block}
+.hb{display:inline-block;width:1.3em;vertical-align:-.25em;margin-left:4px}.wb{width:30px;flex:none;margin-left:auto}
 .wk{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:10px 0}.wk small{display:block;color:var(--mut)}
 .prog{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin-bottom:12px}.prog i{display:block;height:100%;background:var(--yel)}
 </style>
@@ -306,27 +308,32 @@ const vecko = () => {
 const iso = t => new Date(t).toISOString().slice(0, 10);
 const monday = s => { const t = utc(s), wd = (new Date(t).getUTCDay() + 6) % 7; return iso(t - wd * 864e5); };
 const pct = w => { if (w > today) return null; const n = Object.keys(P.dag[w] || {}).length; const known = P.tema[w] || Object.keys(P.dag[w] || {}).length; return known ? Math.round(n / 7 * 100) : null; };
-const col = p => p === null ? 'color-mix(in srgb,var(--line) 40%,transparent)' : p === 0 ? 'var(--line)' : p >= 100 ? 'var(--red)' : `color-mix(in srgb,var(--red) ${Math.round(18 + p * .6)}%,var(--yel))`;
-const ink = p => p !== null && p >= 50 ? '#fff' : 'var(--ink)';
+const col = p => p === null ? 'color-mix(in srgb,var(--line) 40%,transparent)' : p >= 100 ? 'var(--yel)' : `color-mix(in srgb,var(--yel) ${Math.round(p * .75)}%,var(--red))`;
+const ink = p => p !== null && p < 60 ? '#fff' : '#2a0c10';
+const BH = bull('happy'), ico = c => `<span class="${c}" title="Full pott!">${BH}</span>`;
+const monthFull = (y, m) => { const ws = []; let t = utc(`${y}-${String(m).padStart(2, '0')}-01`);
+  while (+iso(t).slice(5, 7) === m) { const w = monday(iso(t)); if (w.slice(0, 7) === iso(t).slice(0, 7) && !ws.includes(w)) ws.push(w); t += 864e5; }
+  const done = ws.filter(w => w <= today && pct(w) !== null); return done.length > 0 && done.every(w => pct(w) >= 100); };
 const dayDone = s => { const m = monday(s), k = (utc(s) - utc(m)) / 864e5 + 1; return !!(P.dag[m] || {})[k]; };
 const H = { v: 'man', y: +today.slice(0, 4), m: +today.slice(5, 7) };
 const monthGrid = (y, m, small) => {
   const first = `${y}-${String(m).padStart(2, '0')}-01`;
   let t = utc(monday(first)); const cells = [];
   do { for (let k = 0; k < 7; k++, t += 864e5) { const s = iso(t), p = pct(monday(s)), out = +s.slice(5, 7) !== m;
-      cells.push(`<div class="c${out ? ' out' : ''}${s === today ? ' td' : ''}" style="background:${col(p)};color:${ink(p)}" title="${s}${p === null ? '' : ': veckan ' + p + ' %'}">${small ? '' : +s.slice(8)}${!small && dayDone(s) ? '<i>✓</i>' : ''}</div>`); }
+      const fw = !small && k === 6 && p >= 100;
+      cells.push(`<div class="c${out ? ' out' : ''}${fw ? ' full' : ''}${s === today ? ' td' : ''}" style="background:${col(p)};color:${ink(p)}" title="${s}${p === null ? '' : ': veckan ' + p + ' %'}">${small ? '' : +s.slice(8)}${!small && dayDone(s) && !fw ? '<i>✓</i>' : ''}${fw ? ico('cb') : ''}</div>`); }
   } while (+iso(t).slice(5, 7) === m);
   return `<div class="cal">${small ? '' : ['M','T','O','T','F','L','S'].map(d => `<div class="dn">${d}</div>`).join('')}${cells.join('')}</div>`;
 };
 const mName = (y, m, o) => new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString('sv-SE', Object.assign({ timeZone: 'UTC' }, o));
 const hist = () => {
-  const legend = `<div class="legend">Andel av veckans ord med godkänt läxförhör: <span style="background:var(--line)"></span>0 % ${[25, 50, 75].map(p => `<span style="background:${col(p)}"></span>`).join('')}<span style="background:var(--red)"></span>100 %</div>`;
+  const legend = `<div class="legend">Andel av veckans ord med godkänt läxförhör: <span style="background:${col(0)}"></span>0 % ${[25, 50, 75].map(p => `<span style="background:${col(p)}"></span>`).join('')}<span style="background:${col(100)}"></span>100 % · ${ico('hb')} = full pott</div>`;
   const view = H.v === 'man'
-    ? `<div class="calhead"><button id="hp" aria-label="Föregående månad">‹</button><b>${mName(H.y, H.m, { month: 'long', year: 'numeric' })}</b><button id="hn" aria-label="Nästa månad">›</button></div>${monthGrid(H.y, H.m)}`
-    : `<div class="calhead"><button id="hp" aria-label="Föregående år">‹</button><b>${H.y}</b><button id="hn" aria-label="Nästa år">›</button></div><div class="yr">${Array.from({ length: 12 }, (_, i) => `<div class="m"><b>${mName(H.y, i + 1, { month: 'short' })}</b>${monthGrid(H.y, i + 1, 1)}</div>`).join('')}</div>`;
+    ? `<div class="calhead"><button id="hp" aria-label="Föregående månad">‹</button><b>${mName(H.y, H.m, { month: 'long', year: 'numeric' })}${monthFull(H.y, H.m) ? ico('hb') : ''}</b><button id="hn" aria-label="Nästa månad">›</button></div>${monthGrid(H.y, H.m)}`
+    : `<div class="calhead"><button id="hp" aria-label="Föregående år">‹</button><b>${H.y}</b><button id="hn" aria-label="Nästa år">›</button></div><div class="yr">${Array.from({ length: 12 }, (_, i) => `<div class="m"><b>${mName(H.y, i + 1, { month: 'short' })}${monthFull(H.y, i + 1) ? ico('hb') : ''}</b>${monthGrid(H.y, i + 1, 1)}</div>`).join('')}</div>`;
   const weeks = Object.keys(Object.assign({}, P.tema, P.dag)).filter(w => w <= today).sort().reverse();
   const list = weeks.map(w => { const p = pct(w) || 0, n = Object.keys(P.dag[w] || {}).length;
-    return `<div class="wk"><span><b>Vecka ${esc(fmtDate(w).replace(/ \d{4}$/, ''))}</b><small>${esc(P.tema[w] || '')}${P.vecko[w] ? ' · Söndagsförhör godkänt' : ''}</small></span><span class="badge" style="background:${col(p)};color:${ink(p)}">${n} av 7 · ${p} %</span></div>`; }).join('');
+    return `<div class="wk"><span><b>Vecka ${esc(fmtDate(w).replace(/ \d{4}$/, ''))}</b><small>${esc(P.tema[w] || '')}${P.vecko[w] ? ' · Söndagsförhör godkänt' : ''}</small></span>${p >= 100 ? ico('wb') : ''}<span class="badge" style="background:${col(p)};color:${ink(p)}">${n} av 7 · ${p} %</span></div>`; }).join('');
   st.innerHTML = `<div class="seg"><button data-v="man" aria-pressed="${H.v === 'man'}">Månad</button><button data-v="ar" aria-pressed="${H.v === 'ar'}">År</button></div>${view}${legend}<p class="sub">✓ = dagens ord klarat (läxförhöret godkänt).</p><h2 style="font-size:19px;margin:18px 0 4px">Veckor</h2>${list || '<p class="sub">Inga veckor än.</p>'}`;
   st.querySelectorAll('.seg button').forEach(b => b.onclick = () => { H.v = b.dataset.v; hist(); });
   $('hp').onclick = () => { if (H.v === 'ar') H.y--; else if (--H.m < 1) { H.m = 12; H.y--; } hist(); };
