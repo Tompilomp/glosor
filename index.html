@@ -126,7 +126,7 @@ footer{font-size:13px;color:var(--mut);text-align:center;padding:0 16px 30px}
 <footer>Ett nytt ord låses upp varje morgon kl 07:30, samtidigt som dagens ord kommer. Bara ord som redan har kommit finns med.</footer>
 <script>
 window.__PWA=1;fetch('glosdata.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>caches.match('glosdata.json').then(r=>r.json())).then(d=>{window.__D=d;run();});
-if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl){rl=true;location.reload();}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});}
 function run(){
 const D = window.__D;
 const $ = id => document.getElementById(id);
