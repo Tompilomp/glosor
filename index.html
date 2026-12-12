@@ -134,12 +134,13 @@ function weekFor(idx){
   const u=s=>{const [y,m,d]=s.split('-').map(Number);return Date.UTC(y,m-1,d);}, iso=x=>new Date(x).toISOString().slice(0,10), D7=7*864e5;
   let t=u(today); if(hhmm<'0730') t-=864e5;
   const mon=t-((new Date(t).getUTCDay()+6)%7)*864e5, first=u(idx[0].start);
-  if(mon<first) return {src:idx[0].start,start:idx[0].start,rep:false};
-  const ex=idx.find(w=>w.start===iso(mon)); if(ex) return {src:ex.start,start:ex.start,rep:false};
+  const left=Math.round((u(idx[idx.length-1].start)-mon)/D7);
+  if(mon<first) return {src:idx[0].start,start:idx[0].start,rep:false,left};
+  const ex=idx.find(w=>w.start===iso(mon)); if(ex) return {src:ex.start,start:ex.start,rep:false,left};
   const k=Math.round((mon-first)/D7)%idx.length;
-  return {src:idx[k].start,start:iso(mon),rep:true};
+  return {src:idx[k].start,start:iso(mon),rep:true,left};
 }
-function prepWeek(d,c){return c.rep?Object.assign({},d,{vecka_start:c.start,tema:d.tema+' (repetition)'}):d;}
+function prepWeek(d,c){d=c.rep?Object.assign({},d,{vecka_start:c.start,tema:d.tema+' (repetition)'}):Object.assign({},d);d._left=c.left;return d;}
 window.__PWA=1;const J=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(()=>caches.match(u).then(r=>r.json()));
 J('veckor/index.json').then(idx=>{const c=weekFor(idx);return J('veckor/'+c.src+'.json').then(d=>{window.__D=prepWeek(d,c);run();});}).catch(()=>J('glosdata.json').then(d=>{window.__D=d;run();}));
 if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl){rl=true;location.reload();}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});}
@@ -193,6 +194,7 @@ $('days').innerHTML = ['M','T','O','T','F','L','S'].map((n, i) => `<div class="d
 const nextFmt = s => new Date(utc(s)).toLocaleDateString('sv-SE', {timeZone:'UTC', weekday:'long', day:'numeric', month:'long'});
 $('note').textContent = unlocked === 0 ? `Första ordet kommer ${nextFmt(D.vecka_start)} kl 07:30.`
   : `${unlocked} av 7 ord upplåsta. Nästa ord kommer ${unlocked < 7 ? 'i morgon' : 'med nästa veckas lista'} kl 07:30.`;
+if (D._left != null && D._left <= 3) $('note').textContent += D._left < 0 ? ' De förberedda veckorna är slut, så du repeterar gamla ord. Be Claude om nya veckor.' : D._left === 0 ? ' Det här är sista förberedda veckan. Be Claude om nya veckor.' : ` Förberedda ord räcker ${D._left} veckor till. Be Claude om nya veckor.`;
 $('list').innerHTML = items.length ? items.map(w => `<div class="w"><b>${esc(w.es)}</b><span>${esc(w.sv)}</span></div>`).join('') : '<p class="sub">Inga ord än.</p>';
 const paco = (m, t) => { $('hbull').innerHTML = bull(m); if (t) $('hbub').textContent = t; };
 paco(unlocked ? 'happy' : 'ok', unlocked ? '¡Hola! Soy Paco.' : '¡Hasta el lunes!');

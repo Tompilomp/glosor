@@ -20,12 +20,14 @@ const u = s => { const [y, m, d] = s.split('-').map(Number); return Date.UTC(y, 
 const iso = x => new Date(x).toISOString().slice(0, 10);
 const idx = JSON.parse(fs.readFileSync(new URL('../veckor/index.json', import.meta.url)));
 const t = u(today), dag = (new Date(t).getUTCDay() + 6) % 7 + 1, mon = t - (dag - 1) * 864e5, first = u(idx[0].start);
-let title = '¡Buenos días! ☀️', body = 'Dagens ord väntar i appen.';
+let title = '¡Buenos días! ☀️', body = 'Dagens ord väntar i appen.', left = null;
 if (mon >= first) {
+  left = Math.round((u(idx[idx.length - 1].start) - mon) / (7 * 864e5));
   const vecka = idx.find(w => w.start === iso(mon)) || idx[Math.round((mon - first) / (7 * 864e5)) % idx.length];
   const w = JSON.parse(fs.readFileSync(new URL(`../veckor/${vecka.start}.json`, import.meta.url))).ord[dag - 1];
   body = `Dagens ord: ${w.es} – ${w.sv}` + (dag === 1 ? `\nVeckans tema: ${vecka.tema}` : dag === 7 ? '\nSöndagsförhöret är öppet!' : '');
 }
+if (dag === 1 && left !== null && left <= 3) body += left < 0 ? '\nDe förberedda veckorna är slut (repetition). Be Claude om nya veckor!' : left === 0 ? '\nSista förberedda veckan. Be Claude om nya veckor!' : `\nFörberedda ord räcker ${left} veckor till. Be Claude om nya veckor!`;
 console.log(title, '|', body);
 if (process.env.DRY) process.exit(0);
 
