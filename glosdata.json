@@ -14,6 +14,59 @@
    "acc": [
     "bronca",
     "la bronca"
+   ],
+   "anv": "Vardagligt ord för gräl eller utskällning. Säg tener una bronca om ett gräl och echarle la bronca a alguien när någon skäller ut någon. I formella sammanhang låter det slarvigt, säg då discusión eller desacuerdo.",
+   "prov": [
+    {
+     "sit": "Din kompis undrar varför du är på dåligt humör. Du och din flickvän grälade i går kväll.",
+     "opts": [
+      "Anoche tuvimos una bronca y todavía estoy rayado.",
+      "Anoche tuvimos un bronca y todavía estoy rayado.",
+      "Anoche broncamos y todavía estoy rayado."
+     ],
+     "ratt": 0,
+     "why": "Bronca är femininum (una bronca), och det finns inget verb broncar."
+    },
+    {
+     "sit": "Chefen skällde ut dig för att du kom sent. Hur berättar du det?",
+     "opts": [
+      "Mi jefe me echó la bronca por llegar tarde.",
+      "Mi jefe me hizo la bronca por llegar tarde.",
+      "Mi jefe me dio la bronca a mí por llegar tarde."
+     ],
+     "ratt": 0,
+     "why": "Uttrycket är echarle la bronca a alguien."
+    },
+    {
+     "sit": "Grannarna festar och det blir bråk ute på gatan.",
+     "opts": [
+      "Los vecinos están armando bronca otra vez.",
+      "Los vecinos están echando bronca otra vez.",
+      "Los vecinos están teniendo broncas a todos."
+     ],
+     "ratt": 0,
+     "why": "Armar bronca = ställa till bråk. Echar la bronca kräver någon som blir utskälld."
+    },
+    {
+     "sit": "Du vill säga till din flickvän att du inte vill bråka i kväll.",
+     "opts": [
+      "Esta noche no quiero bronca, ¿vale?",
+      "Esta noche no quiero broncar, ¿vale?",
+      "Esta noche no quiero la bronca a ti, ¿vale?"
+     ],
+     "ratt": 0,
+     "why": "No quiero bronca är ett vanligt, mjukt sätt att säga att man inte vill bråka."
+    },
+    {
+     "sit": "På ett formellt jobbmöte ska du säga att två avdelningar var oense.",
+     "opts": [
+      "Hubo un desacuerdo entre los dos departamentos.",
+      "Hubo una bronca de narices entre los dos departamentos.",
+      "Los departamentos se echaron la bronca."
+     ],
+     "ratt": 0,
+     "why": "Bronca är vardagligt. I formella sammanhang passar desacuerdo eller discusión bättre."
+    }
    ]
   },
   {
@@ -28,6 +81,59 @@
    "acc": [
     "malentendido",
     "el malentendido"
+   ],
+   "anv": "Neutralt och diplomatiskt. Bra när du vill ta udden av ett bråk utan att lägga skulden på någon: ha sido un malentendido. Maskulint: un malentendido, varios malentendidos.",
+   "prov": [
+    {
+     "sit": "Hon tolkade ditt sms fel och blev ledsen. Du vill lugna henne.",
+     "opts": [
+      "Creo que ha habido un malentendido, no quise decir eso.",
+      "Creo que ha habido una malentendida, no quise decir eso.",
+      "Creo que te has malentendido, no quise decir eso."
+     ],
+     "ratt": 0,
+     "why": "Un malentendido är maskulint, och man säger inte te has malentendido."
+    },
+    {
+     "sit": "Du vill föreslå att ni pratar och reder ut missförståndet.",
+     "opts": [
+      "¿Hablamos y aclaramos el malentendido?",
+      "¿Hablamos y resolvemos la malentendido?",
+      "¿Hablamos y malentendemos el problema?"
+     ],
+     "ratt": 0,
+     "why": "Aclarar un malentendido = reda ut ett missförstånd."
+    },
+    {
+     "sit": "Det har varit flera missförstånd den här veckan.",
+     "opts": [
+      "Esta semana ha habido varios malentendidos.",
+      "Esta semana ha habido varios malentendido.",
+      "Esta semana ha habido varias malentendidas."
+     ],
+     "ratt": 0,
+     "why": "Plural: malentendidos, maskulint."
+    },
+    {
+     "sit": "Någon tror att du var elak, men det var bara ett missförstånd.",
+     "opts": [
+      "No fue mala intención, fue un simple malentendido.",
+      "No fue malentendido, fue un simple mala intención.",
+      "Fue un malentendido de mala intención."
+     ],
+     "ratt": 0,
+     "why": "Ett malentendido är just något som inte var avsiktligt."
+    },
+    {
+     "sit": "Vilken mening använder ordet rätt?",
+     "opts": [
+      "Todo fue por un malentendido con la reserva del hotel.",
+      "Estoy muy malentendido contigo.",
+      "Me malentendido el horario."
+     ],
+     "ratt": 0,
+     "why": "Malentendido är ett substantiv här, inte ett adjektiv eller verb."
+    }
    ]
   },
   {
@@ -41,6 +147,59 @@
    "exSv": "Du kör alltid upp i ansiktet på mig att jag kommer sent.",
    "acc": [
     "echar en cara"
+   ],
+   "anv": "Att förebrå någon genom att dra upp något hen gjort fel, ofta gamla saker. Låter anklagande. Pronomenen står före verbet: me lo echas en cara.",
+   "prov": [
+    {
+     "sit": "Hon påminner dig hela tiden om att du glömde hennes födelsedag.",
+     "opts": [
+      "Siempre me echa en cara que olvidé su cumpleaños.",
+      "Siempre me echa a la cara que olvidé su cumpleaños.",
+      "Siempre me tira en cara que olvidé su cumpleaños."
+     ],
+     "ratt": 0,
+     "why": "Uttrycket är exakt echar en cara."
+    },
+    {
+     "sit": "Du ber henne att sluta köra upp det i ansiktet på dig.",
+     "opts": [
+      "No me lo eches en cara, por favor.",
+      "No me eches lo en cara, por favor.",
+      "No lo me eches en cara, por favor."
+     ],
+     "ratt": 0,
+     "why": "Pronomenen står före verbet i nekad imperativ och i ordningen me lo."
+    },
+    {
+     "sit": "I går drog han upp alla dina misstag.",
+     "opts": [
+      "Ayer me echó en cara todos mis errores.",
+      "Ayer me ha echado en cara todos mis errores.",
+      "Ayer me echaba en cara todos mis errores una vez."
+     ],
+     "ratt": 0,
+     "why": "Med ayer använder man i Spanien preteritum (echó), inte perfekt."
+    },
+    {
+     "sit": "I vilken situation passar uttrycket?",
+     "opts": [
+      "När någon förebrår dig för något du gjort fel.",
+      "När någon ger dig en komplimang.",
+      "När någon berättar en hemlighet för dig."
+     ],
+     "ratt": 0,
+     "why": "Echar en cara är negativt och anklagande."
+    },
+    {
+     "sit": "Du vill säga: jag förebrår dig inte, jag säger bara hur jag känner.",
+     "opts": [
+      "No te lo estoy echando en cara, solo te digo cómo me siento.",
+      "No te estoy echando la cara, solo te digo cómo me siento.",
+      "No te echo en la cara, solo te digo cómo me siento."
+     ],
+     "ratt": 0,
+     "why": "Med gerundium: te lo estoy echando en cara."
+    }
    ]
   },
   {
@@ -54,6 +213,59 @@
    "exSv": "Hon blev sur för att jag inte svarade på hela dagen.",
    "acc": [
     "mosquearse"
+   ],
+   "anv": "Vardagligt i Spanien för att bli sur eller irriterad, mildare än enfadarse. Estar mosqueado = vara sur. Me mosquea que + subjunktiv betyder att något känns misstänkt. Undvik det i formella sammanhang.",
+   "prov": [
+    {
+     "sit": "Hon blev sur för att du inte svarade.",
+     "opts": [
+      "Se mosqueó porque no le contesté.",
+      "Mosqueó porque no le contesté.",
+      "Se mosquitó porque no le contesté."
+     ],
+     "ratt": 0,
+     "why": "Verbet är reflexivt: se mosqueó."
+    },
+    {
+     "sit": "Du frågar din kompis om han är sur på dig.",
+     "opts": [
+      "¿Estás mosqueado conmigo?",
+      "¿Eres mosqueado conmigo?",
+      "¿Estás mosquito conmigo?"
+     ],
+     "ratt": 0,
+     "why": "Ett tillfälligt tillstånd tar estar: estar mosqueado."
+    },
+    {
+     "sit": "Det känns misstänkt att hon inte har svarat på hela dagen.",
+     "opts": [
+      "Me mosquea que no haya contestado en todo el día.",
+      "Me mosquea que no ha contestado en todo el día.",
+      "Me mosqueo que no haya contestado en todo el día."
+     ],
+     "ratt": 0,
+     "why": "Me mosquea que + subjunktiv (haya)."
+    },
+    {
+     "sit": "Du berättar för din chef att en kund blev missnöjd.",
+     "opts": [
+      "El cliente se quedó bastante molesto.",
+      "El cliente se mosqueó un montón.",
+      "El cliente estaba mosqueadísimo, tío."
+     ],
+     "ratt": 0,
+     "why": "Mosquearse är vardagligt. Med chefen passar molesto bättre."
+    },
+    {
+     "sit": "Du lugnar henne: bli inte sur, det var ett skämt.",
+     "opts": [
+      "No te mosquees, era broma.",
+      "No te mosqueas, era broma.",
+      "No mosquees, era broma."
+     ],
+     "ratt": 0,
+     "why": "Nekad imperativ tar subjunktiv: no te mosquees."
+    }
    ]
   },
   {
@@ -69,6 +281,59 @@
     "darle vueltas",
     "darle vueltas a algo",
     "dar vueltas"
+   ],
+   "anv": "Att älta eller grubbla på något. Kräver a: darle vueltas a algo. Förväxla inte med darse una vuelta, som betyder ta en sväng eller promenad.",
+   "prov": [
+    {
+     "sit": "Du kan inte sluta tänka på det hon sa.",
+     "opts": [
+      "No paro de darle vueltas a lo que me dijo.",
+      "No paro de dar vuelta lo que me dijo.",
+      "No paro de darle vueltas por lo que me dijo."
+     ],
+     "ratt": 0,
+     "why": "Uttrycket är darle vueltas a algo."
+    },
+    {
+     "sit": "Du säger åt henne att sluta älta.",
+     "opts": [
+      "Deja de darle vueltas, ya está.",
+      "Deja de darte vueltas, ya está.",
+      "Deja de dar vueltas a ti, ya está."
+     ],
+     "ratt": 0,
+     "why": "Darse una vuelta betyder ta en sväng, inte älta."
+    },
+    {
+     "sit": "Du har grubblat på det hela natten.",
+     "opts": [
+      "Llevo toda la noche dándole vueltas.",
+      "Llevo toda la noche dándome vueltas.",
+      "Llevo toda la noche dar vueltas."
+     ],
+     "ratt": 0,
+     "why": "Llevar + gerundium: llevo toda la noche dándole vueltas."
+    },
+    {
+     "sit": "Vilken mening betyder att ta en promenad, inte att älta?",
+     "opts": [
+      "Voy a darme una vuelta por el barrio.",
+      "Le estoy dando vueltas al tema.",
+      "No le des más vueltas."
+     ],
+     "ratt": 0,
+     "why": "Darse una vuelta = ta en sväng."
+    },
+    {
+     "sit": "Hon tycker att du överanalyserar allt.",
+     "opts": [
+      "Le das demasiadas vueltas a todo.",
+      "Das demasiadas vueltas de todo.",
+      "Te das demasiadas vueltas a todo."
+     ],
+     "ratt": 0,
+     "why": "Le das vueltas a todo: le pekar på a todo."
+    }
    ]
   },
   {
@@ -82,6 +347,59 @@
    "exSv": "Till slut blev vi sams och gick ut och åt.",
    "acc": [
     "hacer las paces"
+   ],
+   "anv": "Att bli sams efter ett bråk, alltid i plural: hacer las paces (con alguien). Positivt och vanligt både i tal och skrift.",
+   "prov": [
+    {
+     "sit": "Ni har blivit sams efter bråket.",
+     "opts": [
+      "Ya hemos hecho las paces.",
+      "Ya hemos hecho la paz.",
+      "Ya hemos hecho paces."
+     ],
+     "ratt": 0,
+     "why": "Om personer som blir sams: hacer las paces, alltid i plural."
+    },
+    {
+     "sit": "Du föreslår att ni blir sams.",
+     "opts": [
+      "¿Hacemos las paces?",
+      "¿Hacemos paz?",
+      "¿Nos hacemos las paces?"
+     ],
+     "ratt": 0,
+     "why": "Ingen reflexiv form: ¿hacemos las paces?"
+    },
+    {
+     "sit": "De blev sams till slut.",
+     "opts": [
+      "Al final hicieron las paces.",
+      "Al final hacieron las paces.",
+      "Al final hicieron la paces."
+     ],
+     "ratt": 0,
+     "why": "Preteritum av hacer: hicieron."
+    },
+    {
+     "sit": "Hon har blivit sams med sin syster.",
+     "opts": [
+      "Ha hecho las paces con su hermana.",
+      "Ha hecho las paces a su hermana.",
+      "Se ha hecho las paces de su hermana."
+     ],
+     "ratt": 0,
+     "why": "Hacer las paces con alguien."
+    },
+    {
+     "sit": "Du vill att ni blir sams innan hon åker.",
+     "opts": [
+      "Quiero que hagamos las paces antes de que te vayas.",
+      "Quiero que hacemos las paces antes de que te vas.",
+      "Quiero hacer las paces antes de que te vayas a ti."
+     ],
+     "ratt": 0,
+     "why": "Quiero que + subjunktiv (hagamos), antes de que + subjunktiv (vayas)."
+    }
    ]
   },
   {
@@ -95,6 +413,59 @@
    "exSv": "I dag vill jag att du skämmer bort mig lite.",
    "acc": [
     "mimar"
+   ],
+   "anv": "Att skämma bort någon med ömhet, kärleksfullt. Mimado/a kan vara negativt (ett bortskämt barn) och mimoso/a betyder kelig. Säg inte engreír i Spanien, där betyder engreído högfärdig.",
+   "prov": [
+    {
+     "sit": "Du vill skämma bort henne när ni ses.",
+     "opts": [
+      "Cuando nos veamos, te voy a mimar mucho.",
+      "Cuando nos vemos, te voy a mimar mucho.",
+      "Cuando nos veamos, te voy a engreír mucho."
+     ],
+     "ratt": 0,
+     "why": "Cuando om framtiden tar subjunktiv (veamos). Engreír används inte så i Spanien."
+    },
+    {
+     "sit": "Hon ber dig skämma bort henne.",
+     "opts": [
+      "¡Mímame!",
+      "¡Mimame!",
+      "¡Me mima!"
+     ],
+     "ratt": 0,
+     "why": "Imperativ med pronomen får accent: mímame."
+    },
+    {
+     "sit": "Ett barn får allt det pekar på.",
+     "opts": [
+      "El niño está muy mimado.",
+      "El niño está muy engreído.",
+      "El niño está muy mimoso."
+     ],
+     "ratt": 0,
+     "why": "Mimado = bortskämd. Engreído = högfärdig, mimoso = kelig."
+    },
+    {
+     "sit": "Vad betyder Me encanta que me mimes?",
+     "opts": [
+      "Jag älskar när du skämmer bort mig.",
+      "Jag älskar när du härmar mig.",
+      "Jag älskar när du retas med mig."
+     ],
+     "ratt": 0,
+     "why": "Mimar har inget med mimik att göra."
+    },
+    {
+     "sit": "Du säger att du är kelig i dag.",
+     "opts": [
+      "Hoy estoy muy mimoso.",
+      "Hoy estoy muy mimado.",
+      "Hoy estoy muy mimando."
+     ],
+     "ratt": 0,
+     "why": "Mimoso = kelig, mimado = bortskämd."
+    }
    ]
   }
  ],
