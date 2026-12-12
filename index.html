@@ -346,7 +346,7 @@ const hist = () => {
 const VAPID = 'BHkvMtAXhiV1hTcr0gV40Al5jFcQvBore3DGX9zxY2M4See8y3XIfdxMsyhgS67XJOQ2fe3ToZgSpoMYNZtkZD4';
 const b64 = k => { const p = '='.repeat((4 - k.length % 4) % 4), r = atob((k + p).replace(/-/g, '+').replace(/_/g, '/')); return Uint8Array.from(r, c => c.charCodeAt(0)); };
 const notis = async () => {
-  if (!window.__PWA) return;
+  if (!window.__PWA || location.hash !== '#notis') return;
   $('notis').hidden = false; const nb = $('nbox');
   if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) { nb.innerHTML = '<p class="sub">Notiser fungerar bara i den installerade appen i Chrome.</p>'; return; }
   const reg = await navigator.serviceWorker.ready;
