@@ -1,0 +1,636 @@
+{
+ "vecka_start": "2027-04-05",
+ "tema": "Väder, natur och landskap",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "hacer un frío que pela",
+   "sv": "vara bitande kallt",
+   "ton": "Negativ, vardaglig",
+   "reg": "Mycket vanligt i Madrid på vintern.",
+   "anv": "Vardagligt för att det är riktigt kallt: 'hace un frío que pela'. Bokstavligen en kyla som skalar (huden). Madrids vintrar är torra och kalla på morgonen.",
+   "uttal": "[un ˈfɾi.o ke ˈpela] · un FRI-o ke PE-la",
+   "bojning": "Hacer (opersonligt): hace, hizo, hacía, hará. Fast uttryck.",
+   "ex": "Abrígate, que hace un frío que ___.",
+   "svar": "pela",
+   "exSv": "Klä dig varmt, det är bitande kallt.",
+   "acc": [
+    "pela",
+    "hacer un frío que pela",
+    "hacer un frio que pela"
+   ],
+   "prov": [
+    {
+     "sit": "Det är bitande kallt.",
+     "opts": [
+      "Hace un frío que pela.",
+      "Está un frío que pela.",
+      "Hace un frío que pelas."
+     ],
+     "ratt": 0,
+     "why": "Hacer frío; fast uttryck."
+    },
+    {
+     "sit": "Det var iskallt i går.",
+     "opts": [
+      "Ayer hacía un frío que pelaba.",
+      "Ayer hizo un frío que pela siempre.",
+      "Ayer hacía una fría que pelaba."
+     ],
+     "ratt": 0,
+     "why": "Imperfekt i båda leden."
+    },
+    {
+     "sit": "Du ber henne klä sig varmt.",
+     "opts": [
+      "Abrígate, que hace un frío que pela.",
+      "Abrígate, que hace un frío que pele.",
+      "Abrigate, que hace un frío que pela."
+     ],
+     "ratt": 0,
+     "why": "Accent: abrígate."
+    },
+    {
+     "sit": "Det var kallt men ni gick ut ändå.",
+     "opts": [
+      "Hacía un frío que pelaba; aun así, salimos de marcha.",
+      "Hacía un frío que pelaba; aun así, salemos de marcha.",
+      "Hacía un frío que pelaba; aún así, salimos a marcha."
+     ],
+     "ratt": 0,
+     "why": "Aun así; salir de marcha (vecka 7)."
+    },
+    {
+     "sit": "Formellt: mycket kallt.",
+     "opts": [
+      "Hace mucho frío.",
+      "Es mucho frío.",
+      "Hace muy frío."
+     ],
+     "ratt": 0,
+     "why": "Hace mucho frío."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "el chaparrón",
+   "sv": "skyfall, kraftig regnskur",
+   "ton": "Negativ",
+   "reg": "Kort och häftigt; 'caer un chaparrón'.",
+   "anv": "En kort men kraftig regnskur: 'nos pilló un chaparrón'. Bildligt: en utskällning ('aguantar el chaparrón').",
+   "uttal": "[tʃapaˈron] · tja-pa-RRON",
+   "bojning": "Substantiv, maskulinum: el chaparrón, los chaparrones.",
+   "ex": "Nos pilló un ___ volviendo a casa.",
+   "svar": "chaparrón",
+   "exSv": "Vi överraskades av ett skyfall på väg hem.",
+   "acc": [
+    "chaparrón",
+    "chaparron",
+    "el chaparrón",
+    "el chaparron"
+   ],
+   "prov": [
+    {
+     "sit": "Ni överraskades av en skur.",
+     "opts": [
+      "Nos pilló un chaparrón.",
+      "Nos pillamos un chaparrón.",
+      "Nos pilló una chaparrona."
+     ],
+     "ratt": 0,
+     "why": "Pillarle a alguien."
+    },
+    {
+     "sit": "Det föll ett skyfall.",
+     "opts": [
+      "Cayó un chaparrón tremendo.",
+      "Cayó una chaparrón tremenda.",
+      "Cayeron un chaparrón tremendo."
+     ],
+     "ratt": 0,
+     "why": "Singular, maskulinum."
+    },
+    {
+     "sit": "Du fick ta emot en utskällning.",
+     "opts": [
+      "Tuve que aguantar el chaparrón del jefe.",
+      "Tuve que aguantar la chaparrona del jefe.",
+      "Tuve que aguantando el chaparrón del jefe."
+     ],
+     "ratt": 0,
+     "why": "Bildligt."
+    },
+    {
+     "sit": "Du blev förkyld av skuren.",
+     "opts": [
+      "Con el chaparrón pillé un catarro.",
+      "Con la chaparrón pillé un catarro.",
+      "Con el chaparrón pillé una catarra."
+     ],
+     "ratt": 0,
+     "why": "Pillar un catarro (vecka 13)."
+    },
+    {
+     "sit": "Ni väntade under ett tak.",
+     "opts": [
+      "Esperamos bajo un toldo a que pasara el chaparrón.",
+      "Esperamos bajo un toldo a que pasa el chaparrón.",
+      "Esperamos bajo un toldo que pasara el chaparrón."
+     ],
+     "ratt": 0,
+     "why": "Esperar a que + subjunktiv."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "el bochorno",
+   "sv": "kvav värme; skam",
+   "ton": "Negativ",
+   "reg": "Både väder och 'qué bochorno' = vad pinsamt.",
+   "anv": "Tryckande, kvav värme: 'hace bochorno'. Betyder också skam eller pinsamhet: '¡qué bochorno!'. Adjektiv: bochornoso.",
+   "uttal": "[boˈtʃoɾno] · bo-TJOR-no",
+   "bojning": "Substantiv, maskulinum: el bochorno. Adjektiv: bochornoso/bochornosa.",
+   "ex": "Hoy hace un ___ insoportable.",
+   "svar": "bochorno",
+   "exSv": "I dag är det olidligt kvavt.",
+   "acc": [
+    "bochorno",
+    "el bochorno"
+   ],
+   "prov": [
+    {
+     "sit": "Det är kvavt.",
+     "opts": [
+      "Hace bochorno.",
+      "Está bochorno.",
+      "Hace bochorna."
+     ],
+     "ratt": 0,
+     "why": "Hacer bochorno."
+    },
+    {
+     "sit": "Vad pinsamt!",
+     "opts": [
+      "¡Qué bochorno!",
+      "¡Qué bochorna!",
+      "¡Qué un bochorno!"
+     ],
+     "ratt": 0,
+     "why": "Qué + substantiv."
+    },
+    {
+     "sit": "Det var en pinsam situation.",
+     "opts": [
+      "Fue una situación bochornosa.",
+      "Fue una situación bochornoso.",
+      "Fue un situación bochornosa."
+     ],
+     "ratt": 0,
+     "why": "Kongruens."
+    },
+    {
+     "sit": "Det är kvavt, därför sover du inte.",
+     "opts": [
+      "Hace bochorno, por eso no duermo.",
+      "Hace bochorno, por eso no dormo.",
+      "Hace bochorno, para eso no duermo."
+     ],
+     "ratt": 0,
+     "why": "Por eso; duermo."
+    },
+    {
+     "sit": "Chefen sjöng på julmiddagen.",
+     "opts": [
+      "Qué bochorno, el jefe cantando en la cena de empresa.",
+      "Qué bochorno, el jefe cantado en la cena de empresa.",
+      "Qué bochorna, el jefe cantando en la cena de empresa."
+     ],
+     "ratt": 0,
+     "why": "Cena de empresa (vecka 2)."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "la ola de calor",
+   "sv": "värmebölja",
+   "ton": "Negativ",
+   "reg": "Vanligt i Spanien varje sommar.",
+   "anv": "En period med extrem värme. Varje sommar i Spanien: 'estamos en plena ola de calor'.",
+   "uttal": "[ˈola ðe kaˈloɾ] · O-la de ka-LOR",
+   "bojning": "Substantiv, femininum: la ola de calor, las olas de calor.",
+   "ex": "Con esta ___ no se puede salir a mediodía.",
+   "svar": "ola de calor",
+   "exSv": "Med den här värmeböljan kan man inte gå ut mitt på dagen.",
+   "acc": [
+    "ola de calor",
+    "la ola de calor"
+   ],
+   "prov": [
+    {
+     "sit": "Det är värmebölja.",
+     "opts": [
+      "Estamos en plena ola de calor.",
+      "Estamos en pleno ola de calor.",
+      "Somos en plena ola de calor."
+     ],
+     "ratt": 0,
+     "why": "Estar en plena."
+    },
+    {
+     "sit": "Det kommer en värmebölja.",
+     "opts": [
+      "Viene una ola de calor.",
+      "Viene un ola de calor.",
+      "Vienen una ola de calor."
+     ],
+     "ratt": 0,
+     "why": "Femininum, singular."
+    },
+    {
+     "sit": "Förra sommaren var det tre.",
+     "opts": [
+      "El verano pasado hubo tres olas de calor.",
+      "El verano pasado hubieron tres olas de calor.",
+      "El verano pasado hubo tres olas de calores."
+     ],
+     "ratt": 0,
+     "why": "Opersonligt hubo."
+    },
+    {
+     "sit": "Du ber henne dricka vatten.",
+     "opts": [
+      "Con la ola de calor, bebe mucha agua.",
+      "Con la ola de calor, bebe mucho agua.",
+      "Con el ola de calor, bebe mucha agua."
+     ],
+     "ratt": 0,
+     "why": "Agua är femininum: mucha."
+    },
+    {
+     "sit": "Ni jobbar hemifrån på grund av värmen.",
+     "opts": [
+      "Por la ola de calor hacemos teletrabajo.",
+      "Para la ola de calor hacemos teletrabajo.",
+      "Por la ola de calor hacemos la teletrabajo."
+     ],
+     "ratt": 0,
+     "why": "Teletrabajo (vecka 12)."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "despejado",
+   "sv": "klart (om himlen)",
+   "ton": "Positiv",
+   "reg": "'El cielo está despejado'; 'despejarse' = klarna; även 'rensa huvudet'.",
+   "anv": "Om himlen när det är klart och molnfritt: 'cielo despejado'. 'Despejarse' = klarna upp, men också att rensa tankarna: 'salgo a despejarme'.",
+   "uttal": "[despeˈxaðo] · des-pe-CHA-do",
+   "bojning": "Adjektiv: despejado, despejada. Despejarse: se despeja, se despejó.",
+   "ex": "Mañana estará ___ en toda la sierra.",
+   "svar": "despejado",
+   "exSv": "I morgon blir det klart i hela bergsområdet.",
+   "acc": [
+    "despejado"
+   ],
+   "prov": [
+    {
+     "sit": "Himlen är klar.",
+     "opts": [
+      "El cielo está despejado.",
+      "El cielo es despejado.",
+      "El cielo está despejada."
+     ],
+     "ratt": 0,
+     "why": "Estar; kongruens."
+    },
+    {
+     "sit": "Det har klarnat upp.",
+     "opts": [
+      "Se ha despejado.",
+      "Ha despejado se.",
+      "Se ha despejada."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt."
+    },
+    {
+     "sit": "Du går ut för att rensa tankarna.",
+     "opts": [
+      "Salgo a despejarme un poco.",
+      "Salgo despejarme un poco.",
+      "Salgo a despejar me un poco."
+     ],
+     "ratt": 0,
+     "why": "Salir a + infinitiv."
+    },
+    {
+     "sit": "Du var rayado och behövde klarna.",
+     "opts": [
+      "Estaba rayado y salí a despejarme.",
+      "Estaba rayado y salí despejándome.",
+      "Era rayado y salí a despejarme."
+     ],
+     "ratt": 0,
+     "why": "Rayado (vecka 5)."
+    },
+    {
+     "sit": "Prognosen säger klart väder.",
+     "opts": [
+      "Según la previsión, estará despejado.",
+      "Según la previsión, esté despejado.",
+      "Según el previsión, estará despejado."
+     ],
+     "ratt": 0,
+     "why": "Según (vecka 15)."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "chispear",
+   "sv": "dugga, småregna",
+   "ton": "Neutral",
+   "reg": "'Está chispeando' = det duggar lite.",
+   "anv": "När det regnar lite, några droppar: 'está chispeando'. Mildare än 'llover' och mycket vanligt i Spanien.",
+   "uttal": "[tʃispeˈaɾ] · tjis-pe-AR",
+   "bojning": "Opersonligt: chispea, está chispeando; chispeó; chispeaba.",
+   "ex": "No hace falta paraguas, solo está ___.",
+   "svar": "chispeando",
+   "exSv": "Det behövs inget paraply, det duggar bara.",
+   "acc": [
+    "chispeando",
+    "chispear"
+   ],
+   "prov": [
+    {
+     "sit": "Det duggar bara.",
+     "opts": [
+      "Solo está chispeando.",
+      "Solo es chispeando.",
+      "Solo está chispeado."
+     ],
+     "ratt": 0,
+     "why": "Estar + gerundium."
+    },
+    {
+     "sit": "Det började dugga.",
+     "opts": [
+      "Se puso a chispear.",
+      "Puso a chispear.",
+      "Se puso chispear."
+     ],
+     "ratt": 0,
+     "why": "Ponerse a + infinitiv."
+    },
+    {
+     "sit": "Varje gång ni åker till bergen duggar det.",
+     "opts": [
+      "Siempre que vamos a la sierra, chispea.",
+      "Siempre que vamos a la sierra, chispee.",
+      "Siempre que vayamos a la sierra, chispeaba."
+     ],
+     "ratt": 0,
+     "why": "Vana: indikativ."
+    },
+    {
+     "sit": "Det duggade hela morgonen.",
+     "opts": [
+      "Estuvo chispeando toda la mañana.",
+      "Estaba chispeando toda la mañana una vez.",
+      "Estuvo chispeado toda la mañana."
+     ],
+     "ratt": 0,
+     "why": "Avgränsad period."
+    },
+    {
+     "sit": "Det duggar, så du tar inte tvätten ute.",
+     "opts": [
+      "Está chispeando, así que no tiendo la ropa.",
+      "Está chispeando, así que no tendo la ropa.",
+      "Está chispeando, así que no tiendo a la ropa."
+     ],
+     "ratt": 0,
+     "why": "Tender (vecka 6)."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "la sierra",
+   "sv": "bergen (nära Madrid); bergskedja",
+   "ton": "Positiv",
+   "reg": "I Madrid betyder 'ir a la sierra' Sierra de Guadarrama.",
+   "anv": "Bergskedja. I Madrid betyder 'ir a la sierra' att åka upp i Sierra de Guadarrama för att vandra eller svalka sig. Också såg (verktyg).",
+   "uttal": "[ˈsjera] · SJE-rra",
+   "bojning": "Substantiv, femininum: la sierra, las sierras.",
+   "ex": "Este finde nos vamos a la ___ a hacer senderismo.",
+   "svar": "sierra",
+   "exSv": "Den här helgen åker vi till bergen och vandrar.",
+   "acc": [
+    "sierra",
+    "la sierra"
+   ],
+   "prov": [
+    {
+     "sit": "Ni åker till bergen.",
+     "opts": [
+      "Nos vamos a la sierra.",
+      "Nos vamos al sierra.",
+      "Nos vamos en la sierra."
+     ],
+     "ratt": 0,
+     "why": "Ir a la sierra."
+    },
+    {
+     "sit": "Där är det svalare.",
+     "opts": [
+      "En la sierra hace más fresco.",
+      "En la sierra está más fresco hace.",
+      "En la sierra hace más fresca."
+     ],
+     "ratt": 0,
+     "why": "Hacer fresco."
+    },
+    {
+     "sit": "Ni vandrade i bergen.",
+     "opts": [
+      "Hicimos senderismo en la sierra.",
+      "Hacimos senderismo en la sierra.",
+      "Hicimos senderismo a la sierra."
+     ],
+     "ratt": 0,
+     "why": "Hicimos; en."
+    },
+    {
+     "sit": "Det öste ner men ni åkte ändå.",
+     "opts": [
+      "Llovía; aun así, fuimos a la sierra.",
+      "Llovía; aun así, fuimos al sierra.",
+      "Llovió; aún así, iremos a la sierra ayer."
+     ],
+     "ratt": 0,
+     "why": "Aun así."
+    },
+    {
+     "sit": "Det var bitande kallt i bergen.",
+     "opts": [
+      "En la sierra hacía un frío que pelaba.",
+      "En la sierra hacía un frío que pelase.",
+      "En la sierra estaba un frío que pelaba."
+     ],
+     "ratt": 0,
+     "why": "Frío que pela (samma vecka)."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "aun así",
+   "sv": "ändå",
+   "ex": "Llovía a cántaros; ___, salimos a la sierra.",
+   "svar": "aun así",
+   "exSv": "Det öste ner; ändå åkte vi till bergen.",
+   "acc": [
+    "aun así",
+    "aun asi"
+   ]
+  },
+  {
+   "es": "por eso",
+   "sv": "därför",
+   "ex": "Hace bochorno, ___ no duermo.",
+   "svar": "por eso",
+   "exSv": "Det är kvavt, därför sover jag inte.",
+   "acc": [
+    "por eso"
+   ]
+  },
+  {
+   "es": "siempre que",
+   "sv": "varje gång; förutsatt att (+ subj.)",
+   "ex": "___ vamos a la sierra, se pone a chispear.",
+   "svar": "Siempre que",
+   "exSv": "Varje gång vi åker till bergen börjar det dugga.",
+   "acc": [
+    "siempre que"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Det är iskallt ute.",
+   "opts": [
+    "Hace un frío que pela.",
+    "Hace un bochorno que pela.",
+    "Hace una sierra que pela.",
+    "Hace un chaparrón que pela despejado."
+   ],
+   "ratt": 0,
+   "why": "Bitande kallt = un frío que pela."
+  },
+  {
+   "sit": "Plötsligt öste regnet ner.",
+   "opts": [
+    "Cayó un chaparrón.",
+    "Cayó un bochorno.",
+    "Cayó una sierra.",
+    "Cayó un despejado."
+   ],
+   "ratt": 0,
+   "why": "Skyfall = chaparrón."
+  },
+  {
+   "sit": "Luften är tung och kvav.",
+   "opts": [
+    "Hace bochorno.",
+    "Hace chaparrón.",
+    "Hace despejado.",
+    "Hace sierra."
+   ],
+   "ratt": 0,
+   "why": "Kvavt = bochorno."
+  },
+  {
+   "sit": "Flera veckor med 40 grader.",
+   "opts": [
+    "Hay una ola de calor.",
+    "Hay un frío que pela.",
+    "Hay un chispeo de sierra.",
+    "Hay un cielo despejado de calor."
+   ],
+   "ratt": 0,
+   "why": "Värmebölja = ola de calor."
+  },
+  {
+   "sit": "Inga moln alls.",
+   "opts": [
+    "El cielo está despejado.",
+    "El cielo está chispeando de nubes.",
+    "El cielo está de bochorno.",
+    "El cielo está de chaparrón."
+   ],
+   "ratt": 0,
+   "why": "Klart = despejado."
+  },
+  {
+   "sit": "Bara några droppar.",
+   "opts": [
+    "Está chispeando.",
+    "Está despejando el chaparrón.",
+    "Está haciendo frío que pela de agua.",
+    "Está bochornando."
+   ],
+   "ratt": 0,
+   "why": "Dugga = chispear."
+  },
+  {
+   "sit": "Ni åker upp i bergen nära Madrid.",
+   "opts": [
+    "Vamos a la sierra.",
+    "Vamos al chaparrón.",
+    "Vamos al bochorno.",
+    "Vamos a la ola."
+   ],
+   "ratt": 0,
+   "why": "Bergen = la sierra."
+  },
+  {
+   "sit": "Det öste, ändå gick ni ut.",
+   "opts": [
+    "Llovía; aun así, salimos.",
+    "Llovía; por eso, salimos con chaparrón despejado.",
+    "Llovía; siempre que salimos.",
+    "Llovía; aun así, salimos al bochorno."
+   ],
+   "ratt": 0,
+   "why": "Aun así = ändå."
+  },
+  {
+   "sit": "Det är kvavt, därför sover du dåligt.",
+   "opts": [
+    "Hace bochorno, por eso duermo mal.",
+    "Hace bochorno, aun así duermo mal.",
+    "Hace chaparrón, por eso duermo mal de calor.",
+    "Hace sierra, por eso duermo mal."
+   ],
+   "ratt": 0,
+   "why": "Por eso = därför."
+  },
+  {
+   "sit": "Varje gång ni åker dit duggar det.",
+   "opts": [
+    "Siempre que vamos, chispea.",
+    "Siempre que vamos, despeja chispeando.",
+    "Siempre que vamos, hace sierra.",
+    "Siempre que vamos, hay ola de frío."
+   ],
+   "ratt": 0,
+   "why": "Siempre que = varje gång."
+  }
+ ]
+}

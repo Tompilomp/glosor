@@ -1,0 +1,633 @@
+{
+ "vecka_start": "2027-03-08",
+ "tema": "Hälsa, sjukdom och välmående",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "estar pachucho",
+   "sv": "vara lite krasslig",
+   "ton": "Neutral, vardaglig",
+   "reg": "Gulligt och vardagligt i Spanien.",
+   "anv": "Vardagligt för att må lite dåligt eller vara krasslig utan att vara riktigt sjuk: 'estoy un poco pachucho'. Om växter: vissen.",
+   "uttal": "[paˈtʃutʃo] · pa-TJU-tjo",
+   "bojning": "Adjektiv: pachucho, pachucha, pachuchos, pachuchas. Med estar.",
+   "ex": "Hoy no salgo, estoy un poco ___.",
+   "svar": "pachucho",
+   "exSv": "I dag går jag inte ut, jag är lite krasslig.",
+   "acc": [
+    "pachucho",
+    "estar pachucho"
+   ],
+   "prov": [
+    {
+     "sit": "Du är lite krasslig.",
+     "opts": [
+      "Estoy un poco pachucho.",
+      "Soy un poco pachucho.",
+      "Estoy un poco pachucha (om dig, man)."
+     ],
+     "ratt": 0,
+     "why": "Estar; kongruens."
+    },
+    {
+     "sit": "Hon är krasslig.",
+     "opts": [
+      "Está pachucha.",
+      "Está pachucho (om henne).",
+      "Es pachucha hoy."
+     ],
+     "ratt": 0,
+     "why": "Kongruens."
+    },
+    {
+     "sit": "Växten ser vissen ut.",
+     "opts": [
+      "La planta está pachucha.",
+      "La planta está pachucho.",
+      "La planta es pachucha."
+     ],
+     "ratt": 0,
+     "why": "Kongruens med planta."
+    },
+    {
+     "sit": "Du ställer in på grund av krasslighet.",
+     "opts": [
+      "Aplazo la cena porque estoy pachucho.",
+      "Aplazo la cena porque soy pachucho.",
+      "Aplazo el cena porque estoy pachucho."
+     ],
+     "ratt": 0,
+     "why": "Aplazar (vecka 10)."
+    },
+    {
+     "sit": "Du ber om att bli ompysslad.",
+     "opts": [
+      "Estoy pachucho, mímame un poco.",
+      "Estoy pachucho, mímeme un poco.",
+      "Estoy pachucho, mima me un poco."
+     ],
+     "ratt": 0,
+     "why": "Mimar (vecka 1): mímame."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "pillar un catarro",
+   "sv": "bli förkyld",
+   "ton": "Negativ, vardaglig",
+   "reg": "'Pillar' = fånga (vardagligt). Även 'coger un resfriado'.",
+   "anv": "Vardagligt för att åka på en förkylning: 'he pillado un catarro'. 'Pillar' används för mycket: pillar un taxi, pillar el chiste (fatta skämtet).",
+   "uttal": "[piˈʎaɾ un kaˈtaro] · pi-JAR un ka-TA-rro",
+   "bojning": "Regelbundet -ar-verb: pillo, pillas; pillé; pillaba; que pille; pillado.",
+   "ex": "Con este frío he ___ un catarro.",
+   "svar": "pillado",
+   "exSv": "Med den här kylan har jag blivit förkyld.",
+   "acc": [
+    "pillado",
+    "pillar un catarro"
+   ],
+   "prov": [
+    {
+     "sit": "Du har blivit förkyld.",
+     "opts": [
+      "He pillado un catarro.",
+      "Me he pillado un catarro de.",
+      "He pillado una catarra."
+     ],
+     "ratt": 0,
+     "why": "Pillar un catarro."
+    },
+    {
+     "sit": "Du blev förkyld av regnet.",
+     "opts": [
+      "Por culpa de la lluvia pillé un catarro.",
+      "Por culpa la lluvia pillé un catarro.",
+      "Por culpa de la lluvia pillaba un catarro una vez."
+     ],
+     "ratt": 0,
+     "why": "Por culpa de."
+    },
+    {
+     "sit": "Han fattade inte skämtet.",
+     "opts": [
+      "No pilló el chiste.",
+      "No pilló al chiste.",
+      "No pillé el chiste (om honom)."
+     ],
+     "ratt": 0,
+     "why": "Pillar el chiste."
+    },
+    {
+     "sit": "Du vill inte bli förkyld.",
+     "opts": [
+      "No quiero pillar un catarro.",
+      "No quiero pillando un catarro.",
+      "No quiero pille un catarro."
+     ],
+     "ratt": 0,
+     "why": "Querer + infinitiv."
+    },
+    {
+     "sit": "Formellt: förkylning.",
+     "opts": [
+      "Tengo un resfriado.",
+      "Tengo un resfriada.",
+      "Estoy un resfriado."
+     ],
+     "ratt": 0,
+     "why": "Tener un resfriado."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "estar de baja",
+   "sv": "vara sjukskriven",
+   "ton": "Neutral",
+   "reg": "'Coger la baja', 'darle la baja a alguien'. 'Baja por maternidad' = föräldraledighet.",
+   "anv": "Att vara sjukskriven från jobbet: 'está de baja desde el lunes'. Läkaren 'te da la baja'. 'Baja por paternidad/maternidad' = föräldraledighet.",
+   "uttal": "[esˈtaɾ ðe ˈβaxa] · es-TAR de BA-cha",
+   "bojning": "Estar: estoy, estás; estuve; estaba. La baja, femininum.",
+   "ex": "El médico me ha dado la ___ una semana.",
+   "svar": "baja",
+   "exSv": "Läkaren har sjukskrivit mig en vecka.",
+   "acc": [
+    "baja",
+    "estar de baja"
+   ],
+   "prov": [
+    {
+     "sit": "Du är sjukskriven.",
+     "opts": [
+      "Estoy de baja.",
+      "Soy de baja.",
+      "Estoy en baja."
+     ],
+     "ratt": 0,
+     "why": "Estar de baja."
+    },
+    {
+     "sit": "Läkaren sjukskrev dig.",
+     "opts": [
+      "El médico me dio la baja.",
+      "El médico me dio el bajo.",
+      "El médico me dé la baja ayer."
+     ],
+     "ratt": 0,
+     "why": "Darle la baja a alguien."
+    },
+    {
+     "sit": "Han var sjukskriven för utbrändhet.",
+     "opts": [
+      "Estuvo de baja por estar quemado.",
+      "Estuvo de baja para estar quemado.",
+      "Fue de baja por estar quemado."
+     ],
+     "ratt": 0,
+     "why": "Quemado (vecka 12)."
+    },
+    {
+     "sit": "Hon är föräldraledig.",
+     "opts": [
+      "Está de baja por maternidad.",
+      "Está de baja de maternidad por.",
+      "Está a baja por maternidad."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck."
+    },
+    {
+     "sit": "Ifall du blir sjukskriven, säg till.",
+     "opts": [
+      "En caso de que te den la baja, avísame.",
+      "En caso de que te dan la baja, avísame.",
+      "En caso que te den la baja, avisa me."
+     ],
+     "ratt": 0,
+     "why": "En caso de que + subjunktiv."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "el centro de salud",
+   "sv": "vårdcentral",
+   "ton": "Neutral",
+   "reg": "Offentlig primärvård i Spanien; 'pedir cita en el centro de salud'.",
+   "anv": "Den offentliga vårdcentralen där man går till sin husläkare (médico de cabecera). Man 'pide cita' via app eller telefon.",
+   "uttal": "[ˈθentɾo ðe saˈluð] · THEN-tro de sa-LUD",
+   "bojning": "Substantiv, maskulinum: el centro de salud, los centros de salud.",
+   "ex": "Tengo cita en el ___ a las nueve.",
+   "svar": "centro de salud",
+   "exSv": "Jag har tid på vårdcentralen klockan nio.",
+   "acc": [
+    "centro de salud",
+    "el centro de salud"
+   ],
+   "prov": [
+    {
+     "sit": "Du har tid på vårdcentralen.",
+     "opts": [
+      "Tengo cita en el centro de salud.",
+      "Tengo cita a la centro de salud.",
+      "Tengo cita en el centro de la salud de."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck."
+    },
+    {
+     "sit": "Du bokar tid.",
+     "opts": [
+      "Voy a pedir cita en el centro de salud.",
+      "Voy a hacer cita en el centro de salud.",
+      "Voy a pedir una cita al centro de salud de."
+     ],
+     "ratt": 0,
+     "why": "Pedir cita."
+    },
+    {
+     "sit": "Din husläkare.",
+     "opts": [
+      "Mi médico de cabecera es muy majo.",
+      "Mi médico de cabeza es muy majo.",
+      "Mi médico de cabecera está muy majo siempre."
+     ],
+     "ratt": 0,
+     "why": "Médico de cabecera; majo (vecka 5)."
+    },
+    {
+     "sit": "Det var lång kö.",
+     "opts": [
+      "En el centro de salud había mucha cola.",
+      "En el centro de salud habían mucha cola.",
+      "En la centro de salud había mucha cola."
+     ],
+     "ratt": 0,
+     "why": "Opersonligt había."
+    },
+    {
+     "sit": "Du gick dit i går.",
+     "opts": [
+      "Ayer fui al centro de salud.",
+      "Ayer fui a el centro de salud.",
+      "Ayer iba al centro de salud una vez."
+     ],
+     "ratt": 0,
+     "why": "A + el = al."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "tener agujetas",
+   "sv": "ha träningsvärk",
+   "ton": "Negativ, vardaglig",
+   "reg": "Alltid i plural: 'tengo agujetas'.",
+   "anv": "Muskelvärk dagen efter träning: 'tengo agujetas en las piernas'. Alltid i plural.",
+   "uttal": "[aɣuˈxetas] · a-gu-CHE-tas",
+   "bojning": "Substantiv, femininum plural: las agujetas. Tener: tengo, tienes; tuve; tenía.",
+   "ex": "Ayer fui al gimnasio y hoy tengo ___.",
+   "svar": "agujetas",
+   "exSv": "I går var jag på gymmet och i dag har jag träningsvärk.",
+   "acc": [
+    "agujetas",
+    "tener agujetas"
+   ],
+   "prov": [
+    {
+     "sit": "Du har träningsvärk.",
+     "opts": [
+      "Tengo agujetas.",
+      "Tengo agujeta.",
+      "Estoy agujetas."
+     ],
+     "ratt": 0,
+     "why": "Plural, tener."
+    },
+    {
+     "sit": "Ont i benen.",
+     "opts": [
+      "Tengo agujetas en las piernas.",
+      "Tengo agujetas a las piernas.",
+      "Tengo agujetas en los piernas."
+     ],
+     "ratt": 0,
+     "why": "En las piernas."
+    },
+    {
+     "sit": "För att bli vältränad får man träningsvärk.",
+     "opts": [
+      "Para ponerte cachas, tendrás agujetas.",
+      "Para ponerte cachas, tendrás agujeta.",
+      "Para ponerte cacha, tendrás agujetas."
+     ],
+     "ratt": 0,
+     "why": "Cachas (vecka 11)."
+    },
+    {
+     "sit": "Du hade träningsvärk hela veckan.",
+     "opts": [
+      "Tuve agujetas toda la semana.",
+      "Tenía agujetas toda la semana una vez.",
+      "Tuve agujetas todo la semana."
+     ],
+     "ratt": 0,
+     "why": "Avgränsat: tuve."
+    },
+    {
+     "sit": "Du skämtar om att inte kunna gå.",
+     "opts": [
+      "Tengo tantas agujetas que no puedo ni andar.",
+      "Tengo tantos agujetas que no puedo ni andar.",
+      "Tengo tanta agujetas que no puedo ni andar."
+     ],
+     "ratt": 0,
+     "why": "Tantas + femininum plural."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "marearse",
+   "sv": "bli yr, åksjuk, illamående",
+   "ton": "Negativ",
+   "reg": "'Estar mareado'; 'me mareo en el coche'.",
+   "anv": "Att bli yr eller åksjuk: 'me mareo en el barco'. 'Estar mareado' = vara yr. Vardagligt också om att bli förvirrad av för mycket info: 'me estás mareando'.",
+   "uttal": "[maɾeˈaɾse] · ma-re-AR-se",
+   "bojning": "Regelbundet reflexivt -ar-verb: me mareo, te mareas, os mareáis; me mareé; que me maree; mareado.",
+   "ex": "Siempre me ___ en el autobús.",
+   "svar": "mareo",
+   "exSv": "Jag blir alltid åksjuk på bussen.",
+   "acc": [
+    "mareo",
+    "marearse"
+   ],
+   "prov": [
+    {
+     "sit": "Du blir åksjuk i bilen.",
+     "opts": [
+      "Me mareo en el coche.",
+      "Mareo en el coche.",
+      "Me mareo al coche."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt."
+    },
+    {
+     "sit": "Hon blev yr.",
+     "opts": [
+      "Se mareó.",
+      "Mareó.",
+      "Se maraó."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: se mareó."
+    },
+    {
+     "sit": "Du är yr.",
+     "opts": [
+      "Estoy mareado.",
+      "Soy mareado.",
+      "Estoy mareando."
+     ],
+     "ratt": 0,
+     "why": "Estar + particip."
+    },
+    {
+     "sit": "Han förvirrar dig med för många planer.",
+     "opts": [
+      "Me estás mareando con tantos planes.",
+      "Me estás mareado con tantos planes.",
+      "Estás mareándome con tantas planes."
+     ],
+     "ratt": 0,
+     "why": "Gerundium; planes maskulint."
+    },
+    {
+     "sit": "Ifall du blir åksjuk, säg till.",
+     "opts": [
+      "En caso de que te marees, dímelo.",
+      "En caso de que te mareas, dímelo.",
+      "En caso de que marees, dímelo."
+     ],
+     "ratt": 0,
+     "why": "Subjunktiv: te marees."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "la receta",
+   "sv": "recept (läkare); recept (mat)",
+   "ton": "Neutral",
+   "reg": "'Con receta' = receptbelagt. Samma ord för matrecept.",
+   "anv": "Både läkarrecept och matrecept. 'Este medicamento va con receta' = är receptbelagt. Verbet recetar = skriva ut.",
+   "uttal": "[reˈθeta] · re-THE-ta",
+   "bojning": "Substantiv, femininum: la receta, las recetas. Recetar: receto, recetas; recetó.",
+   "ex": "Este antibiótico solo te lo dan con ___.",
+   "svar": "receta",
+   "exSv": "Den här antibiotikan får du bara på recept.",
+   "acc": [
+    "receta",
+    "la receta"
+   ],
+   "prov": [
+    {
+     "sit": "Läkaren skrev ut något.",
+     "opts": [
+      "El médico me ha recetado un jarabe.",
+      "El médico me ha receptado un jarabe.",
+      "El médico me ha recetada un jarabe."
+     ],
+     "ratt": 0,
+     "why": "Recetar, inte receptar."
+    },
+    {
+     "sit": "Medicinen är receptbelagd.",
+     "opts": [
+      "Va con receta.",
+      "Va en receta.",
+      "Está con receta va."
+     ],
+     "ratt": 0,
+     "why": "Con receta."
+    },
+    {
+     "sit": "Din svärmors recept.",
+     "opts": [
+      "Me ha pasado la receta del cocido.",
+      "Me ha pasado el receto del cocido.",
+      "Me ha pasado la receta de cocido el."
+     ],
+     "ratt": 0,
+     "why": "Samma ord för matrecept."
+    },
+    {
+     "sit": "Tack vare receptet mår du bättre.",
+     "opts": [
+      "Gracias a la receta ya estoy mejor.",
+      "Gracias a la receta ya soy mejor.",
+      "Gracias la receta ya estoy mejor."
+     ],
+     "ratt": 0,
+     "why": "Gracias a; estar mejor."
+    },
+    {
+     "sit": "Ni rebozar enligt receptet.",
+     "opts": [
+      "Según la receta, hay que rebozarlo.",
+      "Según la receta, hay que rebozárlo.",
+      "Según el receta, hay que rebozarlo."
+     ],
+     "ratt": 0,
+     "why": "Rebozar (vecka 4)."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "por culpa de",
+   "sv": "på grund av (negativt)",
+   "ex": "___ la lluvia pillé un catarro.",
+   "svar": "Por culpa de",
+   "exSv": "På grund av regnet blev jag förkyld.",
+   "acc": [
+    "por culpa de"
+   ]
+  },
+  {
+   "es": "gracias a",
+   "sv": "tack vare",
+   "ex": "___ la receta del médico ya estoy mejor.",
+   "svar": "Gracias a",
+   "exSv": "Tack vare läkarens recept mår jag redan bättre.",
+   "acc": [
+    "gracias a"
+   ]
+  },
+  {
+   "es": "en caso de que",
+   "sv": "ifall, om (+ subjunktiv)",
+   "ex": "___ te marees, para el coche.",
+   "svar": "En caso de que",
+   "exSv": "Ifall du blir åksjuk, stanna bilen.",
+   "acc": [
+    "en caso de que"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Du mår lite dåligt i dag.",
+   "opts": [
+    "Estoy pachucho.",
+    "Estoy de agujetas.",
+    "Estoy receta.",
+    "Estoy centro de salud."
+   ],
+   "ratt": 0,
+   "why": "Krasslig = pachucho."
+  },
+  {
+   "sit": "Du har åkt på en förkylning.",
+   "opts": [
+    "He pillado un catarro.",
+    "He pillado una baja de agujetas.",
+    "He pillado un centro de salud.",
+    "He pillado una receta."
+   ],
+   "ratt": 0,
+   "why": "Bli förkyld = pillar un catarro."
+  },
+  {
+   "sit": "Du är sjukskriven en vecka.",
+   "opts": [
+    "Estoy de baja una semana.",
+    "Estoy de receta una semana.",
+    "Estoy de agujetas una semana.",
+    "Estoy de mareo una semana."
+   ],
+   "ratt": 0,
+   "why": "Sjukskriven = de baja."
+  },
+  {
+   "sit": "Du har tid hos husläkaren.",
+   "opts": [
+    "Tengo cita en el centro de salud.",
+    "Tengo cita en la receta.",
+    "Tengo cita en la baja.",
+    "Tengo cita en las agujetas."
+   ],
+   "ratt": 0,
+   "why": "Vårdcentral = centro de salud."
+  },
+  {
+   "sit": "Det värker i benen efter gymmet.",
+   "opts": [
+    "Tengo agujetas.",
+    "Tengo baja.",
+    "Tengo receta.",
+    "Tengo pachucho."
+   ],
+   "ratt": 0,
+   "why": "Träningsvärk = agujetas."
+  },
+  {
+   "sit": "Du blir åksjuk på båten.",
+   "opts": [
+    "Me mareo en el barco.",
+    "Me pillo en el barco.",
+    "Me receto en el barco.",
+    "Me bajo de agujetas en el barco."
+   ],
+   "ratt": 0,
+   "why": "Åksjuk = marearse."
+  },
+  {
+   "sit": "Medicinen kräver papper från läkaren.",
+   "opts": [
+    "Va con receta.",
+    "Va con baja.",
+    "Va con agujetas.",
+    "Va con catarro."
+   ],
+   "ratt": 0,
+   "why": "Recept = receta."
+  },
+  {
+   "sit": "På grund av regnet blev du förkyld.",
+   "opts": [
+    "Por culpa de la lluvia pillé un catarro.",
+    "Por culpa de la lluvia pillé una receta.",
+    "Por culpa de la lluvia pillé un centro de salud.",
+    "Por culpa de la lluvia me mareé de agujetas."
+   ],
+   "ratt": 0,
+   "why": "Por culpa de = på grund av."
+  },
+  {
+   "sit": "Tack vare medicinen mår du bättre.",
+   "opts": [
+    "Gracias a la receta estoy mejor.",
+    "Gracias a las agujetas estoy mejor de baja.",
+    "Gracias al catarro estoy mejor.",
+    "Gracias al mareo estoy mejor."
+   ],
+   "ratt": 0,
+   "why": "Gracias a = tack vare."
+  },
+  {
+   "sit": "Ifall du blir yr, sätt dig ner.",
+   "opts": [
+    "En caso de que te marees, siéntate.",
+    "En caso de que te mareas, siéntate.",
+    "En caso de que tengas receta, siéntate mareado.",
+    "En caso de que estés de baja, siéntate de agujetas."
+   ],
+   "ratt": 0,
+   "why": "En caso de que + subjunktiv."
+  }
+ ]
+}

@@ -1,0 +1,637 @@
+{
+ "vecka_start": "2027-05-24",
+ "tema": "Vänskap och umgänge",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "el colega",
+   "sv": "kompis, polare",
+   "ton": "Vardaglig",
+   "reg": "Både man och kvinna: 'el/la colega'. Även kollega i formellt språk.",
+   "anv": "Vardagligt för kompis i Spanien: 'he quedado con unos colegas'. 'Tío/tía' används också. I formell text = kollega.",
+   "uttal": "[koˈleɣa] · ko-LE-ga",
+   "bojning": "Substantiv, samma form: el colega, la colega, los colegas.",
+   "ex": "Esta noche salgo con unos ___ del barrio.",
+   "svar": "colegas",
+   "exSv": "I kväll går jag ut med några polare från kvarteret.",
+   "acc": [
+    "colegas",
+    "el colega"
+   ],
+   "prov": [
+    {
+     "sit": "Du ska träffa några polare.",
+     "opts": [
+      "He quedado con unos colegas.",
+      "He quedado con unos colegos.",
+      "He quedado a unos colegas."
+     ],
+     "ratt": 0,
+     "why": "Colega i båda genus."
+    },
+    {
+     "sit": "Hon är en kompis.",
+     "opts": [
+      "Es una colega.",
+      "Es una colegia.",
+      "Es un colega (hon)."
+     ],
+     "ratt": 0,
+     "why": "La colega."
+    },
+    {
+     "sit": "Polarna från kvarteret.",
+     "opts": [
+      "Los colegas del barrio.",
+      "Los colegas de el barrio.",
+      "Las colegas del barrio (män)."
+     ],
+     "ratt": 0,
+     "why": "Del."
+    },
+    {
+     "sit": "Ni går ut med polarna.",
+     "opts": [
+      "Salimos de marcha con los colegas.",
+      "Salimos a marcha con los colegas.",
+      "Salimos de marcha con las colegos."
+     ],
+     "ratt": 0,
+     "why": "Salir de marcha (vecka 7)."
+    },
+    {
+     "sit": "En kollega från jobbet (formellt).",
+     "opts": [
+      "Un colega del trabajo me lo recomendó.",
+      "Un colega del trabajo me lo recomendé.",
+      "Un colega de trabajo me le recomendó a mí lo."
+     ],
+     "ratt": 0,
+     "why": "Recomendó."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "ser uña y carne",
+   "sv": "vara som ler och långhalm",
+   "ton": "Positiv",
+   "reg": "Bokstavligt 'nagel och kött'.",
+   "anv": "Om två personer som är oskiljaktiga: 'mi hermana y su amiga son uña y carne'.",
+   "uttal": "[ˈuɲa i ˈkaɾne] · U-nja i KAR-ne",
+   "bojning": "Ser: son uña y carne; eran uña y carne. Oböjligt uttryck.",
+   "ex": "Desde el cole, Ana y Lucía son uña y ___.",
+   "svar": "carne",
+   "exSv": "Sedan skolan är Ana och Lucía som ler och långhalm.",
+   "acc": [
+    "carne",
+    "ser uña y carne",
+    "ser una y carne"
+   ],
+   "prov": [
+    {
+     "sit": "De är oskiljaktiga.",
+     "opts": [
+      "Son uña y carne.",
+      "Están uña y carne.",
+      "Son uñas y carnes."
+     ],
+     "ratt": 0,
+     "why": "Ser; oböjligt."
+    },
+    {
+     "sit": "Ni var oskiljaktiga som barn.",
+     "opts": [
+      "De pequeños éramos uña y carne.",
+      "De pequeños fuimos uña y carne (länge).",
+      "De pequeños estábamos uña y carne."
+     ],
+     "ratt": 0,
+     "why": "Imperfekt för bakgrund."
+    },
+    {
+     "sit": "Sedan skolan.",
+     "opts": [
+      "Son uña y carne desde el cole.",
+      "Son uña y carne de el cole.",
+      "Son uña y carne desde la cole."
+     ],
+     "ratt": 0,
+     "why": "El cole."
+    },
+    {
+     "sit": "De var oskiljaktiga, men bråkade.",
+     "opts": [
+      "Eran uña y carne, pero tuvieron una bronca.",
+      "Eran uña y carne, pero tenieron una bronca.",
+      "Eran uña y carne, pero tuvieron un bronco."
+     ],
+     "ratt": 0,
+     "why": "Bronca (vecka 1)."
+    },
+    {
+     "sit": "Egentligen är de inte så nära.",
+     "opts": [
+      "En realidad no son tan uña y carne.",
+      "En realidad no están tan uña y carne.",
+      "En la realidad no son tan uña y carne."
+     ],
+     "ratt": 0,
+     "why": "En realidad."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "echar una mano",
+   "sv": "hjälpa till, ge ett handtag",
+   "ton": "Neutral",
+   "reg": "'¿Me echas una mano?' = kan du hjälpa mig?",
+   "anv": "Att hjälpa någon praktiskt: '¿me echas una mano con la mudanza?'. Mycket vanligt i vardagen.",
+   "uttal": "[eˈtʃaɾ ˈuna ˈmano] · e-TJAR U-na MA-no",
+   "bojning": "Regelbundet -ar: echo, echas; eché; te echo una mano; ¡échame una mano!",
+   "ex": "¿Me echas una ___ con la mudanza?",
+   "svar": "mano",
+   "exSv": "Kan du hjälpa mig med flytten?",
+   "acc": [
+    "mano",
+    "echar una mano"
+   ],
+   "prov": [
+    {
+     "sit": "Kan du hjälpa mig med flytten?",
+     "opts": [
+      "¿Me echas una mano con la mudanza?",
+      "¿Me echas la mano con la mudanza?",
+      "¿Me echas una mano a la mudanza?"
+     ],
+     "ratt": 0,
+     "why": "Una mano; con."
+    },
+    {
+     "sit": "Hjälp mig!",
+     "opts": [
+      "¡Échame una mano!",
+      "¡Echame una mano!",
+      "¡Me echa una mano tú!"
+     ],
+     "ratt": 0,
+     "why": "Accent: échame."
+    },
+    {
+     "sit": "Han hjälpte dig med pappren.",
+     "opts": [
+      "Me echó una mano con el papeleo.",
+      "Me echó una mano con la papeleo.",
+      "Me echó un mano con el papeleo."
+     ],
+     "ratt": 0,
+     "why": "Papeleo (vecka 19)."
+    },
+    {
+     "sit": "Du hjälper gärna till.",
+     "opts": [
+      "Te echo una mano encantado.",
+      "Te echo una mano encantada (du man).",
+      "Te hecho una mano encantado."
+     ],
+     "ratt": 0,
+     "why": "Echo utan h."
+    },
+    {
+     "sit": "Hur mycket du än hjälper räcker det inte.",
+     "opts": [
+      "Por más que le eche una mano, no es suficiente.",
+      "Por más que le echo una mano, no es suficiente (allmänt).",
+      "Por más le eche una mano, no es suficiente."
+     ],
+     "ratt": 0,
+     "why": "Por más que + subjunktiv."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "contar con alguien",
+   "sv": "räkna med någon, kunna lita på någon",
+   "ton": "Positiv",
+   "reg": "'Cuenta conmigo' = du kan räkna med mig.",
+   "anv": "Att kunna lita på någons stöd: 'sabes que puedes contar conmigo'. Även 'räkna med någon i en plan'.",
+   "uttal": "[konˈtaɾ kon] · kon-TAR kon",
+   "bojning": "O→ue: cuento, cuentas, cuenta, contamos, contáis, cuentan; conté; que cuente.",
+   "ex": "Sabes que puedes ___ conmigo para lo que sea.",
+   "svar": "contar",
+   "exSv": "Du vet att du kan räkna med mig för vad som helst.",
+   "acc": [
+    "contar",
+    "contar con alguien"
+   ],
+   "prov": [
+    {
+     "sit": "Du kan räkna med mig.",
+     "opts": [
+      "Puedes contar conmigo.",
+      "Puedes contar con mí.",
+      "Puedes contar a mí."
+     ],
+     "ratt": 0,
+     "why": "Conmigo."
+    },
+    {
+     "sit": "Räkna med mig!",
+     "opts": [
+      "¡Cuenta conmigo!",
+      "¡Conta conmigo!",
+      "¡Cuentas conmigo!"
+     ],
+     "ratt": 0,
+     "why": "Imperativ: cuenta."
+    },
+    {
+     "sit": "Du räknar med dem till festen.",
+     "opts": [
+      "Cuento con vosotros para la fiesta.",
+      "Conto con vosotros para la fiesta.",
+      "Cuento a vosotros para la fiesta."
+     ],
+     "ratt": 0,
+     "why": "O→ue; contar con."
+    },
+    {
+     "sit": "Du har alltid kunnat lita på henne.",
+     "opts": [
+      "Siempre he podido contar con ella.",
+      "Siempre he podido contar a ella.",
+      "Siempre he pudido contar con ella."
+     ],
+     "ratt": 0,
+     "why": "Podido."
+    },
+    {
+     "sit": "Han är förstående, man kan lita på honom.",
+     "opts": [
+      "Es comprensivo y se puede contar con él.",
+      "Es comprensivo y se puede contar con le.",
+      "Es comprensible y se puede contar con él."
+     ],
+     "ratt": 0,
+     "why": "Comprensivo (vecka 23)."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "ponerse al día",
+   "sv": "uppdatera sig, ta igen (prata ikapp)",
+   "ton": "Neutral",
+   "reg": "'Poner a alguien al día' = uppdatera någon.",
+   "anv": "Att prata ikapp med en vän man inte sett på länge: 'tenemos que quedar para ponernos al día'. Även att komma ikapp med jobb.",
+   "uttal": "[poˈneɾse al ˈdia] · po-NER-se al DI-a",
+   "bojning": "Poner oregelbundet: me pongo, te pones; me puse, se puso; puesto.",
+   "ex": "Tenemos que quedar para ponernos al ___.",
+   "svar": "día",
+   "exSv": "Vi måste ses och prata ikapp.",
+   "acc": [
+    "día",
+    "dia",
+    "ponerse al día",
+    "ponerse al dia"
+   ],
+   "prov": [
+    {
+     "sit": "Ni måste ses och prata ikapp.",
+     "opts": [
+      "Tenemos que quedar para ponernos al día.",
+      "Tenemos que quedar para ponernos a día.",
+      "Tenemos que quedar para ponerse al día (vi)."
+     ],
+     "ratt": 0,
+     "why": "Al día; ponernos."
+    },
+    {
+     "sit": "Ni pratade ikapp i timmar.",
+     "opts": [
+      "Nos pusimos al día durante horas.",
+      "Nos ponimos al día durante horas.",
+      "Nos pusimos al días durante horas."
+     ],
+     "ratt": 0,
+     "why": "Pusimos."
+    },
+    {
+     "sit": "Uppdatera mig!",
+     "opts": [
+      "¡Ponme al día!",
+      "¡Póneme al día!",
+      "¡Pon me al día!"
+     ],
+     "ratt": 0,
+     "why": "Ponme."
+    },
+    {
+     "sit": "Du måste komma ikapp med mejlen.",
+     "opts": [
+      "Tengo que ponerme al día con los correos.",
+      "Tengo que ponerme en día con los correos.",
+      "Tengo que ponerme al día a los correos."
+     ],
+     "ratt": 0,
+     "why": "Con."
+    },
+    {
+     "sit": "Ni pratade ikapp, även om det var sent.",
+     "opts": [
+      "Nos pusimos al día aunque era tarde.",
+      "Nos pusimos al día aunque fuera tarde de.",
+      "Nos pusimos al día aunque estaba tarde."
+     ],
+     "ratt": 0,
+     "why": "Ser tarde."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "dejar tirado a alguien",
+   "sv": "lämna någon i sticket",
+   "ton": "Negativ",
+   "reg": "'Me dejó tirado' = han svek mig, lämnade mig i sticket.",
+   "anv": "Att svika någon i sista stund: 'me dejó tirada el día de la mudanza'. Kraftigare än dar plantón (vecka 7), som gäller en träff.",
+   "uttal": "[deˈxaɾ tiˈɾaðo] · de-CHAR ti-RA-do",
+   "bojning": "Dejar regelbundet; tirado kongruerar: me dejó tirado/tirada, nos dejó tirados.",
+   "ex": "Me dejó ___ justo el día de la mudanza.",
+   "svar": "tirado",
+   "exSv": "Han lämnade mig i sticket just på flyttdagen.",
+   "acc": [
+    "tirado",
+    "dejar tirado a alguien"
+   ],
+   "prov": [
+    {
+     "sit": "Han lämnade dig i sticket.",
+     "opts": [
+      "Me dejó tirado.",
+      "Me dejó tirando.",
+      "Me dejé tirado (han)."
+     ],
+     "ratt": 0,
+     "why": "Particip tirado."
+    },
+    {
+     "sit": "Hon blev lämnad i sticket.",
+     "opts": [
+      "La dejaron tirada.",
+      "La dejaron tirado (henne).",
+      "Le dejaron tirada a ella la."
+     ],
+     "ratt": 0,
+     "why": "Kongruens."
+    },
+    {
+     "sit": "Han kom inte till träffen, ett plantón.",
+     "opts": [
+      "Me dio plantón.",
+      "Me dio plantones.",
+      "Me dio un plantón tirado."
+     ],
+     "ratt": 0,
+     "why": "Dar plantón (vecka 7)."
+    },
+    {
+     "sit": "Du skulle aldrig lämna en vän i sticket.",
+     "opts": [
+      "Nunca dejaría tirado a un amigo.",
+      "Nunca dejaría tirado un amigo.",
+      "Nunca dejería tirado a un amigo."
+     ],
+     "ratt": 0,
+     "why": "Personligt a."
+    },
+    {
+     "sit": "Bilen lämnade er strandsatta.",
+     "opts": [
+      "El coche nos dejó tirados.",
+      "El coche nos dejó tirado (oss).",
+      "El coche nos dejamos tirados."
+     ],
+     "ratt": 0,
+     "why": "Plural."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "caer bien",
+   "sv": "gilla (en person), verka trevlig",
+   "ton": "Neutral",
+   "reg": "Byggs som gustar: 'me cae bien'. Motsats 'caer mal/fatal'.",
+   "anv": "Att tycka om en person: 'tu amiga me cae genial'. Personen är subjekt: 'me caen bien tus colegas'.",
+   "uttal": "[kaˈeɾ ˈβjen] · ka-ER BJEN",
+   "bojning": "Caer: caigo, caes, cae; cayó, cayeron; me cae/caen bien; que me caiga.",
+   "ex": "Tus amigos me ___ muy bien.",
+   "svar": "caen",
+   "exSv": "Jag gillar dina vänner.",
+   "acc": [
+    "caen",
+    "caer bien"
+   ],
+   "prov": [
+    {
+     "sit": "Du gillar hennes vänner.",
+     "opts": [
+      "Sus amigos me caen bien.",
+      "Sus amigos me cae bien.",
+      "Sus amigos caigo bien."
+     ],
+     "ratt": 0,
+     "why": "Verbet följer personerna."
+    },
+    {
+     "sit": "Svågern verkar otrevlig.",
+     "opts": [
+      "Mi cuñado me cae fatal.",
+      "Mi cuñado me cae fatalmente de.",
+      "Mi cuñado caigo fatal."
+     ],
+     "ratt": 0,
+     "why": "Me cae fatal."
+    },
+    {
+     "sit": "Hon gillade dig direkt.",
+     "opts": [
+      "Le caíste bien enseguida.",
+      "Le caíste bueno enseguida.",
+      "Le caiste bien enseguida."
+     ],
+     "ratt": 0,
+     "why": "Caíste med accent."
+    },
+    {
+     "sit": "Du hoppas att svärföräldrarna gillar dig.",
+     "opts": [
+      "Espero caerles bien a sus padres.",
+      "Espero caer bien sus padres.",
+      "Espero caerlos bien a sus padres."
+     ],
+     "ratt": 0,
+     "why": "Indirekt: les."
+    },
+    {
+     "sit": "Han är trevlig, men lite tjatig.",
+     "opts": [
+      "Me cae bien; ahora bien, es un poco pesado.",
+      "Me cae bien; ahora bien, está un poco pesado.",
+      "Me cae bueno; ahora bien, es un poco pesado."
+     ],
+     "ratt": 0,
+     "why": "Ahora bien; pesado (vecka 5)."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "por más que",
+   "sv": "hur mycket … än (+ subjunktiv)",
+   "ex": "___ lo intente, no consigo quedar con él.",
+   "svar": "Por más que",
+   "exSv": "Hur mycket jag än försöker lyckas jag inte träffa honom.",
+   "acc": [
+    "por más que",
+    "por mas que"
+   ]
+  },
+  {
+   "es": "ahora bien",
+   "sv": "men, dock",
+   "ex": "Es muy majo; ___, es un poco informal.",
+   "svar": "ahora bien",
+   "exSv": "Han är jättetrevlig; men han är lite opålitlig.",
+   "acc": [
+    "ahora bien"
+   ]
+  },
+  {
+   "es": "en realidad",
+   "sv": "egentligen",
+   "ex": "___ no somos tan amigos.",
+   "svar": "En realidad",
+   "exSv": "Egentligen är vi inte så nära vänner.",
+   "acc": [
+    "en realidad"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Du ska träffa några polare.",
+   "opts": [
+    "He quedado con unos colegas.",
+    "He quedado con unos tirados.",
+    "He quedado con unas manos.",
+    "He quedado con unos días."
+   ],
+   "ratt": 0,
+   "why": "Kompis = colega."
+  },
+  {
+   "sit": "De två är alltid tillsammans.",
+   "opts": [
+    "Son uña y carne.",
+    "Son mano y carne.",
+    "Son colega y día.",
+    "Son tirado y bien."
+   ],
+   "ratt": 0,
+   "why": "Oskiljaktiga = uña y carne."
+  },
+  {
+   "sit": "Kan du hjälpa mig?",
+   "opts": [
+    "¿Me echas una mano?",
+    "¿Me echas un día?",
+    "¿Me caes una mano?",
+    "¿Me dejas una mano tirada?"
+   ],
+   "ratt": 0,
+   "why": "Hjälpa = echar una mano."
+  },
+  {
+   "sit": "Du kan alltid lita på mig.",
+   "opts": [
+    "Puedes contar conmigo.",
+    "Puedes caer conmigo.",
+    "Puedes echar conmigo.",
+    "Puedes ponerte conmigo."
+   ],
+   "ratt": 0,
+   "why": "Räkna med = contar con."
+  },
+  {
+   "sit": "Ni har inte setts på månader och pratar ikapp.",
+   "opts": [
+    "Nos ponemos al día.",
+    "Nos echamos al día.",
+    "Nos caemos al día.",
+    "Nos contamos al día."
+   ],
+   "ratt": 0,
+   "why": "Prata ikapp = ponerse al día."
+  },
+  {
+   "sit": "Han svek dig i sista stund.",
+   "opts": [
+    "Me dejó tirado.",
+    "Me cayó tirado.",
+    "Me echó tirado.",
+    "Me puso tirado."
+   ],
+   "ratt": 0,
+   "why": "Lämna i sticket = dejar tirado."
+  },
+  {
+   "sit": "Du tycker om hennes syster.",
+   "opts": [
+    "Su hermana me cae bien.",
+    "Su hermana me echa bien.",
+    "Su hermana me pone bien.",
+    "Su hermana caigo bien."
+   ],
+   "ratt": 0,
+   "why": "Gilla = caer bien."
+  },
+  {
+   "sit": "Hur mycket du än ringer svarar han inte.",
+   "opts": [
+    "Por más que llame, no contesta.",
+    "Por más que llamo, no contesta (allmänt).",
+    "Ahora bien llame, no contesta.",
+    "Por más llame, no contesta."
+   ],
+   "ratt": 0,
+   "why": "Por más que + subjunktiv."
+  },
+  {
+   "sit": "Han är rolig; men opålitlig.",
+   "opts": [
+    "Es gracioso; ahora bien, poco fiable.",
+    "Es gracioso; en realidad bien, poco fiable.",
+    "Es gracioso; ahora que bien, poco fiable.",
+    "Es gracioso; por más que, poco fiable."
+   ],
+   "ratt": 0,
+   "why": "Ahora bien = men."
+  },
+  {
+   "sit": "Egentligen gillar du honom.",
+   "opts": [
+    "En realidad me cae bien.",
+    "En la realidad me cae bien.",
+    "Ahora bien me cae bien realmente.",
+    "En realidad me caigo bien."
+   ],
+   "ratt": 0,
+   "why": "En realidad = egentligen."
+  }
+ ]
+}

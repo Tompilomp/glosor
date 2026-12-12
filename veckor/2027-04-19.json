@@ -1,0 +1,633 @@
+{
+ "vecka_start": "2027-04-19",
+ "tema": "Ärenden, myndigheter och service",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "hacer cola",
+   "sv": "köa, stå i kö",
+   "ton": "Neutral",
+   "reg": "'La cola' = kön; '¿Quién es el último?' när man ställer sig i kö.",
+   "anv": "Att stå i kö. I Spanien frågar man '¿quién es el último?' när man kommer, i stället för att ta nummerlapp. 'Colarse' = tränga sig före.",
+   "uttal": "[aˈθeɾ ˈkola] · a-THER KO-la",
+   "bojning": "Hacer är oregelbundet: hago cola, haces, hace; hice, hizo; he hecho; que haga.",
+   "ex": "Llevo media hora haciendo ___ en Correos.",
+   "svar": "cola",
+   "exSv": "Jag har stått i kö en halvtimme på posten.",
+   "acc": [
+    "cola",
+    "hacer cola"
+   ],
+   "prov": [
+    {
+     "sit": "Du har köat en timme.",
+     "opts": [
+      "Llevo una hora haciendo cola.",
+      "Llevo una hora haciendo la fila de cola.",
+      "Llevo una hora hecho cola."
+     ],
+     "ratt": 0,
+     "why": "Llevar + gerundium."
+    },
+    {
+     "sit": "Du kommer till kön och frågar vem som är sist.",
+     "opts": [
+      "¿Quién es el último?",
+      "¿Quién está el último?",
+      "¿Quién es la última cola?"
+     ],
+     "ratt": 0,
+     "why": "Fast fras: ¿quién es el último?"
+    },
+    {
+     "sit": "Någon tränger sig före.",
+     "opts": [
+      "Ese señor se ha colado.",
+      "Ese señor ha colado.",
+      "Ese señor se ha colocado."
+     ],
+     "ratt": 0,
+     "why": "Colarse = tränga sig före."
+    },
+    {
+     "sit": "Kön var enorm.",
+     "opts": [
+      "Había una cola enorme.",
+      "Habían una cola enorme.",
+      "Estaba una cola enorme."
+     ],
+     "ratt": 0,
+     "why": "Había, singular."
+    },
+    {
+     "sit": "Du hatar att köa, det gör dig sur.",
+     "opts": [
+      "Hacer cola me mosquea muchísimo.",
+      "Hacer cola me mosquea muchísima.",
+      "Hacer cola me mosqueo muchísimo."
+     ],
+     "ratt": 0,
+     "why": "Mosquear (vecka 1)."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "pedir cita previa",
+   "sv": "boka tid (i förväg)",
+   "ton": "Neutral",
+   "reg": "'Cita previa' är standardordet på myndigheter och vårdcentraler.",
+   "anv": "Att boka tid hos en myndighet, läkare eller frisör. 'Sin cita previa no te atienden' är en klassisk spansk byråkratimardröm.",
+   "uttal": "[peˈðiɾ ˈθita ˈpɾeβja] · pe-DIR THI-ta PRE-bja",
+   "bojning": "Pedir e→i: pido, pides, pide, pedimos, pedís, piden; pedí, pidió; que pida.",
+   "ex": "Tienes que pedir cita ___ por internet.",
+   "svar": "previa",
+   "exSv": "Du måste boka tid i förväg på nätet.",
+   "acc": [
+    "previa",
+    "pedir cita previa"
+   ],
+   "prov": [
+    {
+     "sit": "Du måste boka tid.",
+     "opts": [
+      "Tengo que pedir cita previa.",
+      "Tengo que preguntar cita previa.",
+      "Tengo que pedir una previa cita de."
+     ],
+     "ratt": 0,
+     "why": "Pedir, inte preguntar."
+    },
+    {
+     "sit": "Utan tidsbokning tar de inte emot.",
+     "opts": [
+      "Sin cita previa no te atienden.",
+      "Sin cita previa no te atiendan.",
+      "Sin cita previa no te atenden."
+     ],
+     "ratt": 0,
+     "why": "Atender e→ie: atienden."
+    },
+    {
+     "sit": "Du bokade tid igår.",
+     "opts": [
+      "Ayer pedí cita previa.",
+      "Ayer pidí cita previa.",
+      "Ayer pedé cita previa."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: pedí."
+    },
+    {
+     "sit": "Du ber henne boka tid åt dig.",
+     "opts": [
+      "¿Me pides cita, porfa?",
+      "¿Me pidas cita, porfa?",
+      "¿Me pedes cita, porfa?"
+     ],
+     "ratt": 0,
+     "why": "Pides."
+    },
+    {
+     "sit": "Det fanns inga tider förrän om en månad.",
+     "opts": [
+      "No había citas hasta dentro de un mes.",
+      "No habían citas hasta dentro de un mes.",
+      "No había citas hasta dentro un mes."
+     ],
+     "ratt": 0,
+     "why": "Dentro de (jfr dentro de nada, vecka 10)."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "el papeleo",
+   "sv": "pappersarbete, byråkrati",
+   "ton": "Negativ",
+   "reg": "Vardagligt och lite trött; formellt 'la documentación'.",
+   "anv": "Allt pappersarbete och krångel kring ett ärende: 'qué papeleo para alquilar un piso'. Används med en suck.",
+   "uttal": "[papeˈleo] · pa-pe-LE-o",
+   "bojning": "Substantiv, maskulinum, oftast singular: el papeleo.",
+   "ex": "Odio el ___ que hay que hacer para cualquier cosa.",
+   "svar": "papeleo",
+   "exSv": "Jag hatar pappersarbetet som krävs för allt.",
+   "acc": [
+    "papeleo",
+    "el papeleo"
+   ],
+   "prov": [
+    {
+     "sit": "Så mycket krångel för att hyra lägenhet!",
+     "opts": [
+      "¡Qué papeleo para alquilar un piso!",
+      "¡Qué papeleos para alquilar un piso!",
+      "¡Qué papeleo por alquilar un piso de!"
+     ],
+     "ratt": 0,
+     "why": "Singular; para + infinitiv."
+    },
+    {
+     "sit": "Pappersarbetet tog veckor.",
+     "opts": [
+      "El papeleo tardó semanas.",
+      "La papeleo tardó semanas.",
+      "El papeleo tardaron semanas."
+     ],
+     "ratt": 0,
+     "why": "Maskulinum singular."
+    },
+    {
+     "sit": "Hyresvärden skötte pappren.",
+     "opts": [
+      "El casero se encargó del papeleo.",
+      "El casero se encargó de el papeleo.",
+      "El casero encargó del papeleo."
+     ],
+     "ratt": 0,
+     "why": "Casero (vecka 6); del."
+    },
+    {
+     "sit": "Du har ingen lust med byråkratin.",
+     "opts": [
+      "No me apetece nada el papeleo.",
+      "No me apetezco nada el papeleo.",
+      "No me apetece nada la papeleo."
+     ],
+     "ratt": 0,
+     "why": "Apetecer + me."
+    },
+    {
+     "sit": "Det är mycket krångel, men det är värt det.",
+     "opts": [
+      "Hay mucho papeleo, pero merece la pena.",
+      "Hay mucho papeleo, pero merece pena.",
+      "Es mucho papeleo, pero merece la pena."
+     ],
+     "ratt": 0,
+     "why": "Merecer la pena."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "empadronarse",
+   "sv": "folkbokföra sig (i kommunen)",
+   "ton": "Formell / neutral",
+   "reg": "'El padrón' = kommunens folkregister; 'el certificado de empadronamiento'.",
+   "anv": "Att skriva sig i kommunens register där man bor, nödvändigt för vård, skola och mycket annat i Spanien. 'Estar empadronado en Madrid'.",
+   "uttal": "[empaðɾoˈnaɾse] · em-pa-dro-NAR-se",
+   "bojning": "Regelbundet reflexivt: me empadrono, te empadronas, se empadrona; me empadroné; estoy empadronado.",
+   "ex": "Para tener médico, primero tienes que ___ en Madrid.",
+   "svar": "empadronarte",
+   "exSv": "För att få läkare måste du först folkbokföra dig i Madrid.",
+   "acc": [
+    "empadronarte",
+    "empadronarse"
+   ],
+   "prov": [
+    {
+     "sit": "Du är folkbokförd i Madrid.",
+     "opts": [
+      "Estoy empadronado en Madrid.",
+      "Soy empadronado en Madrid.",
+      "Estoy empadronando en Madrid."
+     ],
+     "ratt": 0,
+     "why": "Estar + particip (tillstånd)."
+    },
+    {
+     "sit": "Hon folkbokförde sig förra veckan.",
+     "opts": [
+      "Se empadronó la semana pasada.",
+      "Empadronó la semana pasada.",
+      "Se empadronaba la semana pasada (en gång)."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt, preteritum."
+    },
+    {
+     "sit": "Du behöver intyget.",
+     "opts": [
+      "Necesito el certificado de empadronamiento.",
+      "Necesito el certificado de empadronarse.",
+      "Necesito la certificada de empadronamiento."
+     ],
+     "ratt": 0,
+     "why": "Substantivet empadronamiento."
+    },
+    {
+     "sit": "För att få läkare måste man vara skriven.",
+     "opts": [
+      "Para tener médico hay que empadronarse.",
+      "Para tener médico hay empadronarse.",
+      "Para tener médico hay que empadronarte se."
+     ],
+     "ratt": 0,
+     "why": "Hay que + infinitiv."
+    },
+    {
+     "sit": "När du delade lägenhet var du inte skriven där.",
+     "opts": [
+      "Cuando compartía piso no estaba empadronado.",
+      "Cuando compartí piso no estaba empadronado (länge).",
+      "Cuando compartía piso no era empadronado."
+     ],
+     "ratt": 0,
+     "why": "Compartir piso (vecka 6); imperfekt."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "la ventanilla",
+   "sv": "luckan (på myndighet/bank)",
+   "ton": "Neutral",
+   "reg": "Även bil-/tågfönster. 'Ventanilla única' = gemensam servicedisk.",
+   "anv": "Disken eller luckan där man blir betjänad: 'pase a la ventanilla tres'. Symbolen för att skickas runt mellan luckor.",
+   "uttal": "[bentaˈniʎa] · ben-ta-NI-ja",
+   "bojning": "Substantiv, femininum: la ventanilla, las ventanillas.",
+   "ex": "Me mandaron de una ___ a otra toda la mañana.",
+   "svar": "ventanilla",
+   "exSv": "De skickade mig från en lucka till en annan hela förmiddagen.",
+   "acc": [
+    "ventanilla",
+    "la ventanilla"
+   ],
+   "prov": [
+    {
+     "sit": "Gå till lucka tre.",
+     "opts": [
+      "Pase a la ventanilla tres.",
+      "Pase en la ventanilla tres.",
+      "Pasa a el ventanilla tres."
+     ],
+     "ratt": 0,
+     "why": "Formellt usted: pase."
+    },
+    {
+     "sit": "Du skickades runt mellan luckor.",
+     "opts": [
+      "Me mandaron de ventanilla en ventanilla.",
+      "Me mandaron de ventanilla a ventanilla en.",
+      "Me mandaron por ventanilla en ventanilla de."
+     ],
+     "ratt": 0,
+     "why": "Fast mönster: de X en X."
+    },
+    {
+     "sit": "Kvinnan i luckan var trevlig.",
+     "opts": [
+      "La señora de la ventanilla era muy maja.",
+      "La señora de la ventanilla era muy majo.",
+      "La señora de la ventanilla estaba muy maja de siempre."
+     ],
+     "ratt": 0,
+     "why": "Maja (vecka 5) kongruerar."
+    },
+    {
+     "sit": "Det finns bara en öppen lucka.",
+     "opts": [
+      "Solo hay una ventanilla abierta.",
+      "Solo hay una ventanilla abierto.",
+      "Solo están una ventanilla abierta."
+     ],
+     "ratt": 0,
+     "why": "Hay; femininum."
+    },
+    {
+     "sit": "Han tittade ut genom bilfönstret.",
+     "opts": [
+      "Miró por la ventanilla del coche.",
+      "Miró por la ventana del coche.",
+      "Miró a través la ventanilla del coche."
+     ],
+     "ratt": 0,
+     "why": "I fordon heter det ventanilla."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "dar largas a alguien",
+   "sv": "dra ut på det, ge någon undanflykter",
+   "ton": "Negativ",
+   "reg": "Vardagligt. 'Me están dando largas' = de drar ut på det.",
+   "anv": "Att skjuta upp och komma med ursäkter i stället för att lösa något: 'el seguro me está dando largas'. Även om att undvika en dejt.",
+   "uttal": "[ˈdaɾ ˈlaɾɣas] · DAR LAR-gas",
+   "bojning": "Dar är oregelbundet: doy, das, da; di, dio; he dado; que dé.",
+   "ex": "Llevan un mes dándome ___ con la devolución.",
+   "svar": "largas",
+   "exSv": "De har dragit ut på återbetalningen i en månad.",
+   "acc": [
+    "largas",
+    "dar largas a alguien"
+   ],
+   "prov": [
+    {
+     "sit": "Försäkringsbolaget drar ut på det.",
+     "opts": [
+      "El seguro me está dando largas.",
+      "El seguro me está dando largos.",
+      "El seguro me está dando a largas."
+     ],
+     "ratt": 0,
+     "why": "Alltid largas, femininum plural."
+    },
+    {
+     "sit": "Sluta komma med undanflykter!",
+     "opts": [
+      "¡Deja de darme largas!",
+      "¡Deja darme largas!",
+      "¡Deja de dame largas!"
+     ],
+     "ratt": 0,
+     "why": "Dejar de + infinitiv."
+    },
+    {
+     "sit": "Han drog ut på svaret.",
+     "opts": [
+      "Me dio largas.",
+      "Me dió largas.",
+      "Me daba largas una vez."
+     ],
+     "ratt": 0,
+     "why": "Dio utan accent."
+    },
+    {
+     "sit": "Hon undviker att träffa honom.",
+     "opts": [
+      "Le está dando largas porque no quiere quedar.",
+      "Le está dando largas porque no quiera quedar.",
+      "Le está dando largo porque no quiere quedar."
+     ],
+     "ratt": 0,
+     "why": "Quedar (vecka 7)."
+    },
+    {
+     "sit": "Du tror att de drar ut på det, tydligen.",
+     "opts": [
+      "Por lo visto, nos están dando largas.",
+      "Por lo visto, nos están dando largas de.",
+      "Por visto, nos están dando largas."
+     ],
+     "ratt": 0,
+     "why": "Por lo visto."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "el funcionario",
+   "sv": "statstjänsteman",
+   "ton": "Neutral",
+   "reg": "'Opositar' = plugga till statlig tjänst; 'sacarse una plaza'.",
+   "anv": "Offentligt anställd med fast tjänst. I Spanien drömmer många om att bli funcionario via 'oposiciones' (statliga antagningsprov), för tryggheten.",
+   "uttal": "[funθjoˈnaɾjo] · fun-thjo-NA-rjo",
+   "bojning": "Substantiv: el funcionario, la funcionaria, los funcionarios.",
+   "ex": "Mi hermana estudia oposiciones para ser ___.",
+   "svar": "funcionaria",
+   "exSv": "Min syster pluggar till statliga prov för att bli tjänsteman.",
+   "acc": [
+    "funcionaria",
+    "el funcionario"
+   ],
+   "prov": [
+    {
+     "sit": "Hon är statsanställd.",
+     "opts": [
+      "Es funcionaria.",
+      "Es una funcionario.",
+      "Está funcionaria."
+     ],
+     "ratt": 0,
+     "why": "Ser; femininform."
+    },
+    {
+     "sit": "Han pluggar till de statliga proven.",
+     "opts": [
+      "Está preparando oposiciones.",
+      "Está preparando oposición de funcionario los.",
+      "Está preparando opositores."
+     ],
+     "ratt": 0,
+     "why": "Oposiciones, plural."
+    },
+    {
+     "sit": "Han vill ha trygghet, inte vara arbetslös.",
+     "opts": [
+      "Quiere ser funcionario para no estar en paro.",
+      "Quiere estar funcionario para no estar en paro.",
+      "Quiere ser funcionario para no ser en paro."
+     ],
+     "ratt": 0,
+     "why": "En paro (vecka 12)."
+    },
+    {
+     "sit": "Tjänstemannen bad om fler papper.",
+     "opts": [
+      "El funcionario me pidió más papeles.",
+      "El funcionario me pedió más papeles.",
+      "El funcionario me preguntó más papeles."
+     ],
+     "ratt": 0,
+     "why": "Pidió."
+    },
+    {
+     "sit": "Tjänstemännen strejkar.",
+     "opts": [
+      "Los funcionarios están de huelga.",
+      "Los funcionarios son de huelga.",
+      "Los funcionarios están en huelga de."
+     ],
+     "ratt": 0,
+     "why": "Estar de huelga."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "con el fin de",
+   "sv": "i syfte att",
+   "ex": "Pedí cita ___ renovar el DNI.",
+   "svar": "con el fin de",
+   "exSv": "Jag bokade tid i syfte att förnya id-kortet.",
+   "acc": [
+    "con el fin de"
+   ]
+  },
+  {
+   "es": "salvo que",
+   "sv": "såvida inte (+ subjunktiv)",
+   "ex": "Te atienden sin cita, ___ haya mucha gente.",
+   "svar": "salvo que",
+   "exSv": "De tar emot dig utan tid, såvida det inte är mycket folk.",
+   "acc": [
+    "salvo que"
+   ]
+  },
+  {
+   "es": "por lo visto",
+   "sv": "tydligen",
+   "ex": "___, han cambiado otra vez los horarios.",
+   "svar": "Por lo visto",
+   "exSv": "Tydligen har de ändrat öppettiderna igen.",
+   "acc": [
+    "por lo visto"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Du står i en lång kö på posten.",
+   "opts": [
+    "Estoy haciendo cola.",
+    "Estoy dando largas.",
+    "Estoy empadronando cola.",
+    "Estoy pidiendo ventanilla."
+   ],
+   "ratt": 0,
+   "why": "Köa = hacer cola."
+  },
+  {
+   "sit": "Du måste ringa och boka tid.",
+   "opts": [
+    "Tengo que pedir cita previa.",
+    "Tengo que hacer cita previa cola.",
+    "Tengo que dar cita previa.",
+    "Tengo que empadronar cita."
+   ],
+   "ratt": 0,
+   "why": "Boka tid = pedir cita previa."
+  },
+  {
+   "sit": "Så mycket byråkrati!",
+   "opts": [
+    "¡Qué papeleo!",
+    "¡Qué ventanilla!",
+    "¡Qué funcionario!",
+    "¡Qué largas!"
+   ],
+   "ratt": 0,
+   "why": "Pappersarbete = el papeleo."
+  },
+  {
+   "sit": "Du skriver dig i kommunen.",
+   "opts": [
+    "Me empadrono.",
+    "Me papeleo.",
+    "Me funciono.",
+    "Me hago cola."
+   ],
+   "ratt": 0,
+   "why": "Folkbokföra sig = empadronarse."
+  },
+  {
+   "sit": "Du skickas till lucka fyra.",
+   "opts": [
+    "Pase a la ventanilla cuatro.",
+    "Pase al papeleo cuatro.",
+    "Pase a la cola previa cuatro.",
+    "Pase al funcionario de largas cuatro."
+   ],
+   "ratt": 0,
+   "why": "Lucka = ventanilla."
+  },
+  {
+   "sit": "Företaget skjuter upp och skjuter upp.",
+   "opts": [
+    "Me están dando largas.",
+    "Me están haciendo largas.",
+    "Me están pidiendo largas.",
+    "Me están dando largos."
+   ],
+   "ratt": 0,
+   "why": "Dar largas."
+  },
+  {
+   "sit": "Hon har fast statlig tjänst.",
+   "opts": [
+    "Es funcionaria.",
+    "Es ventanilla.",
+    "Es papeleo.",
+    "Es empadronada de plaza."
+   ],
+   "ratt": 0,
+   "why": "Statstjänsteman = funcionario."
+  },
+  {
+   "sit": "Du bokade tid i syfte att förnya passet.",
+   "opts": [
+    "Pedí cita con el fin de renovar el pasaporte.",
+    "Pedí cita salvo que renovar el pasaporte.",
+    "Pedí cita por lo visto renovar el pasaporte.",
+    "Pedí cita con fin de renovar el pasaporte."
+   ],
+   "ratt": 0,
+   "why": "Con el fin de + infinitiv."
+  },
+  {
+   "sit": "Du kommer, såvida det inte regnar.",
+   "opts": [
+    "Voy, salvo que llueva.",
+    "Voy, salvo que llueve.",
+    "Voy, con el fin de que llueva.",
+    "Voy, por lo visto llueva."
+   ],
+   "ratt": 0,
+   "why": "Salvo que + subjunktiv."
+  },
+  {
+   "sit": "Tydligen har kontoret stängt.",
+   "opts": [
+    "Por lo visto, la oficina está cerrada.",
+    "Salvo que, la oficina está cerrada.",
+    "Con el fin de, la oficina está cerrada.",
+    "Por visto lo, la oficina está cerrada."
+   ],
+   "ratt": 0,
+   "why": "Por lo visto = tydligen."
+  }
+ ]
+}

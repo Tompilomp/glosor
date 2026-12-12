@@ -1,0 +1,633 @@
+{
+ "vecka_start": "2026-12-21",
+ "tema": "Jul i Spanien",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "el Gordo",
+   "sv": "högsta vinsten i julotteriet",
+   "ton": "Positiv, vardaglig",
+   "reg": "Lotería de Navidad dras 22 december; 'tocarle el Gordo a alguien'.",
+   "anv": "Högsta vinsten i det spanska julotteriet som dras den 22 december. Man säger 'nos ha tocado el Gordo' (vi har vunnit högsta vinsten). Används även bildligt om ren tur: 'con este piso te ha tocado el Gordo'.",
+   "uttal": "[el ˈɣoɾðo] · el GOR-do (mjukt g och d)",
+   "bojning": "Egennamn, alltid el Gordo med versal. Verbet tocar: me tocó, nos ha tocado, ojalá nos toque.",
+   "ex": "Este año nos ha tocado ___ en la oficina.",
+   "svar": "el Gordo",
+   "exSv": "I år har vi vunnit högsta vinsten på kontoret.",
+   "acc": [
+    "el gordo"
+   ],
+   "prov": [
+    {
+     "sit": "Du berättar att ditt kontor vann högsta vinsten i julotteriet.",
+     "opts": [
+      "¡Nos ha tocado el Gordo en la oficina!",
+      "¡Hemos tocado el Gordo en la oficina!",
+      "¡Nos ha ganado el Gordo en la oficina!"
+     ],
+     "ratt": 0,
+     "why": "Det heter tocarle el Gordo a alguien: lotteriet 'tillfaller' någon."
+    },
+    {
+     "sit": "Din flickvän hittade en fantastisk lägenhet billigt. Du skämtar:",
+     "opts": [
+      "Con este piso te ha tocado el Gordo.",
+      "Con este piso has tocado al Gordo.",
+      "Con este piso te ha tocado la Gorda."
+     ],
+     "ratt": 0,
+     "why": "Bildligt om stor tur, samma konstruktion: te ha tocado el Gordo."
+    },
+    {
+     "sit": "Du hoppas på vinst i morgon.",
+     "opts": [
+      "Ojalá nos toque el Gordo mañana.",
+      "Ojalá nos toca el Gordo mañana.",
+      "Ojalá nos tocará el Gordo mañana."
+     ],
+     "ratt": 0,
+     "why": "Ojalá kräver subjunktiv: toque."
+    },
+    {
+     "sit": "Du förklarar när dragningen sker.",
+     "opts": [
+      "El sorteo del Gordo es el 22 de diciembre.",
+      "El sorteo del Gordo es el 24 de diciembre.",
+      "La tómbola del Gordo es el 22 de diciembre."
+     ],
+     "ratt": 0,
+     "why": "Julotteriet dras den 22 december och kallas el sorteo."
+    },
+    {
+     "sit": "Din kompis tror att han vinner. Du är skeptisk.",
+     "opts": [
+      "Sí, hombre, y a ti te va a tocar el Gordo.",
+      "Sí, hombre, y tú vas a tocar el Gordo.",
+      "Sí, hombre, y a ti te va a tocar al Gordo."
+     ],
+     "ratt": 0,
+     "why": "Ironiskt 'sí, hombre' + tocarle el Gordo a alguien, utan a före el Gordo."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "el décimo",
+   "sv": "lott (en tiondel av en lottsedel)",
+   "ton": "Neutral",
+   "reg": "Man köper 'un décimo' för 20 euro; delas ofta med kollegor och familj.",
+   "anv": "En tiondel av en hel lottsedel i Lotería de Navidad, den vanliga lotten man köper för 20 euro. Man 'comparte un décimo' med kollegor eller köper décimos i ett visst lotterikontor (administración).",
+   "uttal": "[ˈdeθimo] · DE-thi-mo (läspljud)",
+   "bojning": "Substantiv, maskulinum: el décimo, los décimos. Betonas på första stavelsen.",
+   "ex": "He comprado un ___ en la administración de doña Manolita.",
+   "svar": "décimo",
+   "exSv": "Jag har köpt en lott i doña Manolitas lotterikontor.",
+   "acc": [
+    "décimo",
+    "decimo",
+    "el décimo",
+    "el decimo"
+   ],
+   "prov": [
+    {
+     "sit": "Du köpte en lott ihop med kollegorna.",
+     "opts": [
+      "Compartimos un décimo en el curro.",
+      "Compartimos una décima en el curro.",
+      "Compartimos un decimo de lotería en el curro, que se llama billete."
+     ],
+     "ratt": 0,
+     "why": "Lotten heter un décimo (maskulinum)."
+    },
+    {
+     "sit": "Din flickvän frågar vad lotten kostade.",
+     "opts": [
+      "El décimo cuesta veinte euros.",
+      "El décimo cuesta dos euros.",
+      "La décima cuesta veinte euros."
+     ],
+     "ratt": 0,
+     "why": "En décimo kostar 20 euro och ordet är maskulint."
+    },
+    {
+     "sit": "Du säger att du förlorade lotten och blev sur på dig själv.",
+     "opts": [
+      "Perdí el décimo y me mosqueé un montón.",
+      "Perdí el décimo y me mosqueó un montón.",
+      "Perdí la décima y me mosqueé un montón."
+     ],
+     "ratt": 0,
+     "why": "Mosquearse är reflexivt: me mosqueé. Décimo är maskulint."
+    },
+    {
+     "sit": "Din mamma vill ha en lott från ett känt lotterikontor.",
+     "opts": [
+      "Quiere un décimo de doña Manolita.",
+      "Quiere una décima de doña Manolita.",
+      "Quiere un décimo a doña Manolita."
+     ],
+     "ratt": 0,
+     "why": "Un décimo de + lotterikontoret."
+    },
+    {
+     "sit": "Du ger bort en lott som julklapp.",
+     "opts": [
+      "Te regalo un décimo para Navidad.",
+      "Te regalo una décimo para Navidad.",
+      "Te regalo un décima para Navidad."
+     ],
+     "ratt": 0,
+     "why": "Rätt genus: un décimo."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "el villancico",
+   "sv": "julsång",
+   "ton": "Positiv",
+   "reg": "Traditionella spanska julsånger, t.ex. 'Los peces en el río'.",
+   "anv": "En traditionell julsång. Man 'canta villancicos', ofta med zambomba och pandereta. Används också skämtsamt om jobbig julmusik överallt.",
+   "uttal": "[biʎanˈθiko] · bi-jan-THI-ko",
+   "bojning": "Substantiv, maskulinum: el villancico, los villancicos.",
+   "ex": "Mi abuela canta ___ desde el 1 de diciembre.",
+   "svar": "villancicos",
+   "exSv": "Min farmor sjunger julsånger från den 1 december.",
+   "acc": [
+    "villancicos",
+    "el villancico"
+   ],
+   "prov": [
+    {
+     "sit": "Du berättar att barnen sjunger julsånger i skolan.",
+     "opts": [
+      "Los niños cantan villancicos en el cole.",
+      "Los niños cantan villancicas en el cole.",
+      "Los niños tocan villancicos en el cole."
+     ],
+     "ratt": 0,
+     "why": "Det maskulina villancicos, och man cantar dem."
+    },
+    {
+     "sit": "Du är trött på julmusiken i affärerna.",
+     "opts": [
+      "Estoy hasta las narices de villancicos en las tiendas.",
+      "Estoy hasta las narices de las villancicos en las tiendas.",
+      "Estoy hasta la nariz de villancicos en las tiendas."
+     ],
+     "ratt": 0,
+     "why": "Uttrycket är estar hasta las narices de; villancico är maskulint."
+    },
+    {
+     "sit": "Du frågar din flickvän om hennes favoritjulsång.",
+     "opts": [
+      "¿Cuál es tu villancico favorito?",
+      "¿Cuál es tu villancica favorita?",
+      "¿Qué es tu villancico favorito?"
+     ],
+     "ratt": 0,
+     "why": "Cuál används för att välja bland flera."
+    },
+    {
+     "sit": "Ni har bråkat men sjunger julsånger tillsammans igen.",
+     "opts": [
+      "Después de la bronca, cantamos villancicos juntos.",
+      "Después de la bronca, cantábamos villancicos juntos ayer a las ocho.",
+      "Después del bronca, cantamos villancicos juntos."
+     ],
+     "ratt": 0,
+     "why": "La bronca är femininum; en avslutad händelse tar preteritum."
+    },
+    {
+     "sit": "Du beskriver vad man spelar på till julsångerna.",
+     "opts": [
+      "Tocamos la zambomba y la pandereta mientras cantamos villancicos.",
+      "Tocamos la zambomba y la pandereta mientras tocamos villancicos.",
+      "Jugamos la zambomba y la pandereta mientras cantamos villancicos."
+     ],
+     "ratt": 0,
+     "why": "Instrument tocas, sånger cantas."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "el belén",
+   "sv": "julkrubba",
+   "ton": "Positiv",
+   "reg": "I Spanien vanligare än granen förr; 'montar el belén'.",
+   "anv": "Julkrubba med figurer, mycket vanlig i spanska hem, kyrkor och på torg. Man säger 'montar/poner el belén'. Belén viviente = levande julkrubba med skådespelare.",
+   "uttal": "[beˈlen] · be-LEN",
+   "bojning": "Substantiv, maskulinum: el belén, los belenes (accenten försvinner i plural).",
+   "ex": "Cada año montamos ___ en el salón.",
+   "svar": "el belén",
+   "exSv": "Varje år ställer vi upp julkrubban i vardagsrummet.",
+   "acc": [
+    "el belén",
+    "el belen"
+   ],
+   "prov": [
+    {
+     "sit": "Du berättar att ni ställer upp julkrubban.",
+     "opts": [
+      "Este finde montamos el belén.",
+      "Este finde construimos la belén.",
+      "Este finde montamos los belén."
+     ],
+     "ratt": 0,
+     "why": "Man montar el belén; maskulinum, plural belenes."
+    },
+    {
+     "sit": "Du såg flera julkrubbor i Madrid.",
+     "opts": [
+      "Vi varios belenes en Madrid.",
+      "Vi varios beléns en Madrid.",
+      "Vi varias belenes en Madrid."
+     ],
+     "ratt": 0,
+     "why": "Plural: belenes, utan accent."
+    },
+    {
+     "sit": "Ni går och ser en levande julkrubba.",
+     "opts": [
+      "Vamos a ver un belén viviente.",
+      "Vamos a ver un belén vivo.",
+      "Vamos a ver una belén viviente."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck: belén viviente."
+    },
+    {
+     "sit": "Din flickvän retar dig för att du ältar en trasig figur.",
+     "opts": [
+      "Deja de darle vueltas a la figura rota del belén.",
+      "Deja de darle vueltas la figura rota del belén.",
+      "Deja de dar vuelta a la figura rota del belén."
+     ],
+     "ratt": 0,
+     "why": "Darle vueltas A algo; vueltas i plural."
+    },
+    {
+     "sit": "Du frågar om de har gran eller julkrubba.",
+     "opts": [
+      "¿En tu casa ponéis árbol o belén?",
+      "¿En tu casa ponen árbol o belén, vosotros?",
+      "¿En tu casa ponéis árbol o la belena?"
+     ],
+     "ratt": 0,
+     "why": "I Spanien används vosotros: ponéis."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "la cena de empresa",
+   "sv": "företagets julfest/julmiddag",
+   "ton": "Neutral, ibland ironisk",
+   "reg": "Klassiskt tillfälle för pinsamheter; 'lo que pasa en la cena de empresa...'.",
+   "anv": "Företagets julmiddag i december. Ett vanligt samtalsämne i Spanien, ofta skämtsamt om pinsamheter: 'liarla en la cena de empresa' (ställa till det).",
+   "uttal": "[ˈθena ðe emˈpɾesa] · THE-na de em-PRE-sa",
+   "bojning": "Substantiv, femininum: la cena de empresa, las cenas de empresa.",
+   "ex": "En ___ mi jefe cantó villancicos borracho.",
+   "svar": "la cena de empresa",
+   "exSv": "På företagets julmiddag sjöng min chef julsånger full.",
+   "acc": [
+    "la cena de empresa"
+   ],
+   "prov": [
+    {
+     "sit": "Du berättar att du inte vill gå på företagets julmiddag.",
+     "opts": [
+      "No me apetece nada ir a la cena de empresa.",
+      "No me apetece nada ir a la comida de compañía.",
+      "No me apetezco nada ir a la cena de empresa."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck la cena de empresa; apetecer konstrueras som gustar."
+    },
+    {
+     "sit": "Din kollega ställde till det på julfesten.",
+     "opts": [
+      "Mi compañero la lió en la cena de empresa.",
+      "Mi compañero lo lió en la cena de empresa.",
+      "Mi compañero se lió la cena de empresa."
+     ],
+     "ratt": 0,
+     "why": "Liarla (med la) = ställa till det."
+    },
+    {
+     "sit": "Du frågar när julmiddagen är.",
+     "opts": [
+      "¿Cuándo es la cena de empresa?",
+      "¿Cuándo está la cena de empresa?",
+      "¿Cuándo es el cena de empresa?"
+     ],
+     "ratt": 0,
+     "why": "Evenemang tar ser: ¿cuándo es?"
+    },
+    {
+     "sit": "Din flickvän blev sur för att du kom hem sent från julfesten.",
+     "opts": [
+      "Se mosqueó porque volví tarde de la cena de empresa.",
+      "Se mosqueó porque volvía tarde de la cena de empresa ayer una vez.",
+      "Me mosqueó porque volví tarde de la cena de empresa."
+     ],
+     "ratt": 0,
+     "why": "Hon blev sur: se mosqueó; en enstaka händelse tar preteritum."
+    },
+    {
+     "sit": "Du skämtar om pinsamheter.",
+     "opts": [
+      "Lo que pasa en la cena de empresa, se queda en la cena de empresa.",
+      "Lo que pasa en la cena de empresa, queda en la cena de la empresa siempre.",
+      "Lo que pase en la cena de empresa, se queda en la cena de empresa."
+     ],
+     "ratt": 0,
+     "why": "Allmän sanning: presens indikativ, quedarse."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "el amigo invisible",
+   "sv": "hemlig tomte, julklappslek",
+   "ton": "Positiv",
+   "reg": "Man drar namn och köper en klapp till en hemlig person.",
+   "anv": "Julklappslek där alla drar ett namn och ger en anonym present. Man 'hace el amigo invisible' med kollegor eller vänner, ofta med en prisgräns.",
+   "uttal": "[aˈmiɣo imbiˈsiβle] · a-MI-go im-bi-SI-ble",
+   "bojning": "Substantiv, maskulinum: el amigo invisible. Personen man ska ge till kallas också 'tu amigo invisible'.",
+   "ex": "Este año hacemos ___ con un límite de 15 euros.",
+   "svar": "el amigo invisible",
+   "exSv": "I år kör vi hemlig tomte med en gräns på 15 euro.",
+   "acc": [
+    "el amigo invisible"
+   ],
+   "prov": [
+    {
+     "sit": "Du berättar om julklappsleken på jobbet.",
+     "opts": [
+      "En el curro hacemos el amigo invisible.",
+      "En el curro jugamos al amigo secreto invisible.",
+      "En el curro hacemos la amiga invisible siempre todos."
+     ],
+     "ratt": 0,
+     "why": "Uttrycket är hacer el amigo invisible."
+    },
+    {
+     "sit": "Du frågar vem din kollega drog.",
+     "opts": [
+      "¿A quién te ha tocado en el amigo invisible?",
+      "¿Quién te ha tocado en el amigo invisible?",
+      "¿A quién has tocado en el amigo invisible?"
+     ],
+     "ratt": 0,
+     "why": "Tocarle a alguien: ¿a quién te ha tocado?"
+    },
+    {
+     "sit": "Du fick en dålig present.",
+     "opts": [
+      "Mi amigo invisible me regaló unos calcetines horribles.",
+      "Mi amigo invisible me regalé unos calcetines horribles.",
+      "Mi amigo invisible me regaló unas calcetines horribles."
+     ],
+     "ratt": 0,
+     "why": "Subjektet är amigo: me regaló; calcetines är maskulint."
+    },
+    {
+     "sit": "Ni sätter en prisgräns.",
+     "opts": [
+      "Ponemos un límite de veinte euros para el amigo invisible.",
+      "Ponemos un límite de veinte euros por el amigo invisible.",
+      "Ponemos una límite de veinte euros para el amigo invisible."
+     ],
+     "ratt": 0,
+     "why": "Para för syfte; límite är maskulint."
+    },
+    {
+     "sit": "Du vill inte avslöja vem du drog.",
+     "opts": [
+      "No te digo a quién me ha tocado, que es secreto.",
+      "No te digo quién me ha tocado, que es secreto.",
+      "No te digo a quién he tocado, que es secreto."
+     ],
+     "ratt": 0,
+     "why": "A quién me ha tocado, med a."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "ponerse las botas",
+   "sv": "äta sig proppmätt; ta för sig ordentligt",
+   "ton": "Positiv, vardaglig",
+   "reg": "Mycket vanligt om julmat; även 'ta för sig' i allmänhet.",
+   "anv": "Vardagligt idiom för att äta väldigt mycket och gott, typiskt om julmiddagar. Kan också betyda att ta för sig rejält av något bra ('se puso las botas con las rebajas').",
+   "uttal": "[poˈneɾse las ˈβotas] · po-NER-se las BO-tas",
+   "bojning": "Poner är oregelbundet: me pongo las botas; me puse / se puso las botas (pret.); que me ponga; puesto.",
+   "ex": "En Nochebuena nos ___ con el cordero de mi suegra.",
+   "svar": "pusimos las botas",
+   "exSv": "På julafton åt vi oss proppmätta på min svärmors lamm.",
+   "acc": [
+    "pusimos las botas",
+    "ponerse las botas"
+   ],
+   "prov": [
+    {
+     "sit": "Du åt dig proppmätt på julmiddagen.",
+     "opts": [
+      "Anoche me puse las botas con el marisco.",
+      "Anoche me ponía las botas con el marisco.",
+      "Anoche puse las botas con el marisco."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt och preteritum: me puse las botas."
+    },
+    {
+     "sit": "Du varnar din flickvän att du kommer att äta mycket.",
+     "opts": [
+      "En casa de tu madre me voy a poner las botas.",
+      "En casa de tu madre voy a ponerme los botas.",
+      "En casa de tu madre me voy a poner unas botas."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck: las botas, med bestämd artikel."
+    },
+    {
+     "sit": "Din kompis tog för sig på reorna.",
+     "opts": [
+      "Se puso las botas con las rebajas.",
+      "Se ponió las botas con las rebajas.",
+      "Puso las botas con las rebajas."
+     ],
+     "ratt": 0,
+     "why": "Preteritum av poner är puso; uttrycket är reflexivt."
+    },
+    {
+     "sit": "Du ber gästerna ta för sig.",
+     "opts": [
+      "¡Poneos las botas, que hay comida de sobra!",
+      "¡Ponéis las botas, que hay comida de sobra!",
+      "¡Poneros las botas, que hay comida de sobra!"
+     ],
+     "ratt": 0,
+     "why": "Imperativ vosotros av ponerse är poneos (normativt; 'poneros' är talspråk som RAE inte godkänner)."
+    },
+    {
+     "sit": "Du ber din mamma skämma bort dig med mat.",
+     "opts": [
+      "Mímame, mamá, que quiero ponerme las botas.",
+      "Mímeme, mamá, que quiero ponerme las botas.",
+      "Mímame, mamá, que quiero ponerme en las botas."
+     ],
+     "ratt": 0,
+     "why": "Imperativ tú: mímame; uttrycket saknar preposition."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "a pesar de que",
+   "sv": "trots att",
+   "ex": "___ estaba mosqueada, vino a la cena.",
+   "svar": "A pesar de que",
+   "exSv": "Trots att hon var sur kom hon till middagen.",
+   "acc": [
+    "a pesar de que"
+   ]
+  },
+  {
+   "es": "así que",
+   "sv": "så (följd)",
+   "ex": "No nos tocó la lotería, ___ seguimos currando.",
+   "svar": "así que",
+   "exSv": "Vi vann inte på lotteriet, så vi fortsätter jobba.",
+   "acc": [
+    "así que",
+    "asi que"
+   ]
+  },
+  {
+   "es": "con tal de que",
+   "sv": "bara (om), förutsatt att (+ subj.)",
+   "ex": "Canto villancicos ___ no me grabes.",
+   "svar": "con tal de que",
+   "exSv": "Jag sjunger julsånger bara du inte filmar mig.",
+   "acc": [
+    "con tal de que"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Kontoret vann högsta vinsten i julotteriet.",
+   "opts": [
+    "¡Nos ha tocado el Gordo!",
+    "¡Nos ha tocado el décimo!",
+    "¡Nos ha tocado el belén!",
+    "¡Nos ha tocado el villancico!"
+   ],
+   "ratt": 0,
+   "why": "El Gordo = högsta vinsten."
+  },
+  {
+   "sit": "Du köpte en lott för 20 euro.",
+   "opts": [
+    "He comprado un décimo.",
+    "He comprado un Gordo.",
+    "He comprado un villancico.",
+    "He comprado un amigo invisible."
+   ],
+   "ratt": 0,
+   "why": "En lott heter un décimo."
+  },
+  {
+   "sit": "Mormor sjunger julsånger i köket.",
+   "opts": [
+    "La abuela canta villancicos en la cocina.",
+    "La abuela canta belenes en la cocina.",
+    "La abuela canta décimos en la cocina.",
+    "La abuela se pone las botas en la cocina cantando."
+   ],
+   "ratt": 0,
+   "why": "Julsånger = villancicos."
+  },
+  {
+   "sit": "Ni ställer upp julkrubban.",
+   "opts": [
+    "Montamos el belén en el salón.",
+    "Montamos el villancico en el salón.",
+    "Montamos el Gordo en el salón.",
+    "Montamos la cena de empresa en el salón."
+   ],
+   "ratt": 0,
+   "why": "Julkrubba = el belén."
+  },
+  {
+   "sit": "Chefen blev full på företagets julmiddag.",
+   "opts": [
+    "El jefe se emborrachó en la cena de empresa.",
+    "El jefe se emborrachó en el amigo invisible.",
+    "El jefe se emborrachó en el belén.",
+    "El jefe se emborrachó en el décimo."
+   ],
+   "ratt": 0,
+   "why": "Företagets julmiddag = la cena de empresa."
+  },
+  {
+   "sit": "Du drog din chef i julklappsleken.",
+   "opts": [
+    "En el amigo invisible me ha tocado mi jefe.",
+    "En la cena de empresa me ha tocado el Gordo mi jefe.",
+    "En el belén me ha tocado mi jefe.",
+    "En el villancico me ha tocado mi jefe."
+   ],
+   "ratt": 0,
+   "why": "Hemlig tomte = el amigo invisible."
+  },
+  {
+   "sit": "Ni åt jättemycket på julafton.",
+   "opts": [
+    "En Nochebuena nos pusimos las botas.",
+    "En Nochebuena nos pusimos el belén.",
+    "En Nochebuena nos tocó el Gordo de comida.",
+    "En Nochebuena hicimos el amigo invisible de comida."
+   ],
+   "ratt": 0,
+   "why": "Äta sig proppmätt = ponerse las botas."
+  },
+  {
+   "sit": "Trots att hon var sur kom hon till julmiddagen.",
+   "opts": [
+    "A pesar de que estaba mosqueada, vino a la cena de empresa.",
+    "A pesar de que estaba mosqueada, vino al décimo.",
+    "A pesar de que estaba mosqueada, vino al villancico.",
+    "A pesar de que estaba mosqueada, vino al Gordo."
+   ],
+   "ratt": 0,
+   "why": "Bindeordet a pesar de que + la cena de empresa (mosqueada repeterar vecka 1)."
+  },
+  {
+   "sit": "Ni vann inte, så ni fortsätter jobba.",
+   "opts": [
+    "No nos tocó el Gordo, así que seguimos currando.",
+    "No nos tocó el belén, así que seguimos currando.",
+    "No nos tocó el villancico, así que seguimos currando.",
+    "No nos tocaron las botas, así que seguimos currando."
+   ],
+   "ratt": 0,
+   "why": "Así que = så (följd)."
+  },
+  {
+   "sit": "Du sjunger bara om ingen filmar.",
+   "opts": [
+    "Canto villancicos con tal de que nadie me grabe.",
+    "Canto décimos con tal de que nadie me grabe.",
+    "Canto belenes con tal de que nadie me grabe.",
+    "Canto el Gordo con tal de que nadie me grabe."
+   ],
+   "ratt": 0,
+   "why": "Con tal de que + subjunktiv; sånger = villancicos."
+  }
+ ]
+}

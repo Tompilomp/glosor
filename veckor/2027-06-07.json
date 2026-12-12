@@ -1,0 +1,635 @@
+{
+ "vecka_start": "2027-06-07",
+ "tema": "Sommar, strand och semester",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "el chiringuito",
+   "sv": "strandbar",
+   "ton": "Positiv, vardaglig",
+   "reg": "Typiskt spanskt; 'montarse un chiringuito' = starta en liten (skum) verksamhet.",
+   "anv": "Enkel bar på stranden med öl, sardiner och paella: 'nos tomamos algo en el chiringuito'. Symbol för spansk sommar.",
+   "uttal": "[tʃiɾiŋˈɡito] · tji-ring-GI-to",
+   "bojning": "Substantiv, maskulinum: el chiringuito, los chiringuitos.",
+   "ex": "Comimos espetos en un ___ de la playa.",
+   "svar": "chiringuito",
+   "exSv": "Vi åt grillade sardiner på en strandbar.",
+   "acc": [
+    "chiringuito",
+    "el chiringuito"
+   ],
+   "prov": [
+    {
+     "sit": "Ni tar något på strandbaren.",
+     "opts": [
+      "Nos tomamos algo en el chiringuito.",
+      "Nos tomamos algo a el chiringuito.",
+      "Nos tomamos algo en la chiringuita."
+     ],
+     "ratt": 0,
+     "why": "En el; maskulinum."
+    },
+    {
+     "sit": "Grillade sardiner på strandbaren.",
+     "opts": [
+      "Espetos en el chiringuito.",
+      "Espetos de el chiringuito.",
+      "Espetos en los chiringuito."
+     ],
+     "ratt": 0,
+     "why": "Kongruens."
+    },
+    {
+     "sit": "Strandbarerna var fulla.",
+     "opts": [
+      "Los chiringuitos estaban llenos.",
+      "Los chiringuitos eran llenos.",
+      "Los chiringuitos estaban llenas."
+     ],
+     "ratt": 0,
+     "why": "Estar för tillstånd."
+    },
+    {
+     "sit": "Ni möttes på strandbaren.",
+     "opts": [
+      "Quedamos en el chiringuito.",
+      "Quedamos al chiringuito.",
+      "Nos quedamos en el chiringuito (träffas)."
+     ],
+     "ratt": 0,
+     "why": "Quedar (vecka 7) = bestämma träff."
+    },
+    {
+     "sit": "Strandbaren var ett fynd.",
+     "opts": [
+      "El chiringuito era un chollo.",
+      "El chiringuito era una chollo.",
+      "El chiringuito estaba un chollo."
+     ],
+     "ratt": 0,
+     "why": "Chollo (vecka 14)."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "veranear",
+   "sv": "semestra (på sommaren)",
+   "ton": "Neutral",
+   "reg": "'El veraneo' = sommarvistelsen; 'veraneante' = sommargäst.",
+   "anv": "Att tillbringa sommaren någonstans: 'veraneamos en Cádiz'. Många madrilenos 'veranean' vid kusten i augusti.",
+   "uttal": "[beɾaneˈaɾ] · be-ra-ne-AR",
+   "bojning": "Regelbundet -ear: veraneo, veraneas, veranea; veraneé; veraneando.",
+   "ex": "Este año ___ en la costa de Cádiz.",
+   "svar": "veraneamos",
+   "exSv": "I år semestrar vi på Cádizkusten.",
+   "acc": [
+    "veraneamos",
+    "veranear"
+   ],
+   "prov": [
+    {
+     "sit": "Ni semestrar i Cádiz.",
+     "opts": [
+      "Veraneamos en Cádiz.",
+      "Veraneamos a Cádiz.",
+      "Veranamos en Cádiz."
+     ],
+     "ratt": 0,
+     "why": "Veranear en."
+    },
+    {
+     "sit": "Som barn semestrade du vid havet.",
+     "opts": [
+      "De pequeño veraneaba en la playa.",
+      "De pequeño veraneé en la playa (varje år).",
+      "De pequeño veraneaba a la playa."
+     ],
+     "ratt": 0,
+     "why": "Imperfekt för vana."
+    },
+    {
+     "sit": "Var semestrar du?",
+     "opts": [
+      "¿Dónde veraneas?",
+      "¿Dónde veranias?",
+      "¿A dónde veraneas en?"
+     ],
+     "ratt": 0,
+     "why": "Veraneas."
+    },
+    {
+     "sit": "Sommargästerna kommer i augusti.",
+     "opts": [
+      "Los veraneantes llegan en agosto.",
+      "Los veraneantes llegan a agosto.",
+      "Los veraneando llegan en agosto."
+     ],
+     "ratt": 0,
+     "why": "En agosto."
+    },
+    {
+     "sit": "Madrid är tomt i augusti, operación salida.",
+     "opts": [
+      "En agosto, con la operación salida, todos se van a veranear.",
+      "En agosto, con la operación salida, todos van veranear.",
+      "En agosto, con la operación salida, todos se van a veraneo de."
+     ],
+     "ratt": 0,
+     "why": "Operación salida (vecka 15)."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "darse un chapuzón",
+   "sv": "ta ett dopp",
+   "ton": "Positiv, vardaglig",
+   "reg": "'Chapuzón' = dopp, plask.",
+   "anv": "Att snabbt hoppa i vattnet: '¿nos damos un chapuzón?'. Används om hav, pool och flod.",
+   "uttal": "[ˈdaɾse un tʃapuˈθon] · DAR-se un tja-pu-THON",
+   "bojning": "Dar: me doy, te das, se da; me di, se dio; nos dimos.",
+   "ex": "¿Nos damos un ___ antes de comer?",
+   "svar": "chapuzón",
+   "exSv": "Ska vi ta ett dopp innan vi äter?",
+   "acc": [
+    "chapuzón",
+    "chapuzon",
+    "darse un chapuzón",
+    "darse un chapuzon"
+   ],
+   "prov": [
+    {
+     "sit": "Ska ni ta ett dopp?",
+     "opts": [
+      "¿Nos damos un chapuzón?",
+      "¿Damos un chapuzón?",
+      "¿Nos damos una chapuzón?"
+     ],
+     "ratt": 0,
+     "why": "Reflexivt; maskulinum."
+    },
+    {
+     "sit": "Du tog ett dopp i poolen.",
+     "opts": [
+      "Me di un chapuzón en la piscina.",
+      "Me dí un chapuzón en la piscina.",
+      "Me di un chapuzón a la piscina."
+     ],
+     "ratt": 0,
+     "why": "Di utan accent; en."
+    },
+    {
+     "sit": "Hon tog ett snabbt dopp.",
+     "opts": [
+      "Se dio un chapuzón rápido.",
+      "Se dió un chapuzón rápido.",
+      "Se dio una chapuzón rápida."
+     ],
+     "ratt": 0,
+     "why": "Dio."
+    },
+    {
+     "sit": "Ni doppade er innan det blev för varmt.",
+     "opts": [
+      "Nos dimos un chapuzón antes de que hiciera más calor.",
+      "Nos dimos un chapuzón antes de que hacía más calor.",
+      "Nos dimos un chapuzón antes que de hiciera más calor."
+     ],
+     "ratt": 0,
+     "why": "Antes de que + subjunktiv."
+    },
+    {
+     "sit": "Ett dopp när det är så kvavt.",
+     "opts": [
+      "Con este bochorno, apetece un chapuzón.",
+      "Con este bochorno, apetezco un chapuzón.",
+      "Con esta bochorno, apetece un chapuzón."
+     ],
+     "ratt": 0,
+     "why": "Bochorno (vecka 17)."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "ponerse moreno",
+   "sv": "bli brun",
+   "ton": "Positiv",
+   "reg": "'Estar moreno' = vara brun; 'quemarse' = bränna sig.",
+   "anv": "Att bli solbränd: 'este verano me he puesto muy morena'. 'Quemarse' = bränna sig i solen.",
+   "uttal": "[poˈneɾse moˈɾeno] · po-NER-se mo-RE-no",
+   "bojning": "Poner oregelbundet: me pongo, me puse, me he puesto; moreno/morena kongruerar.",
+   "ex": "En una semana se ha puesto muy ___.",
+   "svar": "moreno",
+   "exSv": "På en vecka har han blivit väldigt brun.",
+   "acc": [
+    "moreno",
+    "ponerse moreno"
+   ],
+   "prov": [
+    {
+     "sit": "Hon har blivit brun.",
+     "opts": [
+      "Se ha puesto muy morena.",
+      "Se ha ponido muy morena.",
+      "Se ha puesto muy moreno (hon)."
+     ],
+     "ratt": 0,
+     "why": "Puesto; kongruens."
+    },
+    {
+     "sit": "Du brände dig.",
+     "opts": [
+      "Me quemé en la playa.",
+      "Me queme en la playa.",
+      "Quemé en la playa (mig)."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt; quemé."
+    },
+    {
+     "sit": "Du vill bli brun.",
+     "opts": [
+      "Quiero ponerme moreno.",
+      "Quiero ponerse moreno.",
+      "Quiero ponerme morenado."
+     ],
+     "ratt": 0,
+     "why": "Ponerme."
+    },
+    {
+     "sit": "Du är brun efter semestern.",
+     "opts": [
+      "Estoy moreno después de las vacaciones.",
+      "Soy moreno después de las vacaciones.",
+      "Estoy morena después de las vacaciones (du man)."
+     ],
+     "ratt": 0,
+     "why": "Estar = tillstånd."
+    },
+    {
+     "sit": "Du läser medan du solar.",
+     "opts": [
+      "Leo a la vez que me pongo moreno.",
+      "Leo a la vez de que me pongo moreno.",
+      "Leo a la vez que me pone moreno."
+     ],
+     "ratt": 0,
+     "why": "A la vez que."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "echarse la siesta",
+   "sv": "ta en tupplur (siesta)",
+   "ton": "Neutral",
+   "reg": "'Siesta de pijama y orinal' = lång, ordentlig siesta (skämt).",
+   "anv": "Att sova en stund efter lunch: 'me voy a echar la siesta'. Särskilt på sommaren när det är för varmt för annat.",
+   "uttal": "[eˈtʃaɾse la ˈsjesta] · e-TJAR-se la SJES-ta",
+   "bojning": "Regelbundet reflexivt: me echo, te echas; me eché; échate.",
+   "ex": "Después de comer me ___ la siesta.",
+   "svar": "echo",
+   "exSv": "Efter lunchen tar jag en siesta.",
+   "acc": [
+    "echo",
+    "echarse la siesta"
+   ],
+   "prov": [
+    {
+     "sit": "Du ska ta en siesta.",
+     "opts": [
+      "Me voy a echar la siesta.",
+      "Voy a echar la siesta me.",
+      "Me voy a hechar la siesta."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt; echar utan h."
+    },
+    {
+     "sit": "Han tog en lång siesta.",
+     "opts": [
+      "Se echó una siesta larguísima.",
+      "Se echó una siesta larguísimo.",
+      "Echó una siesta larguísima se."
+     ],
+     "ratt": 0,
+     "why": "Siesta femininum."
+    },
+    {
+     "sit": "Ta en tupplur!",
+     "opts": [
+      "¡Échate la siesta!",
+      "¡Echate la siesta!",
+      "¡Te echa la siesta!"
+     ],
+     "ratt": 0,
+     "why": "Accent: échate."
+    },
+    {
+     "sit": "När du väl ätit tar du siesta.",
+     "opts": [
+      "Una vez que como, me echo la siesta.",
+      "Una vez como, me echo la siesta.",
+      "Una vez que como, me hecho la siesta."
+     ],
+     "ratt": 0,
+     "why": "Una vez que."
+    },
+    {
+     "sit": "Du försov dig efter siestan.",
+     "opts": [
+      "Se me pegaron las sábanas en la siesta.",
+      "Se me pegó las sábanas en la siesta.",
+      "Me pegaron las sábanas en la siesta."
+     ],
+     "ratt": 0,
+     "why": "Pegársele las sábanas (vecka 10)."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "el tinto de verano",
+   "sv": "rödvin med läsk (sommardrink)",
+   "ton": "Vardaglig",
+   "reg": "Spaniens vardagliga sommardrink; sangría är mer för turister.",
+   "anv": "Rödvin blandat med sockerdricka eller citronläsk och is. Det spanjorer faktiskt dricker på sommaren, oftare än sangría.",
+   "uttal": "[ˈtinto ðe βeˈɾano] · TIN-to de be-RA-no",
+   "bojning": "Substantiv, maskulinum: un tinto de verano, dos tintos de verano.",
+   "ex": "Ponme un ___ de verano, por favor.",
+   "svar": "tinto",
+   "exSv": "En tinto de verano, tack.",
+   "acc": [
+    "tinto",
+    "el tinto de verano"
+   ],
+   "prov": [
+    {
+     "sit": "Du beställer en.",
+     "opts": [
+      "Ponme un tinto de verano.",
+      "Ponme una tinta de verano.",
+      "Póneme un tinto de verano."
+     ],
+     "ratt": 0,
+     "why": "Ponme; maskulinum."
+    },
+    {
+     "sit": "Två stycken.",
+     "opts": [
+      "Dos tintos de verano.",
+      "Dos tinto de veranos.",
+      "Dos tintos de veranos."
+     ],
+     "ratt": 0,
+     "why": "Plural på tinto."
+    },
+    {
+     "sit": "Ni delar kostnaden.",
+     "opts": [
+      "Pagamos los tintos a escote.",
+      "Pagamos los tintos en escote.",
+      "Pagamos los tintos de escote."
+     ],
+     "ratt": 0,
+     "why": "Pagar a escote (vecka 7)."
+    },
+    {
+     "sit": "Det dricker spanjorer, inte sangría.",
+     "opts": [
+      "Aquí se bebe más tinto de verano que sangría.",
+      "Aquí se bebe más tinto de verano de sangría.",
+      "Aquí se beben más tinto de verano que sangría."
+     ],
+     "ratt": 0,
+     "why": "Más ... que."
+    },
+    {
+     "sit": "Den var god och kall.",
+     "opts": [
+      "Estaba fresquito y buenísimo.",
+      "Era fresquito y buenísimo.",
+      "Estaba fresquita y buenísimo."
+     ],
+     "ratt": 0,
+     "why": "Estar; maskulinum."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "la sombrilla",
+   "sv": "parasoll",
+   "ton": "Neutral",
+   "reg": "'Paraguas' = regnparaply; 'sombrilla' = parasoll.",
+   "anv": "Strandparasollet: 'clavar la sombrilla' = sätta ner parasollet i sanden. Klassisk bild: familjer som 'cogen sitio' tidigt.",
+   "uttal": "[somˈbɾiʎa] · som-BRI-ja",
+   "bojning": "Substantiv, femininum: la sombrilla, las sombrillas.",
+   "ex": "Clava bien la ___, que hace viento.",
+   "svar": "sombrilla",
+   "exSv": "Sätt ner parasollet ordentligt, det blåser.",
+   "acc": [
+    "sombrilla",
+    "la sombrilla"
+   ],
+   "prov": [
+    {
+     "sit": "Sätt ner parasollet ordentligt.",
+     "opts": [
+      "Clava bien la sombrilla.",
+      "Clava bien el sombrillo.",
+      "Clavas bien la sombrilla (imperativ)."
+     ],
+     "ratt": 0,
+     "why": "Imperativ: clava."
+    },
+    {
+     "sit": "Ni sitter under parasollet.",
+     "opts": [
+      "Estamos debajo de la sombrilla.",
+      "Estamos debajo la sombrilla.",
+      "Somos debajo de la sombrilla."
+     ],
+     "ratt": 0,
+     "why": "Debajo de."
+    },
+    {
+     "sit": "Det regnar, ta paraplyet (inte parasoll).",
+     "opts": [
+      "Llévate el paraguas, que llueve.",
+      "Llévate la sombrilla, que llueve.",
+      "Llevate el paraguas, que llueve."
+     ],
+     "ratt": 0,
+     "why": "Paraguas för regn."
+    },
+    {
+     "sit": "Det blåste iväg parasollet.",
+     "opts": [
+      "El viento se llevó la sombrilla.",
+      "El viento se llevó el sombrilla.",
+      "El viento llevó se la sombrilla."
+     ],
+     "ratt": 0,
+     "why": "Femininum."
+    },
+    {
+     "sit": "Ni tog plats tidigt, innan alla kom.",
+     "opts": [
+      "Pusimos la sombrilla antes de que llegara todo el mundo.",
+      "Pusimos la sombrilla antes de que llegó todo el mundo.",
+      "Ponimos la sombrilla antes de que llegara todo el mundo."
+     ],
+     "ratt": 0,
+     "why": "Antes de que + subjunktiv."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "antes de que",
+   "sv": "innan (+ subjunktiv)",
+   "ex": "Vámonos a la playa ___ haga demasiado calor.",
+   "svar": "antes de que",
+   "exSv": "Vi drar till stranden innan det blir för varmt.",
+   "acc": [
+    "antes de que"
+   ]
+  },
+  {
+   "es": "una vez que",
+   "sv": "när väl, så snart",
+   "ex": "___ llegues al hotel, avísame.",
+   "svar": "Una vez que",
+   "exSv": "När du väl kommer fram till hotellet, säg till.",
+   "acc": [
+    "una vez que"
+   ]
+  },
+  {
+   "es": "a la vez que",
+   "sv": "samtidigt som",
+   "ex": "Leo ___ tomo el sol.",
+   "svar": "a la vez que",
+   "exSv": "Jag läser samtidigt som jag solar.",
+   "acc": [
+    "a la vez que"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Ni tar en öl på stranden.",
+   "opts": [
+    "Vamos al chiringuito.",
+    "Vamos a la sombrilla.",
+    "Vamos al chapuzón.",
+    "Vamos al veraneo de bar."
+   ],
+   "ratt": 0,
+   "why": "Strandbar = el chiringuito."
+  },
+  {
+   "sit": "Familjen tillbringar sommaren i Alicante.",
+   "opts": [
+    "Veranean en Alicante.",
+    "Se chapuzan en Alicante.",
+    "Se ponen morenos de Alicante.",
+    "Siestan en Alicante."
+   ],
+   "ratt": 0,
+   "why": "Semestra = veranear."
+  },
+  {
+   "sit": "Ett snabbt dopp i havet.",
+   "opts": [
+    "Nos damos un chapuzón.",
+    "Nos damos una sombrilla.",
+    "Nos damos un chiringuito.",
+    "Nos damos moreno."
+   ],
+   "ratt": 0,
+   "why": "Dopp = chapuzón."
+  },
+  {
+   "sit": "Efter en vecka i solen är du brun.",
+   "opts": [
+    "Me he puesto moreno.",
+    "Me he dado moreno.",
+    "Me he echado moreno.",
+    "Me he puesto chapuzón."
+   ],
+   "ratt": 0,
+   "why": "Bli brun = ponerse moreno."
+  },
+  {
+   "sit": "Efter lunchen sover du en stund.",
+   "opts": [
+    "Me echo la siesta.",
+    "Me pongo la siesta.",
+    "Me doy la sombrilla.",
+    "Me echo el chapuzón de siesta."
+   ],
+   "ratt": 0,
+   "why": "Siesta = echarse la siesta."
+  },
+  {
+   "sit": "Rödvin med läsk och is.",
+   "opts": [
+    "Un tinto de verano.",
+    "Un chiringuito de verano.",
+    "Un chapuzón de verano.",
+    "Una sombrilla de verano."
+   ],
+   "ratt": 0,
+   "why": "Tinto de verano."
+  },
+  {
+   "sit": "Ni söker skugga på stranden.",
+   "opts": [
+    "Ponemos la sombrilla.",
+    "Ponemos el paraguas de sol al revés.",
+    "Ponemos el chiringuito.",
+    "Ponemos la siesta."
+   ],
+   "ratt": 0,
+   "why": "Parasoll = la sombrilla."
+  },
+  {
+   "sit": "Ni går innan det börjar regna.",
+   "opts": [
+    "Nos vamos antes de que llueva.",
+    "Nos vamos antes de que llueve.",
+    "Nos vamos una vez que llueva antes.",
+    "Nos vamos a la vez que llueva."
+   ],
+   "ratt": 0,
+   "why": "Antes de que + subjunktiv."
+  },
+  {
+   "sit": "När du väl är framme, ring.",
+   "opts": [
+    "Una vez que llegues, llama.",
+    "Una vez que llegas, llama (framtid).",
+    "A la vez que llegues, llama.",
+    "Antes de que llegues, llama."
+   ],
+   "ratt": 0,
+   "why": "Una vez que + subjunktiv om framtid."
+  },
+  {
+   "sit": "Du läser samtidigt som du solar.",
+   "opts": [
+    "Leo a la vez que tomo el sol.",
+    "Leo una vez que tomo el sol.",
+    "Leo antes de que tomo el sol.",
+    "Leo a la vez de que tomo el sol."
+   ],
+   "ratt": 0,
+   "why": "A la vez que."
+  }
+ ]
+}

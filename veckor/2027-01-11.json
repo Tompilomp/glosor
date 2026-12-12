@@ -1,0 +1,634 @@
+{
+ "vecka_start": "2027-01-11",
+ "tema": "Humör, personlighet och karaktärsdrag",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "estar de bajón",
+   "sv": "vara nere, deppig",
+   "ton": "Negativ, vardaglig",
+   "reg": "Tillfälligt nedstämd; 'me ha dado el bajón' = jag blev plötsligt trött/nere.",
+   "anv": "Vardagligt för att vara nedstämd en period: 'estoy de bajón'. 'Darle a alguien el bajón' används när energin eller humöret plötsligt sjunker, t.ex. efter maten eller en fest.",
+   "uttal": "[esˈtaɾ ðe βaˈxon] · es-TAR de ba-CHON (j som tyskt ch)",
+   "bojning": "Estar är oregelbundet: estoy, estás, estáis; estuve, estuvo; estaba; que esté. Bajón: el bajón, los bajones.",
+   "ex": "Desde que perdió el curro está ___.",
+   "svar": "de bajón",
+   "exSv": "Sedan han förlorade jobbet är han deppig.",
+   "acc": [
+    "de bajón",
+    "de bajon",
+    "estar de bajón",
+    "estar de bajon"
+   ],
+   "prov": [
+    {
+     "sit": "Du säger att du är lite deppig.",
+     "opts": [
+      "Estoy un poco de bajón.",
+      "Soy un poco de bajón.",
+      "Estoy un poco en bajón."
+     ],
+     "ratt": 0,
+     "why": "Estar de bajón, med de."
+    },
+    {
+     "sit": "Efter lunchen blev du plötsligt trött.",
+     "opts": [
+      "Después de comer me ha dado el bajón.",
+      "Después de comer he dado el bajón.",
+      "Después de comer me ha dado la bajona."
+     ],
+     "ratt": 0,
+     "why": "Darle el bajón a alguien."
+    },
+    {
+     "sit": "Din flickvän frågar varför du är nere.",
+     "opts": [
+      "¿Por qué estás de bajón?",
+      "¿Por qué eres de bajón?",
+      "¿Por qué estás de bajones?"
+     ],
+     "ratt": 0,
+     "why": "Singular, estar."
+    },
+    {
+     "sit": "Du förklarar att baksmällan gjorde dig nere.",
+     "opts": [
+      "Con la resaca estuve de bajón todo el día.",
+      "Con la resaca fui de bajón todo el día.",
+      "Con la resaca estuve de bajón todo el día entera."
+     ],
+     "ratt": 0,
+     "why": "Resaca (vecka 3); estar de bajón."
+    },
+    {
+     "sit": "Du tröstar en vän.",
+     "opts": [
+      "Si estás de bajón, te invito a tapear.",
+      "Si estés de bajón, te invito a tapear.",
+      "Si estás de bajón, te invito de tapear."
+     ],
+     "ratt": 0,
+     "why": "Si + indikativ presens; ir/invitar a tapear (vecka 4)."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "tener mala leche",
+   "sv": "ha dåligt humör, vara elak",
+   "ton": "Negativ, vardaglig",
+   "reg": "Lite grovt men mycket vanligt i Spanien. 'Estar de mala leche' = vara på dåligt humör just nu.",
+   "anv": "'Tener mala leche' = ha ett elakt eller lättretligt sätt; 'estar de mala leche' = vara på dåligt humör just nu; 'con mala leche' = med elak avsikt. Vardagligt, undvik i formella sammanhang.",
+   "uttal": "[teˈneɾ ˈmala ˈletʃe] · te-NER MA-la LE-tje",
+   "bojning": "Tener är oregelbundet: tengo, tienes, tenéis; tuve, tuvo; tenía; que tenga.",
+   "ex": "Hoy el jefe está de ___, mejor no le hables.",
+   "svar": "mala leche",
+   "exSv": "I dag är chefen på dåligt humör, prata hellre inte med honom.",
+   "acc": [
+    "mala leche",
+    "tener mala leche"
+   ],
+   "prov": [
+    {
+     "sit": "Chefen är på dåligt humör i dag.",
+     "opts": [
+      "Hoy el jefe está de mala leche.",
+      "Hoy el jefe es de mala leche.",
+      "Hoy el jefe tiene de mala leche."
+     ],
+     "ratt": 0,
+     "why": "Tillfälligt: estar de mala leche."
+    },
+    {
+     "sit": "Din kollega är elak av naturen.",
+     "opts": [
+      "Ese tío tiene muy mala leche.",
+      "Ese tío está muy mala leche.",
+      "Ese tío tiene muy malo leche."
+     ],
+     "ratt": 0,
+     "why": "Personlighet: tener mala leche; leche är femininum."
+    },
+    {
+     "sit": "Han sa det med avsikt att såra.",
+     "opts": [
+      "Lo dijo con mala leche.",
+      "Lo dijo de mala leche con.",
+      "Lo dijo con malas leches."
+     ],
+     "ratt": 0,
+     "why": "Con mala leche = med elak avsikt."
+    },
+    {
+     "sit": "Du vaknade på dåligt humör.",
+     "opts": [
+      "Me he levantado de mala leche.",
+      "Me he levantado con la mala leche mía.",
+      "He levantado de mala leche."
+     ],
+     "ratt": 0,
+     "why": "Levantarse de mala leche, reflexivt."
+    },
+    {
+     "sit": "Du vill vara artig på jobbet.",
+     "opts": [
+      "Hoy está de mal humor.",
+      "Hoy está de mala leche, señor director.",
+      "Hoy es de mal humor."
+     ],
+     "ratt": 0,
+     "why": "Formellare: de mal humor."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "ser un pesado",
+   "sv": "vara jobbig, tjatig",
+   "ton": "Negativ, vardaglig",
+   "reg": "'¡Qué pesado eres!' är mycket vanligt, även skämtsamt mellan partner.",
+   "anv": "Om en person som tjatar eller är påfrestande: 'es un pesado', 'no seas pesada'. Även om saker: 'qué pesado' = vad tråkigt/jobbigt. Ofta kärleksfullt retsamt.",
+   "uttal": "[peˈsaðo] · pe-SA-do (mjukt d)",
+   "bojning": "Adjektiv/substantiv: pesado, pesada, pesados, pesadas. Ponerse pesado = börja tjata.",
+   "ex": "No seas ___, ya te he dicho que no.",
+   "svar": "pesado",
+   "exSv": "Var inte så tjatig, jag har ju redan sagt nej.",
+   "acc": [
+    "pesado",
+    "ser un pesado"
+   ],
+   "prov": [
+    {
+     "sit": "Din flickvän tjatar skämtsamt.",
+     "opts": [
+      "¡Qué pesada eres!",
+      "¡Qué pesada estás siendo eres!",
+      "¡Qué pesado eres! (till henne)"
+     ],
+     "ratt": 0,
+     "why": "Kongruens: pesada om en kvinna."
+    },
+    {
+     "sit": "Du ber honom sluta tjata.",
+     "opts": [
+      "No seas pesado.",
+      "No eres pesado.",
+      "No estés pesado."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ: no seas."
+    },
+    {
+     "sit": "Han började tjata.",
+     "opts": [
+      "Se puso pesadísimo con el tema.",
+      "Se puso pesadísima con el tema (om honom).",
+      "Puso pesadísimo con el tema."
+     ],
+     "ratt": 0,
+     "why": "Ponerse pesado; kongruens."
+    },
+    {
+     "sit": "Du säger att din kollega är jobbig.",
+     "opts": [
+      "Mi compañero es un pesado.",
+      "Mi compañero está un pesado.",
+      "Mi compañero es una pesada."
+     ],
+     "ratt": 0,
+     "why": "Ser un pesado."
+    },
+    {
+     "sit": "Även om han är jobbig älskar du honom.",
+     "opts": [
+      "Aunque sea un pesado, le quiero mucho.",
+      "Aunque es un pesado, le quiero mucho mañana.",
+      "Aunque sea una pesado, le quiero mucho."
+     ],
+     "ratt": 0,
+     "why": "Aunque + subjunktiv för medgivande."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "estar rayado",
+   "sv": "vara orolig, ha fastnat i tankar; vara irriterad",
+   "ton": "Negativ, vardaglig (slang)",
+   "reg": "Typiskt spanskt ungdomsspråk; 'rayarse' = börja älta, 'me raya' = det stör mig.",
+   "anv": "Slang i Spanien: 'estoy rayado' = jag har fastnat i tankarna och mår dåligt av det. 'No te rayes' = oroa dig inte, älta inte. 'Me raya' = det irriterar mig.",
+   "uttal": "[raˈʝaðo] · ra-JA-do",
+   "bojning": "Rayarse är regelbundet: me rayo, te rayas, os rayáis; me rayé; que no te rayes; rayado/rayada.",
+   "ex": "No te ___, seguro que no es nada.",
+   "svar": "rayes",
+   "exSv": "Älta inte, det är säkert ingenting.",
+   "acc": [
+    "rayes",
+    "estar rayado"
+   ],
+   "prov": [
+    {
+     "sit": "Du säger att du ältar det som hände.",
+     "opts": [
+      "Estoy rayado con lo que pasó.",
+      "Soy rayado con lo que pasó.",
+      "Estoy rayando con lo que pasó."
+     ],
+     "ratt": 0,
+     "why": "Tillstånd: estar rayado."
+    },
+    {
+     "sit": "Du lugnar din flickvän.",
+     "opts": [
+      "No te rayes, cariño.",
+      "No te rayas, cariño.",
+      "No rayes, cariño."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ: no te rayes (subjunktiv)."
+    },
+    {
+     "sit": "Det irriterar dig när folk kommer sent.",
+     "opts": [
+      "Me raya que la gente llegue tarde.",
+      "Me raya que la gente llega tarde siempre.",
+      "Me rayo que la gente llegue tarde."
+     ],
+     "ratt": 0,
+     "why": "Me raya + que + subjunktiv, som gustar."
+    },
+    {
+     "sit": "Hon har fastnat i tankar.",
+     "opts": [
+      "Está rayada.",
+      "Está rayado (om henne).",
+      "Es rayada."
+     ],
+     "ratt": 0,
+     "why": "Kongruens: rayada."
+    },
+    {
+     "sit": "Du ältar och vänder på saken.",
+     "opts": [
+      "Estoy rayado, no paro de darle vueltas.",
+      "Estoy rayado, no paro de dar vueltas lo.",
+      "Estoy rayado, no paro darle vueltas."
+     ],
+     "ratt": 0,
+     "why": "Darle vueltas (vecka 1); parar de + infinitiv."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "majo",
+   "sv": "trevlig, gullig, sympatisk",
+   "ton": "Positiv, vardaglig",
+   "reg": "Mycket typiskt för Spanien (särskilt Madrid).",
+   "anv": "Vardagligt och mycket spanskt för en trevlig, sympatisk person: 'es muy majo'. Kan även betyda söt/fin om saker: 'qué piso más majo'. Typiskt i Madrid.",
+   "uttal": "[ˈmaxo] · MA-cho (ch som tyskt ch)",
+   "bojning": "Adjektiv: majo, maja, majos, majas.",
+   "ex": "Tu hermana es muy ___.",
+   "svar": "maja",
+   "exSv": "Din syster är jättetrevlig.",
+   "acc": [
+    "maja",
+    "majo"
+   ],
+   "prov": [
+    {
+     "sit": "Din svärmor är trevlig.",
+     "opts": [
+      "Tu madre es majísima.",
+      "Tu madre está majísima.",
+      "Tu madre es majísimo."
+     ],
+     "ratt": 0,
+     "why": "Personlighet: ser; femininum."
+    },
+    {
+     "sit": "Du tycker att hennes vänner är trevliga.",
+     "opts": [
+      "Tus amigos son muy majos.",
+      "Tus amigos son muy majas.",
+      "Tus amigos están muy majo."
+     ],
+     "ratt": 0,
+     "why": "Kongruens maskulinum plural."
+    },
+    {
+     "sit": "Lägenheten är fin.",
+     "opts": [
+      "¡Qué piso más majo!",
+      "¡Qué piso más maja!",
+      "¡Qué piso tan maja es!"
+     ],
+     "ratt": 0,
+     "why": "Kongruens med piso."
+    },
+    {
+     "sit": "Han verkar otrevlig men är trevlig innerst inne.",
+     "opts": [
+      "Parece borde, pero en el fondo es majo.",
+      "Parece borde, pero en el fondo está majo.",
+      "Parece borde, pero al fondo es majo."
+     ],
+     "ratt": 0,
+     "why": "En el fondo = innerst inne."
+    },
+    {
+     "sit": "Du tackar en trevlig servitör.",
+     "opts": [
+      "Gracias, majo.",
+      "Gracias, maja (till honom).",
+      "Gracias, majos (till honom)."
+     ],
+     "ratt": 0,
+     "why": "Majo används även som tilltal."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "tiquismiquis",
+   "sv": "petig, kinkig",
+   "ton": "Negativ, skämtsam",
+   "reg": "Oböjligt i genus och numerus.",
+   "anv": "Om någon som är överdrivet noga eller kinkig, särskilt med mat: 'eres un tiquismiquis con la comida'. Oböjligt: samma form för han, hon och plural.",
+   "uttal": "[tikisˈmikis] · ti-kis-MI-kis",
+   "bojning": "Oböjligt: un/una tiquismiquis, unos tiquismiquis.",
+   "ex": "No seas ___, la sopa no está tan sosa.",
+   "svar": "tiquismiquis",
+   "exSv": "Var inte så kinkig, soppan är inte så smaklös.",
+   "acc": [
+    "tiquismiquis"
+   ],
+   "prov": [
+    {
+     "sit": "Hon är kinkig med maten.",
+     "opts": [
+      "Es muy tiquismiquis con la comida.",
+      "Es muy tiquismiquisa con la comida.",
+      "Está muy tiquismiquis con la comida siempre."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt; personlighet: ser."
+    },
+    {
+     "sit": "Du ber honom sluta vara petig.",
+     "opts": [
+      "No seas tiquismiquis.",
+      "No seas tiquismiqui.",
+      "No estés tiquismiquis."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt, ser."
+    },
+    {
+     "sit": "Barnen är kinkiga.",
+     "opts": [
+      "Los niños son unos tiquismiquis.",
+      "Los niños son unos tiquismiquises.",
+      "Los niños son tiquismiquises."
+     ],
+     "ratt": 0,
+     "why": "Samma form i plural."
+    },
+    {
+     "sit": "Han klagar på att maten är smaklös.",
+     "opts": [
+      "Es un tiquismiquis: todo le parece soso.",
+      "Es un tiquismiquis: todo le parece sosa.",
+      "Es un tiquismiquis: todo le parecen soso."
+     ],
+     "ratt": 0,
+     "why": "Soso (vecka 4) kongruerar med todo."
+    },
+    {
+     "sit": "Du säger att du är petig med städning.",
+     "opts": [
+      "Con la limpieza soy un poco tiquismiquis.",
+      "Con la limpieza estoy un poco tiquismiqui.",
+      "Con la limpieza soy un poco tiquismiquisos."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "el buen rollo",
+   "sv": "bra stämning, god vibb",
+   "ton": "Positiv, vardaglig",
+   "reg": "Mycket spanskt; motsats 'mal rollo'.",
+   "anv": "Vardagligt för bra stämning eller avslappnad, vänlig attityd: 'hay buen rollo', 'es de buen rollo'. 'Qué mal rollo' = vad obehagligt/tråkigt.",
+   "uttal": "[bwen ˈroʎo] · buen RRO-jo (rullat r)",
+   "bojning": "Substantiv, maskulinum: el buen rollo, el mal rollo.",
+   "ex": "En mi nuevo curro hay muy ___.",
+   "svar": "buen rollo",
+   "exSv": "På mitt nya jobb är det jättebra stämning.",
+   "acc": [
+    "buen rollo",
+    "el buen rollo"
+   ],
+   "prov": [
+    {
+     "sit": "Det är bra stämning på jobbet.",
+     "opts": [
+      "En el curro hay muy buen rollo.",
+      "En el curro está muy buen rollo.",
+      "En el curro hay muy buena rolla."
+     ],
+     "ratt": 0,
+     "why": "Haber buen rollo."
+    },
+    {
+     "sit": "Han är en avslappnad, positiv typ.",
+     "opts": [
+      "Es un tío de buen rollo.",
+      "Es un tío con buen rollos.",
+      "Es un tío de bueno rollo."
+     ],
+     "ratt": 0,
+     "why": "De buen rollo, buen före substantivet."
+    },
+    {
+     "sit": "Något obehagligt hände.",
+     "opts": [
+      "¡Qué mal rollo!",
+      "¡Qué malo rollo!",
+      "¡Qué mala rollo!"
+     ],
+     "ratt": 0,
+     "why": "Mal före maskulint substantiv."
+    },
+    {
+     "sit": "Efter bråket kom den goda stämningen tillbaka.",
+     "opts": [
+      "Después de hacer las paces volvió el buen rollo.",
+      "Después de hacer la paz volvió el buen rollo.",
+      "Después de hacer las paces volvió la buena rolla."
+     ],
+     "ratt": 0,
+     "why": "Hacer las paces (vecka 1)."
+    },
+    {
+     "sit": "Det var god stämning på nyårsfesten.",
+     "opts": [
+      "En el cotillón había un buen rollo increíble.",
+      "En el cotillón había una buen rollo increíble.",
+      "En el cotillón habían un buen rollo increíble."
+     ],
+     "ratt": 0,
+     "why": "Cotillón (vecka 3); opersonligt había."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "en el fondo",
+   "sv": "innerst inne, egentligen",
+   "ex": "Parece borde, pero ___ es muy majo.",
+   "svar": "en el fondo",
+   "exSv": "Han verkar otrevlig, men innerst inne är han jättetrevlig.",
+   "acc": [
+    "en el fondo"
+   ]
+  },
+  {
+   "es": "como",
+   "sv": "eftersom (i början av meningen)",
+   "ex": "___ estaba de bajón, me quedé en casa.",
+   "svar": "Como",
+   "exSv": "Eftersom jag var deppig stannade jag hemma.",
+   "acc": [
+    "como"
+   ]
+  },
+  {
+   "es": "aunque",
+   "sv": "även om (+ subjunktiv)",
+   "ex": "___ sea un pesado, le quiero.",
+   "svar": "Aunque",
+   "exSv": "Även om han är jobbig älskar jag honom.",
+   "acc": [
+    "aunque"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Du har varit deppig hela veckan.",
+   "opts": [
+    "Llevo toda la semana de bajón.",
+    "Llevo toda la semana de buen rollo.",
+    "Llevo toda la semana tiquismiquis.",
+    "Llevo toda la semana maja."
+   ],
+   "ratt": 0,
+   "why": "Deppig = de bajón."
+  },
+  {
+   "sit": "Chefen är på dåligt humör.",
+   "opts": [
+    "Está de mala leche.",
+    "Está de buen rollo.",
+    "Está majo.",
+    "Está de picoteo."
+   ],
+   "ratt": 0,
+   "why": "Dåligt humör = de mala leche."
+  },
+  {
+   "sit": "Din kompis tjatar och tjatar.",
+   "opts": [
+    "¡Qué pesado eres!",
+    "¡Qué majo eres!",
+    "¡Qué de buen rollo eres!",
+    "¡Qué de bajón eres!"
+   ],
+   "ratt": 0,
+   "why": "Tjatig = pesado."
+  },
+  {
+   "sit": "Du ältar något och mår dåligt av det.",
+   "opts": [
+    "Estoy rayado.",
+    "Estoy majo.",
+    "Estoy de buen rollo.",
+    "Estoy tiquismiquis de bajones."
+   ],
+   "ratt": 0,
+   "why": "Fastnat i tankar = rayado."
+  },
+  {
+   "sit": "Hennes bror är jättetrevlig.",
+   "opts": [
+    "Su hermano es muy majo.",
+    "Su hermano es muy pesado y majo de mala leche.",
+    "Su hermano está de bajón muy majo.",
+    "Su hermano es muy rayado."
+   ],
+   "ratt": 0,
+   "why": "Trevlig = majo."
+  },
+  {
+   "sit": "Barnet vägrar äta något grönt.",
+   "opts": [
+    "Es un tiquismiquis con la comida.",
+    "Es un majo con la comida.",
+    "Es de buen rollo con la comida.",
+    "Es de mala leche con la comida."
+   ],
+   "ratt": 0,
+   "why": "Kinkig = tiquismiquis."
+  },
+  {
+   "sit": "Det är god stämning bland kollegorna.",
+   "opts": [
+    "Hay buen rollo entre los compañeros.",
+    "Hay mala leche entre los compañeros de buen humor.",
+    "Hay bajón entre los compañeros.",
+    "Hay tiquismiquis entre los compañeros."
+   ],
+   "ratt": 0,
+   "why": "Bra stämning = buen rollo."
+  },
+  {
+   "sit": "Eftersom du var deppig stannade du hemma.",
+   "opts": [
+    "Como estaba de bajón, me quedé en casa.",
+    "Como estaba majo, me quedé en casa.",
+    "Como estaba de buen rollo, me quedé en casa deprimido.",
+    "Como estaba tiquismiquis, me quedé en casa."
+   ],
+   "ratt": 0,
+   "why": "Como i början = eftersom."
+  },
+  {
+   "sit": "Han verkar sur men är trevlig innerst inne.",
+   "opts": [
+    "En el fondo es majo.",
+    "En el fondo es de mala leche y majo.",
+    "En el fondo está de bajón majo.",
+    "En el fondo es rayado."
+   ],
+   "ratt": 0,
+   "why": "En el fondo = innerst inne."
+  },
+  {
+   "sit": "Även om hon är kinkig älskar du henne.",
+   "opts": [
+    "Aunque sea tiquismiquis, la quiero.",
+    "Aunque es tiquismiquis, la quiero mañana.",
+    "Aunque sea de buen rollo, la quiero.",
+    "Aunque esté maja, la quiero."
+   ],
+   "ratt": 0,
+   "why": "Aunque + subjunktiv; kinkig = tiquismiquis."
+  }
+ ]
+}

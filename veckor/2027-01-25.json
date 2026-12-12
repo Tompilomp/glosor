@@ -1,0 +1,634 @@
+{
+ "vecka_start": "2027-01-25",
+ "tema": "Fest, utgång och vardagsslang",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "salir de marcha",
+   "sv": "gå ut och festa",
+   "ton": "Positiv, vardaglig",
+   "reg": "Spanien. Även 'irse de fiesta'. 'Tener mucha marcha' = vara festglad.",
+   "anv": "Att gå ut på krogen eller klubbar på kvällen: 'el sábado salimos de marcha'. 'La marcha' = nattlivet; 'tener marcha' = vara pigg och festsugen.",
+   "uttal": "[saˈliɾ ðe ˈmaɾtʃa] · sa-LIR de MAR-tja",
+   "bojning": "Salir är oregelbundet: salgo, sales, salís; salí, salió; salía; que salga; salido.",
+   "ex": "Hace siglos que no ___ de marcha.",
+   "svar": "salgo",
+   "exSv": "Det är evigheter sedan jag gick ut och festade.",
+   "acc": [
+    "salgo",
+    "salir de marcha"
+   ],
+   "prov": [
+    {
+     "sit": "Du föreslår att ni går ut i helgen.",
+     "opts": [
+      "¿Salimos de marcha el sábado?",
+      "¿Salimos a marcha el sábado?",
+      "¿Salemos de marcha el sábado?"
+     ],
+     "ratt": 0,
+     "why": "Salir de marcha; salimos."
+    },
+    {
+     "sit": "Du har inte festat på länge.",
+     "opts": [
+      "Hace mucho que no salgo de marcha.",
+      "Hace mucho que no salo de marcha.",
+      "Hace mucho que no salgo de la marcha."
+     ],
+     "ratt": 0,
+     "why": "Salgo, oregelbundet."
+    },
+    {
+     "sit": "Madrid har ett bra nattliv.",
+     "opts": [
+      "Madrid tiene mucha marcha.",
+      "Madrid es mucha marcha.",
+      "Madrid tiene muy marcha."
+     ],
+     "ratt": 0,
+     "why": "Tener mucha marcha."
+    },
+    {
+     "sit": "Ni gick ut trots baksmällan.",
+     "opts": [
+      "Salimos de marcha a pesar de la resaca.",
+      "Salimos de marcha a pesar la resaca.",
+      "Salimos a marcha a pesar de la resaca."
+     ],
+     "ratt": 0,
+     "why": "A pesar de (vecka 2); resaca (vecka 3)."
+    },
+    {
+     "sit": "Det regnar men ni går ut ändå.",
+     "opts": [
+      "Llueve, pero de todas formas salimos de marcha.",
+      "Llueve, pero de todas formas salemos de marcha.",
+      "Llueve, pero de todas las formas salir de marcha."
+     ],
+     "ratt": 0,
+     "why": "De todas formas = ändå."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "quedar",
+   "sv": "träffas, bestämma träff",
+   "ton": "Neutral, vardaglig",
+   "reg": "Supervanligt i Spanien: 'quedar con alguien', '¿quedamos?'.",
+   "anv": "Att bestämma träff eller träffa någon: '¿quedamos el viernes?', 'he quedado con mis amigos'. 'Quedar en algo' = komma överens om något. Inte att förväxla med quedarse (stanna).",
+   "uttal": "[keˈðaɾ] · ke-DAR (mjukt d)",
+   "bojning": "Regelbundet -ar-verb: quedo, quedas, quedáis; quedé, quedó; quedaba; que quede; quedado.",
+   "ex": "¿A qué hora ___ mañana?",
+   "svar": "quedamos",
+   "exSv": "Vilken tid ses vi i morgon?",
+   "acc": [
+    "quedamos",
+    "quedar"
+   ],
+   "prov": [
+    {
+     "sit": "Du frågar när ni ses.",
+     "opts": [
+      "¿A qué hora quedamos?",
+      "¿A qué hora nos quedamos?",
+      "¿A qué hora quedemos?"
+     ],
+     "ratt": 0,
+     "why": "Quedar (träffas) är inte reflexivt här."
+    },
+    {
+     "sit": "Du har bestämt träff med dina vänner.",
+     "opts": [
+      "He quedado con mis amigos.",
+      "Me he quedado con mis amigos.",
+      "He quedado a mis amigos."
+     ],
+     "ratt": 0,
+     "why": "Quedar con alguien."
+    },
+    {
+     "sit": "Ni kom överens om att ses vid metron.",
+     "opts": [
+      "Quedamos en vernos en el metro.",
+      "Quedamos de vernos en el metro.",
+      "Nos quedamos en vernos en el metro."
+     ],
+     "ratt": 0,
+     "why": "Quedar en + infinitiv = komma överens om."
+    },
+    {
+     "sit": "Du stannade hemma i stället.",
+     "opts": [
+      "Al final me quedé en casa.",
+      "Al final quedé en casa.",
+      "Al final me quedó en casa."
+     ],
+     "ratt": 0,
+     "why": "Quedarse = stanna, reflexivt."
+    },
+    {
+     "sit": "Du frågar om hon vill ses i kväll.",
+     "opts": [
+      "¿Te apetece quedar esta noche?",
+      "¿Te apeteces quedar esta noche?",
+      "¿Te apetece quedarte conmigo de quedar esta noche?"
+     ],
+     "ratt": 0,
+     "why": "Apetecer som gustar + quedar."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "molar",
+   "sv": "vara cool, gilla (slang)",
+   "ton": "Positiv, vardaglig (slang)",
+   "reg": "Typiskt Spanien; konstrueras som gustar: 'me mola'.",
+   "anv": "Slang för att gilla något eller att något är coolt. Konstrueras som gustar: 'me mola este garito', 'me molan tus zapatos'. '¡Cómo mola!' = vad coolt!",
+   "uttal": "[moˈlaɾ] · mo-LAR",
+   "bojning": "Regelbundet, men oftast i tredje person som gustar: me mola, me molan; me molaba; me molaría.",
+   "ex": "Este garito me ___ mucho.",
+   "svar": "mola",
+   "exSv": "Jag gillar verkligen det här stället.",
+   "acc": [
+    "mola",
+    "molar"
+   ],
+   "prov": [
+    {
+     "sit": "Du gillar hennes skor.",
+     "opts": [
+      "Me molan tus zapatos.",
+      "Me mola tus zapatos.",
+      "Molo tus zapatos."
+     ],
+     "ratt": 0,
+     "why": "Som gustar: me molan + plural."
+    },
+    {
+     "sit": "Du tycker att festen var cool.",
+     "opts": [
+      "¡Cómo moló la fiesta!",
+      "¡Cómo molé la fiesta!",
+      "¡Cómo mola la fiesta ayer!"
+     ],
+     "ratt": 0,
+     "why": "Preteritum tredje person: moló."
+    },
+    {
+     "sit": "Du gillar inte reggaeton.",
+     "opts": [
+      "No me mola nada el reguetón.",
+      "No mola me nada el reguetón.",
+      "No me molan nada el reguetón."
+     ],
+     "ratt": 0,
+     "why": "Pronomenet före verbet; singular subjekt."
+    },
+    {
+     "sit": "Du frågar om hon gillar planen.",
+     "opts": [
+      "¿Te mola el plan?",
+      "¿Molas el plan?",
+      "¿Te mola los planes este?"
+     ],
+     "ratt": 0,
+     "why": "Te mola + singular."
+    },
+    {
+     "sit": "Du vill säga det formellt i ett mejl.",
+     "opts": [
+      "Me gusta mucho la propuesta.",
+      "Me mola mucho la propuesta, estimado señor.",
+      "Me gusto mucho la propuesta."
+     ],
+     "ratt": 0,
+     "why": "Molar är slang; formellt: gustar."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "el garito",
+   "sv": "bar, ställe (vardagligt)",
+   "ton": "Neutral, vardaglig",
+   "reg": "Om barer och klubbar; kan vara positivt ('un garito chulo') eller lite sjaskigt.",
+   "anv": "Vardagligt ord för bar eller klubb. Kan låta mysigt ('un garito con buen rollo') eller sjaskigt ('un garito de mala muerte'). Mycket vanligt i Madrid.",
+   "uttal": "[ɡaˈɾito] · ga-RI-to",
+   "bojning": "Substantiv, maskulinum: el garito, los garitos.",
+   "ex": "Conozco un ___ en Malasaña con música en directo.",
+   "svar": "garito",
+   "exSv": "Jag känner till ett ställe i Malasaña med livemusik.",
+   "acc": [
+    "garito",
+    "el garito"
+   ],
+   "prov": [
+    {
+     "sit": "Du känner till en bra bar.",
+     "opts": [
+      "Conozco un garito muy chulo.",
+      "Conozco una garita muy chula.",
+      "Sé un garito muy chulo."
+     ],
+     "ratt": 0,
+     "why": "Conocer om ställen; maskulinum."
+    },
+    {
+     "sit": "Det var ett sjaskigt ställe.",
+     "opts": [
+      "Era un garito de mala muerte.",
+      "Era un garito de muerte mala.",
+      "Fue un garita de mala muerte."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck: de mala muerte."
+    },
+    {
+     "sit": "Det var bra stämning på stället.",
+     "opts": [
+      "En ese garito hay muy buen rollo.",
+      "En ese garito está muy buen rollo.",
+      "En esa garito hay muy buen rollo."
+     ],
+     "ratt": 0,
+     "why": "Buen rollo (vecka 5)."
+    },
+    {
+     "sit": "Ni gick till flera barer.",
+     "opts": [
+      "Fuimos de garito en garito.",
+      "Fuimos de garitos a garitos.",
+      "Fuimos de garito a garito en."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck: de garito en garito."
+    },
+    {
+     "sit": "Du gillar stället.",
+     "opts": [
+      "Me mola este garito.",
+      "Me molan este garito.",
+      "Molo este garito."
+     ],
+     "ratt": 0,
+     "why": "Molar som gustar."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "ir piripi",
+   "sv": "vara lätt berusad, fnissig",
+   "ton": "Positiv, skämtsam",
+   "reg": "Gulligt och skämtsamt, inte grovt. Oböjligt.",
+   "anv": "Skämtsamt och gulligt för att vara lätt berusad: 'iba un poco piripi'. Mycket mildare än 'borracho' och oböjligt.",
+   "uttal": "[piˈɾipi] · pi-RI-pi",
+   "bojning": "Oböjligt adjektiv: él/ella/ellos va(n) piripi. Ir är oregelbundet: voy, vas, va; fui, fue; iba.",
+   "ex": "Con dos copas de cava ya voy ___.",
+   "svar": "piripi",
+   "exSv": "Med två glas cava är jag redan lite lullig.",
+   "acc": [
+    "piripi",
+    "ir piripi"
+   ],
+   "prov": [
+    {
+     "sit": "Du blev lullig av cava.",
+     "opts": [
+      "Con el cava me puse un poco piripi.",
+      "Con el cava me puse un poco piripa.",
+      "Con el cava me pusí un poco piripi."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt; ponerse → me puse."
+    },
+    {
+     "sit": "Hon var lite fnissig.",
+     "opts": [
+      "Iba un poco piripi.",
+      "Iba un poco piripia.",
+      "Fue un poco piripi toda la noche."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt; bakgrund i imperfekt."
+    },
+    {
+     "sit": "Ni var alla lulliga.",
+     "opts": [
+      "Íbamos todos piripi.",
+      "Íbamos todos piripis.",
+      "Fuimos todos piripises."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt även i plural."
+    },
+    {
+     "sit": "Du vill säga det skämtsamt, inte grovt.",
+     "opts": [
+      "Estaba piripi, nada grave.",
+      "Estaba borracho perdido, nada grave.",
+      "Estaba piripi, nada graves."
+     ],
+     "ratt": 0,
+     "why": "Piripi är milt och skämtsamt."
+    },
+    {
+     "sit": "Hon var typ superlullig.",
+     "opts": [
+      "Estaba en plan súper piripi.",
+      "Estaba en plan súper piripia.",
+      "Estaba de plan súper piripi."
+     ],
+     "ratt": 0,
+     "why": "En plan = typ (slang)."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "dar plantón",
+   "sv": "inte dyka upp, låta någon vänta förgäves",
+   "ton": "Negativ, vardaglig",
+   "reg": "'Me dio plantón' = han/hon dök aldrig upp.",
+   "anv": "Att inte komma till en bestämd träff så att den andra väntar förgäves: 'me dio plantón'. Mycket vanligt om dejter och vänner.",
+   "uttal": "[ˈdaɾ planˈton] · DAR plan-TON",
+   "bojning": "Dar är oregelbundet: doy, das, dais; di, dio, dimos; daba; que dé. Plantón: el plantón, los plantones.",
+   "ex": "Quedamos a las nueve y me ___ plantón.",
+   "svar": "dio",
+   "exSv": "Vi skulle ses klockan nio och han dök aldrig upp.",
+   "acc": [
+    "dio",
+    "dar plantón",
+    "dar planton"
+   ],
+   "prov": [
+    {
+     "sit": "Han dök aldrig upp.",
+     "opts": [
+      "Me dio plantón.",
+      "Me dió plantón.",
+      "Me hizo plantón."
+     ],
+     "ratt": 0,
+     "why": "Dio utan accent; dar plantón."
+    },
+    {
+     "sit": "Du ber om ursäkt för att du inte kom.",
+     "opts": [
+      "Perdona por darte plantón.",
+      "Perdona por darte un plantón a ti.",
+      "Perdona por dar plantón a te."
+     ],
+     "ratt": 0,
+     "why": "Pronomenet fästs vid infinitiven."
+    },
+    {
+     "sit": "Hon brukar inte utebli.",
+     "opts": [
+      "Nunca da plantón a nadie.",
+      "Nunca da plantón nadie.",
+      "Nunca dé plantón a nadie."
+     ],
+     "ratt": 0,
+     "why": "Dar plantón a alguien; indikativ."
+    },
+    {
+     "sit": "Ni hade bestämt träff och han uteblev.",
+     "opts": [
+      "Habíamos quedado y me dio plantón.",
+      "Habíamos quedados y me dio plantón.",
+      "Nos habíamos quedado y me dio plantón."
+     ],
+     "ratt": 0,
+     "why": "Quedar (samma vecka), inte reflexivt."
+    },
+    {
+     "sit": "Han uteblev, alltså kom han inte.",
+     "opts": [
+      "Me dio plantón, o sea, que no vino.",
+      "Me dio plantón, o sea, que no viniera.",
+      "Me dio plantón, osea que no vino."
+     ],
+     "ratt": 0,
+     "why": "O sea = alltså, skrivs i två ord."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "pagar a escote",
+   "sv": "dela notan lika",
+   "ton": "Neutral, vardaglig",
+   "reg": "Spanien; även 'pagar a pachas' (vardagligt) eller 'dividir la cuenta'.",
+   "anv": "Att dela notan lika mellan alla: 'pagamos a escote'. Vardagligt finns också 'a pachas' (på hälften). 'Invitar' = bjuda.",
+   "uttal": "[paˈɣaɾ a esˈkote] · pa-GAR a es-KO-te",
+   "bojning": "Pagar: pago, pagas; pagué (pret. jag, g→gu); que pague; pagado.",
+   "ex": "Éramos seis y pagamos ___.",
+   "svar": "a escote",
+   "exSv": "Vi var sex och delade notan lika.",
+   "acc": [
+    "a escote",
+    "pagar a escote"
+   ],
+   "prov": [
+    {
+     "sit": "Ni delade notan.",
+     "opts": [
+      "Pagamos a escote.",
+      "Pagamos en escote.",
+      "Pagamos al escote."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck: a escote."
+    },
+    {
+     "sit": "Du föreslår att dela notan.",
+     "opts": [
+      "¿Pagamos a escote?",
+      "¿Paguemos a escote?",
+      "¿Pagamos de escote?"
+     ],
+     "ratt": 0,
+     "why": "Pagamos, indikativ i fråga."
+    },
+    {
+     "sit": "Du betalade för alla.",
+     "opts": [
+      "Esta vez pagué yo.",
+      "Esta vez pagé yo.",
+      "Esta vez pago yo ayer."
+     ],
+     "ratt": 0,
+     "why": "g→gu: pagué."
+    },
+    {
+     "sit": "Ni delar på två.",
+     "opts": [
+      "Lo pagamos a pachas.",
+      "Lo pagamos a pachos.",
+      "Lo pagamos en pachas."
+     ],
+     "ratt": 0,
+     "why": "A pachas = på hälften."
+    },
+    {
+     "sit": "Du bjuder.",
+     "opts": [
+      "Invito yo, que me ha tocado el Gordo.",
+      "Invito yo, que he tocado el Gordo.",
+      "Invitas tú, que me ha tocado el Gordo."
+     ],
+     "ratt": 0,
+     "why": "El Gordo (vecka 2)."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "o sea",
+   "sv": "alltså, dvs",
+   "ex": "Me dio plantón, ___, que no vino.",
+   "svar": "o sea",
+   "exSv": "Han dök aldrig upp, alltså kom han inte.",
+   "acc": [
+    "o sea"
+   ]
+  },
+  {
+   "es": "de todas formas",
+   "sv": "i alla fall, hur som helst",
+   "ex": "Llueve, pero ___ salimos de marcha.",
+   "svar": "de todas formas",
+   "exSv": "Det regnar, men vi går ut ändå.",
+   "acc": [
+    "de todas formas"
+   ]
+  },
+  {
+   "es": "en plan",
+   "sv": "typ, liksom (slang)",
+   "ex": "Estaba ___ súper piripi.",
+   "svar": "en plan",
+   "exSv": "Hon var typ superfnissig av vinet.",
+   "acc": [
+    "en plan"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Ni går ut och festar på lördag.",
+   "opts": [
+    "El sábado salimos de marcha.",
+    "El sábado damos plantón.",
+    "El sábado pagamos a escote la marcha.",
+    "El sábado vamos piripi de garito."
+   ],
+   "ratt": 0,
+   "why": "Gå ut och festa = salir de marcha."
+  },
+  {
+   "sit": "Du frågar var ni ska ses.",
+   "opts": [
+    "¿Dónde quedamos?",
+    "¿Dónde molamos?",
+    "¿Dónde damos plantón?",
+    "¿Dónde pagamos a escote?"
+   ],
+   "ratt": 0,
+   "why": "Träffas = quedar."
+  },
+  {
+   "sit": "Du gillar hennes nya jacka.",
+   "opts": [
+    "Me mola tu chaqueta.",
+    "Me queda tu chaqueta.",
+    "Me da plantón tu chaqueta.",
+    "Me paga a escote tu chaqueta."
+   ],
+   "ratt": 0,
+   "why": "Gilla = molar."
+  },
+  {
+   "sit": "Ni hittar en sjyst bar.",
+   "opts": [
+    "Encontramos un garito chulo.",
+    "Encontramos un plantón chulo.",
+    "Encontramos un escote chulo.",
+    "Encontramos una marcha chula de bar."
+   ],
+   "ratt": 0,
+   "why": "Bar/ställe = garito."
+  },
+  {
+   "sit": "Efter två glas är hon fnissig.",
+   "opts": [
+    "Va un poco piripi.",
+    "Va un poco de marcha.",
+    "Va un poco plantón.",
+    "Va un poco garito."
+   ],
+   "ratt": 0,
+   "why": "Lätt berusad = piripi."
+  },
+  {
+   "sit": "Han kom aldrig till dejten.",
+   "opts": [
+    "Me dio plantón.",
+    "Me dio marcha.",
+    "Me dio garito.",
+    "Me dio escote."
+   ],
+   "ratt": 0,
+   "why": "Utebli = dar plantón."
+  },
+  {
+   "sit": "Ni delar notan lika.",
+   "opts": [
+    "Pagamos a escote.",
+    "Pagamos a plantón.",
+    "Pagamos de marcha.",
+    "Pagamos piripi."
+   ],
+   "ratt": 0,
+   "why": "Dela lika = a escote."
+  },
+  {
+   "sit": "Hon dök inte upp, alltså var du ensam.",
+   "opts": [
+    "Me dio plantón, o sea, que estuve solo.",
+    "Me dio marcha, o sea, que estuve solo.",
+    "Me moló, o sea, que estuve solo.",
+    "Pagué a escote, o sea, que estuve solo."
+   ],
+   "ratt": 0,
+   "why": "O sea = alltså."
+  },
+  {
+   "sit": "Det regnar men ni går ut ändå.",
+   "opts": [
+    "De todas formas salimos de marcha.",
+    "De todas formas damos plantón de marcha.",
+    "De todas formas nos mola el escote.",
+    "De todas formas pagamos piripi."
+   ],
+   "ratt": 0,
+   "why": "De todas formas = ändå."
+  },
+  {
+   "sit": "Hon var typ lullig hela kvällen.",
+   "opts": [
+    "Estaba en plan piripi toda la noche.",
+    "Estaba en plan plantón toda la noche.",
+    "Estaba en plan escote toda la noche.",
+    "Estaba en plan garito toda la noche."
+   ],
+   "ratt": 0,
+   "why": "En plan = typ."
+  }
+ ]
+}

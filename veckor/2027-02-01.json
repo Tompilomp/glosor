@@ -1,0 +1,634 @@
+{
+ "vecka_start": "2027-02-01",
+ "tema": "Resor, flyg och transport",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "facturar",
+   "sv": "checka in (bagage)",
+   "ton": "Neutral",
+   "reg": "'Facturar la maleta' = checka in väskan; 'equipaje de mano' = handbagage.",
+   "anv": "Att lämna in bagage på flygplatsen: 'facturar la maleta'. Det betyder också fakturera i affärssammanhang. Handbagage heter 'equipaje de mano'.",
+   "uttal": "[faktuˈɾaɾ] · fak-tu-RAR",
+   "bojning": "Regelbundet -ar-verb: facturo, facturas, facturáis; facturé; facturaba; que facture; facturado.",
+   "ex": "Si llevas más de diez kilos, tienes que ___ la maleta.",
+   "svar": "facturar",
+   "exSv": "Om du har mer än tio kilo måste du checka in väskan.",
+   "acc": [
+    "facturar"
+   ],
+   "prov": [
+    {
+     "sit": "Du ska checka in väskan.",
+     "opts": [
+      "Voy a facturar la maleta.",
+      "Voy a chequear la maleta.",
+      "Voy a facturar el maleto."
+     ],
+     "ratt": 0,
+     "why": "Facturar la maleta."
+    },
+    {
+     "sit": "Du reser bara med handbagage.",
+     "opts": [
+      "Solo llevo equipaje de mano, no facturo.",
+      "Solo llevo equipaje de mano, no facturé mañana.",
+      "Solo llevo equipajes de manos, no facturo."
+     ],
+     "ratt": 0,
+     "why": "Equipaje de mano, singular."
+    },
+    {
+     "sit": "Du checkade in två väskor.",
+     "opts": [
+      "Facturé dos maletas.",
+      "Facturí dos maletas.",
+      "Facturaba dos maletas ayer una vez."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: facturé."
+    },
+    {
+     "sit": "Du frågar om hon checkar in.",
+     "opts": [
+      "¿Vas a facturar o llevas solo mochila?",
+      "¿Vas facturar o llevas solo mochila?",
+      "¿Vas a facturas o llevas solo mochila?"
+     ],
+     "ratt": 0,
+     "why": "Ir a + infinitiv."
+    },
+    {
+     "sit": "Vad gäller väskan är det bättre att inte checka in.",
+     "opts": [
+      "En cuanto a la maleta, mejor no facturarla.",
+      "En cuanto a la maleta, mejor no facturarlo.",
+      "En cuanto la maleta, mejor no facturarla."
+     ],
+     "ratt": 0,
+     "why": "En cuanto a; la maleta → facturarla."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "la escala",
+   "sv": "mellanlandning",
+   "ton": "Neutral",
+   "reg": "'Vuelo directo' vs 'vuelo con escala'.",
+   "anv": "En mellanlandning: 'un vuelo con escala en París'. 'Hacer escala' = mellanlanda. Motsats: 'vuelo directo'.",
+   "uttal": "[esˈkala] · es-KA-la",
+   "bojning": "Substantiv, femininum: la escala, las escalas.",
+   "ex": "El vuelo a Estocolmo hace ___ en Fráncfort.",
+   "svar": "escala",
+   "exSv": "Flyget till Stockholm mellanlandar i Frankfurt.",
+   "acc": [
+    "escala",
+    "la escala"
+   ],
+   "prov": [
+    {
+     "sit": "Flyget mellanlandar i Paris.",
+     "opts": [
+      "El vuelo hace escala en París.",
+      "El vuelo hace una escala a París.",
+      "El vuelo tiene escalo en París."
+     ],
+     "ratt": 0,
+     "why": "Hacer escala en."
+    },
+    {
+     "sit": "Du hittade ett direktflyg.",
+     "opts": [
+      "He encontrado un vuelo directo, sin escalas.",
+      "He encontrado un vuelo directo, sin escales.",
+      "He encontrado un vuelo directo, con sin escalas."
+     ],
+     "ratt": 0,
+     "why": "Sin escalas."
+    },
+    {
+     "sit": "Mellanlandningen var lång.",
+     "opts": [
+      "La escala fue de seis horas.",
+      "El escala fue de seis horas.",
+      "La escala era de seis horas ayer una vez."
+     ],
+     "ratt": 0,
+     "why": "Femininum."
+    },
+    {
+     "sit": "Du ältade under mellanlandningen.",
+     "opts": [
+      "Durante la escala le di vueltas a todo.",
+      "Durante la escala di vueltas todo.",
+      "Durante el escala le di vueltas a todo."
+     ],
+     "ratt": 0,
+     "why": "Darle vueltas (vecka 1)."
+    },
+    {
+     "sit": "Du föredrar mellanlandning om det är billigare.",
+     "opts": [
+      "Prefiero escala si es más barato.",
+      "Prefiero escala si sea más barato.",
+      "Prefiero escala si es más barata el vuelo."
+     ],
+     "ratt": 0,
+     "why": "Si + indikativ."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "el puente",
+   "sv": "långhelg (klämdag)",
+   "ton": "Positiv",
+   "reg": "När en helgdag ligger på tisdag/torsdag tar man ledigt däremellan.",
+   "anv": "En långhelg som uppstår när en helgdag ligger nära helgen och man tar ledigt dagen emellan: 'el puente de diciembre'. 'Hacer puente' = ta klämdagen ledig. Bokstavligt = bro.",
+   "uttal": "[ˈpwente] · PUEN-te",
+   "bojning": "Substantiv, maskulinum: el puente, los puentes.",
+   "ex": "En el ___ de mayo nos vamos a la playa.",
+   "svar": "puente",
+   "exSv": "Under långhelgen i maj åker vi till stranden.",
+   "acc": [
+    "puente",
+    "el puente"
+   ],
+   "prov": [
+    {
+     "sit": "Ni åker bort på långhelgen.",
+     "opts": [
+      "Este puente nos vamos a Asturias.",
+      "Esta puente nos vamos a Asturias.",
+      "Este puente vamos nos a Asturias."
+     ],
+     "ratt": 0,
+     "why": "El puente, maskulinum."
+    },
+    {
+     "sit": "Du tar klämdagen ledig.",
+     "opts": [
+      "El viernes hago puente.",
+      "El viernes hago un puente de vacaciones de viernes.",
+      "El viernes hago la puente."
+     ],
+     "ratt": 0,
+     "why": "Hacer puente."
+    },
+    {
+     "sit": "Biljetterna måste köpas i god tid.",
+     "opts": [
+      "Para el puente hay que reservar con antelación.",
+      "Para el puente hay que reservar en antelación.",
+      "Para la puente hay que reservar con antelación."
+     ],
+     "ratt": 0,
+     "why": "Con antelación."
+    },
+    {
+     "sit": "Det var mycket trafik på långhelgen.",
+     "opts": [
+      "En el puente había atascos por todas partes.",
+      "En el puente habían atascos por todas partes.",
+      "En el puente había atascos por toda parte."
+     ],
+     "ratt": 0,
+     "why": "Opersonligt había."
+    },
+    {
+     "sit": "Ni festade under långhelgen.",
+     "opts": [
+      "En el puente salimos de marcha todas las noches.",
+      "En el puente salimos a marcha todas las noches.",
+      "En el puente salemos de marcha todas las noches."
+     ],
+     "ratt": 0,
+     "why": "Salir de marcha (vecka 7)."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "el cercanías",
+   "sv": "pendeltåg",
+   "ton": "Neutral",
+   "reg": "Renfe Cercanías i Madrid; vardagligt 'coger el cercanías'.",
+   "anv": "Pendeltåget som går mellan staden och förorterna (Renfe Cercanías). I Spanien säger man 'coger el cercanías' (ta pendeln). Långdistans-snabbtåget heter AVE.",
+   "uttal": "[θeɾˈkaniaz] · ther-KA-ni-as",
+   "bojning": "Substantiv, maskulinum som syftar på tåget: el cercanías, los cercanías (samma form).",
+   "ex": "Para ir al aeropuerto cojo el ___.",
+   "svar": "cercanías",
+   "exSv": "För att åka till flygplatsen tar jag pendeltåget.",
+   "acc": [
+    "cercanías",
+    "cercanias",
+    "el cercanías",
+    "el cercanias"
+   ],
+   "prov": [
+    {
+     "sit": "Du tar pendeln till jobbet.",
+     "opts": [
+      "Cojo el cercanías para ir al curro.",
+      "Tomo la cercanías para ir al curro.",
+      "Cojo el cercanía para ir al curro."
+     ],
+     "ratt": 0,
+     "why": "El cercanías, alltid med -s."
+    },
+    {
+     "sit": "Pendeln var försenad.",
+     "opts": [
+      "El cercanías venía con retraso.",
+      "La cercanías venía con retraso.",
+      "El cercanías venía en retraso."
+     ],
+     "ratt": 0,
+     "why": "Con retraso."
+    },
+    {
+     "sit": "Det finns pendel till flygplatsen.",
+     "opts": [
+      "Hay cercanías hasta el aeropuerto.",
+      "Está cercanías hasta el aeropuerto.",
+      "Hay cercanía hasta el aeropuerto."
+     ],
+     "ratt": 0,
+     "why": "Hay + substantiv."
+    },
+    {
+     "sit": "Du missade pendeln och väntar på nästa.",
+     "opts": [
+      "He perdido el cercanías, espero al siguiente.",
+      "He perdido la cercanías, espero a la siguiente.",
+      "He perdido el cercanías, espero el siguiente a."
+     ],
+     "ratt": 0,
+     "why": "El cercanías är maskulint; esperar a."
+    },
+    {
+     "sit": "Han dök inte upp vid pendeln.",
+     "opts": [
+      "Me dio plantón en la estación de cercanías.",
+      "Me dio plantón a la estación de cercanías.",
+      "Me dio plantón en la estación del cercanía."
+     ],
+     "ratt": 0,
+     "why": "Dar plantón (vecka 7)."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "hacer transbordo",
+   "sv": "byta (tåg/linje)",
+   "ton": "Neutral",
+   "reg": "Om metro, tåg och flyg.",
+   "anv": "Att byta från ett tåg, en metrolinje eller ett flyg till ett annat: 'hay que hacer transbordo en Sol'. Formellt men används i vardagen.",
+   "uttal": "[aˈθeɾ tɾanzˈβoɾðo] · a-THER trans-BOR-do",
+   "bojning": "Hacer är oregelbundet: hago, haces, hacéis; hice, hizo; hacía; que haga; hecho.",
+   "ex": "Para llegar a Atocha tienes que ___ en Sol.",
+   "svar": "hacer transbordo",
+   "exSv": "För att komma till Atocha måste du byta i Sol.",
+   "acc": [
+    "hacer transbordo"
+   ],
+   "prov": [
+    {
+     "sit": "Du förklarar att man måste byta.",
+     "opts": [
+      "Hay que hacer transbordo en Sol.",
+      "Hay que hacer un transbordo a Sol.",
+      "Hay que hacer transbordos en Sol a la línea."
+     ],
+     "ratt": 0,
+     "why": "Hacer transbordo en + plats."
+    },
+    {
+     "sit": "Ni bytte i Madrid.",
+     "opts": [
+      "Hicimos transbordo en Madrid.",
+      "Hacimos transbordo en Madrid.",
+      "Hizimos transbordo en Madrid."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: hicimos."
+    },
+    {
+     "sit": "Det är en direktlinje utan byte.",
+     "opts": [
+      "Es directo, sin transbordo.",
+      "Es directo, con sin transbordo.",
+      "Es directo, sin transbordos de."
+     ],
+     "ratt": 0,
+     "why": "Sin transbordo."
+    },
+    {
+     "sit": "Du frågar om man måste byta.",
+     "opts": [
+      "¿Hay que hacer transbordo?",
+      "¿Hay que hace transbordo?",
+      "¿Hay hacer transbordo?"
+     ],
+     "ratt": 0,
+     "why": "Hay que + infinitiv."
+    },
+    {
+     "sit": "Byte och mellanlandning.",
+     "opts": [
+      "Con la escala y el transbordo llegamos tardísimo.",
+      "Con el escala y el transbordo llegamos tardísimo.",
+      "Con la escala y la transbordo llegamos tardísimo."
+     ],
+     "ratt": 0,
+     "why": "La escala, el transbordo."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "el atasco",
+   "sv": "trafikstockning, kö",
+   "ton": "Negativ",
+   "reg": "Även 'caravana' om bilkö på motorväg i Spanien.",
+   "anv": "Trafikstockning: 'estoy en un atasco'. På motorvägar under långhelger säger man också 'hay caravana'. Bildligt om något som har kört fast.",
+   "uttal": "[aˈtasko] · a-TAS-ko",
+   "bojning": "Substantiv, maskulinum: el atasco, los atascos. Verb: atascarse = fastna.",
+   "ex": "Llego tarde, estoy en un ___ en la M-30.",
+   "svar": "atasco",
+   "exSv": "Jag blir sen, jag står i kö på M-30.",
+   "acc": [
+    "atasco",
+    "el atasco"
+   ],
+   "prov": [
+    {
+     "sit": "Du står i kö.",
+     "opts": [
+      "Estoy en un atasco.",
+      "Estoy en una atasca.",
+      "Soy en un atasco."
+     ],
+     "ratt": 0,
+     "why": "Estar en un atasco."
+    },
+    {
+     "sit": "Det var kö på motorvägen.",
+     "opts": [
+      "Había caravana en la autovía.",
+      "Habían caravanas en la autovía.",
+      "Había caravano en la autovía."
+     ],
+     "ratt": 0,
+     "why": "Opersonligt había."
+    },
+    {
+     "sit": "Kön gjorde dig sur.",
+     "opts": [
+      "El atasco me puso de mala leche.",
+      "El atasco me puso de mal leche.",
+      "El atasco me pusó de mala leche."
+     ],
+     "ratt": 0,
+     "why": "Mala leche (vecka 5); puso."
+    },
+    {
+     "sit": "Diskhon har fastnat.",
+     "opts": [
+      "El fregadero se ha atascado.",
+      "El fregadero ha atascado.",
+      "El fregadero se ha atascada."
+     ],
+     "ratt": 0,
+     "why": "Atascarse, reflexivt."
+    },
+    {
+     "sit": "Du kom sent på grund av kö.",
+     "opts": [
+      "Llegué tarde por un atasco.",
+      "Llegué tarde para un atasco.",
+      "Llegué tarde por una atasco."
+     ],
+     "ratt": 0,
+     "why": "Por = på grund av."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "la tarjeta de embarque",
+   "sv": "boardingkort",
+   "ton": "Neutral",
+   "reg": "Ofta i mobilen; 'puerta de embarque' = gate.",
+   "anv": "Boardingkortet man visar vid gaten (la puerta de embarque). Ofta i mobilen. 'Embarcar' = gå ombord.",
+   "uttal": "[taɾˈxeta ðe emˈbaɾke] · tar-CHE-ta de em-BAR-ke",
+   "bojning": "Substantiv, femininum: la tarjeta de embarque, las tarjetas de embarque.",
+   "ex": "Lleva la ___ en el móvil.",
+   "svar": "tarjeta de embarque",
+   "exSv": "Hon har boardingkortet i mobilen.",
+   "acc": [
+    "tarjeta de embarque",
+    "la tarjeta de embarque"
+   ],
+   "prov": [
+    {
+     "sit": "Du hittar inte boardingkortet.",
+     "opts": [
+      "No encuentro la tarjeta de embarque.",
+      "No encuentro el tarjeto de embarque.",
+      "No encuentro la tarjeta del embarco."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck."
+    },
+    {
+     "sit": "Ni går till gaten.",
+     "opts": [
+      "Vamos a la puerta de embarque.",
+      "Vamos a la puerta del embarque de.",
+      "Vamos a la portal de embarque."
+     ],
+     "ratt": 0,
+     "why": "La puerta de embarque."
+    },
+    {
+     "sit": "Du har kortet i mobilen.",
+     "opts": [
+      "La tengo en el móvil.",
+      "Lo tengo en el móvil (kortet).",
+      "La tengo en la móvil."
+     ],
+     "ratt": 0,
+     "why": "La syftar på tarjeta; el móvil."
+    },
+    {
+     "sit": "Ombordstigningen har börjat.",
+     "opts": [
+      "Ya están embarcando.",
+      "Ya están embarcado.",
+      "Ya están embarcar."
+     ],
+     "ratt": 0,
+     "why": "Estar + gerundium."
+    },
+    {
+     "sit": "Du skriver ut korten i god tid.",
+     "opts": [
+      "Imprimo las tarjetas de embarque con antelación.",
+      "Imprimo las tarjetas de embarques con antelación.",
+      "Imprimo los tarjetas de embarque con antelación."
+     ],
+     "ratt": 0,
+     "why": "Plural: tarjetas de embarque."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "con antelación",
+   "sv": "i god tid, i förväg",
+   "ex": "Hay que comprar los billetes del puente ___.",
+   "svar": "con antelación",
+   "exSv": "Man måste köpa biljetterna till långhelgen i god tid.",
+   "acc": [
+    "con antelación",
+    "con antelacion"
+   ]
+  },
+  {
+   "es": "en cuanto a",
+   "sv": "vad gäller",
+   "ex": "___ la maleta, mejor no facturar.",
+   "svar": "En cuanto a",
+   "exSv": "Vad gäller resväskan är det bättre att inte checka in den.",
+   "acc": [
+    "en cuanto a"
+   ]
+  },
+  {
+   "es": "de camino",
+   "sv": "på vägen",
+   "ex": "Te recojo ___ al aeropuerto.",
+   "svar": "de camino",
+   "exSv": "Jag hämtar dig på vägen till flygplatsen.",
+   "acc": [
+    "de camino"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Du lämnar in väskan vid disken.",
+   "opts": [
+    "Facturo la maleta.",
+    "Hago escala la maleta.",
+    "Hago transbordo la maleta.",
+    "Atasco la maleta."
+   ],
+   "ratt": 0,
+   "why": "Checka in = facturar."
+  },
+  {
+   "sit": "Flyget stannar i Frankfurt på vägen.",
+   "opts": [
+    "Hace escala en Fráncfort.",
+    "Hace puente en Fráncfort.",
+    "Hace atasco en Fráncfort.",
+    "Hace cercanías en Fráncfort."
+   ],
+   "ratt": 0,
+   "why": "Mellanlandning = escala."
+  },
+  {
+   "sit": "Torsdag är helgdag och du tar fredagen ledig.",
+   "opts": [
+    "Hago puente.",
+    "Hago escala.",
+    "Hago atasco.",
+    "Hago tarjeta de embarque."
+   ],
+   "ratt": 0,
+   "why": "Långhelg = puente."
+  },
+  {
+   "sit": "Du tar pendeltåget till Alcalá.",
+   "opts": [
+    "Cojo el cercanías.",
+    "Cojo el puente.",
+    "Cojo la escala.",
+    "Cojo el atasco."
+   ],
+   "ratt": 0,
+   "why": "Pendeltåg = cercanías."
+  },
+  {
+   "sit": "Du måste byta linje i Sol.",
+   "opts": [
+    "Hago transbordo en Sol.",
+    "Hago puente en Sol.",
+    "Hago facturar en Sol.",
+    "Hago atasco en Sol."
+   ],
+   "ratt": 0,
+   "why": "Byta = hacer transbordo."
+  },
+  {
+   "sit": "Du står still på motorvägen.",
+   "opts": [
+    "Estoy en un atasco.",
+    "Estoy en una escala.",
+    "Estoy en un puente de embarque.",
+    "Estoy en un cercanías de coches."
+   ],
+   "ratt": 0,
+   "why": "Kö = atasco."
+  },
+  {
+   "sit": "Du visar kortet vid gaten.",
+   "opts": [
+    "Enseño la tarjeta de embarque.",
+    "Enseño el puente.",
+    "Enseño el atasco.",
+    "Enseño la escala de embarque."
+   ],
+   "ratt": 0,
+   "why": "Boardingkort = tarjeta de embarque."
+  },
+  {
+   "sit": "Köp biljetterna till långhelgen i god tid.",
+   "opts": [
+    "Compra los billetes del puente con antelación.",
+    "Compra los billetes del atasco con antelación.",
+    "Compra los billetes de la escala con antelación del puente.",
+    "Compra los billetes del transbordo con antelación."
+   ],
+   "ratt": 0,
+   "why": "Con antelación + el puente."
+  },
+  {
+   "sit": "Vad gäller väskan, checka inte in den.",
+   "opts": [
+    "En cuanto a la maleta, no la factures.",
+    "En cuanto a la maleta, no la hagas escala.",
+    "En cuanto a la maleta, no la atasques.",
+    "En cuanto a la maleta, no la hagas puente."
+   ],
+   "ratt": 0,
+   "why": "En cuanto a + facturar (subjunktiv i negativ imperativ)."
+  },
+  {
+   "sit": "Du hämtar henne på vägen till pendeln.",
+   "opts": [
+    "Te recojo de camino al cercanías.",
+    "Te recojo de camino al atasco de embarque.",
+    "Te recojo de camino a la escala.",
+    "Te recojo de camino al puente aéreo de facturar."
+   ],
+   "ratt": 0,
+   "why": "De camino = på vägen."
+  }
+ ]
+}

@@ -1,0 +1,640 @@
+{
+ "vecka_start": "2027-03-22",
+ "tema": "Semana Santa (påsk i Spanien)",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "la procesión",
+   "sv": "procession",
+   "ton": "Neutral",
+   "reg": "Semana Santa är som störst i Andalusien (Sevilla, Málaga).",
+   "anv": "Religiöst tåg genom gatorna under Semana Santa. Man 've las procesiones' eller 'sale en procesión'. Ordspråk: 'la procesión va por dentro' = man lider i tysthet.",
+   "uttal": "[pɾoθeˈsjon] · pro-the-SJON",
+   "bojning": "Substantiv, femininum: la procesión, las procesiones (accenten försvinner i plural).",
+   "ex": "En Sevilla vimos una ___ a las tres de la mañana.",
+   "svar": "procesión",
+   "exSv": "I Sevilla såg vi en procession klockan tre på natten.",
+   "acc": [
+    "procesión",
+    "procesion",
+    "la procesión",
+    "la procesion"
+   ],
+   "prov": [
+    {
+     "sit": "Ni såg processionerna i Sevilla.",
+     "opts": [
+      "Vimos las procesiones en Sevilla.",
+      "Vimos los procesiones en Sevilla.",
+      "Vimos las procesiónes en Sevilla."
+     ],
+     "ratt": 0,
+     "why": "Plural utan accent, femininum."
+    },
+    {
+     "sit": "Han verkar lugn men lider inombords.",
+     "opts": [
+      "Parece tranquilo, pero la procesión va por dentro.",
+      "Parece tranquilo, pero la procesión va dentro.",
+      "Parece tranquilo, pero el procesión va por dentro."
+     ],
+     "ratt": 0,
+     "why": "Fast ordspråk."
+    },
+    {
+     "sit": "Processionen går förbi klockan nio.",
+     "opts": [
+      "La procesión pasa a las nueve.",
+      "La procesión pase a las nueve.",
+      "El procesión pasa a las nueve."
+     ],
+     "ratt": 0,
+     "why": "Indikativ, femininum."
+    },
+    {
+     "sit": "Det var så mycket folk att ni knappt såg.",
+     "opts": [
+      "Apenas vimos la procesión.",
+      "Apenas vemos la procesión ayer.",
+      "Apenas vimos el procesión."
+     ],
+     "ratt": 0,
+     "why": "Apenas."
+    },
+    {
+     "sit": "Du ältar i tysthet.",
+     "opts": [
+      "Le doy vueltas en silencio; la procesión va por dentro.",
+      "Doy vueltas en silencio; la procesión va por dentro.",
+      "Le doy vueltas en silencio; el procesión va por dentro."
+     ],
+     "ratt": 0,
+     "why": "Darle vueltas (vecka 1)."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "el paso",
+   "sv": "processionsfigur (bärbar altarbild)",
+   "ton": "Neutral",
+   "reg": "Bärs av costaleros; även 'el paso de la Virgen'.",
+   "anv": "Den stora, tunga plattformen med religiösa figurer som bärs i processionen. Bärarna heter costaleros. 'Paso' betyder också steg.",
+   "uttal": "[ˈpaso] · PA-so",
+   "bojning": "Substantiv, maskulinum: el paso, los pasos.",
+   "ex": "Los costaleros llevan el ___ sobre los hombros.",
+   "svar": "paso",
+   "exSv": "Bärarna bär processionsfiguren på axlarna.",
+   "acc": [
+    "paso",
+    "el paso"
+   ],
+   "prov": [
+    {
+     "sit": "Bärarna bär figuren.",
+     "opts": [
+      "Los costaleros llevan el paso.",
+      "Los costaleros llevan la pasa.",
+      "Los costaleros lleva el paso."
+     ],
+     "ratt": 0,
+     "why": "El paso; plural verb."
+    },
+    {
+     "sit": "Figuren väger flera ton.",
+     "opts": [
+      "El paso pesa varias toneladas.",
+      "El paso pesan varias toneladas.",
+      "La paso pesa varias toneladas."
+     ],
+     "ratt": 0,
+     "why": "Singular."
+    },
+    {
+     "sit": "Ni väntade två timmar på figuren.",
+     "opts": [
+      "Esperamos dos horas a que pasara el paso.",
+      "Esperamos dos horas a que pasa el paso.",
+      "Esperamos dos horas que pasara el paso."
+     ],
+     "ratt": 0,
+     "why": "Esperar a que + subjunktiv."
+    },
+    {
+     "sit": "Det var mycket folk.",
+     "opts": [
+      "Había mucha gente para ver el paso.",
+      "Habían mucha gente para ver el paso.",
+      "Había mucho gente para ver el paso."
+     ],
+     "ratt": 0,
+     "why": "Opersonligt había."
+    },
+    {
+     "sit": "Steg för steg (annan betydelse).",
+     "opts": [
+      "Paso a paso, lo vamos a conseguir.",
+      "Paso por paso a, lo vamos a conseguir.",
+      "Pasos a pasos, lo vamos a conseguir."
+     ],
+     "ratt": 0,
+     "why": "Paso a paso."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "el nazareno",
+   "sv": "botgörare i spetsig huva",
+   "ton": "Neutral",
+   "reg": "Går i processionen med huva (capirote) och ljus.",
+   "anv": "Botgöraren i lång tunika och spetsig huva (el capirote) som går i processionerna. För svenskar kan dräkten påminna om annat, men i Spanien är den enbart religiös.",
+   "uttal": "[naθaˈɾeno] · na-tha-RE-no",
+   "bojning": "Substantiv: el nazareno, los nazarenos.",
+   "ex": "Los ___ llevan capirote y una vela.",
+   "svar": "nazarenos",
+   "exSv": "Botgörarna har spetsig huva och ett ljus.",
+   "acc": [
+    "nazarenos",
+    "el nazareno"
+   ],
+   "prov": [
+    {
+     "sit": "Botgörarna bär spetsiga huvor.",
+     "opts": [
+      "Los nazarenos llevan capirote.",
+      "Los nazarenos lleva capirote.",
+      "Las nazarenos llevan capirote."
+     ],
+     "ratt": 0,
+     "why": "Plural verb."
+    },
+    {
+     "sit": "Din svåger går som botgörare.",
+     "opts": [
+      "Mi cuñado sale de nazareno.",
+      "Mi cuñado sale como de nazareno.",
+      "Mi cuñado está de nazareno sale."
+     ],
+     "ratt": 0,
+     "why": "Salir de nazareno."
+    },
+    {
+     "sit": "Det var hundratals botgörare.",
+     "opts": [
+      "Había cientos de nazarenos.",
+      "Habían cientos de nazarenos.",
+      "Había cientas de nazarenos."
+     ],
+     "ratt": 0,
+     "why": "Opersonligt; cientos."
+    },
+    {
+     "sit": "Barnen ber botgörarna om vax.",
+     "opts": [
+      "Los niños piden cera a los nazarenos.",
+      "Los niños piden cera de los nazarenos a.",
+      "Los niños pidan cera a los nazarenos."
+     ],
+     "ratt": 0,
+     "why": "Pedir algo a alguien."
+    },
+    {
+     "sit": "Han gick som botgörare i fem timmar.",
+     "opts": [
+      "Estuvo cinco horas de nazareno.",
+      "Era cinco horas de nazareno una vez.",
+      "Estuvo cinco horas de nazarena."
+     ],
+     "ratt": 0,
+     "why": "Avgränsat: estuvo."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "la torrija",
+   "sv": "påskfattiga riddare",
+   "ton": "Positiv",
+   "reg": "Klassisk påskdessert i Spanien.",
+   "anv": "Bröd som doppas i mjölk eller vin, steks och täcks med socker och kanel. Den klassiska desserten under Semana Santa.",
+   "uttal": "[toˈrixa] · to-RRI-cha",
+   "bojning": "Substantiv, femininum: la torrija, las torrijas.",
+   "ex": "Mi abuela hace las mejores ___ de Madrid.",
+   "svar": "torrijas",
+   "exSv": "Min farmor gör Madrids bästa påskfattiga riddare.",
+   "acc": [
+    "torrijas",
+    "la torrija"
+   ],
+   "prov": [
+    {
+     "sit": "Farmor gör torrijas.",
+     "opts": [
+      "Mi abuela hace torrijas.",
+      "Mi abuela hace torrijos.",
+      "Mi abuela hacen torrijas."
+     ],
+     "ratt": 0,
+     "why": "Femininum."
+    },
+    {
+     "sit": "De var jättegoda.",
+     "opts": [
+      "Las torrijas estaban de rechupete.",
+      "Las torrijas eran de rechupete ayer.",
+      "Los torrijas estaban de rechupete."
+     ],
+     "ratt": 0,
+     "why": "De rechupete (vecka 4)."
+    },
+    {
+     "sit": "Ni åt er proppmätta.",
+     "opts": [
+      "Nos pusimos las botas con las torrijas.",
+      "Pusimos las botas con las torrijas.",
+      "Nos pusimos los botas con las torrijas."
+     ],
+     "ratt": 0,
+     "why": "Ponerse las botas (vecka 2)."
+    },
+    {
+     "sit": "Enligt receptet doppar man brödet i mjölk.",
+     "opts": [
+      "Según la receta, se mojan en leche.",
+      "Según la receta, se moja en leche las torrijas.",
+      "Según el receta, se mojan en leche."
+     ],
+     "ratt": 0,
+     "why": "Receta (vecka 13)."
+    },
+    {
+     "sit": "Ni gjorde dem precis som farmor.",
+     "opts": [
+      "Las hicimos tal y como las hace la abuela.",
+      "Las hicimos tal y como los hace la abuela.",
+      "Los hicimos tal y como las hace la abuela."
+     ],
+     "ratt": 0,
+     "why": "Tal y como; las = torrijas."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "la saeta",
+   "sv": "saeta (flamencosång under processionen)",
+   "ton": "Positiv",
+   "reg": "Sjungs spontant från en balkong när figuren passerar.",
+   "anv": "Kort, intensiv flamencosång som någon sjunger från en balkong när processionsfiguren passerar. Typiskt för Andalusien. Bokstavligen 'pil'.",
+   "uttal": "[saˈeta] · sa-E-ta",
+   "bojning": "Substantiv, femininum: la saeta, las saetas.",
+   "ex": "Una mujer cantó una ___ desde el balcón.",
+   "svar": "saeta",
+   "exSv": "En kvinna sjöng en saeta från balkongen.",
+   "acc": [
+    "saeta",
+    "la saeta"
+   ],
+   "prov": [
+    {
+     "sit": "En kvinna sjöng från balkongen.",
+     "opts": [
+      "Una mujer cantó una saeta.",
+      "Una mujer cantó un saeto.",
+      "Una mujer cantaba una saeta ayer una vez."
+     ],
+     "ratt": 0,
+     "why": "Femininum; preteritum."
+    },
+    {
+     "sit": "Du fick gåshud.",
+     "opts": [
+      "Con la saeta se me puso la piel de gallina.",
+      "Con la saeta se me puso la piel de gallo.",
+      "Con la saeta me puse la piel de gallina."
+     ],
+     "ratt": 0,
+     "why": "Ponérsele a uno la piel de gallina."
+    },
+    {
+     "sit": "Det är typiskt för Andalusien.",
+     "opts": [
+      "La saeta es típica de Andalucía.",
+      "La saeta está típica de Andalucía.",
+      "El saeta es típico de Andalucía."
+     ],
+     "ratt": 0,
+     "why": "Ser típico."
+    },
+    {
+     "sit": "Folk tystnar under sången.",
+     "opts": [
+      "Durante la saeta todo el mundo se calla.",
+      "Durante la saeta todo el mundo se callan.",
+      "Durante la saeta todo el mundo calla se."
+     ],
+     "ratt": 0,
+     "why": "Todo el mundo + singular."
+    },
+    {
+     "sit": "Ni hörde knappt sången.",
+     "opts": [
+      "Apenas oímos la saeta.",
+      "Apenas oyemos la saeta.",
+      "Apenas oímos el saeta."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: oímos."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "la operación salida",
+   "sv": "storutflykten (trafikrusningen inför ledighet)",
+   "ton": "Neutral",
+   "reg": "DGT (trafikverket) använder termen inför påsk och sommar.",
+   "anv": "Den stora trafikrusningen när alla lämnar städerna inför påsk, långhelger eller sommarlov. Motsats: 'la operación retorno' (hemresan).",
+   "uttal": "[opeɾaˈθjon saˈliða] · o-pe-ra-THJON sa-LI-da",
+   "bojning": "Substantiv, femininum: la operación salida.",
+   "ex": "Con la ___ hay atascos en todas las autovías.",
+   "svar": "operación salida",
+   "exSv": "Med påskrusningen är det köer på alla motorvägar.",
+   "acc": [
+    "operación salida",
+    "operacion salida",
+    "la operación salida",
+    "la operacion salida"
+   ],
+   "prov": [
+    {
+     "sit": "Det är köer på grund av rusningen.",
+     "opts": [
+      "Con la operación salida hay atascos.",
+      "Con el operación salida hay atascos.",
+      "Con la operación salida hay atasco de."
+     ],
+     "ratt": 0,
+     "why": "Femininum; atasco (vecka 8)."
+    },
+    {
+     "sit": "Ni åker tidigt för att undvika rusningen.",
+     "opts": [
+      "Salimos pronto para evitar la operación salida.",
+      "Salimos pronto para evitar a la operación salida.",
+      "Salimos pronto por evitar la operación salida."
+     ],
+     "ratt": 0,
+     "why": "Para = syfte."
+    },
+    {
+     "sit": "Hemresan.",
+     "opts": [
+      "El domingo es la operación retorno.",
+      "El domingo está la operación retorno.",
+      "El domingo es el operación retorno."
+     ],
+     "ratt": 0,
+     "why": "Händelse: ser."
+    },
+    {
+     "sit": "Ni gick upp tidigt.",
+     "opts": [
+      "Madrugamos por la operación salida.",
+      "Nos madrugamos por la operación salida.",
+      "Madrugamos para la operación salida por."
+     ],
+     "ratt": 0,
+     "why": "Madrugar (vecka 10) inte reflexivt."
+    },
+    {
+     "sit": "Trafikverket varnar.",
+     "opts": [
+      "La DGT avisa de la operación salida.",
+      "La DGT avisa la operación salida de.",
+      "El DGT avisa de la operación salida."
+     ],
+     "ratt": 0,
+     "why": "Avisar de algo."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "la cofradía",
+   "sv": "brödraskap (som ordnar processionen)",
+   "ton": "Neutral",
+   "reg": "Även 'hermandad'; medlemmar = cofrades.",
+   "anv": "Religiöst brödraskap som organiserar en procession och bär sin figur. Medlemmarna kallas cofrades. Ofta ett familjearv i Andalusien.",
+   "uttal": "[kofɾaˈði.a] · ko-fra-DI-a",
+   "bojning": "Substantiv, femininum: la cofradía, las cofradías. Medlem: el/la cofrade.",
+   "ex": "Mi suegro es de una ___ desde niño.",
+   "svar": "cofradía",
+   "exSv": "Min svärfar har varit med i ett brödraskap sedan han var barn.",
+   "acc": [
+    "cofradía",
+    "cofradia",
+    "la cofradía",
+    "la cofradia"
+   ],
+   "prov": [
+    {
+     "sit": "Din svärfar är med i ett brödraskap.",
+     "opts": [
+      "Mi suegro es de una cofradía.",
+      "Mi suegro está de una cofradía.",
+      "Mi suegro es de un cofradío."
+     ],
+     "ratt": 0,
+     "why": "Ser de una cofradía."
+    },
+    {
+     "sit": "Det finns många brödraskap i Sevilla.",
+     "opts": [
+      "En Sevilla hay muchísimas cofradías.",
+      "En Sevilla están muchísimas cofradías.",
+      "En Sevilla hay muchísimos cofradías."
+     ],
+     "ratt": 0,
+     "why": "Hay + femininum."
+    },
+    {
+     "sit": "Han är medlem.",
+     "opts": [
+      "Es cofrade.",
+      "Es cofrado.",
+      "Está cofrade."
+     ],
+     "ratt": 0,
+     "why": "Cofrade, oböjligt i genus."
+    },
+    {
+     "sit": "Brödraskapet bär figuren.",
+     "opts": [
+      "La cofradía saca el paso.",
+      "La cofradía saca la pasa.",
+      "La cofradía sacan el paso."
+     ],
+     "ratt": 0,
+     "why": "Paso (samma vecka)."
+    },
+    {
+     "sit": "Enligt brödraskapet börjar det kl. 20.",
+     "opts": [
+      "Según la cofradía, empieza a las ocho.",
+      "Según la cofradía, empiece a las ocho.",
+      "Según el cofradía, empieza a las ocho."
+     ],
+     "ratt": 0,
+     "why": "Según + indikativ."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "según",
+   "sv": "enligt",
+   "ex": "___ mi suegra, las mejores torrijas son las suyas.",
+   "svar": "Según",
+   "exSv": "Enligt min svärmor är de bästa torrijas hennes egna.",
+   "acc": [
+    "según",
+    "segun"
+   ]
+  },
+  {
+   "es": "tal y como",
+   "sv": "precis som",
+   "ex": "Lo hicimos ___ dice la receta.",
+   "svar": "tal y como",
+   "exSv": "Vi gjorde det precis som receptet säger.",
+   "acc": [
+    "tal y como"
+   ]
+  },
+  {
+   "es": "apenas",
+   "sv": "knappt",
+   "ex": "Había tanta gente que ___ vimos el paso.",
+   "svar": "apenas",
+   "exSv": "Det var så mycket folk att vi knappt såg processionsfiguren.",
+   "acc": [
+    "apenas"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Religiösa tåg går genom gatorna.",
+   "opts": [
+    "Salen las procesiones.",
+    "Salen las torrijas.",
+    "Salen las saetas de paso.",
+    "Salen las cofradías de torrija."
+   ],
+   "ratt": 0,
+   "why": "Procession = procesión."
+  },
+  {
+   "sit": "Tunga plattformen bärs av costaleros.",
+   "opts": [
+    "Llevan el paso.",
+    "Llevan la saeta.",
+    "Llevan la torrija.",
+    "Llevan la operación salida."
+   ],
+   "ratt": 0,
+   "why": "Processionsfigur = paso."
+  },
+  {
+   "sit": "Botgörarna i spetsig huva.",
+   "opts": [
+    "Los nazarenos.",
+    "Las torrijas.",
+    "Las saetas.",
+    "Los pasos de capirote."
+   ],
+   "ratt": 0,
+   "why": "Botgörare = nazarenos."
+  },
+  {
+   "sit": "Den söta påskdesserten.",
+   "opts": [
+    "Las torrijas.",
+    "Las saetas.",
+    "Los nazarenos.",
+    "Las cofradías."
+   ],
+   "ratt": 0,
+   "why": "Dessert = torrija."
+  },
+  {
+   "sit": "Någon sjunger från balkongen.",
+   "opts": [
+    "Canta una saeta.",
+    "Canta una torrija.",
+    "Canta un paso.",
+    "Canta una cofradía."
+   ],
+   "ratt": 0,
+   "why": "Sången = saeta."
+  },
+  {
+   "sit": "Alla lämnar staden samtidigt.",
+   "opts": [
+    "Es la operación salida.",
+    "Es la cofradía.",
+    "Es el paso.",
+    "Es la saeta."
+   ],
+   "ratt": 0,
+   "why": "Storutflykten = operación salida."
+  },
+  {
+   "sit": "Svärfar är med i ett brödraskap.",
+   "opts": [
+    "Es de una cofradía.",
+    "Es de una torrija.",
+    "Es de una saeta.",
+    "Es de una operación salida."
+   ],
+   "ratt": 0,
+   "why": "Brödraskap = cofradía."
+  },
+  {
+   "sit": "Enligt svärmor är hennes torrijas bäst.",
+   "opts": [
+    "Según mi suegra, sus torrijas son las mejores.",
+    "Según mi suegra, sus saetas son las mejores torrijas.",
+    "Según mi suegra, sus pasos son las mejores.",
+    "Según mi suegra, sus nazarenos son las mejores."
+   ],
+   "ratt": 0,
+   "why": "Según = enligt."
+  },
+  {
+   "sit": "Ni gjorde precis som receptet.",
+   "opts": [
+    "Lo hicimos tal y como dice la receta.",
+    "Lo hicimos tal y como dice la saeta.",
+    "Lo hicimos tal y como dice el paso.",
+    "Lo hicimos tal y como dice la cofradía de receta."
+   ],
+   "ratt": 0,
+   "why": "Tal y como = precis som."
+  },
+  {
+   "sit": "Ni såg knappt processionen.",
+   "opts": [
+    "Apenas vimos la procesión.",
+    "Apenas vimos la torrija.",
+    "Apenas comimos la procesión.",
+    "Apenas cantamos la procesión."
+   ],
+   "ratt": 0,
+   "why": "Apenas = knappt."
+  }
+ ]
+}

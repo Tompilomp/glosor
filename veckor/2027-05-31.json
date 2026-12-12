@@ -1,0 +1,635 @@
+{
+ "vecka_start": "2027-05-31",
+ "tema": "Sport, träning och fritid",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "echar un partido",
+   "sv": "spela en match (för skojs skull)",
+   "ton": "Vardaglig",
+   "reg": "'Echar un partidillo de fútbol/pádel'.",
+   "anv": "Att spela en avslappnad match med kompisar: '¿echamos un partido de pádel el sábado?'. Pádel är jättepopulärt i Spanien.",
+   "uttal": "[eˈtʃaɾ um paɾˈtiðo] · e-TJAR um par-TI-do",
+   "bojning": "Echar regelbundet: echamos un partido; echamos uno ayer (preteritum samma form).",
+   "ex": "¿Echamos un ___ de pádel el sábado?",
+   "svar": "partido",
+   "exSv": "Ska vi spela en padelmatch på lördag?",
+   "acc": [
+    "partido",
+    "echar un partido"
+   ],
+   "prov": [
+    {
+     "sit": "Ska ni spela padel på lördag?",
+     "opts": [
+      "¿Echamos un partido de pádel el sábado?",
+      "¿Echamos un partido a pádel el sábado?",
+      "¿Echamos una partida de pádel el sábado?"
+     ],
+     "ratt": 0,
+     "why": "Partido om sport; de."
+    },
+    {
+     "sit": "Ni spelade en liten fotbollsmatch.",
+     "opts": [
+      "Echamos un partidillo de fútbol.",
+      "Echamos una partidilla de fútbol.",
+      "Echamos un partidillo a fútbol."
+     ],
+     "ratt": 0,
+     "why": "Diminutiv partidillo."
+    },
+    {
+     "sit": "Kortspel heter annorlunda.",
+     "opts": [
+      "Echamos una partida de cartas.",
+      "Echamos un partido de cartas.",
+      "Echamos una partida a cartas."
+     ],
+     "ratt": 0,
+     "why": "Partida om spel."
+    },
+    {
+     "sit": "Du spelar med polarna.",
+     "opts": [
+      "Echo un partido con los colegas.",
+      "Hecho un partido con los colegas.",
+      "Echo un partido con las colegos."
+     ],
+     "ratt": 0,
+     "why": "Colega (vecka 24)."
+    },
+    {
+     "sit": "Kom, om så bara en stund.",
+     "opts": [
+      "Vente a echar un partido, aunque sea un rato.",
+      "Vente a echar un partido, aunque es un rato.",
+      "Vente echar un partido, aunque sea un rato."
+     ],
+     "ratt": 0,
+     "why": "Aunque sea; venir a."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "estar en forma",
+   "sv": "vara i form",
+   "ton": "Positiv",
+   "reg": "'Ponerse en forma' = komma i form.",
+   "anv": "Att ha bra kondition: 'quiero ponerme en forma para el verano'. 'Estar en baja forma' = vara i dålig form.",
+   "uttal": "[esˈtaɾ em ˈfoɾma] · es-TAR em FOR-ma",
+   "bojning": "Estar: estoy, estás, está; estuve. Ponerse: me pongo, me puse.",
+   "ex": "Quiero ponerme en ___ antes del verano.",
+   "svar": "forma",
+   "exSv": "Jag vill komma i form före sommaren.",
+   "acc": [
+    "forma",
+    "estar en forma"
+   ],
+   "prov": [
+    {
+     "sit": "Du vill komma i form.",
+     "opts": [
+      "Quiero ponerme en forma.",
+      "Quiero ponerme a forma.",
+      "Quiero ponerme en la forma."
+     ],
+     "ratt": 0,
+     "why": "En forma."
+    },
+    {
+     "sit": "Hon är i toppform.",
+     "opts": [
+      "Está en plena forma.",
+      "Es en plena forma.",
+      "Está en pleno forma."
+     ],
+     "ratt": 0,
+     "why": "Estar; plena."
+    },
+    {
+     "sit": "Du är i dålig form.",
+     "opts": [
+      "Estoy en baja forma.",
+      "Estoy en bajo forma.",
+      "Soy en baja forma."
+     ],
+     "ratt": 0,
+     "why": "Baja forma."
+    },
+    {
+     "sit": "Han är muskulös och i form.",
+     "opts": [
+      "Está cachas y en forma.",
+      "Es cachas y en forma.",
+      "Está cacha y en forma."
+     ],
+     "ratt": 0,
+     "why": "Cachas (vecka 11)."
+    },
+    {
+     "sit": "Allteftersom du tränar kommer du i form.",
+     "opts": [
+      "Conforme entreno, me pongo en forma.",
+      "Conforme entreno, me pongo a forma.",
+      "Conforme entrene, me pongo en forma (vana)."
+     ],
+     "ratt": 0,
+     "why": "Conforme + indikativ för vana."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "el pique",
+   "sv": "rivalitet, tävlingsanda (mellan vänner)",
+   "ton": "Vardaglig",
+   "reg": "'Picarse' = bli sporrad/sur; 'hay pique entre ellos'.",
+   "anv": "En lekfull eller verklig rivalitet: 'entre el Madrid y el Atleti hay mucho pique'. 'Picarse' = ta illa vid sig, bli tävlingsinriktad.",
+   "uttal": "[ˈpike] · PI-ke",
+   "bojning": "Substantiv, maskulinum. Picarse c→qu: me pico; me piqué; que se pique.",
+   "ex": "Entre los dos hermanos hay mucho ___.",
+   "svar": "pique",
+   "exSv": "Det är mycket rivalitet mellan de två bröderna.",
+   "acc": [
+    "pique",
+    "el pique"
+   ],
+   "prov": [
+    {
+     "sit": "Det är rivalitet mellan dem.",
+     "opts": [
+      "Hay mucho pique entre ellos.",
+      "Hay mucha pique entre ellos.",
+      "Está mucho pique entre ellos."
+     ],
+     "ratt": 0,
+     "why": "Maskulinum; hay."
+    },
+    {
+     "sit": "Han blev sur när han förlorade.",
+     "opts": [
+      "Se picó cuando perdió.",
+      "Picó cuando perdió.",
+      "Se piqué cuando perdió (han)."
+     ],
+     "ratt": 0,
+     "why": "Picarse reflexivt."
+    },
+    {
+     "sit": "Bli inte sur!",
+     "opts": [
+      "¡No te piques!",
+      "¡No te picas!",
+      "¡No te pices!"
+     ],
+     "ratt": 0,
+     "why": "C→qu: piques."
+    },
+    {
+     "sit": "Derbyt har mycket rivalitet.",
+     "opts": [
+      "En el derbi hay mucho pique.",
+      "En el derbi hay mucho picado.",
+      "En el derbi está mucho pique."
+     ],
+     "ratt": 0,
+     "why": "Pique."
+    },
+    {
+     "sit": "De har en sund rivalitet, bra stämning.",
+     "opts": [
+      "Tienen un pique sano y buen rollo.",
+      "Tienen una pique sana y buen rollo.",
+      "Tienen un pique sano y bueno rollo."
+     ],
+     "ratt": 0,
+     "why": "Buen rollo (vecka 5)."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "pitar",
+   "sv": "blåsa (i visselpipan); tuta",
+   "ton": "Neutral",
+   "reg": "Även 'tuta' med bilen och 'bua ut' publikt.",
+   "anv": "Domaren 'pita' en straff; bilister 'pitan' i köer; publiken 'pita' (visslar ut) någon. 'El árbitro pitó penalti'.",
+   "uttal": "[piˈtaɾ] · pi-TAR",
+   "bojning": "Regelbundet -ar: pito, pitas; pité, pitó; pitando.",
+   "ex": "El árbitro ___ penalti en el último minuto.",
+   "svar": "pitó",
+   "exSv": "Domaren blåste straff i sista minuten.",
+   "acc": [
+    "pitó",
+    "pito",
+    "pitar"
+   ],
+   "prov": [
+    {
+     "sit": "Domaren blåste straff.",
+     "opts": [
+      "El árbitro pitó penalti.",
+      "El árbitro pitó un penaltis.",
+      "El árbitro pité penalti."
+     ],
+     "ratt": 0,
+     "why": "Pitó."
+    },
+    {
+     "sit": "Bilarna tutade i bilkön.",
+     "opts": [
+      "Los coches pitaban en el atasco.",
+      "Los coches pitaban a el atasco.",
+      "Los coches pitaron en el atasco (hela tiden)."
+     ],
+     "ratt": 0,
+     "why": "Atasco (vecka 8)."
+    },
+    {
+     "sit": "Publiken buade ut spelaren.",
+     "opts": [
+      "El público pitó al jugador.",
+      "El público pitó el jugador.",
+      "El público pitaron al jugador."
+     ],
+     "ratt": 0,
+     "why": "Personligt a."
+    },
+    {
+     "sit": "Tuta inte!",
+     "opts": [
+      "¡No pites!",
+      "¡No pitas!",
+      "¡No pite tú!"
+     ],
+     "ratt": 0,
+     "why": "No pites."
+    },
+    {
+     "sit": "Domaren blåste av matchen.",
+     "opts": [
+      "El árbitro pitó el final.",
+      "El árbitro pitó la final del partido.",
+      "El árbitro pitó al final el."
+     ],
+     "ratt": 0,
+     "why": "El final = slutet."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "la quiniela",
+   "sv": "tipset (fotbollstips)",
+   "ton": "Neutral",
+   "reg": "Statligt fotbollstips i Spanien; '1X2'.",
+   "anv": "Fotbollstipset där man gissar 1, X eller 2 på femton matcher. 'Echar la quiniela' varje vecka är en tradition för många.",
+   "uttal": "[kiˈnjela] · ki-NJE-la",
+   "bojning": "Substantiv, femininum: la quiniela, las quinielas.",
+   "ex": "Mi padre echa la ___ todas las semanas.",
+   "svar": "quiniela",
+   "exSv": "Min pappa tippar varje vecka.",
+   "acc": [
+    "quiniela",
+    "la quiniela"
+   ],
+   "prov": [
+    {
+     "sit": "Pappa tippar varje vecka.",
+     "opts": [
+      "Mi padre echa la quiniela cada semana.",
+      "Mi padre echa el quiniela cada semana.",
+      "Mi padre hecha la quiniela cada semana."
+     ],
+     "ratt": 0,
+     "why": "Echar la quiniela."
+    },
+    {
+     "sit": "Han vann på tipset.",
+     "opts": [
+      "Le tocó la quiniela.",
+      "Le tocó a la quiniela.",
+      "Tocó la quiniela le."
+     ],
+     "ratt": 0,
+     "why": "Tocar = vinna."
+    },
+    {
+     "sit": "Ni gör en gemensam tipsrad.",
+     "opts": [
+      "Hacemos una quiniela entre todos.",
+      "Hacemos un quiniela entre todos.",
+      "Hacemos una quiniela entre todo."
+     ],
+     "ratt": 0,
+     "why": "Femininum."
+    },
+    {
+     "sit": "Om ni vinner delar ni.",
+     "opts": [
+      "Si nos toca la quiniela, lo repartimos.",
+      "Si nos toque la quiniela, lo repartimos.",
+      "Si nos toca la quiniela, lo repartiremos ayer."
+     ],
+     "ratt": 0,
+     "why": "Si + presens."
+    },
+    {
+     "sit": "Han tippar som med julklotteriet.",
+     "opts": [
+      "Echa la quiniela como juega al Gordo.",
+      "Echa la quiniela como juega el Gordo a.",
+      "Echa la quiniela como jugar al Gordo."
+     ],
+     "ratt": 0,
+     "why": "El Gordo (vecka 2)."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "hacer senderismo",
+   "sv": "vandra (fritidsvandring)",
+   "ton": "Neutral",
+   "reg": "'Una ruta de senderismo'; 'ir de ruta'.",
+   "anv": "Att vandra i naturen: 'los domingos hacemos senderismo en la sierra'. Madrilenos åker gärna till Guadarrama.",
+   "uttal": "[aˈθeɾ sendeˈɾismo] · a-THER sen-de-RIS-mo",
+   "bojning": "Hacer: hago, haces; hice, hizo; hecho.",
+   "ex": "Los domingos hacemos ___ en la sierra.",
+   "svar": "senderismo",
+   "exSv": "På söndagar vandrar vi i bergen.",
+   "acc": [
+    "senderismo",
+    "hacer senderismo"
+   ],
+   "prov": [
+    {
+     "sit": "Ni vandrar i bergen på söndagar.",
+     "opts": [
+      "Los domingos hacemos senderismo en la sierra.",
+      "Los domingos hacemos senderismo a la sierra.",
+      "Los domingos hacemos el senderismo en sierra la."
+     ],
+     "ratt": 0,
+     "why": "Sierra (vecka 17); en."
+    },
+    {
+     "sit": "En vandringsled.",
+     "opts": [
+      "Una ruta de senderismo.",
+      "Una ruta del senderismo de.",
+      "Un ruta de senderismo."
+     ],
+     "ratt": 0,
+     "why": "La ruta."
+    },
+    {
+     "sit": "Hon vandrade i Picos de Europa.",
+     "opts": [
+      "Hizo senderismo en los Picos de Europa.",
+      "Hació senderismo en los Picos de Europa.",
+      "Hizo senderismo a los Picos de Europa."
+     ],
+     "ratt": 0,
+     "why": "Hizo."
+    },
+    {
+     "sit": "Du anmälde dig till en vandring.",
+     "opts": [
+      "Me apunté a una ruta de senderismo.",
+      "Me apunté en una ruta de senderismo.",
+      "Apunté a una ruta de senderismo."
+     ],
+     "ratt": 0,
+     "why": "Apuntarse a."
+    },
+    {
+     "sit": "Ni vandrade trots kylan.",
+     "opts": [
+      "Hicimos senderismo aunque hacía un frío que pelaba.",
+      "Hicimos senderismo aunque hizo un frío que pela siempre.",
+      "Hacimos senderismo aunque hacía un frío que pelaba."
+     ],
+     "ratt": 0,
+     "why": "Hacer un frío que pela (vecka 17)."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "apuntarse a algo",
+   "sv": "anmäla sig till, hänga på",
+   "ton": "Vardaglig",
+   "reg": "'¡Me apunto!' = jag hänger på!",
+   "anv": "Att anmäla sig till en kurs eller hänga med på en plan: 'me he apuntado al gimnasio'; '¿cañas? ¡me apunto!'.",
+   "uttal": "[apunˈtaɾse] · a-pun-TAR-se",
+   "bojning": "Regelbundet reflexivt: me apunto, te apuntas; me apunté; ¡apúntate!",
+   "ex": "Me he ___ al gimnasio, por fin.",
+   "svar": "apuntado",
+   "exSv": "Jag har äntligen gått med i gymmet.",
+   "acc": [
+    "apuntado",
+    "apuntarse a algo"
+   ],
+   "prov": [
+    {
+     "sit": "Du har gått med i gymmet.",
+     "opts": [
+      "Me he apuntado al gimnasio.",
+      "He apuntado al gimnasio.",
+      "Me he apuntado en el gimnasio."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt; apuntarse a."
+    },
+    {
+     "sit": "Jag hänger på!",
+     "opts": [
+      "¡Me apunto!",
+      "¡Apunto!",
+      "¡Me apuntó! (jag nu)"
+     ],
+     "ratt": 0,
+     "why": "Presens: me apunto."
+    },
+    {
+     "sit": "Häng med!",
+     "opts": [
+      "¡Apúntate!",
+      "¡Apuntate!",
+      "¡Te apunta!"
+     ],
+     "ratt": 0,
+     "why": "Accent: apúntate."
+    },
+    {
+     "sit": "Hon anmälde sig till en pilateskurs.",
+     "opts": [
+      "Se apuntó a un curso de pilates.",
+      "Se apuntó en un curso de pilates.",
+      "Apuntó a un curso de pilates."
+     ],
+     "ratt": 0,
+     "why": "A."
+    },
+    {
+     "sit": "Gymmet är dyrt; fast bra.",
+     "opts": [
+      "El gimnasio es caro; eso sí, me he apuntado.",
+      "El gimnasio es caro; eso sí, he apuntado.",
+      "El gimnasio está caro; eso sí, me he apuntado."
+     ],
+     "ratt": 0,
+     "why": "Eso sí."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "conforme",
+   "sv": "allteftersom",
+   "ex": "___ entrenas, te cansas menos.",
+   "svar": "Conforme",
+   "exSv": "Allteftersom du tränar blir du mindre trött.",
+   "acc": [
+    "conforme"
+   ]
+  },
+  {
+   "es": "aunque sea",
+   "sv": "om så bara, åtminstone",
+   "ex": "Ven al partido, ___ media hora.",
+   "svar": "aunque sea",
+   "exSv": "Kom till matchen, om så bara en halvtimme.",
+   "acc": [
+    "aunque sea"
+   ]
+  },
+  {
+   "es": "eso sí",
+   "sv": "fast, men det ska sägas",
+   "ex": "El gimnasio es caro; ___, está muy bien.",
+   "svar": "eso sí",
+   "exSv": "Gymmet är dyrt; fast det är väldigt bra.",
+   "acc": [
+    "eso sí",
+    "eso si"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Ni spelar fotboll med polarna.",
+   "opts": [
+    "Echamos un partido.",
+    "Echamos un pique.",
+    "Echamos senderismo.",
+    "Echamos una forma."
+   ],
+   "ratt": 0,
+   "why": "Spela match = echar un partido."
+  },
+  {
+   "sit": "Hon har bra kondition.",
+   "opts": [
+    "Está en forma.",
+    "Está en pique.",
+    "Está en quiniela.",
+    "Está apuntada forma."
+   ],
+   "ratt": 0,
+   "why": "Vara i form = estar en forma."
+  },
+  {
+   "sit": "Det är rivalitet mellan lagen.",
+   "opts": [
+    "Hay mucho pique.",
+    "Hay mucha forma.",
+    "Hay mucho pito.",
+    "Hay mucho senderismo."
+   ],
+   "ratt": 0,
+   "why": "Rivalitet = el pique."
+  },
+  {
+   "sit": "Domaren blåste frispark.",
+   "opts": [
+    "El árbitro pitó falta.",
+    "El árbitro picó falta.",
+    "El árbitro apuntó falta.",
+    "El árbitro echó falta."
+   ],
+   "ratt": 0,
+   "why": "Blåsa = pitar."
+  },
+  {
+   "sit": "Pappa fyller i tipsraden.",
+   "opts": [
+    "Echa la quiniela.",
+    "Echa el pique.",
+    "Echa la forma.",
+    "Echa el senderismo."
+   ],
+   "ratt": 0,
+   "why": "Tipset = la quiniela."
+  },
+  {
+   "sit": "Ni går en lång tur i bergen.",
+   "opts": [
+    "Hacemos senderismo.",
+    "Hacemos quiniela.",
+    "Hacemos pique.",
+    "Hacemos un pito."
+   ],
+   "ratt": 0,
+   "why": "Vandra = hacer senderismo."
+  },
+  {
+   "sit": "Kompisen föreslår tapas och du hänger på.",
+   "opts": [
+    "¡Me apunto!",
+    "¡Me pito!",
+    "¡Me pico!",
+    "¡Me formo!"
+   ],
+   "ratt": 0,
+   "why": "Hänga på = apuntarse."
+  },
+  {
+   "sit": "Allteftersom veckorna går blir du bättre.",
+   "opts": [
+    "Conforme pasan las semanas, mejoro.",
+    "Aunque sea pasan las semanas, mejoro.",
+    "Eso sí pasan las semanas, mejoro.",
+    "Conforme pasen las semanas, mejoro (vana)."
+   ],
+   "ratt": 0,
+   "why": "Conforme = allteftersom."
+  },
+  {
+   "sit": "Kom, om så bara en stund.",
+   "opts": [
+    "Ven, aunque sea un rato.",
+    "Ven, conforme un rato.",
+    "Ven, eso sí un rato.",
+    "Ven, aunque es un rato."
+   ],
+   "ratt": 0,
+   "why": "Aunque sea."
+  },
+  {
+   "sit": "Det är långt; fast vackert.",
+   "opts": [
+    "Está lejos; eso sí, es precioso.",
+    "Está lejos; conforme, es precioso.",
+    "Está lejos; aunque sea, es precioso.",
+    "Está lejos; eso no sí, es precioso."
+   ],
+   "ratt": 0,
+   "why": "Eso sí."
+  }
+ ]
+}

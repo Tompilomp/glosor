@@ -1,0 +1,633 @@
+{
+ "vecka_start": "2027-02-22",
+ "tema": "Kroppen, utseende och kläder",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "ir hecho un pincel",
+   "sv": "vara snyggt klädd, uppklädd",
+   "ton": "Positiv, vardaglig",
+   "reg": "Spanien; ofta lite skämtsamt.",
+   "anv": "Att vara välklädd och prydlig: 'vas hecho un pincel'. Kongruerar: hecho/hecha. Ofta sagt med lite beundran eller skämt.",
+   "uttal": "[ˈetʃo un pinˈθel] · E-tjo un pin-THEL",
+   "bojning": "Ir böjs oregelbundet (voy, vas, fui, iba); hecho kongruerar: hecho, hecha, hechos, hechas.",
+   "ex": "¡Qué guapo! Vas hecho un ___.",
+   "svar": "pincel",
+   "exSv": "Vad snygg! Du är riktigt uppklädd.",
+   "acc": [
+    "pincel",
+    "ir hecho un pincel"
+   ],
+   "prov": [
+    {
+     "sit": "Du komplimangerar honom.",
+     "opts": [
+      "Vas hecho un pincel.",
+      "Vas hecha un pincel (till honom).",
+      "Eres hecho un pincel."
+     ],
+     "ratt": 0,
+     "why": "Ir hecho, kongruens."
+    },
+    {
+     "sit": "Hon var snyggt klädd.",
+     "opts": [
+      "Iba hecha un pincel.",
+      "Iba hecho un pincel (om henne).",
+      "Iba hecha una pincela."
+     ],
+     "ratt": 0,
+     "why": "Kongruens: hecha."
+    },
+    {
+     "sit": "Ni var uppklädda till julmiddagen.",
+     "opts": [
+      "En la cena de empresa íbamos hechos unos pinceles.",
+      "En la cena de empresa íbamos hecho un pincel todos.",
+      "En la cena de empresa fuimos hechos unos pincelas."
+     ],
+     "ratt": 0,
+     "why": "Plural: hechos unos pinceles; cena de empresa (vecka 2)."
+    },
+    {
+     "sit": "Du säger att din kompis aldrig är uppklädd.",
+     "opts": [
+      "Nunca va hecho un pincel.",
+      "Nunca está hecho una pincel.",
+      "Nunca va hecho un pinceles."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck i singular."
+    },
+    {
+     "sit": "Du var uppklädd men hon dök inte upp.",
+     "opts": [
+      "Iba hecho un pincel y me dio plantón.",
+      "Iba hecho un pincel y me dio un plantona.",
+      "Fui hecho un pincel y me dé plantón."
+     ],
+     "ratt": 0,
+     "why": "Plantón (vecka 7)."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "hacer juego",
+   "sv": "matcha, passa ihop",
+   "ton": "Neutral",
+   "reg": "'Hacer juego con algo' om kläder och färger.",
+   "anv": "När kläder eller saker matchar varandra: 'los zapatos hacen juego con el bolso'. 'A juego' = matchande: 'unos pendientes a juego'.",
+   "uttal": "[aˈθeɾ ˈxweɣo] · a-THER CHUE-go",
+   "bojning": "Hacer är oregelbundet: hago, haces, hace; hizo; hacía; que haga.",
+   "ex": "Esa corbata no ___ juego con la camisa.",
+   "svar": "hace",
+   "exSv": "Den slipsen matchar inte skjortan.",
+   "acc": [
+    "hace",
+    "hacer juego"
+   ],
+   "prov": [
+    {
+     "sit": "Skorna matchar väskan.",
+     "opts": [
+      "Los zapatos hacen juego con el bolso.",
+      "Los zapatos hacen juego al bolso.",
+      "Los zapatos hace juego con el bolso."
+     ],
+     "ratt": 0,
+     "why": "Hacer juego con; plural."
+    },
+    {
+     "sit": "Slipsen matchar inte.",
+     "opts": [
+      "La corbata no hace juego con la camisa.",
+      "La corbata no hace juegos con la camisa.",
+      "La corbata no juega con la camisa."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck i singular."
+    },
+    {
+     "sit": "Hon köpte matchande örhängen.",
+     "opts": [
+      "Se compró unos pendientes a juego.",
+      "Se compró unos pendientes de juego.",
+      "Se compró unos pendientes en juego."
+     ],
+     "ratt": 0,
+     "why": "A juego = matchande."
+    },
+    {
+     "sit": "Ni har matchande tröjor.",
+     "opts": [
+      "Llevamos jerséis a juego.",
+      "Llevamos jerseys en juego.",
+      "Llevamos jerséis haciendo juego de."
+     ],
+     "ratt": 0,
+     "why": "Plural jerséis; a juego."
+    },
+    {
+     "sit": "Du frågar om färgerna passar ihop.",
+     "opts": [
+      "¿Hacen juego estos colores?",
+      "¿Hacen juegos estos colores?",
+      "¿Hace juego estos colores?"
+     ],
+     "ratt": 0,
+     "why": "Plural subjekt."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "quedarle bien a alguien",
+   "sv": "klä någon, sitta bra",
+   "ton": "Positiv",
+   "reg": "Konstrueras som gustar: 'te queda bien'.",
+   "anv": "Om kläder som klär eller passar någon: 'ese vestido te queda genial'. Konstrueras som gustar. Motsats: 'me queda mal/grande/pequeño'.",
+   "uttal": "[keˈðaɾle ˈβjen] · ke-DAR-le BJEN",
+   "bojning": "Me queda, te queda, le queda; plural: te quedan bien los vaqueros; me quedó; me quedaba.",
+   "ex": "Ese vestido te ___ genial.",
+   "svar": "queda",
+   "exSv": "Den klänningen klär dig jättebra.",
+   "acc": [
+    "queda",
+    "quedarle bien a alguien"
+   ],
+   "prov": [
+    {
+     "sit": "Klänningen klär henne.",
+     "opts": [
+      "Ese vestido te queda genial.",
+      "Ese vestido quedas genial.",
+      "Ese vestido te quedas genial."
+     ],
+     "ratt": 0,
+     "why": "Te queda, som gustar."
+    },
+    {
+     "sit": "Byxorna är för stora.",
+     "opts": [
+      "Los pantalones me quedan grandes.",
+      "Los pantalones me queda grandes.",
+      "Los pantalones me quedan grande."
+     ],
+     "ratt": 0,
+     "why": "Plural verb och adjektiv."
+    },
+    {
+     "sit": "Skjortan satt bra i går.",
+     "opts": [
+      "La camisa me quedaba bien.",
+      "La camisa me quedé bien.",
+      "La camisa quedaba me bien."
+     ],
+     "ratt": 0,
+     "why": "Pronomen före verbet."
+    },
+    {
+     "sit": "Du frågar om tröjan klär dig.",
+     "opts": [
+      "¿Me queda bien este jersey?",
+      "¿Me quedo bien este jersey?",
+      "¿Me queda bueno este jersey?"
+     ],
+     "ratt": 0,
+     "why": "Bien, adverb."
+    },
+    {
+     "sit": "Förresten klär det dig.",
+     "opts": [
+      "Por cierto, te queda muy bien.",
+      "Por cierto, te queda muy bueno.",
+      "Por cierto, te quedas muy bien."
+     ],
+     "ratt": 0,
+     "why": "Por cierto = förresten."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "las ojeras",
+   "sv": "mörka ringar under ögonen",
+   "ton": "Negativ",
+   "reg": "Alltid i plural i vardag: 'tener ojeras'.",
+   "anv": "Mörka ringar under ögonen av trötthet: 'tengo unas ojeras horribles'. 'Ojeroso' = med ringar under ögonen.",
+   "uttal": "[oˈxeɾas] · o-CHE-ras",
+   "bojning": "Substantiv, femininum plural: las ojeras. Adjektiv: ojeroso/ojerosa.",
+   "ex": "Después del madrugón tengo unas ___ enormes.",
+   "svar": "ojeras",
+   "exSv": "Efter den tidiga morgonen har jag enorma ringar under ögonen.",
+   "acc": [
+    "ojeras",
+    "las ojeras"
+   ],
+   "prov": [
+    {
+     "sit": "Du har mörka ringar.",
+     "opts": [
+      "Tengo unas ojeras horribles.",
+      "Tengo unos ojeros horribles.",
+      "Estoy unas ojeras horribles."
+     ],
+     "ratt": 0,
+     "why": "Las ojeras, femininum."
+    },
+    {
+     "sit": "Hon ser trött ut.",
+     "opts": [
+      "Está ojerosa.",
+      "Está ojeroso (om henne).",
+      "Es ojerosa hoy."
+     ],
+     "ratt": 0,
+     "why": "Kongruens; tillfälligt."
+    },
+    {
+     "sit": "Efter festen hade du ringar.",
+     "opts": [
+      "Después de salir de marcha tenía ojeras.",
+      "Después de salir a marcha tenía ojeras.",
+      "Después de salir de marcha tenía ojeros."
+     ],
+     "ratt": 0,
+     "why": "Salir de marcha (vecka 7)."
+    },
+    {
+     "sit": "Du döljer dem med concealer.",
+     "opts": [
+      "Me tapo las ojeras con corrector.",
+      "Me tapo los ojeras con corrector.",
+      "Tapo me las ojeras con corrector."
+     ],
+     "ratt": 0,
+     "why": "Las ojeras."
+    },
+    {
+     "sit": "Ringarna beror på för lite sömn.",
+     "opts": [
+      "Las ojeras son por dormir poco.",
+      "Las ojeras son para dormir poco.",
+      "Las ojeras es por dormir poco."
+     ],
+     "ratt": 0,
+     "why": "Por = på grund av."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "estar cachas",
+   "sv": "vara vältränad, muskulös",
+   "ton": "Positiv, vardaglig",
+   "reg": "Spanien, slang; oböjligt.",
+   "anv": "Vardagligt för att vara muskulös: 'está cachas'. Oböjligt. 'Ponerse cachas' = bli vältränad.",
+   "uttal": "[ˈkatʃas] · KA-tjas",
+   "bojning": "Oböjligt adjektiv: él/ella está cachas, están cachas.",
+   "ex": "Desde que va al gimnasio está ___.",
+   "svar": "cachas",
+   "exSv": "Sedan han började på gymmet är han vältränad.",
+   "acc": [
+    "cachas",
+    "estar cachas"
+   ],
+   "prov": [
+    {
+     "sit": "Han är muskulös.",
+     "opts": [
+      "Está muy cachas.",
+      "Está muy cacho.",
+      "Es muy cachas hoy."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt, estar."
+    },
+    {
+     "sit": "Hon är också vältränad.",
+     "opts": [
+      "Ella también está cachas.",
+      "Ella también está cachasa.",
+      "Ella también es cachas siempre."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt."
+    },
+    {
+     "sit": "Ditt nyårslöfte är att bli vältränad.",
+     "opts": [
+      "Mi propósito es ponerme cachas.",
+      "Mi propósito es ponerme cacha.",
+      "Mi propósito es ponerme a cachas."
+     ],
+     "ratt": 0,
+     "why": "Propósito (vecka 3); ponerse cachas."
+    },
+    {
+     "sit": "Han tror han är snygg och vältränad.",
+     "opts": [
+      "Se cree que está cachas.",
+      "Se cree que es cachas.",
+      "Cree se que está cachas."
+     ],
+     "ratt": 0,
+     "why": "Creerse."
+    },
+    {
+     "sit": "Formellt: muskulös.",
+     "opts": [
+      "Es una persona muy musculosa.",
+      "Es una persona muy cachas, estimado.",
+      "Es una persona muy musculoso."
+     ],
+     "ratt": 0,
+     "why": "Formellt: musculoso/a."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "el probador",
+   "sv": "provhytt",
+   "ton": "Neutral",
+   "reg": "I butiker.",
+   "anv": "Provrummet i klädbutiker: '¿dónde están los probadores?'. Verbet probarse = prova (kläder).",
+   "uttal": "[pɾoβaˈðoɾ] · pro-ba-DOR",
+   "bojning": "Substantiv, maskulinum: el probador, los probadores. Probarse: me pruebo, me probé.",
+   "ex": "Hay una cola enorme en el ___.",
+   "svar": "probador",
+   "exSv": "Det är jättekö till provhytten.",
+   "acc": [
+    "probador",
+    "el probador"
+   ],
+   "prov": [
+    {
+     "sit": "Du frågar var provhytterna är.",
+     "opts": [
+      "¿Dónde están los probadores?",
+      "¿Dónde son los probadores?",
+      "¿Dónde están las probadoras?"
+     ],
+     "ratt": 0,
+     "why": "Läge: estar."
+    },
+    {
+     "sit": "Du ska prova byxorna.",
+     "opts": [
+      "Voy a probarme estos pantalones.",
+      "Voy a probar me estos pantalones.",
+      "Voy a probarme estas pantalones."
+     ],
+     "ratt": 0,
+     "why": "Probarse; los pantalones."
+    },
+    {
+     "sit": "Du provade tre klänningar.",
+     "opts": [
+      "Me probé tres vestidos.",
+      "Me prové tres vestidos.",
+      "Me pruebé tres vestidos."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: probé."
+    },
+    {
+     "sit": "I provhytten insåg du att den var för liten.",
+     "opts": [
+      "En el probador vi que me quedaba pequeña.",
+      "En el probador vi que me quedaba pequeño la camiseta.",
+      "En el probador vi que me quedé pequeña."
+     ],
+     "ratt": 0,
+     "why": "Quedarle (samma vecka)."
+    },
+    {
+     "sit": "Det var kö till provhytten på reorna.",
+     "opts": [
+      "En rebajas había cola en el probador.",
+      "En rebajas habían cola en el probador.",
+      "En rebajas había cola a la probadora."
+     ],
+     "ratt": 0,
+     "why": "Opersonligt había."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "las rebajas",
+   "sv": "rean",
+   "ton": "Positiv",
+   "reg": "Stora reor i Spanien från 7 januari och 1 juli.",
+   "anv": "Reaperioden, i Spanien framför allt efter trettondagen och i juli: 'ir de rebajas'. 'Estar rebajado' = vara nedsatt.",
+   "uttal": "[reˈβaxas] · re-BA-chas",
+   "bojning": "Substantiv, femininum plural: las rebajas. Particip: rebajado/rebajada.",
+   "ex": "Me compré el abrigo en ___.",
+   "svar": "rebajas",
+   "exSv": "Jag köpte rocken på rean.",
+   "acc": [
+    "rebajas",
+    "las rebajas"
+   ],
+   "prov": [
+    {
+     "sit": "Ni går på rean.",
+     "opts": [
+      "Vamos de rebajas.",
+      "Vamos a rebajas de.",
+      "Vamos de rebaja."
+     ],
+     "ratt": 0,
+     "why": "Ir de rebajas."
+    },
+    {
+     "sit": "Rocken var nedsatt.",
+     "opts": [
+      "El abrigo estaba rebajado.",
+      "El abrigo era rebajado.",
+      "El abrigo estaba rebajada."
+     ],
+     "ratt": 0,
+     "why": "Estar rebajado, kongruens."
+    },
+    {
+     "sit": "Rean börjar efter trettondagen.",
+     "opts": [
+      "Las rebajas empiezan después de Reyes.",
+      "Las rebajas empieza después de Reyes.",
+      "Los rebajas empiezan después de Reyes."
+     ],
+     "ratt": 0,
+     "why": "Plural verb."
+    },
+    {
+     "sit": "Du tog för dig på rean.",
+     "opts": [
+      "Me puse las botas en las rebajas.",
+      "Me puse las botas a las rebajas.",
+      "Puse las botas en las rebajas."
+     ],
+     "ratt": 0,
+     "why": "Ponerse las botas (vecka 2)."
+    },
+    {
+     "sit": "Det är inte dyrt, faktiskt är det på rea.",
+     "opts": [
+      "No es caro; de hecho, está en rebajas.",
+      "No es caro; de hecho, es en rebajas.",
+      "No es caro; de hecho, está en rebaja de."
+     ],
+     "ratt": 0,
+     "why": "Estar en rebajas."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "en vez de",
+   "sv": "i stället för",
+   "ex": "___ comprar otra chaqueta, usa la que tienes.",
+   "svar": "En vez de",
+   "exSv": "I stället för att köpa en ny jacka, använd den du har.",
+   "acc": [
+    "en vez de"
+   ]
+  },
+  {
+   "es": "de hecho",
+   "sv": "faktiskt, i själva verket",
+   "ex": "No es caro; ___, está en rebajas.",
+   "svar": "de hecho",
+   "exSv": "Det är inte dyrt; faktiskt är det på rea.",
+   "acc": [
+    "de hecho"
+   ]
+  },
+  {
+   "es": "por cierto",
+   "sv": "förresten",
+   "ex": "___, te queda genial ese vestido.",
+   "svar": "Por cierto",
+   "exSv": "Förresten, den klänningen klär dig jättebra.",
+   "acc": [
+    "por cierto"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Han kom i kostym och såg jättebra ut.",
+   "opts": [
+    "Iba hecho un pincel.",
+    "Iba cachas de probador.",
+    "Iba a juego de rebajas.",
+    "Iba con ojeras de pincel."
+   ],
+   "ratt": 0,
+   "why": "Uppklädd = hecho un pincel."
+  },
+  {
+   "sit": "Skorna passar till väskan.",
+   "opts": [
+    "Hacen juego con el bolso.",
+    "Quedan rebajas con el bolso.",
+    "Hacen probador con el bolso.",
+    "Están cachas con el bolso."
+   ],
+   "ratt": 0,
+   "why": "Matcha = hacer juego."
+  },
+  {
+   "sit": "Klänningen klär henne.",
+   "opts": [
+    "Le queda muy bien.",
+    "Le hace juego muy bien a ella misma.",
+    "Le está cachas.",
+    "Le va de rebajas."
+   ],
+   "ratt": 0,
+   "why": "Klä = quedarle bien."
+  },
+  {
+   "sit": "Du har sovit dåligt och ser trött ut.",
+   "opts": [
+    "Tengo ojeras.",
+    "Tengo rebajas.",
+    "Tengo probador.",
+    "Tengo pincel."
+   ],
+   "ratt": 0,
+   "why": "Ringar under ögonen = ojeras."
+  },
+  {
+   "sit": "Han har tränat mycket och har stora muskler.",
+   "opts": [
+    "Está cachas.",
+    "Está ojeroso de gimnasio.",
+    "Está a juego.",
+    "Está de rebajas."
+   ],
+   "ratt": 0,
+   "why": "Muskulös = cachas."
+  },
+  {
+   "sit": "Du provar byxorna i butiken.",
+   "opts": [
+    "Me los pruebo en el probador.",
+    "Me los pruebo en las rebajas de ojeras.",
+    "Me los pruebo en el pincel.",
+    "Me los pruebo a juego."
+   ],
+   "ratt": 0,
+   "why": "Provhytt = probador."
+  },
+  {
+   "sit": "Allt är billigare i januari.",
+   "opts": [
+    "Es época de rebajas.",
+    "Es época de probadores.",
+    "Es época de ojeras.",
+    "Es época de pinceles."
+   ],
+   "ratt": 0,
+   "why": "Rea = rebajas."
+  },
+  {
+   "sit": "I stället för att köpa ny, använd din gamla jacka.",
+   "opts": [
+    "En vez de comprar otra, usa tu chaqueta vieja.",
+    "En vez de hacer juego, compra otra chaqueta vieja.",
+    "En vez de ojeras, usa tu chaqueta vieja.",
+    "En vez de probador, usa tu chaqueta vieja."
+   ],
+   "ratt": 0,
+   "why": "En vez de + infinitiv."
+  },
+  {
+   "sit": "Det är inte dyrt; faktiskt är det på rea.",
+   "opts": [
+    "De hecho, está en rebajas.",
+    "De hecho, está en probador.",
+    "De hecho, está cachas.",
+    "De hecho, está hecho un pincel de precio."
+   ],
+   "ratt": 0,
+   "why": "De hecho = faktiskt."
+  },
+  {
+   "sit": "Förresten, tröjan klär dig.",
+   "opts": [
+    "Por cierto, te queda bien el jersey.",
+    "Por cierto, te hace ojeras el jersey.",
+    "Por cierto, te está cachas el jersey.",
+    "Por cierto, te va de rebajas el jersey."
+   ],
+   "ratt": 0,
+   "why": "Por cierto = förresten."
+  }
+ ]
+}

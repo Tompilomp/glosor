@@ -1,0 +1,633 @@
+{
+ "vecka_start": "2027-01-18",
+ "tema": "Hemmet och hushållssysslor",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "poner una lavadora",
+   "sv": "köra en tvätt",
+   "ton": "Neutral, vardaglig",
+   "reg": "I Spanien säger man 'poner una lavadora' eller 'hacer la colada'.",
+   "anv": "Det vanligaste sättet i Spanien att säga att man kör en maskin tvätt: 'voy a poner una lavadora'. Mer allmänt om tvättsysslan: 'hacer la colada'. 'Poner el lavavajillas' = köra diskmaskinen.",
+   "uttal": "[poˈneɾ ˈuna laβaˈðoɾa] · po-NER U-na la-ba-DO-ra",
+   "bojning": "Poner är oregelbundet: pongo, pones, ponéis; puse, puso; ponía; que ponga; puesto. Imperativ: pon.",
+   "ex": "Si no tienes calcetines limpios, ___ una lavadora.",
+   "svar": "pon",
+   "exSv": "Om du inte har rena strumpor, kör en tvätt.",
+   "acc": [
+    "pon",
+    "poner una lavadora"
+   ],
+   "prov": [
+    {
+     "sit": "Du ska köra en tvätt.",
+     "opts": [
+      "Voy a poner una lavadora.",
+      "Voy a hacer una lavadora.",
+      "Voy a poner un lavador."
+     ],
+     "ratt": 0,
+     "why": "Poner una lavadora."
+    },
+    {
+     "sit": "Du körde en tvätt i går.",
+     "opts": [
+      "Ayer puse dos lavadoras.",
+      "Ayer poní dos lavadoras.",
+      "Ayer pusí dos lavadoras."
+     ],
+     "ratt": 0,
+     "why": "Preteritum av poner: puse."
+    },
+    {
+     "sit": "Du ber honom köra tvätten.",
+     "opts": [
+      "Pon la lavadora antes de irte.",
+      "Pone la lavadora antes de irte.",
+      "Ponga la lavadora antes de irte, tío."
+     ],
+     "ratt": 0,
+     "why": "Imperativ tú: pon."
+    },
+    {
+     "sit": "Du frågar om tvätten är klar.",
+     "opts": [
+      "¿Ha terminado ya la lavadora?",
+      "¿Ha terminado ya el lavadora?",
+      "¿Ha terminada ya la lavadora?"
+     ],
+     "ratt": 0,
+     "why": "La lavadora är femininum."
+    },
+    {
+     "sit": "Diskmaskinen ska också köras.",
+     "opts": [
+      "Pon también el lavavajillas.",
+      "Pon también la lavavajillas.",
+      "Pone también el lavavajilla."
+     ],
+     "ratt": 0,
+     "why": "El lavavajillas, maskulinum."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "tender la ropa",
+   "sv": "hänga tvätt",
+   "ton": "Neutral",
+   "reg": "I Spanien hänger många tvätten på 'el tendedero' eller utanför fönstret.",
+   "anv": "Att hänga upp tvätten på tork, på en torkställning (el tendedero) eller på linor utanför fönstret. Motsats: 'recoger la ropa' (ta in tvätten).",
+   "uttal": "[tenˈdeɾ la ˈropa] · ten-DER la RRO-pa",
+   "bojning": "Diftongerande e→ie: tiendo, tiendes, tiende, tendemos, tendéis, tienden; tendí; que tienda; tendido.",
+   "ex": "Hace sol, voy a ___ la ropa fuera.",
+   "svar": "tender",
+   "exSv": "Det är soligt, jag ska hänga tvätten ute.",
+   "acc": [
+    "tender",
+    "tender la ropa"
+   ],
+   "prov": [
+    {
+     "sit": "Du hänger tvätten.",
+     "opts": [
+      "Estoy tendiendo la ropa.",
+      "Estoy tiendiendo la ropa.",
+      "Estoy tendando la ropa."
+     ],
+     "ratt": 0,
+     "why": "Gerundium: tendiendo."
+    },
+    {
+     "sit": "Han hänger alltid tvätten.",
+     "opts": [
+      "Él siempre tiende la ropa.",
+      "Él siempre tende la ropa.",
+      "Él siempre tiendes la ropa."
+     ],
+     "ratt": 0,
+     "why": "e→ie: tiende."
+    },
+    {
+     "sit": "Ni hängde tvätten och det regnade.",
+     "opts": [
+      "Tendimos la ropa y se puso a llover.",
+      "Tiendimos la ropa y se puso a llover.",
+      "Tendemos la ropa y se puso a llover ayer."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: tendimos, ingen diftong."
+    },
+    {
+     "sit": "Du ber honom ta in tvätten.",
+     "opts": [
+      "Recoge la ropa, que va a llover.",
+      "Recoje la ropa, que va a llover.",
+      "Recoge la ropa, que va llover."
+     ],
+     "ratt": 0,
+     "why": "Recoger med g; ir a + infinitiv."
+    },
+    {
+     "sit": "Du hänger ute om det inte regnar.",
+     "opts": [
+      "La tiendo fuera, a no ser que llueva.",
+      "La tiendo fuera, a no ser que llueve.",
+      "La tendo fuera, a no ser que llueva."
+     ],
+     "ratt": 0,
+     "why": "A no ser que + subjunktiv."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "fregar",
+   "sv": "diska; skura (golvet)",
+   "ton": "Neutral",
+   "reg": "'Fregar los platos' = diska, 'fregar el suelo' = moppa golvet. La fregona = moppen.",
+   "anv": "Att diska (fregar los platos, eller bara fregar) eller moppa golvet (fregar el suelo, med la fregona). Ett klassiskt bråkämne: '¿a quién le toca fregar?'.",
+   "uttal": "[fɾeˈɣaɾ] · fre-GAR (mjukt g)",
+   "bojning": "Diftongerande e→ie och g→gu före e: friego, friegas, friega, fregamos, fregáis, friegan; fregué; que friegue; fregado.",
+   "ex": "Hoy te toca ___ a ti.",
+   "svar": "fregar",
+   "exSv": "I dag är det din tur att diska.",
+   "acc": [
+    "fregar"
+   ],
+   "prov": [
+    {
+     "sit": "Du säger att det är hans tur att diska.",
+     "opts": [
+      "Hoy te toca fregar a ti.",
+      "Hoy tú tocas fregar.",
+      "Hoy te toca a fregar a ti."
+     ],
+     "ratt": 0,
+     "why": "Tocarle a alguien + infinitiv."
+    },
+    {
+     "sit": "Du diskar varje dag.",
+     "opts": [
+      "Yo friego todos los días.",
+      "Yo frego todos los días.",
+      "Yo friega todos los días."
+     ],
+     "ratt": 0,
+     "why": "e→ie: friego."
+    },
+    {
+     "sit": "Du diskade i går.",
+     "opts": [
+      "Ayer fregué yo.",
+      "Ayer fregé yo.",
+      "Ayer friegué yo."
+     ],
+     "ratt": 0,
+     "why": "g→gu före é: fregué."
+    },
+    {
+     "sit": "Han diskar inte och klagar dessutom.",
+     "opts": [
+      "No friega y encima se queja.",
+      "No frega y encima se queja.",
+      "No friega y encima queja."
+     ],
+     "ratt": 0,
+     "why": "Friega; quejarse är reflexivt."
+    },
+    {
+     "sit": "Du moppar golvet.",
+     "opts": [
+      "Voy a fregar el suelo con la fregona.",
+      "Voy a fregar el suelo con el fregón.",
+      "Voy a fregar la suela con la fregona."
+     ],
+     "ratt": 0,
+     "why": "El suelo = golvet, la fregona = moppen."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "el trastero",
+   "sv": "förråd (i källare/vind)",
+   "ton": "Neutral",
+   "reg": "Vanligt i spanska lägenhetshus; 'cuarto trastero'.",
+   "anv": "Förrådsrum, ofta i källaren i lägenhetshuset. Bildligt om ett rum fullt av skräp: 'esta habitación es un trastero'. Trastos = prylar, skräp.",
+   "uttal": "[tɾasˈteɾo] · tras-TE-ro",
+   "bojning": "Substantiv, maskulinum: el trastero, los trasteros.",
+   "ex": "Las cajas de Navidad están en el ___.",
+   "svar": "trastero",
+   "exSv": "Julkartongerna står i förrådet.",
+   "acc": [
+    "trastero",
+    "el trastero"
+   ],
+   "prov": [
+    {
+     "sit": "Du ställer julkrubban i förrådet.",
+     "opts": [
+      "Guardo el belén en el trastero.",
+      "Guardo el belén a la trastera.",
+      "Guardo la belén en el trastero."
+     ],
+     "ratt": 0,
+     "why": "Belén (vecka 2); el trastero."
+    },
+    {
+     "sit": "Lägenheten har ett förråd.",
+     "opts": [
+      "El piso tiene trastero.",
+      "El piso tiene trastera.",
+      "El piso está trastero."
+     ],
+     "ratt": 0,
+     "why": "Maskulinum."
+    },
+    {
+     "sit": "Rummet är fullt av skräp.",
+     "opts": [
+      "Esta habitación es un trastero lleno de trastos.",
+      "Esta habitación es una trastero lleno de trastos.",
+      "Esta habitación está un trastero lleno de trastes."
+     ],
+     "ratt": 0,
+     "why": "Ser un trastero; trastos."
+    },
+    {
+     "sit": "Du går ner till förrådet.",
+     "opts": [
+      "Bajo un momento al trastero.",
+      "Bajo un momento a el trastero.",
+      "Bajo un momento en el trastero."
+     ],
+     "ratt": 0,
+     "why": "A + el = al."
+    },
+    {
+     "sit": "Ni bråkade om allt skräp i förrådet.",
+     "opts": [
+      "Tuvimos una bronca por los trastos del trastero.",
+      "Tuvimos un bronca por los trastos del trastero.",
+      "Tuvimos una bronca para los trastos del trastero."
+     ],
+     "ratt": 0,
+     "why": "Bronca (vecka 1); por = på grund av."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "la chapuza",
+   "sv": "slarvjobb, fuskbygge",
+   "ton": "Negativ, vardaglig",
+   "reg": "Även 'chapucero' = klåpare; 'hacer chapuzas' = småfixa.",
+   "anv": "Ett dåligt utfört jobb, särskilt reparationer: 'menuda chapuza'. 'Hacer chapuzas' kan också betyda att fixa småjobb. En chapucero är någon som slarvar.",
+   "uttal": "[tʃaˈpuθa] · tja-PU-tha (läspljud)",
+   "bojning": "Substantiv, femininum: la chapuza, las chapuzas. Adjektiv: chapucero/chapucera.",
+   "ex": "El fontanero hizo una ___ y ahora gotea todo.",
+   "svar": "chapuza",
+   "exSv": "Rörmokaren gjorde ett slarvjobb och nu läcker allt.",
+   "acc": [
+    "chapuza",
+    "la chapuza"
+   ],
+   "prov": [
+    {
+     "sit": "Rörmokaren slarvade.",
+     "opts": [
+      "El fontanero hizo una chapuza.",
+      "El fontanero hizo un chapuzo.",
+      "El fontanero hació una chapuza."
+     ],
+     "ratt": 0,
+     "why": "Hacer → hizo; la chapuza."
+    },
+    {
+     "sit": "Du kommenterar en dålig reparation.",
+     "opts": [
+      "¡Menuda chapuza!",
+      "¡Menudo chapuza!",
+      "¡Menuda chapuzas!"
+     ],
+     "ratt": 0,
+     "why": "Menuda + femininum singular."
+    },
+    {
+     "sit": "Han är en klåpare.",
+     "opts": [
+      "Es un chapucero.",
+      "Es un chapuzo.",
+      "Es una chapucera (om honom)."
+     ],
+     "ratt": 0,
+     "why": "Chapucero om person, kongruens."
+    },
+    {
+     "sit": "Du fixar småjobb hemma.",
+     "opts": [
+      "Este finde hago unas chapucillas en casa.",
+      "Este finde hago unos chapucillos en casa.",
+      "Este finde hago unas chapucillas a casa."
+     ],
+     "ratt": 0,
+     "why": "Diminutiv chapucillas, femininum."
+    },
+    {
+     "sit": "Även om det är ett slarvjobb fungerar det.",
+     "opts": [
+      "Aunque sea una chapuza, funciona.",
+      "Aunque es una chapuza, funcione.",
+      "Aunque sea un chapuza, funciona."
+     ],
+     "ratt": 0,
+     "why": "Aunque + subjunktiv; huvudsats i indikativ."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "el casero",
+   "sv": "hyresvärd",
+   "ton": "Neutral",
+   "reg": "Även 'la casera'. Formellt: el arrendador.",
+   "anv": "Den som hyr ut lägenheten, privatpersonen man betalar hyra till. Formellt heter det 'el arrendador'. 'Casero' som adjektiv betyder hemlagad (comida casera).",
+   "uttal": "[kaˈseɾo] · ka-SE-ro",
+   "bojning": "Substantiv: el casero, la casera, los caseros.",
+   "ex": "Le escribí al ___ porque no funciona la calefacción.",
+   "svar": "casero",
+   "exSv": "Jag skrev till hyresvärden för att värmen inte fungerar.",
+   "acc": [
+    "casero",
+    "el casero"
+   ],
+   "prov": [
+    {
+     "sit": "Värmen fungerar inte.",
+     "opts": [
+      "Voy a llamar al casero por la calefacción.",
+      "Voy a llamar el casero por la calefacción.",
+      "Voy a llamar al casero para la calefacción rota."
+     ],
+     "ratt": 0,
+     "why": "Llamar a + person."
+    },
+    {
+     "sit": "Hyresvärden höjde hyran.",
+     "opts": [
+      "El casero nos ha subido el alquiler.",
+      "El casero nos ha subido la alquiler.",
+      "El casero ha subido nos el alquiler."
+     ],
+     "ratt": 0,
+     "why": "El alquiler, maskulinum."
+    },
+    {
+     "sit": "Din hyresvärd är en kvinna och trevlig.",
+     "opts": [
+      "Mi casera es muy maja.",
+      "Mi casero es muy maja.",
+      "Mi casera está muy majo."
+     ],
+     "ratt": 0,
+     "why": "Majo (vecka 5), kongruens."
+    },
+    {
+     "sit": "Hyresvärden gjorde ett slarvjobb.",
+     "opts": [
+      "El casero hizo una chapuza con el grifo.",
+      "El casero hizo un chapuza con el grifo.",
+      "El casero hacía una chapuza con el grifo ayer."
+     ],
+     "ratt": 0,
+     "why": "Chapuza (samma vecka); preteritum."
+    },
+    {
+     "sit": "Du pratar om hemlagad mat, inte hyresvärden.",
+     "opts": [
+      "Me encanta la comida casera.",
+      "Me encanta la comida del casero.",
+      "Me encanta la comida casero."
+     ],
+     "ratt": 0,
+     "why": "Casera som adjektiv = hemlagad."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "compartir piso",
+   "sv": "dela lägenhet",
+   "ton": "Neutral",
+   "reg": "Mycket vanligt i Madrid; 'el compi de piso' = rumskompisen.",
+   "anv": "Att bo i delad lägenhet, mycket vanligt i Madrid. Den man delar med kallas 'compañero de piso', vardagligt 'compi'. 'Buscar piso compartido' = söka rum i delad lägenhet.",
+   "uttal": "[kompaɾˈtiɾ ˈpiso] · kåm-par-TIR PI-so",
+   "bojning": "Regelbundet -ir-verb: comparto, compartes, compartís; compartí; compartía; que comparta; compartido.",
+   "ex": "Durante la carrera ___ piso con tres chicas.",
+   "svar": "compartí",
+   "exSv": "Under studietiden delade jag lägenhet med tre tjejer.",
+   "acc": [
+    "compartí",
+    "comparti",
+    "compartir piso"
+   ],
+   "prov": [
+    {
+     "sit": "Du delade lägenhet under studierna.",
+     "opts": [
+      "Durante la carrera compartí piso.",
+      "Durante la carrera compartí un piso compartiendo.",
+      "Durante la carrera compartí apartamento piso."
+     ],
+     "ratt": 0,
+     "why": "Compartir piso."
+    },
+    {
+     "sit": "Din rumskompis diskar aldrig.",
+     "opts": [
+      "Mi compi de piso nunca friega.",
+      "Mi compi de piso nunca frega.",
+      "Mi compi del piso nunca friegue."
+     ],
+     "ratt": 0,
+     "why": "Fregar → friega."
+    },
+    {
+     "sit": "Du letar rum i delad lägenhet.",
+     "opts": [
+      "Busco habitación en piso compartido.",
+      "Busco habitación en piso compartiendo.",
+      "Busco una habitación de piso compartida."
+     ],
+     "ratt": 0,
+     "why": "Piso compartido, particip."
+    },
+    {
+     "sit": "Ni delar lägenhet.",
+     "opts": [
+      "Compartimos piso desde hace un año.",
+      "Compartimos piso desde un año.",
+      "Compartemos piso desde hace un año."
+     ],
+     "ratt": 0,
+     "why": "Desde hace + tid; compartimos."
+    },
+    {
+     "sit": "Det är god stämning bland rumskompisarna.",
+     "opts": [
+      "En el piso hay muy buen rollo.",
+      "En el piso está muy buen rollo.",
+      "En el piso hay muy buena rolla."
+     ],
+     "ratt": 0,
+     "why": "Buen rollo (vecka 5)."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "encima",
+   "sv": "dessutom, och på köpet (irriterat)",
+   "ex": "No friega y ___ se queja.",
+   "svar": "encima",
+   "exSv": "Han diskar inte och klagar dessutom.",
+   "acc": [
+    "encima"
+   ]
+  },
+  {
+   "es": "a no ser que",
+   "sv": "om inte (+ subjunktiv)",
+   "ex": "Tiendo la ropa fuera, ___ llueva.",
+   "svar": "a no ser que",
+   "exSv": "Jag hänger tvätten ute, om det inte regnar.",
+   "acc": [
+    "a no ser que"
+   ]
+  },
+  {
+   "es": "total, que",
+   "sv": "kort sagt, så det slutade med att",
+   "ex": "Se rompió la lavadora, vino el técnico... ___ me quedé sin ropa limpia.",
+   "svar": "total, que",
+   "exSv": "Tvättmaskinen gick sönder, teknikern kom... kort sagt stod jag utan rena kläder.",
+   "acc": [
+    "total, que"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Du kör en maskin tvätt.",
+   "opts": [
+    "Pongo una lavadora.",
+    "Pongo un trastero.",
+    "Pongo una chapuza.",
+    "Pongo un casero."
+   ],
+   "ratt": 0,
+   "why": "Köra tvätt = poner una lavadora."
+  },
+  {
+   "sit": "Du hänger tvätten på balkongen.",
+   "opts": [
+    "Tiendo la ropa en el balcón.",
+    "Friego la ropa en el balcón.",
+    "Comparto la ropa en el balcón.",
+    "Pongo la ropa en el trastero del balcón."
+   ],
+   "ratt": 0,
+   "why": "Hänga tvätt = tender."
+  },
+  {
+   "sit": "Det är din tur att diska.",
+   "opts": [
+    "Te toca fregar.",
+    "Te toca tender.",
+    "Te toca el casero.",
+    "Te toca la chapuza."
+   ],
+   "ratt": 0,
+   "why": "Diska = fregar."
+  },
+  {
+   "sit": "Julkartongerna står i källarförrådet.",
+   "opts": [
+    "Las cajas están en el trastero.",
+    "Las cajas están en la chapuza.",
+    "Las cajas están en el casero.",
+    "Las cajas están en la lavadora."
+   ],
+   "ratt": 0,
+   "why": "Förråd = trastero."
+  },
+  {
+   "sit": "Elektrikern gjorde ett uselt jobb.",
+   "opts": [
+    "Hizo una chapuza.",
+    "Hizo un trastero.",
+    "Hizo una colada.",
+    "Hizo un casero."
+   ],
+   "ratt": 0,
+   "why": "Slarvjobb = chapuza."
+  },
+  {
+   "sit": "Du ringer den som hyr ut lägenheten.",
+   "opts": [
+    "Llamo al casero.",
+    "Llamo al trastero.",
+    "Llamo a la chapuza.",
+    "Llamo a la fregona."
+   ],
+   "ratt": 0,
+   "why": "Hyresvärd = casero."
+  },
+  {
+   "sit": "Du bor med två andra i Madrid.",
+   "opts": [
+    "Comparto piso en Madrid.",
+    "Friego piso en Madrid.",
+    "Tiendo piso en Madrid.",
+    "Pongo piso en Madrid."
+   ],
+   "ratt": 0,
+   "why": "Dela lägenhet = compartir piso."
+  },
+  {
+   "sit": "Han diskar inte och klagar dessutom.",
+   "opts": [
+    "No friega y encima se queja.",
+    "No tiende y encima se queja de la lavadora.",
+    "No es casero y encima se queja.",
+    "No comparte trastero y encima se queja."
+   ],
+   "ratt": 0,
+   "why": "Encima = dessutom; fregar."
+  },
+  {
+   "sit": "Du hänger ute om det inte regnar.",
+   "opts": [
+    "Tiendo fuera, a no ser que llueva.",
+    "Friego fuera, a no ser que llueva.",
+    "Tiendo fuera, a no ser que llueve.",
+    "Pongo el trastero fuera, a no ser que llueva."
+   ],
+   "ratt": 0,
+   "why": "A no ser que + subjunktiv."
+  },
+  {
+   "sit": "Maskinen gick sönder; kort sagt, inga rena kläder.",
+   "opts": [
+    "Total, que me quedé sin ropa limpia.",
+    "Total, que me quedé sin trastero limpio.",
+    "Total, que me quedé sin casero limpio.",
+    "Total, que me quedé sin chapuza limpia."
+   ],
+   "ratt": 0,
+   "why": "Total, que = kort sagt."
+  }
+ ]
+}

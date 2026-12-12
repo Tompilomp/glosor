@@ -1,0 +1,636 @@
+{
+ "vecka_start": "2027-03-01",
+ "tema": "Arbete och karriär",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "currar",
+   "sv": "jobba (slang)",
+   "ton": "Neutral, vardaglig",
+   "reg": "Supervanligt i Spanien; 'el curro' = jobbet.",
+   "anv": "Vardagligt för att jobba: 'curro en una consultora'. 'El curro' = jobbet. 'Currarse algo' = lägga ner mycket jobb på något: 'te lo has currado'.",
+   "uttal": "[kuˈraɾ] · ku-RRAR (rullat r)",
+   "bojning": "Regelbundet -ar-verb: curro, curras, curráis; curré; curraba; que curre; currado.",
+   "ex": "Mañana no puedo quedar, ___ hasta las ocho.",
+   "svar": "curro",
+   "exSv": "I morgon kan jag inte ses, jag jobbar till åtta.",
+   "acc": [
+    "curro",
+    "currar"
+   ],
+   "prov": [
+    {
+     "sit": "Du jobbar till sent.",
+     "opts": [
+      "Curro hasta las ocho.",
+      "Curo hasta las ocho.",
+      "Me curro hasta las ocho."
+     ],
+     "ratt": 0,
+     "why": "Currar med rr, inte reflexivt här."
+    },
+    {
+     "sit": "Hon har lagt ner mycket jobb på presentationen.",
+     "opts": [
+      "Te lo has currado mucho.",
+      "Lo has currado mucho.",
+      "Te la has currado mucho el trabajo."
+     ],
+     "ratt": 0,
+     "why": "Currarse algo: te lo has currado."
+    },
+    {
+     "sit": "Du berättar var du jobbar.",
+     "opts": [
+      "Curro en una empresa de software.",
+      "Curro a una empresa de software.",
+      "Curro de una empresa de software."
+     ],
+     "ratt": 0,
+     "why": "Currar en."
+    },
+    {
+     "sit": "Du jobbade hela långhelgen.",
+     "opts": [
+      "Curré todo el puente.",
+      "Curraba todo el puente una vez.",
+      "Curré toda la puente."
+     ],
+     "ratt": 0,
+     "why": "Puente (vecka 8)."
+    },
+    {
+     "sit": "Formellt i ett mejl.",
+     "opts": [
+      "Trabajo en el departamento de ventas.",
+      "Curro en el departamento de ventas, atentamente.",
+      "Trabajo a el departamento de ventas."
+     ],
+     "ratt": 0,
+     "why": "Formellt: trabajar."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "echar horas",
+   "sv": "jobba många timmar, lägga ner tid",
+   "ton": "Neutral, vardaglig",
+   "reg": "'Echar horas extra' = jobba övertid.",
+   "anv": "Att lägga ner många timmar på jobbet eller något annat: 'echo muchas horas en la oficina'. 'Horas extra' = övertid.",
+   "uttal": "[eˈtʃaɾ ˈoɾas] · e-TJAR O-ras",
+   "bojning": "Regelbundet -ar-verb: echo, echas; eché; echaba; que eche.",
+   "ex": "Este mes he ___ muchísimas horas.",
+   "svar": "echado",
+   "exSv": "Den här månaden har jag jobbat jättemånga timmar.",
+   "acc": [
+    "echado",
+    "echar horas"
+   ],
+   "prov": [
+    {
+     "sit": "Du jobbar mycket.",
+     "opts": [
+      "Echo muchas horas en el curro.",
+      "Hecho muchas horas en el curro.",
+      "Echo muchos horas en el curro."
+     ],
+     "ratt": 0,
+     "why": "Echar utan h; horas femininum."
+    },
+    {
+     "sit": "Du jobbade övertid.",
+     "opts": [
+      "Eché horas extra toda la semana.",
+      "Eché horas extras toda la semana el.",
+      "Echaba horas extra ayer una vez."
+     ],
+     "ratt": 0,
+     "why": "Horas extra."
+    },
+    {
+     "sit": "Du ältade och lade timmar på projektet.",
+     "opts": [
+      "Le he echado horas al proyecto.",
+      "He echado horas el proyecto.",
+      "Le he hechado horas al proyecto."
+     ],
+     "ratt": 0,
+     "why": "Echarle horas a algo."
+    },
+    {
+     "sit": "Han jobbar mycket men tjänar lite.",
+     "opts": [
+      "Echa muchas horas, pero cobra poco.",
+      "Echa muchas horas, pero cobre poco.",
+      "Echa muchas horas, pero cobra poca."
+     ],
+     "ratt": 0,
+     "why": "Indikativ; cobrar poco."
+    },
+    {
+     "sit": "Du skjuter upp att jobba övertid.",
+     "opts": [
+      "Aplazo lo de echar horas extra.",
+      "Aplazo lo de hechar horas extra.",
+      "Aplazo lo de echando horas extra."
+     ],
+     "ratt": 0,
+     "why": "Aplazar (vecka 10)."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "el enchufe",
+   "sv": "kontakter, att ha 'någon på insidan'",
+   "ton": "Negativ, vardaglig",
+   "reg": "Bokstavligen eluttag. 'Tener enchufe', 'enchufado' = någon som fått jobbet via kontakter.",
+   "anv": "Bokstavligen eluttag, men vardagligt om att få fördelar eller jobb genom kontakter: 'entró por enchufe'. 'Un enchufado' = någon som fått jobbet genom kontakter.",
+   "uttal": "[enˈtʃufe] · en-TJU-fe",
+   "bojning": "Substantiv, maskulinum: el enchufe. Adjektiv/substantiv: enchufado/enchufada.",
+   "ex": "Consiguió el puesto por ___, su tío es el jefe.",
+   "svar": "enchufe",
+   "exSv": "Han fick tjänsten genom kontakter, hans farbror är chef.",
+   "acc": [
+    "enchufe",
+    "el enchufe"
+   ],
+   "prov": [
+    {
+     "sit": "Han fick jobbet genom kontakter.",
+     "opts": [
+      "Entró por enchufe.",
+      "Entró para enchufe.",
+      "Entró con la enchufe."
+     ],
+     "ratt": 0,
+     "why": "Por enchufe."
+    },
+    {
+     "sit": "Hon är chefens favorit med kontakter.",
+     "opts": [
+      "Es una enchufada.",
+      "Es un enchufado (om henne).",
+      "Está una enchufada."
+     ],
+     "ratt": 0,
+     "why": "Kongruens."
+    },
+    {
+     "sit": "Du har inga kontakter.",
+     "opts": [
+      "Yo no tengo enchufe en ninguna parte.",
+      "Yo no tengo enchufes en ninguna parte de.",
+      "Yo no tengo la enchufe en ninguna parte."
+     ],
+     "ratt": 0,
+     "why": "Tener enchufe."
+    },
+    {
+     "sit": "Det irriterar dig.",
+     "opts": [
+      "Me raya que haya tanto enchufe.",
+      "Me raya que hay tanto enchufe.",
+      "Me rayo que haya tanto enchufe."
+     ],
+     "ratt": 0,
+     "why": "Me raya que + subjunktiv (vecka 5)."
+    },
+    {
+     "sit": "Du letar efter ett eluttag.",
+     "opts": [
+      "¿Hay algún enchufe para cargar el móvil?",
+      "¿Hay alguna enchufe para cargar el móvil?",
+      "¿Está algún enchufe para cargar el móvil?"
+     ],
+     "ratt": 0,
+     "why": "Bokstavlig betydelse."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "estar en paro",
+   "sv": "vara arbetslös",
+   "ton": "Negativ, neutral",
+   "reg": "'El paro' = arbetslöshet/a-kassa. 'Cobrar el paro' = få a-kassa.",
+   "anv": "Att vara arbetslös: 'está en paro desde enero'. 'El paro' är också arbetslösheten i landet och a-kassan: 'cobrar el paro'.",
+   "uttal": "[esˈtaɾ en ˈpaɾo] · es-TAR en PA-ro",
+   "bojning": "Estar: estoy, estás; estuve; estaba; que esté. El paro, maskulinum.",
+   "ex": "Mi primo lleva un año en ___.",
+   "svar": "paro",
+   "exSv": "Min kusin har varit arbetslös i ett år.",
+   "acc": [
+    "paro",
+    "estar en paro"
+   ],
+   "prov": [
+    {
+     "sit": "Han är arbetslös.",
+     "opts": [
+      "Está en paro.",
+      "Es en paro.",
+      "Está de paro."
+     ],
+     "ratt": 0,
+     "why": "Estar en paro."
+    },
+    {
+     "sit": "Hon får a-kassa.",
+     "opts": [
+      "Cobra el paro.",
+      "Cobra la paro.",
+      "Cobra el paro de."
+     ],
+     "ratt": 0,
+     "why": "El paro, maskulinum."
+    },
+    {
+     "sit": "Arbetslösheten har sjunkit.",
+     "opts": [
+      "Ha bajado el paro.",
+      "Ha bajado la para.",
+      "Han bajado el paro."
+     ],
+     "ratt": 0,
+     "why": "Singular."
+    },
+    {
+     "sit": "Han är deppig för att han är arbetslös.",
+     "opts": [
+      "Está de bajón porque está en paro.",
+      "Está de bajón porque es en paro.",
+      "Es de bajón porque está en paro."
+     ],
+     "ratt": 0,
+     "why": "De bajón (vecka 5)."
+    },
+    {
+     "sit": "Du var arbetslös ett tag.",
+     "opts": [
+      "Estuve en paro unos meses.",
+      "Estaba en paro unos meses una vez.",
+      "Fui en paro unos meses."
+     ],
+     "ratt": 0,
+     "why": "Avgränsad period: estuve."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "la nómina",
+   "sv": "lönebesked, lönen",
+   "ton": "Neutral",
+   "reg": "'Cobrar la nómina' = få lön; 'estar en nómina' = vara anställd.",
+   "anv": "Lönespecifikationen och lönen man får varje månad: 'ya ha llegado la nómina'. 'Estar en nómina' = vara anställd på lönelistan.",
+   "uttal": "[ˈnomina] · NO-mi-na",
+   "bojning": "Substantiv, femininum: la nómina, las nóminas.",
+   "ex": "A final de mes cobro la ___.",
+   "svar": "nómina",
+   "exSv": "I slutet av månaden får jag lönen.",
+   "acc": [
+    "nómina",
+    "nomina",
+    "la nómina",
+    "la nomina"
+   ],
+   "prov": [
+    {
+     "sit": "Lönen har kommit.",
+     "opts": [
+      "Ya ha llegado la nómina.",
+      "Ya ha llegado el nómino.",
+      "Ya han llegado la nómina."
+     ],
+     "ratt": 0,
+     "why": "Femininum singular."
+    },
+    {
+     "sit": "Banken vill se lönebeskeden.",
+     "opts": [
+      "El banco pide las tres últimas nóminas.",
+      "El banco pide las tres últimos nóminas.",
+      "El banco pide las tres últimas nominas."
+     ],
+     "ratt": 0,
+     "why": "Accent: nóminas."
+    },
+    {
+     "sit": "Du har pengar igen.",
+     "opts": [
+      "Acabo de cobrar la nómina.",
+      "Acabo cobrar la nómina.",
+      "Acabo de cobrar el nómina."
+     ],
+     "ratt": 0,
+     "why": "Acabar de + infinitiv."
+    },
+    {
+     "sit": "Rean kom precis efter lönen.",
+     "opts": [
+      "Las rebajas llegaron justo después de la nómina.",
+      "Las rebajas llegó justo después de la nómina.",
+      "Los rebajas llegaron justo después de la nómina."
+     ],
+     "ratt": 0,
+     "why": "Rebajas (vecka 11)."
+    },
+    {
+     "sit": "Han är anställd hos dem.",
+     "opts": [
+      "Está en nómina en esa empresa.",
+      "Es en nómina en esa empresa.",
+      "Está a nómina en esa empresa."
+     ],
+     "ratt": 0,
+     "why": "Estar en nómina."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "el teletrabajo",
+   "sv": "distansarbete, jobba hemifrån",
+   "ton": "Neutral",
+   "reg": "Verb: teletrabajar.",
+   "anv": "Arbete hemifrån: 'tengo teletrabajo los viernes'. Verbet är teletrabajar. Mycket vanligt sedan pandemin.",
+   "uttal": "[teleteɾaˈβaxo] · te-le-tra-BA-cho",
+   "bojning": "Substantiv, maskulinum: el teletrabajo. Teletrabajar: teletrabajo, teletrabajas; teletrabajé.",
+   "ex": "Los viernes hago ___ desde casa.",
+   "svar": "teletrabajo",
+   "exSv": "På fredagar jobbar jag hemifrån.",
+   "acc": [
+    "teletrabajo",
+    "el teletrabajo"
+   ],
+   "prov": [
+    {
+     "sit": "Du jobbar hemifrån på fredagar.",
+     "opts": [
+      "Los viernes teletrabajo.",
+      "Los viernes teletrabajando.",
+      "El viernes teletrabajo siempre los."
+     ],
+     "ratt": 0,
+     "why": "Presens: teletrabajo."
+    },
+    {
+     "sit": "Ditt företag tillåter distansarbete.",
+     "opts": [
+      "Mi empresa permite el teletrabajo.",
+      "Mi empresa permite la teletrabajo.",
+      "Mi empresa permita el teletrabajo."
+     ],
+     "ratt": 0,
+     "why": "El teletrabajo, indikativ."
+    },
+    {
+     "sit": "Du jobbade hemifrån i går.",
+     "opts": [
+      "Ayer teletrabajé.",
+      "Ayer teletrabají.",
+      "Ayer teletrabajaba una vez."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: teletrabajé."
+    },
+    {
+     "sit": "Du kör tvätt mellan möten.",
+     "opts": [
+      "Con el teletrabajo pongo lavadoras entre reuniones.",
+      "Con el teletrabajo hago lavadoras entre reuniones.",
+      "Con la teletrabajo pongo lavadoras entre reuniones."
+     ],
+     "ratt": 0,
+     "why": "Poner una lavadora (vecka 6)."
+    },
+    {
+     "sit": "Distansarbete, det vill säga du går inte in.",
+     "opts": [
+      "Teletrabajo, es decir, no voy a la oficina.",
+      "Teletrabajo, es decir, no vaya a la oficina.",
+      "Teletrabajo, es a decir, no voy a la oficina."
+     ],
+     "ratt": 0,
+     "why": "Es decir = det vill säga."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "estar quemado",
+   "sv": "vara utbränd, less",
+   "ton": "Negativ, vardaglig",
+   "reg": "'Estar quemado del curro'; även 'el síndrome del trabajador quemado'.",
+   "anv": "Att vara utmattad och less på jobbet eller en situation: 'estoy quemado del curro'. Kongruerar i genus. 'Quemarse' = bli utbränd.",
+   "uttal": "[keˈmaðo] · ke-MA-do",
+   "bojning": "Adjektiv/particip: quemado, quemada, quemados, quemadas. Quemarse: me quemo, me quemé.",
+   "ex": "Después de tantas horas extra estoy ___.",
+   "svar": "quemado",
+   "exSv": "Efter så mycket övertid är jag utbränd.",
+   "acc": [
+    "quemado",
+    "estar quemado"
+   ],
+   "prov": [
+    {
+     "sit": "Du är less på jobbet.",
+     "opts": [
+      "Estoy quemado del curro.",
+      "Soy quemado del curro.",
+      "Estoy quemando del curro."
+     ],
+     "ratt": 0,
+     "why": "Estar quemado de."
+    },
+    {
+     "sit": "Hon är utbränd.",
+     "opts": [
+      "Está quemadísima.",
+      "Está quemadísimo (om henne).",
+      "Es quemadísima."
+     ],
+     "ratt": 0,
+     "why": "Kongruens."
+    },
+    {
+     "sit": "Han blev utbränd förra året.",
+     "opts": [
+      "Se quemó el año pasado.",
+      "Quemó el año pasado.",
+      "Se quemaba el año pasado una vez."
+     ],
+     "ratt": 0,
+     "why": "Quemarse, preteritum."
+    },
+    {
+     "sit": "Efter så mycket övertid.",
+     "opts": [
+      "Después de echar tantas horas, estoy quemado.",
+      "Después de hechar tantas horas, estoy quemado.",
+      "Después de echar tantos horas, estoy quemado."
+     ],
+     "ratt": 0,
+     "why": "Echar horas (samma vecka)."
+    },
+    {
+     "sit": "Å ena sidan gillar du jobbet, å andra är du utbränd.",
+     "opts": [
+      "Por un lado me gusta; por otro, estoy quemado.",
+      "Por un lado me gusta; por el otro, soy quemado.",
+      "Por un lado me gusto; por otro, estoy quemado."
+     ],
+     "ratt": 0,
+     "why": "Por un lado... por otro."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "a la hora de",
+   "sv": "när det gäller att",
+   "ex": "___ pedir un aumento, me pongo nervioso.",
+   "svar": "A la hora de",
+   "exSv": "När det gäller att be om löneökning blir jag nervös.",
+   "acc": [
+    "a la hora de"
+   ]
+  },
+  {
+   "es": "es decir",
+   "sv": "det vill säga",
+   "ex": "Teletrabajo los viernes, ___, no voy a la oficina.",
+   "svar": "es decir",
+   "exSv": "Jag jobbar hemifrån på fredagar, det vill säga jag går inte till kontoret.",
+   "acc": [
+    "es decir"
+   ]
+  },
+  {
+   "es": "por un lado... por otro",
+   "sv": "å ena sidan... å andra sidan",
+   "ex": "___ me gusta el curro; por otro, estoy quemado.",
+   "svar": "Por un lado",
+   "exSv": "Å ena sidan gillar jag jobbet; å andra sidan är jag utbränd.",
+   "acc": [
+    "por un lado",
+    "por un lado... por otro"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Du jobbar i Madrid (vardagligt).",
+   "opts": [
+    "Curro en Madrid.",
+    "Echo en Madrid.",
+    "Enchufo en Madrid.",
+    "Nómina en Madrid."
+   ],
+   "ratt": 0,
+   "why": "Jobba = currar."
+  },
+  {
+   "sit": "Du jobbade övertid hela veckan.",
+   "opts": [
+    "Eché muchas horas.",
+    "Curré muchas nóminas.",
+    "Enchufé muchas horas.",
+    "Quemé muchas horas de paro."
+   ],
+   "ratt": 0,
+   "why": "Lägga ner timmar = echar horas."
+  },
+  {
+   "sit": "Han fick jobbet för att pappa känner chefen.",
+   "opts": [
+    "Entró por enchufe.",
+    "Entró por paro.",
+    "Entró por teletrabajo.",
+    "Entró por nómina."
+   ],
+   "ratt": 0,
+   "why": "Kontakter = enchufe."
+  },
+  {
+   "sit": "Hon har inget jobb just nu.",
+   "opts": [
+    "Está en paro.",
+    "Está en nómina.",
+    "Está en enchufe.",
+    "Está en teletrabajo."
+   ],
+   "ratt": 0,
+   "why": "Arbetslös = en paro."
+  },
+  {
+   "sit": "Lönen kommer i slutet av månaden.",
+   "opts": [
+    "La nómina llega a final de mes.",
+    "El paro llega a final de mes de nómina.",
+    "El enchufe llega a final de mes.",
+    "El teletrabajo llega a final de mes."
+   ],
+   "ratt": 0,
+   "why": "Lön = nómina."
+  },
+  {
+   "sit": "Du jobbar hemifrån på fredagar.",
+   "opts": [
+    "Los viernes hago teletrabajo.",
+    "Los viernes hago enchufe.",
+    "Los viernes hago paro.",
+    "Los viernes hago nómina."
+   ],
+   "ratt": 0,
+   "why": "Distansarbete = teletrabajo."
+  },
+  {
+   "sit": "Du orkar inte mer med jobbet.",
+   "opts": [
+    "Estoy quemado.",
+    "Estoy en nómina.",
+    "Estoy enchufado de cansancio.",
+    "Estoy teletrabajo."
+   ],
+   "ratt": 0,
+   "why": "Utbränd = quemado."
+  },
+  {
+   "sit": "När det gäller att be om löneökning blir du nervös.",
+   "opts": [
+    "A la hora de pedir un aumento, me pongo nervioso.",
+    "A la hora de pedir un paro, me pongo nervioso.",
+    "A la hora de pedir un enchufe, me pongo nervioso de aumento.",
+    "A la hora de quemar un aumento, me pongo nervioso."
+   ],
+   "ratt": 0,
+   "why": "A la hora de = när det gäller att."
+  },
+  {
+   "sit": "Distansarbete, dvs du går inte till kontoret.",
+   "opts": [
+    "Teletrabajo, es decir, no voy a la oficina.",
+    "Enchufe, es decir, no voy a la oficina.",
+    "Paro, es decir, voy a la oficina.",
+    "Nómina, es decir, no voy a la oficina."
+   ],
+   "ratt": 0,
+   "why": "Es decir = det vill säga."
+  },
+  {
+   "sit": "Å ena sidan gillar du jobbet, å andra är du less.",
+   "opts": [
+    "Por un lado me mola el curro; por otro, estoy quemado.",
+    "Por un lado me mola el paro; por otro, estoy en nómina.",
+    "Por un lado me mola el enchufe; por otro, estoy quemado de nómina.",
+    "Por un lado me mola; por otro, estoy enchufado de horas."
+   ],
+   "ratt": 0,
+   "why": "Por un lado... por otro; molar (vecka 7)."
+  }
+ ]
+}

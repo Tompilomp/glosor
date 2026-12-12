@@ -1,0 +1,639 @@
+{
+ "vecka_start": "2026-12-28",
+ "tema": "Nyår och trettondagen i Spanien",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "tomarse las uvas",
+   "sv": "äta de tolv nyårsdruvorna",
+   "ton": "Positiv",
+   "reg": "En druva per klockslag vid midnatt; ofta framför tv:n från Puerta del Sol.",
+   "anv": "Traditionen att äta tolv druvor, en per klockslag, vid midnatt på nyårsafton. Man säger 'tomarse las uvas' och ofta 'las uvas de la suerte'. Klassiskt problem: 'atragantarse con las uvas' (sätta dem i halsen).",
+   "uttal": "[toˈmaɾse las ˈuβas] · to-MAR-se las U-bas",
+   "bojning": "Regelbundet reflexivt -ar-verb: me tomo las uvas, nos tomamos, os tomáis; nos tomamos (pret.); que nos tomemos; tomado.",
+   "ex": "¿Dónde os vais a ___ este año?",
+   "svar": "tomar las uvas",
+   "exSv": "Var ska ni äta nyårsdruvorna i år?",
+   "acc": [
+    "tomar las uvas",
+    "tomarse las uvas"
+   ],
+   "prov": [
+    {
+     "sit": "Du frågar din flickvän var hon äter druvorna i år.",
+     "opts": [
+      "¿Dónde te vas a tomar las uvas este año?",
+      "¿Dónde vas a tomarte las uva este año?",
+      "¿Dónde te vas a beber las uvas este año?"
+     ],
+     "ratt": 0,
+     "why": "Uttrycket är tomarse las uvas, plural."
+    },
+    {
+     "sit": "Du satte druvorna i halsen.",
+     "opts": [
+      "Me atraganté con las uvas.",
+      "Me atraganté por las uvas.",
+      "Atraganté con las uvas."
+     ],
+     "ratt": 0,
+     "why": "Atragantarse con algo, reflexivt."
+    },
+    {
+     "sit": "Du berättar att ni åt druvorna på Puerta del Sol.",
+     "opts": [
+      "Nos tomamos las uvas en la Puerta del Sol.",
+      "Nos tomábamos las uvas en la Puerta del Sol anoche a las doce.",
+      "Tomamos nos las uvas en la Puerta del Sol."
+     ],
+     "ratt": 0,
+     "why": "En avslutad händelse: preteritum nos tomamos; pronomenet står före verbet."
+    },
+    {
+     "sit": "Du förklarar traditionen för en svensk.",
+     "opts": [
+      "Te tomas una uva con cada campanada.",
+      "Te tomas una uva por cada campanada a la vez todas.",
+      "Tomas una uva con cada campanadas."
+     ],
+     "ratt": 0,
+     "why": "En druva för varje klockslag: con cada campanada (singular)."
+    },
+    {
+     "sit": "Ni bråkade men åt druvorna tillsammans ändå.",
+     "opts": [
+      "A pesar de la bronca, nos tomamos las uvas juntos.",
+      "A pesar de la bronca, nos tomemos las uvas juntos.",
+      "A pesar del bronca, nos tomamos las uvas juntos."
+     ],
+     "ratt": 0,
+     "why": "Preteritum indikativ här; la bronca är femininum (vecka 1)."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "las campanadas",
+   "sv": "tolvslagen (klockslagen vid midnatt)",
+   "ton": "Positiv",
+   "reg": "TV-sändningen från Puerta del Sol kallas också 'las campanadas'.",
+   "anv": "Klockslagen från klockan på Puerta del Sol vid midnatt på nyår. 'Dar las campanadas' = presentera tv-sändningen. 'Los cuartos' är slagen före som många förväxlar med de riktiga.",
+   "uttal": "[kampaˈnaðas] · kam-pa-NA-das (mjukt d)",
+   "bojning": "Substantiv, femininum: la campanada, las campanadas.",
+   "ex": "Con los cuartos me lío y empiezo antes de ___.",
+   "svar": "las campanadas",
+   "exSv": "Med förslagen blir jag förvirrad och börjar före tolvslagen.",
+   "acc": [
+    "las campanadas"
+   ],
+   "prov": [
+    {
+     "sit": "Du förklarar att man inte ska börja på förslagen.",
+     "opts": [
+      "No te comas las uvas con los cuartos, espera a las campanadas.",
+      "No te comas las uvas con los cuartos, espera los campanadas.",
+      "No te comas las uvas con las cuartas, espera a las campanadas."
+     ],
+     "ratt": 0,
+     "why": "Los cuartos (maskulinum) kommer före las campanadas (femininum)."
+    },
+    {
+     "sit": "Du frågar vilken kanal ni ska se tolvslagen på.",
+     "opts": [
+      "¿En qué cadena vemos las campanadas?",
+      "¿En qué cadena miramos los campanadas?",
+      "¿En cuál cadena vemos las campanadas en?"
+     ],
+     "ratt": 0,
+     "why": "Las campanadas är femininum; ¿en qué cadena?"
+    },
+    {
+     "sit": "En känd programledare presenterar tolvslagen.",
+     "opts": [
+      "Este año da las campanadas una presentadora famosa.",
+      "Este año hace las campanadas una presentadora famosa.",
+      "Este año da los campanadas una presentadora famosa."
+     ],
+     "ratt": 0,
+     "why": "Uttrycket är dar las campanadas."
+    },
+    {
+     "sit": "Du beskriver ljudet vid midnatt.",
+     "opts": [
+      "Suenan las doce campanadas y todo el mundo grita.",
+      "Suena las doce campanadas y todo el mundo grita.",
+      "Suenan los doce campanadas y todo el mundo gritan."
+     ],
+     "ratt": 0,
+     "why": "Verbet kongruerar med campanadas: suenan; todo el mundo tar singular."
+    },
+    {
+     "sit": "Du ältar att du missade tolvslagen.",
+     "opts": [
+      "Sigo dándole vueltas a que me perdí las campanadas.",
+      "Sigo dando vueltas que me perdí las campanadas.",
+      "Sigo dándole vueltas a que me perdiera las campanadas ayer."
+     ],
+     "ratt": 0,
+     "why": "Darle vueltas a algo (vecka 1); fakta tar indikativ."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "el cotillón",
+   "sv": "nyårsfest; festprylar (serpentiner, hattar)",
+   "ton": "Positiv",
+   "reg": "Både nyårsfesten på en lokal och påsen med festprylar.",
+   "anv": "Nyårsfest, ofta på en lokal eller hotell efter midnatt med inträde. Betyder också festprylarna: hattar, serpentiner och visselpipor ('la bolsa de cotillón').",
+   "uttal": "[kotiˈʎon] · ko-ti-JON",
+   "bojning": "Substantiv, maskulinum: el cotillón, los cotillones (accenten försvinner i plural).",
+   "ex": "Después de las uvas nos vamos a un ___ en Malasaña.",
+   "svar": "cotillón",
+   "exSv": "Efter druvorna går vi på en nyårsfest i Malasaña.",
+   "acc": [
+    "cotillón",
+    "cotillon",
+    "el cotillón",
+    "el cotillon"
+   ],
+   "prov": [
+    {
+     "sit": "Du frågar om de ska på nyårsfest efter midnatt.",
+     "opts": [
+      "¿Vais a algún cotillón después de las uvas?",
+      "¿Vais a alguna cotillón después de las uvas?",
+      "¿Vais en algún cotillón después de las uvas?"
+     ],
+     "ratt": 0,
+     "why": "Ir a + maskulint cotillón."
+    },
+    {
+     "sit": "Biljetten till festen var dyr.",
+     "opts": [
+      "La entrada del cotillón costaba ochenta euros.",
+      "La entrada del cotillón costaban ochenta euros.",
+      "El entrado del cotillón costaba ochenta euros."
+     ],
+     "ratt": 0,
+     "why": "Subjektet la entrada är singular."
+    },
+    {
+     "sit": "Du köpte festprylar.",
+     "opts": [
+      "He comprado una bolsa de cotillón con gorritos y serpentinas.",
+      "He comprado una bolsa de cotillones con gorritas y serpentinos.",
+      "He comprado una bolsa del cotillón con gorritos y serpentinas siempre."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck bolsa de cotillón; serpentinas är femininum."
+    },
+    {
+     "sit": "Det fanns flera nyårsfester i området.",
+     "opts": [
+      "Había varios cotillones en el barrio.",
+      "Habían varios cotillones en el barrio.",
+      "Había varios cotillónes en el barrio."
+     ],
+     "ratt": 0,
+     "why": "Opersonligt haber står i singular; pluralen saknar accent."
+    },
+    {
+     "sit": "Ni åt mycket och gick sedan på fest.",
+     "opts": [
+      "Nos pusimos las botas y luego fuimos al cotillón.",
+      "Nos pusimos las botas y luego fuimos al cotillona.",
+      "Pusimos las botas y luego fuimos a el cotillón."
+     ],
+     "ratt": 0,
+     "why": "Ponerse las botas (vecka 2) är reflexivt; a + el = al."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "el roscón de Reyes",
+   "sv": "trettondagskaka (kransformad bulle)",
+   "ton": "Positiv",
+   "reg": "Äts 6 januari; innehåller en figur och en böna.",
+   "anv": "Kransformad söt bulle som äts på trettondagen den 6 januari, ofta fylld med grädde. Den som får figuren (la sorpresa) har tur; den som får bönan (el haba) betalar roscónet nästa år.",
+   "uttal": "[rosˈkon de ˈreʝes] · rås-KON de RE-jes",
+   "bojning": "Substantiv, maskulinum: el roscón, los roscones.",
+   "ex": "Me ha tocado el haba del ___, así que pago yo el año que viene.",
+   "svar": "roscón",
+   "exSv": "Jag fick bönan i trettondagskakan, så jag betalar nästa år.",
+   "acc": [
+    "roscón",
+    "roscon",
+    "el roscón de reyes",
+    "el roscon de reyes"
+   ],
+   "prov": [
+    {
+     "sit": "Du fick bönan.",
+     "opts": [
+      "Me ha tocado el haba, así que pago yo el roscón.",
+      "Me ha tocado la haba, así que pago yo el roscón.",
+      "He tocado el haba, así que pago yo el roscón."
+     ],
+     "ratt": 0,
+     "why": "Haba är femininum men tar el (betonat a-); tocarle a alguien."
+    },
+    {
+     "sit": "Du vill ha roscón med grädde.",
+     "opts": [
+      "Lo quiero relleno de nata.",
+      "Lo quiero rellena de nata.",
+      "La quiero relleno con nata."
+     ],
+     "ratt": 0,
+     "why": "Roscón är maskulint: lo quiero relleno; relleno de."
+    },
+    {
+     "sit": "Du berättar när man äter det.",
+     "opts": [
+      "El roscón se come el 6 de enero, el día de Reyes.",
+      "El roscón se come el 24 de diciembre, el día de Reyes.",
+      "La roscón se come el 6 de enero, el día de Reyes."
+     ],
+     "ratt": 0,
+     "why": "Trettondagen, 6 januari."
+    },
+    {
+     "sit": "Du hittade figuren.",
+     "opts": [
+      "¡Me ha salido la sorpresa del roscón!",
+      "¡Me ha salido el sorpresa del roscón!",
+      "¡He salido la sorpresa del roscón!"
+     ],
+     "ratt": 0,
+     "why": "La sorpresa är femininum; salirle algo a alguien."
+    },
+    {
+     "sit": "Din svärmor skämmer bort er med hemgjord roscón.",
+     "opts": [
+      "Mi suegra nos mima con un roscón casero.",
+      "Mi suegra nos mima con una roscón casera.",
+      "Mi suegra nos mime con un roscón casero."
+     ],
+     "ratt": 0,
+     "why": "Mimar (vecka 1) i indikativ; roscón är maskulint."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "la cabalgata",
+   "sv": "trettondagsparaden med de tre vise männen",
+   "ton": "Positiv",
+   "reg": "5 januari på kvällen; de kastar godis till barnen.",
+   "anv": "Paraden den 5 januari där de tre vise männen (los Reyes Magos) åker genom staden och kastar godis. 'Ir a ver la cabalgata' är en stor familjegrej i Spanien.",
+   "uttal": "[kaβalˈɣata] · ka-bal-GA-ta",
+   "bojning": "Substantiv, femininum: la cabalgata, las cabalgatas.",
+   "ex": "Los niños cogieron un montón de caramelos en ___.",
+   "svar": "la cabalgata",
+   "exSv": "Barnen plockade massor av godis på paraden.",
+   "acc": [
+    "la cabalgata"
+   ],
+   "prov": [
+    {
+     "sit": "Du berättar när paraden är.",
+     "opts": [
+      "La cabalgata de Reyes es el 5 de enero por la tarde.",
+      "La cabalgata de Reyes es el 6 de enero por la noche.",
+      "El cabalgata de Reyes es el 5 de enero por la tarde."
+     ],
+     "ratt": 0,
+     "why": "Paraden går kvällen den 5 januari."
+    },
+    {
+     "sit": "Du säger att de kastar godis.",
+     "opts": [
+      "Los Reyes tiran caramelos desde las carrozas.",
+      "Los Reyes tiran caramelos desde los carruajes de la cabalgata siempre a todos.",
+      "Los Reyes lanzan caramelos desde las carrozos."
+     ],
+     "ratt": 0,
+     "why": "Vagnarna heter carrozas."
+    },
+    {
+     "sit": "Ni gick och såg paraden med syskonbarnen.",
+     "opts": [
+      "Fuimos a ver la cabalgata con los sobrinos.",
+      "Fuimos a ver el cabalgata con los sobrinos.",
+      "Fuimos a mirar a la cabalgata con los sobrinos."
+     ],
+     "ratt": 0,
+     "why": "Ir a ver la cabalgata."
+    },
+    {
+     "sit": "Det var mycket folk på paraden.",
+     "opts": [
+      "Había muchísima gente en la cabalgata.",
+      "Habían muchísima gente en la cabalgata.",
+      "Había muchísimas gentes en la cabalgata."
+     ],
+     "ratt": 0,
+     "why": "Opersonligt había; gente är singular."
+    },
+    {
+     "sit": "Du ältade var ni skulle stå.",
+     "opts": [
+      "Le di muchas vueltas a dónde ponernos para ver la cabalgata.",
+      "Le dio muchas vueltas a dónde ponernos para ver la cabalgata yo.",
+      "Di muchas vueltas dónde ponernos para ver la cabalgata."
+     ],
+     "ratt": 0,
+     "why": "Darle vueltas a algo i första person preteritum: le di."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "el propósito de Año Nuevo",
+   "sv": "nyårslöfte",
+   "ton": "Neutral",
+   "reg": "'Este año me propongo...' är det vanliga sättet att uttrycka det.",
+   "anv": "Ett nyårslöfte. Man 'hace' eller 'tiene' propósitos och 'los cumple' (håller dem). Vanligt med verbet proponerse: 'me he propuesto ir al gimnasio'.",
+   "uttal": "[pɾoˈposito ðe ˈaɲo ˈnweβo] · pro-PO-si-to de A-njo NUE-bo",
+   "bojning": "Substantiv, maskulinum: el propósito, los propósitos. Proponerse böjs som poner: me propuse, me he propuesto.",
+   "ex": "Mi ___ es no mosquearme por tonterías.",
+   "svar": "propósito de Año Nuevo",
+   "exSv": "Mitt nyårslöfte är att inte bli sur för struntsaker.",
+   "acc": [
+    "propósito de año nuevo",
+    "proposito de ano nuevo",
+    "el propósito de año nuevo",
+    "el proposito de ano nuevo"
+   ],
+   "prov": [
+    {
+     "sit": "Du berättar om ditt nyårslöfte.",
+     "opts": [
+      "Este año me he propuesto aprender más vocabulario.",
+      "Este año me he proponido aprender más vocabulario.",
+      "Este año he propuesto me aprender más vocabulario."
+     ],
+     "ratt": 0,
+     "why": "Particip av proponer är propuesto."
+    },
+    {
+     "sit": "Du frågar om din flickväns nyårslöften.",
+     "opts": [
+      "¿Qué propósitos tienes para este año?",
+      "¿Qué propositos tienes para este año?",
+      "¿Cuáles propósitos tienes para este año?"
+     ],
+     "ratt": 0,
+     "why": "Propósitos med accent; qué + substantiv."
+    },
+    {
+     "sit": "Du har aldrig hållit något löfte.",
+     "opts": [
+      "Nunca cumplo mis propósitos de Año Nuevo.",
+      "Nunca hago cumplir mis propósitos de Año Nuevo.",
+      "Nunca cumplo con mis propósitas de Año Nuevo."
+     ],
+     "ratt": 0,
+     "why": "Cumplir un propósito = hålla ett löfte."
+    },
+    {
+     "sit": "Ditt löfte är att inte bli arg för småsaker.",
+     "opts": [
+      "Mi propósito es no mosquearme por tonterías.",
+      "Mi propósito es no mosquearse por tonterías yo.",
+      "Mi propósito es no mosquearme para tonterías."
+     ],
+     "ratt": 0,
+     "why": "Mosquearse (vecka 1) i första person; por tonterías."
+    },
+    {
+     "sit": "Ni lovar att sluta bråka.",
+     "opts": [
+      "Nuestro propósito es dejar de echarnos cosas en cara.",
+      "Nuestro propósito es dejar de echarnos cosas a la cara.",
+      "Nuestro propósito es dejar echarnos cosas en cara."
+     ],
+     "ratt": 0,
+     "why": "Echar en cara (vecka 1); dejar de + infinitiv."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "la resaca",
+   "sv": "baksmälla",
+   "ton": "Negativ, vardaglig",
+   "reg": "'Tener resaca'; skämtsamt 'resacón' för en riktigt svår.",
+   "anv": "Baksmälla. Man 'tiene resaca' eller 'está de resaca'. Förstärkt: 'un resacón'. Används också bildligt om efterdyningar: 'la resaca de las fiestas'.",
+   "uttal": "[reˈsaka] · re-SA-ka (rullat r)",
+   "bojning": "Substantiv, femininum: la resaca, las resacas. Augmentativ: el resacón.",
+   "ex": "El día 1 todo el mundo está de ___.",
+   "svar": "resaca",
+   "exSv": "Den 1 januari är alla bakfulla.",
+   "acc": [
+    "resaca",
+    "la resaca"
+   ],
+   "prov": [
+    {
+     "sit": "Du är bakfull på nyårsdagen.",
+     "opts": [
+      "Hoy tengo una resaca horrible.",
+      "Hoy estoy una resaca horrible.",
+      "Hoy tengo un resaca horrible."
+     ],
+     "ratt": 0,
+     "why": "Tener resaca; femininum."
+    },
+    {
+     "sit": "Du säger att alla är bakfulla.",
+     "opts": [
+      "Todo el mundo está de resaca.",
+      "Todo el mundo están de resaca.",
+      "Todo el mundo es de resaca."
+     ],
+     "ratt": 0,
+     "why": "Estar de resaca; todo el mundo tar singular."
+    },
+    {
+     "sit": "Din kompis har en riktigt svår baksmälla.",
+     "opts": [
+      "Tiene un resacón de los que hacen historia.",
+      "Tiene una resacón de los que hacen historia.",
+      "Tiene un resacona de las que hacen historia."
+     ],
+     "ratt": 0,
+     "why": "Augmentativet resacón är maskulint."
+    },
+    {
+     "sit": "Du förklarar varför du inte svarade.",
+     "opts": [
+      "No te contesté porque estaba de resaca.",
+      "No te contesté porque fui de resaca.",
+      "No te contesté porque estuve de resaca toda mi vida."
+     ],
+     "ratt": 0,
+     "why": "Bakgrundstillstånd: imperfekt estaba."
+    },
+    {
+     "sit": "Efter julhelgerna är alla trötta.",
+     "opts": [
+      "Estamos en plena resaca de las fiestas.",
+      "Estamos en pleno resaca de las fiestas.",
+      "Estamos en plena resaca de los fiestas."
+     ],
+     "ratt": 0,
+     "why": "Bildligt: en plena resaca de las fiestas."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "nada más",
+   "sv": "direkt efter att (+ infinitiv)",
+   "ex": "___ tomarnos las uvas, nos fuimos de fiesta.",
+   "svar": "Nada más",
+   "exSv": "Direkt efter att vi ätit druvorna gick vi ut och festade.",
+   "acc": [
+    "nada más",
+    "nada mas"
+   ]
+  },
+  {
+   "es": "en cambio",
+   "sv": "däremot",
+   "ex": "Yo me atraganto con las uvas; tú, ___, te las comes todas.",
+   "svar": "en cambio",
+   "exSv": "Jag sätter druvorna i halsen; du däremot äter upp alla.",
+   "acc": [
+    "en cambio"
+   ]
+  },
+  {
+   "es": "de ahí que",
+   "sv": "därav att, därför (+ subjunktiv)",
+   "ex": "Bebió demasiado, ___ tenga una resaca tremenda.",
+   "svar": "de ahí que",
+   "exSv": "Han drack för mycket, därav den fruktansvärda baksmällan.",
+   "acc": [
+    "de ahí que",
+    "de ahi que"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Ni äter tolv druvor vid midnatt.",
+   "opts": [
+    "Nos tomamos las uvas a medianoche.",
+    "Nos tomamos el cotillón a medianoche.",
+    "Nos tomamos la cabalgata a medianoche.",
+    "Nos tomamos la resaca a medianoche."
+   ],
+   "ratt": 0,
+   "why": "Nyårsdruvorna: tomarse las uvas."
+  },
+  {
+   "sit": "Du väntar på klockslagen innan du börjar.",
+   "opts": [
+    "Espero a las campanadas para empezar.",
+    "Espero al roscón para empezar.",
+    "Espero a la resaca para empezar.",
+    "Espero al propósito para empezar."
+   ],
+   "ratt": 0,
+   "why": "Tolvslagen = las campanadas."
+  },
+  {
+   "sit": "Efter midnatt går ni på nyårsfest.",
+   "opts": [
+    "Después vamos a un cotillón.",
+    "Después vamos a una campanada.",
+    "Después vamos a un roscón.",
+    "Después vamos a una resaca."
+   ],
+   "ratt": 0,
+   "why": "Nyårsfest = el cotillón."
+  },
+  {
+   "sit": "Du fick bönan i kakan på trettondagen.",
+   "opts": [
+    "Me ha tocado el haba del roscón.",
+    "Me ha tocado el haba de la cabalgata.",
+    "Me ha tocado el haba del cotillón.",
+    "Me ha tocado el haba de las uvas."
+   ],
+   "ratt": 0,
+   "why": "Trettondagskakan = el roscón de Reyes."
+  },
+  {
+   "sit": "Barnen samlade godis från vagnarna.",
+   "opts": [
+    "Los niños cogieron caramelos en la cabalgata.",
+    "Los niños cogieron caramelos en la resaca.",
+    "Los niños cogieron caramelos en el propósito.",
+    "Los niños cogieron caramelos en las campanadas."
+   ],
+   "ratt": 0,
+   "why": "Paraden = la cabalgata."
+  },
+  {
+   "sit": "Ditt löfte är att träna mer.",
+   "opts": [
+    "Mi propósito de Año Nuevo es hacer más deporte.",
+    "Mi cotillón de Año Nuevo es hacer más deporte.",
+    "Mi roscón de Año Nuevo es hacer más deporte.",
+    "Mi resaca de Año Nuevo es hacer más deporte."
+   ],
+   "ratt": 0,
+   "why": "Nyårslöfte = propósito de Año Nuevo."
+  },
+  {
+   "sit": "Den 1 januari mår du dåligt efter festen.",
+   "opts": [
+    "El día 1 estoy de resaca.",
+    "El día 1 estoy de cabalgata.",
+    "El día 1 estoy de campanadas.",
+    "El día 1 estoy de roscón."
+   ],
+   "ratt": 0,
+   "why": "Bakfull = de resaca."
+  },
+  {
+   "sit": "Direkt efter druvorna gick ni ut.",
+   "opts": [
+    "Nada más tomarnos las uvas, salimos de fiesta.",
+    "Nada más tomarnos la resaca, salimos de fiesta.",
+    "Nada más tomarnos el roscón de Reyes, salimos al cotillón de Nochevieja.",
+    "Nada más tomarnos la cabalgata, salimos de fiesta."
+   ],
+   "ratt": 0,
+   "why": "Nada más + infinitiv; tomarse las uvas."
+  },
+  {
+   "sit": "Han drack för mycket, därav baksmällan.",
+   "opts": [
+    "Bebió demasiado, de ahí que tenga resaca.",
+    "Bebió demasiado, de ahí que tenga cabalgata.",
+    "Bebió demasiado, de ahí que tenga campanadas.",
+    "Bebió demasiado, de ahí que tenga roscón."
+   ],
+   "ratt": 0,
+   "why": "De ahí que + subjunktiv; resaca."
+  },
+  {
+   "sit": "Du sätter druvorna i halsen, din flickvän däremot inte.",
+   "opts": [
+    "Yo me atraganto con las uvas; ella, en cambio, no.",
+    "Yo me atraganto con el cotillón; ella, en cambio, no.",
+    "Yo me atraganto con la cabalgata; ella, en cambio, no.",
+    "Yo me atraganto con las campanadas; ella, en cambio, no."
+   ],
+   "ratt": 0,
+   "why": "En cambio = däremot; druvorna = las uvas."
+  }
+ ]
+}

@@ -1,0 +1,633 @@
+{
+ "vecka_start": "2027-02-15",
+ "tema": "Tid, planering och tidsuttryck",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "ir con el tiempo justo",
+   "sv": "ha ont om tid, vara knapp med tiden",
+   "ton": "Neutral, vardaglig",
+   "reg": "Mycket vanligt: 'voy con el tiempo justo'.",
+   "anv": "Att precis hinna eller ha mycket ont om tid: 'vamos con el tiempo justo para coger el tren'. 'Justo' kongruerar inte här, det är fast uttryck.",
+   "uttal": "[ˈiɾ kon el ˈtjempo ˈxusto] · IR kån el TJEM-po CHUS-to",
+   "bojning": "Ir är oregelbundet: voy, vas, va, vamos, vais, van; fui, fue; iba.",
+   "ex": "Date prisa, que vamos con el ___ justo.",
+   "svar": "tiempo",
+   "exSv": "Skynda dig, vi har ont om tid.",
+   "acc": [
+    "tiempo",
+    "ir con el tiempo justo"
+   ],
+   "prov": [
+    {
+     "sit": "Ni har ont om tid till flyget.",
+     "opts": [
+      "Vamos con el tiempo justo para el vuelo.",
+      "Vamos con el tiempo justa para el vuelo.",
+      "Vamos al tiempo justo para el vuelo."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck: con el tiempo justo."
+    },
+    {
+     "sit": "Du hann precis i morse.",
+     "opts": [
+      "Esta mañana iba con el tiempo justo.",
+      "Esta mañana fui con el tiempo justo siempre.",
+      "Esta mañana iba en el tiempo justo."
+     ],
+     "ratt": 0,
+     "why": "Bakgrund: imperfekt."
+    },
+    {
+     "sit": "Du kan inte stanna och prata.",
+     "opts": [
+      "No puedo pararme, voy con el tiempo justo.",
+      "No puedo pararme, voy con tiempo justo el.",
+      "No puedo pararme, estoy con el tiempo justo de ir."
+     ],
+     "ratt": 0,
+     "why": "Ir con el tiempo justo."
+    },
+    {
+     "sit": "På grund av kön hade du ont om tid.",
+     "opts": [
+      "Con el atasco fui con el tiempo justo.",
+      "Con la atasca fui con el tiempo justo.",
+      "Con el atasco iba con el tiempo justa."
+     ],
+     "ratt": 0,
+     "why": "Atasco (vecka 8)."
+    },
+    {
+     "sit": "Du ber henne skynda sig.",
+     "opts": [
+      "Date prisa, cari, que vamos con el tiempo justo.",
+      "Dé prisa, cari, que vamos con el tiempo justo.",
+      "Date prisa, cari, que vamos con tiempo el justo."
+     ],
+     "ratt": 0,
+     "why": "Imperativ darse prisa: date prisa."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "a última hora",
+   "sv": "i sista minuten",
+   "ton": "Neutral",
+   "reg": "Även 'de última hora' som adjektiv: 'un cambio de última hora'.",
+   "anv": "I sista stund: 'canceló a última hora'. Som adjektiv: 'noticias de última hora' (senaste nytt). Inte att förväxla med 'por última vez' (för sista gången).",
+   "uttal": "[a ˈultima ˈoɾa] · a UL-ti-ma O-ra",
+   "bojning": "Oböjligt uttryck.",
+   "ex": "Siempre lo dejas todo para ___.",
+   "svar": "última hora",
+   "exSv": "Du lämnar alltid allt till sista minuten.",
+   "acc": [
+    "última hora",
+    "ultima hora",
+    "a última hora",
+    "a ultima hora"
+   ],
+   "prov": [
+    {
+     "sit": "Han ställde in i sista minuten.",
+     "opts": [
+      "Canceló a última hora.",
+      "Canceló en última hora.",
+      "Canceló a la última hora de."
+     ],
+     "ratt": 0,
+     "why": "A última hora."
+    },
+    {
+     "sit": "Du lämnar allt till sista stund.",
+     "opts": [
+      "Lo dejo todo para última hora.",
+      "Lo dejo todo para la última horas.",
+      "Lo dejo todo por última hora."
+     ],
+     "ratt": 0,
+     "why": "Dejar para última hora."
+    },
+    {
+     "sit": "En ändring i sista stund.",
+     "opts": [
+      "Ha habido un cambio de última hora.",
+      "Ha habido un cambio a última hora de.",
+      "Han habido un cambio de última hora."
+     ],
+     "ratt": 0,
+     "why": "De última hora som adjektiv."
+    },
+    {
+     "sit": "Han uteblev i sista minuten.",
+     "opts": [
+      "Me dio plantón a última hora.",
+      "Me dio plantón en última hora.",
+      "Me dio plantón a la última hora de todo."
+     ],
+     "ratt": 0,
+     "why": "Dar plantón (vecka 7)."
+    },
+    {
+     "sit": "Senaste nytt.",
+     "opts": [
+      "Noticias de última hora.",
+      "Noticias a última hora.",
+      "Noticias de últimas horas."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "aplazar",
+   "sv": "skjuta upp",
+   "ton": "Neutral",
+   "reg": "Synonymer: posponer, dejar para más adelante.",
+   "anv": "Att flytta fram något till senare: 'hemos aplazado la boda'. Neutralt och användbart både på jobbet och privat. Substantiv: el aplazamiento.",
+   "uttal": "[aplaˈθaɾ] · a-pla-THAR",
+   "bojning": "Regelbundet -ar-verb, z→c före e: aplazo, aplazas; aplacé (pret. jag); que aplace; aplazado.",
+   "ex": "Han ___ la reunión al jueves.",
+   "svar": "aplazado",
+   "exSv": "De har skjutit upp mötet till torsdag.",
+   "acc": [
+    "aplazado",
+    "aplazar"
+   ],
+   "prov": [
+    {
+     "sit": "Mötet sköts upp.",
+     "opts": [
+      "Han aplazado la reunión.",
+      "Han aplazada la reunión.",
+      "Han aplazado a la reunión."
+     ],
+     "ratt": 0,
+     "why": "Particip oböjligt med haber."
+    },
+    {
+     "sit": "Du sköt upp tandläkaren.",
+     "opts": [
+      "Aplacé la cita con el dentista.",
+      "Aplazé la cita con el dentista.",
+      "Aplazé a la cita con el dentista."
+     ],
+     "ratt": 0,
+     "why": "z→c: aplacé."
+    },
+    {
+     "sit": "Du vill inte att de skjuter upp resan.",
+     "opts": [
+      "No quiero que aplacen el viaje.",
+      "No quiero que aplazan el viaje.",
+      "No quiero que aplacen al viaje."
+     ],
+     "ratt": 0,
+     "why": "Quiero que + subjunktiv: aplacen."
+    },
+    {
+     "sit": "Ni sköt upp middagen till långhelgen.",
+     "opts": [
+      "Aplazamos la cena al puente.",
+      "Aplazamos la cena para el puente de.",
+      "Aplazamos el cena al puente."
+     ],
+     "ratt": 0,
+     "why": "Puente (vecka 8); la cena."
+    },
+    {
+     "sit": "Du ska inte skjuta upp diskandet.",
+     "opts": [
+      "No aplaces más lo de fregar.",
+      "No aplazas más lo de fregar.",
+      "No aplaces más lo de fregando."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ: no aplaces; fregar (vecka 6)."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "madrugar",
+   "sv": "gå upp tidigt",
+   "ton": "Neutral",
+   "reg": "Ordspråk: 'A quien madruga, Dios le ayuda'. 'El madrugón' = att gå upp väldigt tidigt.",
+   "anv": "Att stiga upp tidigt på morgonen: 'mañana tengo que madrugar'. 'Darse un madrugón' = gå upp extremt tidigt. Ordspråk: 'No por mucho madrugar amanece más temprano'.",
+   "uttal": "[maðɾuˈɣaɾ] · ma-dru-GAR",
+   "bojning": "Regelbundet -ar-verb, g→gu före e: madrugo, madrugas; madrugué; que madrugue; madrugado.",
+   "ex": "Mañana tengo vuelo a las seis, así que me toca ___.",
+   "svar": "madrugar",
+   "exSv": "I morgon har jag flyg klockan sex, så jag måste gå upp tidigt.",
+   "acc": [
+    "madrugar"
+   ],
+   "prov": [
+    {
+     "sit": "Du måste gå upp tidigt i morgon.",
+     "opts": [
+      "Mañana tengo que madrugar.",
+      "Mañana tengo que madrugarme.",
+      "Mañana tengo madrugar."
+     ],
+     "ratt": 0,
+     "why": "Inte reflexivt; tener que."
+    },
+    {
+     "sit": "Du gick upp väldigt tidigt.",
+     "opts": [
+      "Me di un madrugón tremendo.",
+      "Me di una madrugona tremenda.",
+      "Di un madrugón tremendo me."
+     ],
+     "ratt": 0,
+     "why": "Darse un madrugón."
+    },
+    {
+     "sit": "Du gick upp tidigt i går.",
+     "opts": [
+      "Ayer madrugué para ir al aeropuerto.",
+      "Ayer madrugé para ir al aeropuerto.",
+      "Ayer madrugaba para ir al aeropuerto una vez."
+     ],
+     "ratt": 0,
+     "why": "g→gu: madrugué."
+    },
+    {
+     "sit": "Du hatar att gå upp tidigt.",
+     "opts": [
+      "Odio madrugar.",
+      "Odio madrugando.",
+      "Odio a madrugar."
+     ],
+     "ratt": 0,
+     "why": "Infinitiv som objekt."
+    },
+    {
+     "sit": "Ordspråket.",
+     "opts": [
+      "A quien madruga, Dios le ayuda.",
+      "A quien madrugue, Dios le ayuda.",
+      "Quien madruga, Dios le ayuda a."
+     ],
+     "ratt": 0,
+     "why": "Fast ordspråk."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "pegársele las sábanas a alguien",
+   "sv": "försova sig",
+   "ton": "Negativ, vardaglig",
+   "reg": "Konstrueras som gustar: 'se me pegaron las sábanas'.",
+   "anv": "Att försova sig, bokstavligen att lakanen fastnade på en. Konstrueras med indirekt objekt: 'se me han pegado las sábanas'. Mycket vardagligt och vanligt.",
+   "uttal": "[peˈɣaɾsele las ˈsaβanas] · pe-GAR-se-le las SA-ba-nas",
+   "bojning": "Se me pegan / se me pegaron / se te han pegado las sábanas (verbet kongruerar med sábanas).",
+   "ex": "Perdón por llegar tarde, se me ___ las sábanas.",
+   "svar": "pegaron",
+   "exSv": "Förlåt att jag är sen, jag försov mig.",
+   "acc": [
+    "pegaron",
+    "pegársele las sábanas a alguien",
+    "pegarsele las sabanas a alguien"
+   ],
+   "prov": [
+    {
+     "sit": "Du försov dig.",
+     "opts": [
+      "Se me pegaron las sábanas.",
+      "Me pegué las sábanas.",
+      "Se me pegó las sábanas."
+     ],
+     "ratt": 0,
+     "why": "Se me + verb i plural."
+    },
+    {
+     "sit": "Din flickvän försov sig.",
+     "opts": [
+      "Se le han pegado las sábanas.",
+      "Se la han pegado las sábanas.",
+      "Se le ha pegado las sábanas."
+     ],
+     "ratt": 0,
+     "why": "Indirekt objekt le; plural."
+    },
+    {
+     "sit": "Du frågar om han försov sig.",
+     "opts": [
+      "¿Se te han pegado las sábanas?",
+      "¿Te has pegado las sábanas?",
+      "¿Se te ha pegado las sábanas?"
+     ],
+     "ratt": 0,
+     "why": "Konstruktionen med se te."
+    },
+    {
+     "sit": "Ni försov er och missade flyget.",
+     "opts": [
+      "Se nos pegaron las sábanas y perdimos el vuelo.",
+      "Se nos pegó las sábanas y perdimos el vuelo.",
+      "Nos pegamos las sábanas y perdimos el vuelo."
+     ],
+     "ratt": 0,
+     "why": "Se nos + plural."
+    },
+    {
+     "sit": "Trots att du skulle gå upp tidigt försov du dig.",
+     "opts": [
+      "Tenía que madrugar, pero se me pegaron las sábanas.",
+      "Tenía que madrugarme, pero se me pegaron las sábanas.",
+      "Tenía que madrugar, pero me pegaron las sábanas."
+     ],
+     "ratt": 0,
+     "why": "Madrugar inte reflexivt."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "a estas alturas",
+   "sv": "i det här läget, så här långt",
+   "ton": "Neutral",
+   "reg": "Ofta med förvåning eller irritation: 'a estas alturas ya deberías saberlo'.",
+   "anv": "I det här skedet, med tanke på hur långt man kommit: 'a estas alturas no vamos a aplazarlo'. Ofta med lite irritation eller förvåning.",
+   "uttal": "[a ˈestas alˈtuɾas] · a ES-tas al-TU-ras",
+   "bojning": "Oböjligt uttryck.",
+   "ex": "___ ya no podemos cancelar el viaje.",
+   "svar": "A estas alturas",
+   "exSv": "I det här läget kan vi inte längre ställa in resan.",
+   "acc": [
+    "a estas alturas"
+   ],
+   "prov": [
+    {
+     "sit": "I det här läget kan ni inte ställa in.",
+     "opts": [
+      "A estas alturas ya no podemos cancelar.",
+      "En estas alturas ya no podemos cancelar.",
+      "A estas altura ya no podemos cancelar."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck, plural."
+    },
+    {
+     "sit": "Du borde veta det vid det här laget.",
+     "opts": [
+      "A estas alturas ya deberías saberlo.",
+      "A estas alturas ya deberías sabiendo.",
+      "A esas alturas ya deberías saberlo ahora."
+     ],
+     "ratt": 0,
+     "why": "Deber + infinitiv."
+    },
+    {
+     "sit": "Det är för sent att skjuta upp.",
+     "opts": [
+      "A estas alturas no tiene sentido aplazarlo.",
+      "A estas alturas no tiene sentido aplazándolo.",
+      "A estas alturas no tiene sentido aplazarla el viaje."
+     ],
+     "ratt": 0,
+     "why": "Aplazar (samma vecka)."
+    },
+    {
+     "sit": "Förvånad: du hade inte väntat dig detta nu.",
+     "opts": [
+      "¿A estas alturas me dices esto?",
+      "¿A estas alturas me digas esto?",
+      "¿En estas alturas me dices esto?"
+     ],
+     "ratt": 0,
+     "why": "Indikativ."
+    },
+    {
+     "sit": "Det förflutna: vid den tidpunkten.",
+     "opts": [
+      "A esas alturas ya estábamos colados el uno por el otro.",
+      "A esas alturas ya estuvimos colados el uno por el otro siempre.",
+      "A esas alturas ya estábamos colado el uno por el otro."
+     ],
+     "ratt": 0,
+     "why": "A esas alturas om det förflutna; colado (vecka 9)."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "dentro de nada",
+   "sv": "snart, alldeles strax",
+   "ton": "Neutral, vardaglig",
+   "reg": "Vardagligt; 'en nada' används också.",
+   "anv": "Om väldigt kort tid: 'dentro de nada es Navidad'. Vardagligt och vanligt i Spanien. Även 'en nada'.",
+   "uttal": "[ˈdentɾo ðe ˈnaða] · DEN-tro de NA-da",
+   "bojning": "Oböjligt uttryck.",
+   "ex": "Tranquila, llego ___.",
+   "svar": "dentro de nada",
+   "exSv": "Lugn, jag är där alldeles strax.",
+   "acc": [
+    "dentro de nada"
+   ],
+   "prov": [
+    {
+     "sit": "Du är där strax.",
+     "opts": [
+      "Llego dentro de nada.",
+      "Llego dentro nada.",
+      "Llego en dentro de nada."
+     ],
+     "ratt": 0,
+     "why": "Dentro de nada."
+    },
+    {
+     "sit": "Snart är det långhelg.",
+     "opts": [
+      "Dentro de nada es el puente.",
+      "Dentro de nada está el puente.",
+      "Dentro de nada es la puente."
+     ],
+     "ratt": 0,
+     "why": "Händelse: ser; el puente (vecka 8)."
+    },
+    {
+     "sit": "Snart ses ni igen.",
+     "opts": [
+      "Dentro de nada nos vemos, cari.",
+      "Dentro de nada nos veamos, cari.",
+      "Dentro de nada nos vemos, caria."
+     ],
+     "ratt": 0,
+     "why": "Indikativ; cari (vecka 9)."
+    },
+    {
+     "sit": "Snart är det sommar.",
+     "opts": [
+      "En nada estamos en verano.",
+      "En nada somos en verano.",
+      "En nadas estamos en verano."
+     ],
+     "ratt": 0,
+     "why": "Estar en verano."
+    },
+    {
+     "sit": "Paraden börjar snart.",
+     "opts": [
+      "La cabalgata empieza dentro de nada.",
+      "La cabalgata empiece dentro de nada.",
+      "El cabalgata empieza dentro de nada."
+     ],
+     "ratt": 0,
+     "why": "Cabalgata (vecka 3)."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "hasta que",
+   "sv": "tills (+ subjunktiv om framtid)",
+   "ex": "No me voy ___ termines.",
+   "svar": "hasta que",
+   "exSv": "Jag går inte förrän du är klar.",
+   "acc": [
+    "hasta que"
+   ]
+  },
+  {
+   "es": "mientras tanto",
+   "sv": "under tiden",
+   "ex": "Tú facturas; ___, yo compro agua.",
+   "svar": "mientras tanto",
+   "exSv": "Du checkar in; under tiden köper jag vatten.",
+   "acc": [
+    "mientras tanto"
+   ]
+  },
+  {
+   "es": "a medida que",
+   "sv": "allteftersom",
+   "ex": "___ pasan los días, te echo más de menos.",
+   "svar": "A medida que",
+   "exSv": "Allteftersom dagarna går saknar jag dig mer.",
+   "acc": [
+    "a medida que"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Ni hinner precis till tåget.",
+   "opts": [
+    "Vamos con el tiempo justo.",
+    "Vamos a última hora justo.",
+    "Vamos a estas alturas.",
+    "Vamos madrugando el tiempo."
+   ],
+   "ratt": 0,
+   "why": "Ont om tid = con el tiempo justo."
+  },
+  {
+   "sit": "Han ställde in i sista stund.",
+   "opts": [
+    "Canceló a última hora.",
+    "Canceló con el tiempo justo de nada.",
+    "Canceló dentro de nada.",
+    "Canceló a estas alturas de madrugar."
+   ],
+   "ratt": 0,
+   "why": "I sista minuten = a última hora."
+  },
+  {
+   "sit": "Mötet flyttas till nästa vecka.",
+   "opts": [
+    "Aplazan la reunión.",
+    "Madrugan la reunión.",
+    "Pegan la reunión.",
+    "Alturan la reunión."
+   ],
+   "ratt": 0,
+   "why": "Skjuta upp = aplazar."
+  },
+  {
+   "sit": "Du ska upp klockan fem.",
+   "opts": [
+    "Mañana madrugo.",
+    "Mañana aplazo.",
+    "Mañana se me pegan las sábanas a las cinco.",
+    "Mañana voy a última hora."
+   ],
+   "ratt": 0,
+   "why": "Gå upp tidigt = madrugar."
+  },
+  {
+   "sit": "Du sov för länge.",
+   "opts": [
+    "Se me pegaron las sábanas.",
+    "Se me aplazaron las sábanas.",
+    "Se me madrugaron las sábanas.",
+    "Se me alturaron las sábanas."
+   ],
+   "ratt": 0,
+   "why": "Försova sig = pegársele las sábanas."
+  },
+  {
+   "sit": "I det här läget är det för sent.",
+   "opts": [
+    "A estas alturas ya es tarde.",
+    "Dentro de nada ya es tarde.",
+    "Con el tiempo justo ya es tarde.",
+    "A última hora ya es tarde siempre."
+   ],
+   "ratt": 0,
+   "why": "A estas alturas = i det här läget."
+  },
+  {
+   "sit": "Du är där alldeles strax.",
+   "opts": [
+    "Llego dentro de nada.",
+    "Llego a estas alturas.",
+    "Llego aplazado.",
+    "Llego madrugando de nada."
+   ],
+   "ratt": 0,
+   "why": "Strax = dentro de nada."
+  },
+  {
+   "sit": "Du går inte förrän hon är klar.",
+   "opts": [
+    "No me voy hasta que termines.",
+    "No me voy hasta que terminas.",
+    "No me aplazo hasta que termines.",
+    "No madrugo hasta que termines."
+   ],
+   "ratt": 0,
+   "why": "Hasta que + subjunktiv om framtid."
+  },
+  {
+   "sit": "Du checkar in; under tiden köper hon kaffe.",
+   "opts": [
+    "Yo facturo; mientras tanto, ella compra café.",
+    "Yo aplazo; mientras tanto, ella compra café.",
+    "Yo madrugo la maleta; mientras tanto, ella compra café.",
+    "Yo facturo; a estas alturas, ella compra café."
+   ],
+   "ratt": 0,
+   "why": "Mientras tanto = under tiden; facturar (vecka 8)."
+  },
+  {
+   "sit": "Allteftersom dagarna går saknar du henne mer.",
+   "opts": [
+    "A medida que pasan los días, la echo más de menos.",
+    "A medida que pasen los días, la echo más de menos ayer.",
+    "A medida que pasan los días, la aplazo más.",
+    "A medida que pasan los días, me madruga más."
+   ],
+   "ratt": 0,
+   "why": "A medida que + indikativ; echar de menos (vecka 9)."
+  }
+ ]
+}

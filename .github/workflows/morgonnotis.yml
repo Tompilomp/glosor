@@ -1,0 +1,26 @@
+name: Morgonnotis
+on:
+  schedule:
+    - cron: '0 4 * * *'   # 06:00 Stockholm sommartid
+    - cron: '0 5 * * *'   # 06:00 Stockholm vintertid
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  skicka:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+        working-directory: notis
+      - run: node skicka.mjs
+        working-directory: notis
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTIONS: ${{ secrets.PUSH_SUBSCRIPTIONS }}

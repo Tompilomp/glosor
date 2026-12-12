@@ -1,0 +1,633 @@
+{
+ "vecka_start": "2027-02-08",
+ "tema": "Romantik, dejting och ömhetsord",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "ligar",
+   "sv": "flörta, ragga",
+   "ton": "Neutral, vardaglig",
+   "reg": "Spanien: 'ligar con alguien'; 'un ligue' = ett ragg/en flört.",
+   "anv": "Att flörta eller lyckas få till något med någon: 'ligó con una chica en el bar'. 'Un ligue' = en flört eller tillfällig partner. 'Ligón' = någon som flörtar mycket.",
+   "uttal": "[liˈɣaɾ] · li-GAR (mjukt g)",
+   "bojning": "Regelbundet -ar-verb, g→gu före e: ligo, ligas; ligué (pret. jag); que ligue; ligado.",
+   "ex": "Anoche mi amigo ___ con una chica en el garito.",
+   "svar": "ligó",
+   "exSv": "I går kväll fick min kompis till det med en tjej på baren.",
+   "acc": [
+    "ligó",
+    "ligo",
+    "ligar"
+   ],
+   "prov": [
+    {
+     "sit": "Din kompis fick till det i går.",
+     "opts": [
+      "Anoche ligó con una chica.",
+      "Anoche ligó a una chica.",
+      "Anoche ligué con una chica (om kompisen)."
+     ],
+     "ratt": 0,
+     "why": "Ligar con alguien; tredje person ligó."
+    },
+    {
+     "sit": "Du flörtade aldrig på krogen.",
+     "opts": [
+      "Yo nunca ligaba en los bares.",
+      "Yo nunca ligué en los bares todos los años.",
+      "Yo nunca ligaba a los bares."
+     ],
+     "ratt": 0,
+     "why": "Vana i det förflutna: imperfekt."
+    },
+    {
+     "sit": "Han flörtar med alla.",
+     "opts": [
+      "Es un ligón.",
+      "Es un ligador.",
+      "Está un ligón."
+     ],
+     "ratt": 0,
+     "why": "Ligón = flörtig typ."
+    },
+    {
+     "sit": "Du berättar hur ni träffades, skämtsamt.",
+     "opts": [
+      "Te ligué con mi mejor sonrisa.",
+      "Te ligé con mi mejor sonrisa.",
+      "Te ligaba con mi mejor sonrisa ayer una vez."
+     ],
+     "ratt": 0,
+     "why": "g→gu: ligué."
+    },
+    {
+     "sit": "Han raggade på en bar.",
+     "opts": [
+      "Ligó en un garito de Malasaña.",
+      "Ligó en una garita de Malasaña.",
+      "Ligó a un garito de Malasaña."
+     ],
+     "ratt": 0,
+     "why": "Garito (vecka 7)."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "tirar los tejos",
+   "sv": "stöta på någon, visa intresse",
+   "ton": "Neutral, vardaglig",
+   "reg": "Typiskt Spanien: 'tirarle los tejos a alguien'.",
+   "anv": "Att försöka flörta med någon och visa att man är intresserad: 'le está tirando los tejos'. Mer indirekt än 'ligar', handlar om försöket.",
+   "uttal": "[tiˈɾaɾ los ˈtexos] · ti-RAR los TE-chos",
+   "bojning": "Regelbundet -ar-verb: le tiro los tejos; le tiré los tejos; que le tire los tejos.",
+   "ex": "Creo que tu compañero me está ___ los tejos.",
+   "svar": "tirando",
+   "exSv": "Jag tror att din kollega stöter på mig.",
+   "acc": [
+    "tirando",
+    "tirar los tejos"
+   ],
+   "prov": [
+    {
+     "sit": "Du tror att någon stöter på din flickvän.",
+     "opts": [
+      "Ese tío te está tirando los tejos.",
+      "Ese tío te está tirando las tejas.",
+      "Ese tío te está echando los tejos."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck: tirar los tejos."
+    },
+    {
+     "sit": "Du stötte på henne först.",
+     "opts": [
+      "Yo le tiré los tejos primero.",
+      "Yo la tiré los tejos primero.",
+      "Yo le tiré tejos primero los."
+     ],
+     "ratt": 0,
+     "why": "Le (indirekt objekt) + tirar los tejos."
+    },
+    {
+     "sit": "Hon stöter på dig.",
+     "opts": [
+      "Me está tirando los tejos.",
+      "Me está tirando a los tejos.",
+      "Me está tirado los tejos."
+     ],
+     "ratt": 0,
+     "why": "Gerundium tirando."
+    },
+    {
+     "sit": "Ni bestämde träff efter att han visat intresse.",
+     "opts": [
+      "Me tiró los tejos y quedamos.",
+      "Me tiró los tejos y nos quedamos.",
+      "Me tiró los tejos y quedemos."
+     ],
+     "ratt": 0,
+     "why": "Quedar (vecka 7), inte reflexivt."
+    },
+    {
+     "sit": "Du ber kollegan sluta stöta på henne.",
+     "opts": [
+      "Deja de tirarle los tejos a mi novia.",
+      "Deja de tirarle las tejas a mi novia.",
+      "Deja tirarle los tejos a mi novia."
+     ],
+     "ratt": 0,
+     "why": "Dejar de + infinitiv."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "estar colado por alguien",
+   "sv": "vara kär i någon, vara helt såld",
+   "ton": "Positiv, vardaglig",
+   "reg": "Vardagligt Spanien: 'estoy colado por ti'.",
+   "anv": "Att vara förälskad eller helt såld på någon: 'está coladísimo por ella'. Kongruerar i genus: colado/colada. Vanligt och ömt.",
+   "uttal": "[koˈlaðo] · ko-LA-do (mjukt d)",
+   "bojning": "Adjektiv/particip: colado, colada, colados, coladas. Med estar.",
+   "ex": "Desde el primer día estoy ___ por ti.",
+   "svar": "colado",
+   "exSv": "Sedan första dagen är jag helt kär i dig.",
+   "acc": [
+    "colado",
+    "estar colado por alguien"
+   ],
+   "prov": [
+    {
+     "sit": "Du skriver till din flickvän.",
+     "opts": [
+      "Estoy colado por ti.",
+      "Soy colado por ti.",
+      "Estoy colado para ti."
+     ],
+     "ratt": 0,
+     "why": "Estar colado por alguien."
+    },
+    {
+     "sit": "Hon är kär i honom.",
+     "opts": [
+      "Está colada por él.",
+      "Está colado por él (om henne).",
+      "Está colada a él."
+     ],
+     "ratt": 0,
+     "why": "Kongruens + por."
+    },
+    {
+     "sit": "Du säger att din vän är superkär.",
+     "opts": [
+      "Está coladísimo por esa chica.",
+      "Está coladísima por esa chica (om honom).",
+      "Es coladísimo por esa chica."
+     ],
+     "ratt": 0,
+     "why": "Superlativ och kongruens."
+    },
+    {
+     "sit": "Du var kär i henne redan då.",
+     "opts": [
+      "Ya entonces estaba colado por ella.",
+      "Ya entonces estuve colado por ella siempre.",
+      "Ya entonces estaba colado a ella."
+     ],
+     "ratt": 0,
+     "why": "Tillstånd i det förflutna: imperfekt."
+    },
+    {
+     "sit": "Även om hon är kinkig är du kär.",
+     "opts": [
+      "Aunque sea tiquismiquis, estoy colado por ella.",
+      "Aunque es tiquismiquis, estoy colado por ella mañana.",
+      "Aunque sea tiquismiquisa, estoy colado por ella."
+     ],
+     "ratt": 0,
+     "why": "Tiquismiquis (vecka 5) oböjligt."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "la media naranja",
+   "sv": "själsfrände, ens andra hälft",
+   "ton": "Positiv",
+   "reg": "Lite klyschigt men mycket vanligt.",
+   "anv": "Den perfekta partnern, ens andra hälft. Används romantiskt eller lite ironiskt: 'por fin he encontrado a mi media naranja'.",
+   "uttal": "[ˈmeðja naˈɾanxa] · ME-dja na-RAN-cha",
+   "bojning": "Substantiv, femininum: la media naranja (även om partnern är en man).",
+   "ex": "Eres mi ___.",
+   "svar": "media naranja",
+   "exSv": "Du är min andra hälft.",
+   "acc": [
+    "media naranja",
+    "la media naranja"
+   ],
+   "prov": [
+    {
+     "sit": "Du kallar henne din själsfrände.",
+     "opts": [
+      "Eres mi media naranja.",
+      "Eres mi medio naranja.",
+      "Eres mi mitad naranja."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck: media naranja."
+    },
+    {
+     "sit": "Han är hennes andra hälft.",
+     "opts": [
+      "Él es su media naranja.",
+      "Él es su medio naranjo.",
+      "Él es su media naranjo."
+     ],
+     "ratt": 0,
+     "why": "Alltid femininum."
+    },
+    {
+     "sit": "Du hittade din andra hälft.",
+     "opts": [
+      "He encontrado a mi media naranja.",
+      "He encontrado mi media naranja a.",
+      "He encontrado a mi media naranjas."
+     ],
+     "ratt": 0,
+     "why": "Personligt a före människa."
+    },
+    {
+     "sit": "Din vän letar fortfarande.",
+     "opts": [
+      "Sigue buscando a su media naranja.",
+      "Sigue buscando su medias naranjas.",
+      "Sigue buscando a su naranja media."
+     ],
+     "ratt": 0,
+     "why": "Rätt ordföljd."
+    },
+    {
+     "sit": "Du ältar om hon är rätt.",
+     "opts": [
+      "Le doy vueltas a si es mi media naranja.",
+      "Doy vueltas a si es mi media naranja.",
+      "Le doy vueltas a si sea mi media naranja."
+     ],
+     "ratt": 0,
+     "why": "Darle vueltas (vecka 1); si + indikativ."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "cari",
+   "sv": "älskling (kort för cariño)",
+   "ton": "Positiv, vardaglig",
+   "reg": "Supervanligt i Spanien mellan partner, även lite ironiskt.",
+   "anv": "Kortform av 'cariño' som tilltal mellan partner. Mycket vanligt i Spanien. Kan också användas ironiskt: 'mira, cari...' före en tillrättavisning.",
+   "uttal": "[ˈkaɾi] · KA-ri",
+   "bojning": "Oböjligt tilltal; används till både män och kvinnor.",
+   "ex": "___, ¿te recojo en el cercanías?",
+   "svar": "Cari",
+   "exSv": "Älskling, ska jag hämta dig vid pendeln?",
+   "acc": [
+    "cari"
+   ],
+   "prov": [
+    {
+     "sit": "Du frågar din flickvän om middag.",
+     "opts": [
+      "Cari, ¿qué cenamos?",
+      "Cari, ¿qué cenemos?",
+      "Caria, ¿qué cenamos?"
+     ],
+     "ratt": 0,
+     "why": "Oböjligt; indikativ i fråga."
+    },
+    {
+     "sit": "Hon kallar dig älskling.",
+     "opts": [
+      "Me llama cari.",
+      "Me llama caro.",
+      "Me llama a cari."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt."
+    },
+    {
+     "sit": "Du vill vara ömmare och längre.",
+     "opts": [
+      "Cariño mío, te echo de menos.",
+      "Cariña mía, te echo de menos.",
+      "Cariño mío, te echo en menos."
+     ],
+     "ratt": 0,
+     "why": "Echar de menos."
+    },
+    {
+     "sit": "Ironiskt före en tillrättavisning.",
+     "opts": [
+      "Mira, cari, no seas pesado.",
+      "Mira, cari, no eres pesado.",
+      "Mira, cari, no estés pesado."
+     ],
+     "ratt": 0,
+     "why": "Pesado (vecka 5); no seas."
+    },
+    {
+     "sit": "Du skriver ett godnattmeddelande.",
+     "opts": [
+      "Buenas noches, cari 😘",
+      "Buena noche, cari 😘",
+      "Buenas noches, caria 😘"
+     ],
+     "ratt": 0,
+     "why": "Buenas noches i plural."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "los celos",
+   "sv": "svartsjuka",
+   "ton": "Negativ",
+   "reg": "Alltid i plural: 'tener celos', 'dar celos', 'estar celoso'.",
+   "anv": "Svartsjuka, alltid i plural: 'tengo celos'. 'Dar celos a alguien' = göra någon svartsjuk. Adjektiv: celoso/celosa.",
+   "uttal": "[ˈθelos] · THE-los (läspljud)",
+   "bojning": "Substantiv, maskulinum plural: los celos. Adjektiv: celoso, celosa, celosos, celosas.",
+   "ex": "No me gusta que me des ___.",
+   "svar": "celos",
+   "exSv": "Jag gillar inte att du gör mig svartsjuk.",
+   "acc": [
+    "celos",
+    "los celos"
+   ],
+   "prov": [
+    {
+     "sit": "Du blir svartsjuk.",
+     "opts": [
+      "Me dan celos cuando te tira los tejos.",
+      "Me da celo cuando te tira los tejos.",
+      "Me dan celos cuando te tira las tejas."
+     ],
+     "ratt": 0,
+     "why": "Alltid plural: dan celos."
+    },
+    {
+     "sit": "Han är en svartsjuk typ.",
+     "opts": [
+      "Es muy celoso.",
+      "Está muy celos.",
+      "Es muy celos."
+     ],
+     "ratt": 0,
+     "why": "Adjektiv celoso."
+    },
+    {
+     "sit": "Hon blev svartsjuk.",
+     "opts": [
+      "Se puso celosa.",
+      "Se puso celoso (om henne).",
+      "Puso celosa."
+     ],
+     "ratt": 0,
+     "why": "Ponerse celosa, kongruens."
+    },
+    {
+     "sit": "Du säger att du inte är svartsjuk.",
+     "opts": [
+      "No tengo celos, de verdad.",
+      "No tengo celo, de verdad.",
+      "No estoy celos, de verdad."
+     ],
+     "ratt": 0,
+     "why": "Tener celos."
+    },
+    {
+     "sit": "Svartsjukan ledde till ett gräl.",
+     "opts": [
+      "Los celos acabaron en bronca.",
+      "Los celos acabó en bronca.",
+      "Las celos acabaron en bronca."
+     ],
+     "ratt": 0,
+     "why": "Plural verb; bronca (vecka 1)."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "echar de menos",
+   "sv": "sakna (någon/något)",
+   "ton": "Positiv (ömt)",
+   "reg": "I Spanien säger man 'echar de menos' snarare än 'extrañar'.",
+   "anv": "Att sakna någon eller något: 'te echo de menos'. Mycket vanligt i distansförhållanden. I Spanien är detta det naturliga uttrycket.",
+   "uttal": "[eˈtʃaɾ ðe ˈmenos] · e-TJAR de ME-nos",
+   "bojning": "Regelbundet -ar-verb: te echo de menos, me echas de menos; te eché de menos; que me eches de menos.",
+   "ex": "Cari, te ___ de menos.",
+   "svar": "echo",
+   "exSv": "Älskling, jag saknar dig.",
+   "acc": [
+    "echo",
+    "echar de menos"
+   ],
+   "prov": [
+    {
+     "sit": "Du saknar henne.",
+     "opts": [
+      "Te echo de menos.",
+      "Te echo en menos.",
+      "Te hecho de menos."
+     ],
+     "ratt": 0,
+     "why": "Echar (utan h) de menos."
+    },
+    {
+     "sit": "Du saknade henne hela veckan.",
+     "opts": [
+      "Te eché de menos toda la semana.",
+      "Te echaba de menos toda la semana una vez.",
+      "Te eché a menos toda la semana."
+     ],
+     "ratt": 0,
+     "why": "Avgränsad period: preteritum."
+    },
+    {
+     "sit": "Du frågar om hon saknar dig.",
+     "opts": [
+      "¿Me echas de menos?",
+      "¿Me echas en menos?",
+      "¿Echas me de menos?"
+     ],
+     "ratt": 0,
+     "why": "Pronomen före verbet."
+    },
+    {
+     "sit": "Du saknar spansk mat i Sverige.",
+     "opts": [
+      "Echo de menos las croquetas de tu madre.",
+      "Echo de menos a las croquetas de tu madre.",
+      "Echo de menos las croquetas de tu madre a."
+     ],
+     "ratt": 0,
+     "why": "Saker utan personligt a."
+    },
+    {
+     "sit": "Varje gång du ser bilden saknar du henne.",
+     "opts": [
+      "Cada vez que veo la foto, te echo de menos.",
+      "Cada vez que vea la foto, te echo de menos siempre.",
+      "Cada vez que veo la foto, te echo a menos."
+     ],
+     "ratt": 0,
+     "why": "Cada vez que + indikativ för vana."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "cada vez que",
+   "sv": "varje gång (som)",
+   "ex": "___ me llamas, me alegras el día.",
+   "svar": "Cada vez que",
+   "exSv": "Varje gång du ringer gör du min dag.",
+   "acc": [
+    "cada vez que"
+   ]
+  },
+  {
+   "es": "por si acaso",
+   "sv": "för säkerhets skull",
+   "ex": "Te escribo ___ no has visto el mensaje.",
+   "svar": "por si acaso",
+   "exSv": "Jag skriver för säkerhets skull ifall du inte sett meddelandet.",
+   "acc": [
+    "por si acaso"
+   ]
+  },
+  {
+   "es": "sin embargo",
+   "sv": "emellertid, ändå",
+   "ex": "Vive lejos; ___, hablamos todos los días.",
+   "svar": "sin embargo",
+   "exSv": "Hon bor långt bort; ändå pratar vi varje dag.",
+   "acc": [
+    "sin embargo"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Din kompis fick till det på krogen.",
+   "opts": [
+    "Ligó en el bar.",
+    "Se coló en el bar de media naranja.",
+    "Echó de menos en el bar.",
+    "Le dio celos en el bar."
+   ],
+   "ratt": 0,
+   "why": "Ragga = ligar."
+  },
+  {
+   "sit": "Kollegan försöker flörta med henne.",
+   "opts": [
+    "Le está tirando los tejos.",
+    "Le está echando de menos los tejos.",
+    "Le está dando celos los tejos.",
+    "Le está ligando los tejos."
+   ],
+   "ratt": 0,
+   "why": "Stöta på = tirar los tejos."
+  },
+  {
+   "sit": "Du är helt såld på henne.",
+   "opts": [
+    "Estoy colado por ella.",
+    "Estoy celoso por ella de colado.",
+    "Estoy media naranja por ella.",
+    "Estoy ligado por ella."
+   ],
+   "ratt": 0,
+   "why": "Kär = colado por."
+  },
+  {
+   "sit": "Hon är din perfekta partner.",
+   "opts": [
+    "Es mi media naranja.",
+    "Es mi colada.",
+    "Es mi celos.",
+    "Es mi ligue para siempre."
+   ],
+   "ratt": 0,
+   "why": "Själsfrände = media naranja."
+  },
+  {
+   "sit": "Du tilltalar henne ömt.",
+   "opts": [
+    "Cari, ¿quedamos?",
+    "Celos, ¿quedamos?",
+    "Media, ¿quedamos?",
+    "Tejos, ¿quedamos?"
+   ],
+   "ratt": 0,
+   "why": "Älskling = cari."
+  },
+  {
+   "sit": "Du blir svartsjuk när andra flörtar.",
+   "opts": [
+    "Me dan celos.",
+    "Me dan tejos.",
+    "Me dan cari.",
+    "Me dan media naranja."
+   ],
+   "ratt": 0,
+   "why": "Svartsjuka = celos."
+  },
+  {
+   "sit": "Du saknar henne när hon är i Madrid.",
+   "opts": [
+    "La echo de menos.",
+    "La tiro los tejos.",
+    "La ligo de menos.",
+    "Le doy celos de menos."
+   ],
+   "ratt": 0,
+   "why": "Sakna = echar de menos."
+  },
+  {
+   "sit": "Varje gång hon ringer blir du glad.",
+   "opts": [
+    "Cada vez que me llama, me alegra el día.",
+    "Cada vez que me da celos, me alegra el día.",
+    "Cada vez que me da plantón, me alegra el día.",
+    "Cada vez que la echo de menos, me alegra el día."
+   ],
+   "ratt": 0,
+   "why": "Cada vez que = varje gång."
+  },
+  {
+   "sit": "Du skriver igen för säkerhets skull.",
+   "opts": [
+    "Te escribo otra vez por si acaso.",
+    "Te echo de menos otra vez por si acaso no lo sabes de menos.",
+    "Te tiro los tejos por si acaso.",
+    "Te doy celos por si acaso."
+   ],
+   "ratt": 0,
+   "why": "Por si acaso = för säkerhets skull."
+  },
+  {
+   "sit": "Hon bor långt bort; ändå är ni lyckliga.",
+   "opts": [
+    "Vive lejos; sin embargo, somos felices.",
+    "Vive lejos; sin embargo, estoy celoso.",
+    "Vive lejos; sin embargo, le tiro los tejos.",
+    "Vive lejos; sin embargo, ligamos."
+   ],
+   "ratt": 0,
+   "why": "Sin embargo = ändå."
+  }
+ ]
+}

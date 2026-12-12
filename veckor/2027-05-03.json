@@ -1,0 +1,635 @@
+{
+ "vecka_start": "2027-05-03",
+ "tema": "Film, musik och kultur",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "el estreno",
+   "sv": "premiär",
+   "ton": "Neutral",
+   "reg": "Verbet 'estrenar' = ha premiär; även 'använda något för första gången'.",
+   "anv": "Premiären för en film, pjäs eller serie: 'el estreno es el viernes'. 'Estrenar' används också om nya kläder: 'hoy estreno zapatos'.",
+   "uttal": "[esˈtɾeno] · es-TRE-no",
+   "bojning": "Substantiv, maskulinum. Estrenar regelbundet: estreno, estrenas; estrené; se estrena.",
+   "ex": "El ___ de la peli es el viernes.",
+   "svar": "estreno",
+   "exSv": "Filmens premiär är på fredag.",
+   "acc": [
+    "estreno",
+    "el estreno"
+   ],
+   "prov": [
+    {
+     "sit": "Premiären är på fredag.",
+     "opts": [
+      "El estreno es el viernes.",
+      "La estrena es el viernes.",
+      "El estreno está el viernes."
+     ],
+     "ratt": 0,
+     "why": "Ser för händelser."
+    },
+    {
+     "sit": "Filmen har premiär i maj.",
+     "opts": [
+      "La peli se estrena en mayo.",
+      "La peli estrena en mayo.",
+      "La peli se estrena a mayo."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt: se estrena."
+    },
+    {
+     "sit": "Du har nya skor på dig för första gången.",
+     "opts": [
+      "Hoy estreno zapatos.",
+      "Hoy me estreno zapatos.",
+      "Hoy estrenaré zapatos ayer."
+     ],
+     "ratt": 0,
+     "why": "Estrenar = använda första gången."
+    },
+    {
+     "sit": "Ni gick på premiären.",
+     "opts": [
+      "Fuimos al estreno.",
+      "Fuimos a el estreno.",
+      "Fuimos en el estreno."
+     ],
+     "ratt": 0,
+     "why": "Al."
+    },
+    {
+     "sit": "Han var snyggt klädd för premiären.",
+     "opts": [
+      "Iba hecho un pincel para el estreno.",
+      "Iba hecho una pincel para el estreno.",
+      "Era hecho un pincel para el estreno."
+     ],
+     "ratt": 0,
+     "why": "Ir hecho un pincel (vecka 11)."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "destripar",
+   "sv": "spoila",
+   "ton": "Vardaglig",
+   "reg": "Bokstavligt 'ta ur inälvorna'. Även 'hacer spoiler'.",
+   "anv": "Att avslöja slutet på en film eller serie: '¡no me la destripes!'. Det spanska ordet för att spoila.",
+   "uttal": "[destɾiˈpaɾ] · des-tri-PAR",
+   "bojning": "Regelbundet -ar: destripo, destripas; destripé; no me la destripes.",
+   "ex": "¡No me ___ el final!",
+   "svar": "destripes",
+   "exSv": "Spoila inte slutet för mig!",
+   "acc": [
+    "destripes",
+    "destripar"
+   ],
+   "prov": [
+    {
+     "sit": "Spoila inte!",
+     "opts": [
+      "¡No me la destripes!",
+      "¡No me la destripas!",
+      "¡No me destripes la la!"
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ: no destripes."
+    },
+    {
+     "sit": "Hon spoilade slutet.",
+     "opts": [
+      "Me destripó el final.",
+      "Me destripé el final (hon).",
+      "Me destripaba el final una vez."
+     ],
+     "ratt": 0,
+     "why": "Preteritum tredje person."
+    },
+    {
+     "sit": "Svågern spoilar alltid.",
+     "opts": [
+      "Mi cuñado siempre destripa las series.",
+      "Mi cuñado siempre destripan las series.",
+      "Mi cuñado siempre se destripa las series."
+     ],
+     "ratt": 0,
+     "why": "Cuñado (vecka 18)."
+    },
+    {
+     "sit": "Du har inte ens sett första avsnittet.",
+     "opts": [
+      "Ni siquiera he visto el primer capítulo, no me lo destripes.",
+      "Ni siquiera he visto el primero capítulo, no me lo destripes.",
+      "Ni siquiera he visto el primer capítulo, no me lo destripas."
+     ],
+     "ratt": 0,
+     "why": "Primer före substantiv."
+    },
+    {
+     "sit": "Du såg ett spoiler-meddelande på mobilen.",
+     "opts": [
+      "Me han destripado la serie por wasap.",
+      "Me han destripados la serie por wasap.",
+      "Me han destripado la serie para wasap."
+     ],
+     "ratt": 0,
+     "why": "Wasap (vecka 16)."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "el taquillazo",
+   "sv": "kassasuccé",
+   "ton": "Positiv",
+   "reg": "Från 'la taquilla' = biljettluckan, biljettintäkterna.",
+   "anv": "En film som drar enorma intäkter: 'fue el taquillazo del verano'. 'Arrasar en taquilla' = slå rekord.",
+   "uttal": "[takiˈʎaθo] · ta-ki-JA-tho",
+   "bojning": "Substantiv, maskulinum: el taquillazo, los taquillazos.",
+   "ex": "Esa película fue el ___ del año.",
+   "svar": "taquillazo",
+   "exSv": "Den filmen var årets kassasuccé.",
+   "acc": [
+    "taquillazo",
+    "el taquillazo"
+   ],
+   "prov": [
+    {
+     "sit": "Årets kassasuccé.",
+     "opts": [
+      "Fue el taquillazo del año.",
+      "Fue la taquillaza del año.",
+      "Estuvo el taquillazo del año."
+     ],
+     "ratt": 0,
+     "why": "Maskulinum; ser."
+    },
+    {
+     "sit": "Filmen slog rekord på bio.",
+     "opts": [
+      "La película arrasó en taquilla.",
+      "La película arrasó a taquilla.",
+      "La película arrasó en taquillazo."
+     ],
+     "ratt": 0,
+     "why": "Arrasar en taquilla."
+    },
+    {
+     "sit": "Det blev en enorm succé, inte en flopp.",
+     "opts": [
+      "Fue un taquillazo, no un fracaso.",
+      "Fue un taquillazo, no una fracaso.",
+      "Fue un taquillazo, no un fracasa."
+     ],
+     "ratt": 0,
+     "why": "El fracaso."
+    },
+    {
+     "sit": "Den var en succé, men tråkig.",
+     "opts": [
+      "Fue un taquillazo, pero un rollo.",
+      "Fue un taquillazo, pero una rollo.",
+      "Fue un taquillazo, pero un rolla."
+     ],
+     "ratt": 0,
+     "why": "Ser un rollo."
+    },
+    {
+     "sit": "Kassasuccén tjänade en förmögenhet.",
+     "opts": [
+      "El taquillazo ganó un pastón.",
+      "El taquillazo ganó una pastón.",
+      "El taquillazo ganó un pastona."
+     ],
+     "ratt": 0,
+     "why": "Pastón (vecka 14)."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "ser un rollo",
+   "sv": "vara tråkig, segt",
+   "ton": "Vardaglig, negativ",
+   "reg": "'¡Qué rollo!' = vad tråkigt. Skilj från 'buen rollo' (vecka 5).",
+   "anv": "Om något tråkigt eller segt: 'la peli es un rollo'. '¡Qué rollo!' = vad trist/jobbigt. 'Buen rollo' (vecka 5) betyder bra stämning.",
+   "uttal": "[ˈseɾ un ˈroʎo] · SER un RRO-jo",
+   "bojning": "Ser: es, era, fue; 'es un rollo' (oböjligt substantiv).",
+   "ex": "La obra de teatro fue un ___.",
+   "svar": "rollo",
+   "exSv": "Teaterpjäsen var tråkig.",
+   "acc": [
+    "rollo",
+    "ser un rollo"
+   ],
+   "prov": [
+    {
+     "sit": "Filmen var tråkig.",
+     "opts": [
+      "La peli fue un rollo.",
+      "La peli fue una rolla.",
+      "La peli estuvo un rollo."
+     ],
+     "ratt": 0,
+     "why": "Fast: ser un rollo."
+    },
+    {
+     "sit": "Vad trist!",
+     "opts": [
+      "¡Qué rollo!",
+      "¡Qué rolla!",
+      "¡Qué un rollo!"
+     ],
+     "ratt": 0,
+     "why": "¡Qué rollo!"
+    },
+    {
+     "sit": "Bra stämning (annan sak).",
+     "opts": [
+      "Había muy buen rollo.",
+      "Había muy buena rolla.",
+      "Era muy buen rollo de gente."
+     ],
+     "ratt": 0,
+     "why": "Buen rollo (vecka 5)."
+    },
+    {
+     "sit": "Föreläsningen var seg, men kort åtminstone.",
+     "opts": [
+      "Fue un rollo, pero por lo menos fue corta.",
+      "Fue un rollo, pero por lo menos fue corto (föreläsningen).",
+      "Fue un rollo, pero por menos fue corta."
+     ],
+     "ratt": 0,
+     "why": "Por lo menos; la conferencia = corta."
+    },
+    {
+     "sit": "Det är så tråkigt att köa.",
+     "opts": [
+      "Hacer cola es un rollo.",
+      "Hacer cola está un rollo.",
+      "Hacer cola es una rollo."
+     ],
+     "ratt": 0,
+     "why": "Hacer cola (vecka 19)."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "flipar",
+   "sv": "bli helt paff, älska (slang)",
+   "ton": "Vardaglig",
+   "reg": "'¡Flipo!' = jag är helt paff; 'flipar con algo' = älska något.",
+   "anv": "Att bli imponerad eller chockad: 'flipé con el concierto'. 'Estás flipando' = du yrar/fantiserar. Typisk Madridslang.",
+   "uttal": "[fliˈpaɾ] · fli-PAR",
+   "bojning": "Regelbundet -ar: flipo, flipas; flipé; estoy flipando; flipante.",
+   "ex": "___ con el concierto de anoche.",
+   "svar": "Flipé",
+   "exSv": "Jag blev helt tagen av konserten i går.",
+   "acc": [
+    "flipé",
+    "flipe",
+    "flipar"
+   ],
+   "prov": [
+    {
+     "sit": "Du blev helt tagen av konserten.",
+     "opts": [
+      "Flipé con el concierto.",
+      "Flipé del concierto con.",
+      "Flipaba con el concierto (en gång)."
+     ],
+     "ratt": 0,
+     "why": "Flipar con."
+    },
+    {
+     "sit": "Du är helt paff.",
+     "opts": [
+      "¡Flipo!",
+      "¡Flipe!",
+      "¡Me flipa yo!"
+     ],
+     "ratt": 0,
+     "why": "Presens: flipo."
+    },
+    {
+     "sit": "Du yrar!",
+     "opts": [
+      "¡Estás flipando!",
+      "¡Eres flipando!",
+      "¡Estás flipado de!"
+     ],
+     "ratt": 0,
+     "why": "Estar + gerundium."
+    },
+    {
+     "sit": "En fantastisk film.",
+     "opts": [
+      "Una peli flipante.",
+      "Una peli flipanta.",
+      "Un peli flipante."
+     ],
+     "ratt": 0,
+     "why": "Flipante, en form."
+    },
+    {
+     "sit": "Han älskar serien.",
+     "opts": [
+      "Flipa con la serie, está enganchado.",
+      "Flipa a la serie, está enganchado.",
+      "Flipa con la serie, es enganchado."
+     ],
+     "ratt": 0,
+     "why": "Enganchado (vecka 16)."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "la versión original",
+   "sv": "originalversion (otextad/textad, ej dubbad)",
+   "ton": "Neutral",
+   "reg": "'En VO' eller 'VOSE' = originalspråk med spanska undertexter.",
+   "anv": "I Spanien dubbas nästan allt, så 'ver una peli en versión original (VO)' är ett aktivt val. 'Cines de VO' finns i storstäderna.",
+   "uttal": "[beɾˈsjon oɾixiˈnal] · ber-SJON o-ri-chi-NAL",
+   "bojning": "Substantiv, femininum: la versión original; förkortning VO, VOSE.",
+   "ex": "Prefiero ver las series en versión ___.",
+   "svar": "original",
+   "exSv": "Jag föredrar att se serier i originalversion.",
+   "acc": [
+    "original",
+    "la versión original",
+    "la version original"
+   ],
+   "prov": [
+    {
+     "sit": "Du föredrar originalversion.",
+     "opts": [
+      "Prefiero verla en versión original.",
+      "Prefiero verla a versión original.",
+      "Prefiero verla en el versión original."
+     ],
+     "ratt": 0,
+     "why": "En versión original."
+    },
+    {
+     "sit": "Med spanska undertexter.",
+     "opts": [
+      "En VO con subtítulos en español.",
+      "En VO con subtítulos de español en.",
+      "En VO con subtitulados en español."
+     ],
+     "ratt": 0,
+     "why": "Subtítulos."
+    },
+    {
+     "sit": "Nästan allt dubbas.",
+     "opts": [
+      "Casi todo está doblado.",
+      "Casi todo es doblado.",
+      "Casi todo está doblando."
+     ],
+     "ratt": 0,
+     "why": "Estar doblado (resultat)."
+    },
+    {
+     "sit": "Det finns en bio med originalversioner.",
+     "opts": [
+      "Hay un cine de VO en el centro.",
+      "Está un cine de VO en el centro.",
+      "Hay un cine en VO del centro de."
+     ],
+     "ratt": 0,
+     "why": "Hay för existens."
+    },
+    {
+     "sit": "Kanske ser vi den i original.",
+     "opts": [
+      "A lo mejor la vemos en versión original.",
+      "A lo mejor la veamos en versión original.",
+      "A mejor la vemos en versión original."
+     ],
+     "ratt": 0,
+     "why": "A lo mejor + indikativ."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "agotar las entradas",
+   "sv": "sälja slut biljetterna",
+   "ton": "Neutral",
+   "reg": "'Entradas agotadas' = slutsålt. 'La entrada' = biljett till evenemang.",
+   "anv": "När biljetterna tar slut: 'se agotaron las entradas en diez minutos'. 'Colgar el cartel de no hay billetes' = vara slutsålt.",
+   "uttal": "[aɣoˈtaɾ las enˈtɾaðas] · a-go-TAR las en-TRA-das",
+   "bojning": "Regelbundet: se agotan, se agotaron; están agotadas.",
+   "ex": "Las entradas se ___ en una hora.",
+   "svar": "agotaron",
+   "exSv": "Biljetterna tog slut på en timme.",
+   "acc": [
+    "agotaron",
+    "agotar las entradas"
+   ],
+   "prov": [
+    {
+     "sit": "Biljetterna tog slut på tio minuter.",
+     "opts": [
+      "Las entradas se agotaron en diez minutos.",
+      "Las entradas agotaron en diez minutos.",
+      "Las entradas se agotó en diez minutos."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt plural."
+    },
+    {
+     "sit": "Det är slutsålt.",
+     "opts": [
+      "Las entradas están agotadas.",
+      "Las entradas son agotadas.",
+      "Las entradas están agotados."
+     ],
+     "ratt": 0,
+     "why": "Estar + particip femininum."
+    },
+    {
+     "sit": "Biljett till konserten.",
+     "opts": [
+      "Una entrada para el concierto.",
+      "Un billete para el concierto (konsert).",
+      "Una entrada por el concierto."
+     ],
+     "ratt": 0,
+     "why": "Entrada till evenemang."
+    },
+    {
+     "sit": "Du var helt slut efter jobbet (annan betydelse).",
+     "opts": [
+      "Estoy agotado después del curro.",
+      "Soy agotado después del curro.",
+      "Estoy agotando después del curro."
+     ],
+     "ratt": 0,
+     "why": "Curro (vecka 12)."
+    },
+    {
+     "sit": "Ni köpte biljetterna i sista stund.",
+     "opts": [
+      "Compramos las entradas a última hora.",
+      "Compramos las entradas en última hora.",
+      "Compramos los entradas a última hora."
+     ],
+     "ratt": 0,
+     "why": "A última hora (vecka 10)."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "a lo mejor",
+   "sv": "kanske (+ indikativ)",
+   "ex": "___ vamos al cine esta noche.",
+   "svar": "A lo mejor",
+   "exSv": "Vi kanske går på bio i kväll.",
+   "acc": [
+    "a lo mejor"
+   ]
+  },
+  {
+   "es": "ni siquiera",
+   "sv": "inte ens",
+   "ex": "No he visto ___ el tráiler.",
+   "svar": "ni siquiera",
+   "exSv": "Jag har inte ens sett trailern.",
+   "acc": [
+    "ni siquiera"
+   ]
+  },
+  {
+   "es": "por lo menos",
+   "sv": "åtminstone",
+   "ex": "La peli fue un rollo, pero ___ las palomitas estaban buenas.",
+   "svar": "por lo menos",
+   "exSv": "Filmen var tråkig, men popcornen var åtminstone goda.",
+   "acc": [
+    "por lo menos"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Filmen har premiär i helgen.",
+   "opts": [
+    "El estreno es este fin de semana.",
+    "El taquillazo es este fin de semana.",
+    "La versión es este fin de semana.",
+    "El rollo es este fin de semana."
+   ],
+   "ratt": 0,
+   "why": "Premiär = el estreno."
+  },
+  {
+   "sit": "Berätta inte slutet!",
+   "opts": [
+    "¡No me lo destripes!",
+    "¡No me lo flipes!",
+    "¡No me lo agotes!",
+    "¡No me lo estrenes!"
+   ],
+   "ratt": 0,
+   "why": "Spoila = destripar."
+  },
+  {
+   "sit": "Filmen drog in miljoner.",
+   "opts": [
+    "Fue un taquillazo.",
+    "Fue un estreno de rollo.",
+    "Fue una entrada.",
+    "Fue un destripe."
+   ],
+   "ratt": 0,
+   "why": "Kassasuccé = taquillazo."
+  },
+  {
+   "sit": "Pjäsen var olidligt seg.",
+   "opts": [
+    "Fue un rollo.",
+    "Fue un taquillazo.",
+    "Fue un flipe.",
+    "Fue un estreno."
+   ],
+   "ratt": 0,
+   "why": "Tråkig = ser un rollo."
+  },
+  {
+   "sit": "Du blev helt tagen av showen.",
+   "opts": [
+    "Flipé.",
+    "Destripé.",
+    "Me agoté de rollo.",
+    "Estrené."
+   ],
+   "ratt": 0,
+   "why": "Bli paff = flipar."
+  },
+  {
+   "sit": "Du vill se den på engelska med text.",
+   "opts": [
+    "En versión original.",
+    "En versión doblada original.",
+    "En taquillazo original.",
+    "En estreno original."
+   ],
+   "ratt": 0,
+   "why": "Originalversion = VO."
+  },
+  {
+   "sit": "Det fanns inga biljetter kvar.",
+   "opts": [
+    "Se agotaron las entradas.",
+    "Se destriparon las entradas.",
+    "Se fliparon las entradas.",
+    "Se estrenaron las entradas."
+   ],
+   "ratt": 0,
+   "why": "Sälja slut = agotarse."
+  },
+  {
+   "sit": "Vi kanske går på konsert.",
+   "opts": [
+    "A lo mejor vamos al concierto.",
+    "Ni siquiera vamos al concierto quizá.",
+    "Por lo menos vamos al concierto quizás.",
+    "A lo mejor vayamos al concierto."
+   ],
+   "ratt": 0,
+   "why": "A lo mejor + indikativ."
+  },
+  {
+   "sit": "Du har inte ens hört låten.",
+   "opts": [
+    "Ni siquiera he oído la canción.",
+    "A lo mejor he oído la canción.",
+    "Por lo menos he oído la canción no.",
+    "Ni si quiera he oído la canción."
+   ],
+   "ratt": 0,
+   "why": "Ni siquiera, ett ord."
+  },
+  {
+   "sit": "Åtminstone var biljetterna billiga.",
+   "opts": [
+    "Por lo menos las entradas eran baratas.",
+    "A lo mejor las entradas eran baratas.",
+    "Ni siquiera las entradas eran baratas.",
+    "Por menos las entradas eran baratas."
+   ],
+   "ratt": 0,
+   "why": "Por lo menos = åtminstone."
+  }
+ ]
+}

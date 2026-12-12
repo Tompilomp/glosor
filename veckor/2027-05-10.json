@@ -1,0 +1,633 @@
+{
+ "vecka_start": "2027-05-10",
+ "tema": "Lärande, studier och språk",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "empollar",
+   "sv": "plugga hårt, korvplugga",
+   "ton": "Vardaglig",
+   "reg": "Bokstavligt 'ruva ägg'. 'Un empollón' = plugghäst.",
+   "anv": "Att plugga intensivt, ofta inför prov: 'me pasé el finde empollando'. 'Empollón/empollona' = plugghäst (lite retsamt).",
+   "uttal": "[empoˈʎaɾ] · em-po-JAR",
+   "bojning": "Regelbundet -ar: empollo, empollas; empollé; estoy empollando.",
+   "ex": "Me pasé todo el finde ___ para el examen.",
+   "svar": "empollando",
+   "exSv": "Jag pluggade hela helgen inför provet.",
+   "acc": [
+    "empollando",
+    "empollar"
+   ],
+   "prov": [
+    {
+     "sit": "Du pluggade hela helgen.",
+     "opts": [
+      "Me pasé el finde empollando.",
+      "Me pasé el finde empollado.",
+      "Me pasé el finde a empollar de."
+     ],
+     "ratt": 0,
+     "why": "Pasarse + gerundium."
+    },
+    {
+     "sit": "Hon är en plugghäst.",
+     "opts": [
+      "Es una empollona.",
+      "Es una empollón.",
+      "Está una empollona."
+     ],
+     "ratt": 0,
+     "why": "Femininum: empollona."
+    },
+    {
+     "sit": "Du har pluggat in allt.",
+     "opts": [
+      "Me lo he empollado todo.",
+      "Me lo he empollando todo.",
+      "Lo me he empollado todo."
+     ],
+     "ratt": 0,
+     "why": "Particip; pronomenordning."
+    },
+    {
+     "sit": "Du kom upp tidigt för att plugga.",
+     "opts": [
+      "Madrugué para empollar.",
+      "Madrugé para empollar.",
+      "Madrugué por empollar."
+     ],
+     "ratt": 0,
+     "why": "Madrugar (vecka 10): madrugué."
+    },
+    {
+     "sit": "Han pluggar i sista minuten.",
+     "opts": [
+      "Siempre empolla a última hora.",
+      "Siempre empolla en última hora.",
+      "Siempre empollas a última hora (han)."
+     ],
+     "ratt": 0,
+     "why": "A última hora (vecka 10)."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "chapurrear",
+   "sv": "bryta på (ett språk), prata knaggligt",
+   "ton": "Neutral, ödmjuk",
+   "reg": "Används gärna om sig själv av blygsamhet.",
+   "anv": "Att tala ett språk dåligt men göra sig förstådd: 'chapurreo un poco de alemán'. Ödmjukt sätt att beskriva sin nivå.",
+   "uttal": "[tʃapuˈreaɾ] · tja-pu-rre-AR",
+   "bojning": "Regelbundet -ear: chapurreo, chapurreas, chapurrea; chapurreé; chapurreando.",
+   "ex": "Hablo inglés y ___ un poco de francés.",
+   "svar": "chapurreo",
+   "exSv": "Jag talar engelska och bryter lite på franska.",
+   "acc": [
+    "chapurreo",
+    "chapurrear"
+   ],
+   "prov": [
+    {
+     "sit": "Du kan lite tyska, knaggligt.",
+     "opts": [
+      "Chapurreo un poco de alemán.",
+      "Chapurro un poco de alemán.",
+      "Chapurreo un poco alemán de."
+     ],
+     "ratt": 0,
+     "why": "Chapurreo."
+    },
+    {
+     "sit": "Han bröt på spanska när de träffades.",
+     "opts": [
+      "Cuando nos conocimos chapurreaba español.",
+      "Cuando nos conocimos chapurreó español (länge).",
+      "Cuando nos conocimos chapurreaba el español de."
+     ],
+     "ratt": 0,
+     "why": "Imperfekt för bakgrund."
+    },
+    {
+     "sit": "Hon pratar flytande, bryter inte alls.",
+     "opts": [
+      "No chapurrea, lo habla perfectamente.",
+      "No chapurrea, lo habla perfecto mente.",
+      "No chapurra, lo habla perfectamente."
+     ],
+     "ratt": 0,
+     "why": "Chapurrea."
+    },
+    {
+     "sit": "Du bröt på italienska på resan.",
+     "opts": [
+      "Chapurreé italiano en el viaje.",
+      "Chapurré italiano en el viaje.",
+      "Chapurreí italiano en el viaje."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: chapurreé."
+    },
+    {
+     "sit": "Genom att öva slutade du bryta.",
+     "opts": [
+      "A fuerza de practicar, dejé de chapurrear.",
+      "A fuerza practicar, dejé de chapurrear.",
+      "A fuerza de practicar, dejé chapurrear."
+     ],
+     "ratt": 0,
+     "why": "A fuerza de; dejar de."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "suspender",
+   "sv": "kugga, bli underkänd",
+   "ton": "Neutral",
+   "reg": "Motsats: 'aprobar'. 'Me han suspendido' = de kuggade mig.",
+   "anv": "Att inte klara ett prov: 'he suspendido mates'. Kan också vara läraren som kuggar: 'el profe me suspendió'. Även 'ställa in'.",
+   "uttal": "[suspenˈdeɾ] · sus-pen-DER",
+   "bojning": "Regelbundet -er: suspendo, suspendes; suspendí; he suspendido; que suspenda.",
+   "ex": "He ___ el examen de conducir otra vez.",
+   "svar": "suspendido",
+   "exSv": "Jag har kuggat uppkörningen igen.",
+   "acc": [
+    "suspendido",
+    "suspender"
+   ],
+   "prov": [
+    {
+     "sit": "Du kuggade uppkörningen.",
+     "opts": [
+      "He suspendido el examen de conducir.",
+      "He suspendido en el examen de conducir.",
+      "He suspendo el examen de conducir."
+     ],
+     "ratt": 0,
+     "why": "Suspender + objekt."
+    },
+    {
+     "sit": "Läraren kuggade dig.",
+     "opts": [
+      "El profe me suspendió.",
+      "El profe me suspendí.",
+      "El profe me suspendía (en gång)."
+     ],
+     "ratt": 0,
+     "why": "Preteritum tredje person."
+    },
+    {
+     "sit": "Du klarade allt.",
+     "opts": [
+      "Lo he aprobado todo.",
+      "Lo he aprobado toda.",
+      "Lo he probado todo."
+     ],
+     "ratt": 0,
+     "why": "Aprobar, inte probar."
+    },
+    {
+     "sit": "Matchen ställdes in pga regn.",
+     "opts": [
+      "Suspendieron el partido por la lluvia.",
+      "Suspendieron el partido para la lluvia.",
+      "Suspendiero el partido por la lluvia."
+     ],
+     "ratt": 0,
+     "why": "Por = orsak."
+    },
+    {
+     "sit": "Du är rädd att kugga.",
+     "opts": [
+      "Tengo miedo de suspender.",
+      "Tengo miedo a suspendo.",
+      "Tengo miedo de que suspender."
+     ],
+     "ratt": 0,
+     "why": "Miedo de + infinitiv."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "quedarse en blanco",
+   "sv": "få blackout, bli helt tom",
+   "ton": "Neutral",
+   "reg": "Om att plötsligt inte minnas något.",
+   "anv": "Att plötsligt bli tom i huvudet, t.ex. på ett prov eller mitt i en mening: 'me quedé en blanco'.",
+   "uttal": "[keˈðaɾse em ˈblaŋko] · ke-DAR-se em BLANG-ko",
+   "bojning": "Regelbundet reflexivt: me quedo, te quedas; me quedé; se quedó.",
+   "ex": "En el examen me quedé en ___.",
+   "svar": "blanco",
+   "exSv": "På provet blev jag helt tom.",
+   "acc": [
+    "blanco",
+    "quedarse en blanco"
+   ],
+   "prov": [
+    {
+     "sit": "Du blev helt tom på provet.",
+     "opts": [
+      "Me quedé en blanco en el examen.",
+      "Quedé en blanco en el examen.",
+      "Me quedé a blanco en el examen."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt; en blanco."
+    },
+    {
+     "sit": "Hon blev tom mitt i talet.",
+     "opts": [
+      "Se quedó en blanco en mitad del discurso.",
+      "Se quedó en blanca en mitad del discurso.",
+      "Se quedó en blanco en mitad de discurso el."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt: en blanco."
+    },
+    {
+     "sit": "Du hoppas att du inte blir tom.",
+     "opts": [
+      "Ojalá no me quede en blanco.",
+      "Ojalá no me quedo en blanco.",
+      "Ojalá no quede en blanco me."
+     ],
+     "ratt": 0,
+     "why": "Ojalá + subjunktiv."
+    },
+    {
+     "sit": "Du kommer inte på ordet, det ligger på tungan.",
+     "opts": [
+      "Me he quedado en blanco, lo tengo en la punta de la lengua.",
+      "Me he quedado en blanco, lo tengo a la punta de la lengua.",
+      "Me he quedado en blanco, lo tengo en la punta del lengua."
+     ],
+     "ratt": 0,
+     "why": "En la punta de la lengua."
+    },
+    {
+     "sit": "Du var trött och blev tom.",
+     "opts": [
+      "Estaba agotado y me quedé en blanco.",
+      "Era agotado y me quedé en blanco.",
+      "Estaba agotado y me quedaba en blanco (en gång)."
+     ],
+     "ratt": 0,
+     "why": "Agotado (vecka 21)."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "la chuleta",
+   "sv": "fusklapp",
+   "ton": "Vardaglig",
+   "reg": "Också 'kotlett'. 'Copiar' = fuska på prov.",
+   "anv": "En lapp med anteckningar för att fuska på prov: 'le pillaron con una chuleta'. Samma ord som kotlett.",
+   "uttal": "[tʃuˈleta] · tju-LE-ta",
+   "bojning": "Substantiv, femininum: la chuleta, las chuletas.",
+   "ex": "Lo pillaron con una ___ en el estuche.",
+   "svar": "chuleta",
+   "exSv": "De tog honom med en fusklapp i pennskrinet.",
+   "acc": [
+    "chuleta",
+    "la chuleta"
+   ],
+   "prov": [
+    {
+     "sit": "Han åkte fast med fusklapp.",
+     "opts": [
+      "Lo pillaron con una chuleta.",
+      "Lo pillaron con un chuleto.",
+      "Lo pillaron para una chuleta."
+     ],
+     "ratt": 0,
+     "why": "Femininum; con."
+    },
+    {
+     "sit": "Du fuskade aldrig.",
+     "opts": [
+      "Nunca copié en un examen.",
+      "Nunca copiaba en un examen (en gång).",
+      "Nunca copié a un examen."
+     ],
+     "ratt": 0,
+     "why": "Copiar = fuska."
+    },
+    {
+     "sit": "Hon skrev fusklappar.",
+     "opts": [
+      "Hacía chuletas para todo.",
+      "Hacía chuletos para todo.",
+      "Hacía chuletas por todo."
+     ],
+     "ratt": 0,
+     "why": "Plural femininum."
+    },
+    {
+     "sit": "Lammkotletter till middag.",
+     "opts": [
+      "Chuletas de cordero para cenar.",
+      "Chuletas del cordero para cenar.",
+      "Chuletas de cordero por cenar."
+     ],
+     "ratt": 0,
+     "why": "Chuleta = kotlett."
+    },
+    {
+     "sit": "Han är en plugghäst, behöver ingen fusklapp.",
+     "opts": [
+      "Es un empollón, no necesita chuletas.",
+      "Es un empollón, no necesita chuletos.",
+      "Es un empollón, no necesite chuletas."
+     ],
+     "ratt": 0,
+     "why": "Empollón."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "meter la pata",
+   "sv": "trampa i klaveret, göra bort sig",
+   "ton": "Vardaglig",
+   "reg": "'¡Qué metedura de pata!' = vilken blunder.",
+   "anv": "Att säga eller göra något pinsamt eller fel: 'metí la pata con su madre'. Mycket vanligt.",
+   "uttal": "[meˈteɾ la ˈpata] · me-TER la PA-ta",
+   "bojning": "Regelbundet -er: meto la pata; metí la pata; he metido la pata.",
+   "ex": "Creo que he ___ la pata con su madre.",
+   "svar": "metido",
+   "exSv": "Jag tror att jag har trampat i klaveret med hennes mamma.",
+   "acc": [
+    "metido",
+    "meter la pata"
+   ],
+   "prov": [
+    {
+     "sit": "Du trampade i klaveret.",
+     "opts": [
+      "Metí la pata.",
+      "Metí el pie.",
+      "Me metí la pata."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck."
+    },
+    {
+     "sit": "Vilken blunder!",
+     "opts": [
+      "¡Qué metedura de pata!",
+      "¡Qué metida de pata!",
+      "¡Qué meter la pata!"
+     ],
+     "ratt": 0,
+     "why": "Metedura de pata."
+    },
+    {
+     "sit": "Du hoppas att du inte gör bort dig.",
+     "opts": [
+      "Espero no meter la pata.",
+      "Espero no meto la pata.",
+      "Espero que no meter la pata."
+     ],
+     "ratt": 0,
+     "why": "Esperar + infinitiv."
+    },
+    {
+     "sit": "Du sa fel ord på spanska.",
+     "opts": [
+      "Metí la pata con una palabra.",
+      "Metí la pata a una palabra.",
+      "Metí las patas con una palabra."
+     ],
+     "ratt": 0,
+     "why": "Singular pata."
+    },
+    {
+     "sit": "Du ber om ursäkt, ni blir sams.",
+     "opts": [
+      "Metí la pata, pero hicimos las paces.",
+      "Metí la pata, pero hacimos las paces.",
+      "Metí la pata, pero hicimos la paz."
+     ],
+     "ratt": 0,
+     "why": "Hacer las paces (vecka 1)."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "hablar por los codos",
+   "sv": "prata hål i huvudet på folk",
+   "ton": "Vardaglig",
+   "reg": "Bokstavligt 'prata med armbågarna'.",
+   "anv": "Om någon som pratar oavbrutet: 'mi abuela habla por los codos'. Skämtsamt, ibland lite kritiskt.",
+   "uttal": "[aˈβlaɾ poɾ los ˈkoðos] · a-BLAR por los KO-dos",
+   "bojning": "Regelbundet: habla por los codos; hablaba por los codos.",
+   "ex": "Tu prima habla por los ___.",
+   "svar": "codos",
+   "exSv": "Din kusin pratar oavbrutet.",
+   "acc": [
+    "codos",
+    "hablar por los codos"
+   ],
+   "prov": [
+    {
+     "sit": "Mormor pratar oavbrutet.",
+     "opts": [
+      "Mi abuela habla por los codos.",
+      "Mi abuela habla con los codos.",
+      "Mi abuela habla por las codas."
+     ],
+     "ratt": 0,
+     "why": "Por los codos."
+    },
+    {
+     "sit": "Han är en riktig pratkvarn.",
+     "opts": [
+      "Habla por los codos.",
+      "Habla por el codo.",
+      "Hablan por los codos (han)."
+     ],
+     "ratt": 0,
+     "why": "Plural codos."
+    },
+    {
+     "sit": "Du kommer inte till tals.",
+     "opts": [
+      "Habla por los codos y no me deja hablar.",
+      "Habla por los codos y no me deja a hablar.",
+      "Habla por los codos y no me deje hablar."
+     ],
+     "ratt": 0,
+     "why": "Dejar + infinitiv."
+    },
+    {
+     "sit": "Han är en pratkvarn och tjatig.",
+     "opts": [
+      "Habla por los codos y es un pesado.",
+      "Habla por los codos y está un pesado.",
+      "Habla por los codos y es una pesada (han)."
+     ],
+     "ratt": 0,
+     "why": "Ser un pesado (vecka 5)."
+    },
+    {
+     "sit": "Som barn pratade du jättemycket.",
+     "opts": [
+      "De pequeño hablaba por los codos.",
+      "De pequeño hablé por los codos (länge).",
+      "De pequeño hablaba para los codos."
+     ],
+     "ratt": 0,
+     "why": "Imperfekt för vana."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "a fuerza de",
+   "sv": "genom att (hela tiden)",
+   "ex": "___ practicar, ya hablo sin pensar.",
+   "svar": "A fuerza de",
+   "exSv": "Genom att öva hela tiden pratar jag nu utan att tänka.",
+   "acc": [
+    "a fuerza de"
+   ]
+  },
+  {
+   "es": "puesto que",
+   "sv": "eftersom (formellt)",
+   "ex": "No hubo clase, ___ el profe estaba enfermo.",
+   "svar": "puesto que",
+   "exSv": "Det blev ingen lektion, eftersom läraren var sjuk.",
+   "acc": [
+    "puesto que"
+   ]
+  },
+  {
+   "es": "con lo que",
+   "sv": "vilket gör att",
+   "ex": "Me quedé dormido, ___ llegué tarde al examen.",
+   "svar": "con lo que",
+   "exSv": "Jag försov mig, vilket gjorde att jag kom sent till provet.",
+   "acc": [
+    "con lo que"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Du pluggar hela natten inför provet.",
+   "opts": [
+    "Estoy empollando.",
+    "Estoy chapurreando.",
+    "Estoy suspendiendo.",
+    "Estoy metiendo la chuleta."
+   ],
+   "ratt": 0,
+   "why": "Plugga hårt = empollar."
+  },
+  {
+   "sit": "Du kan lite portugisiska, knaggligt.",
+   "opts": [
+    "Chapurreo portugués.",
+    "Empollo portugués de oído.",
+    "Suspendo portugués.",
+    "Hablo portugués por los codos."
+   ],
+   "ratt": 0,
+   "why": "Bryta = chapurrear."
+  },
+  {
+   "sit": "Du blev underkänd i fysik.",
+   "opts": [
+    "Suspendí física.",
+    "Empollé física.",
+    "Chapurreé física.",
+    "Me quedé física en blanco."
+   ],
+   "ratt": 0,
+   "why": "Kugga = suspender."
+  },
+  {
+   "sit": "Du minns plötsligt ingenting.",
+   "opts": [
+    "Me quedé en blanco.",
+    "Me quedé en chuleta.",
+    "Me quedé por los codos.",
+    "Me quedé en pata."
+   ],
+   "ratt": 0,
+   "why": "Bli tom = quedarse en blanco."
+  },
+  {
+   "sit": "Han hade fusklapp i fickan.",
+   "opts": [
+    "Llevaba una chuleta.",
+    "Llevaba un empollón.",
+    "Llevaba una pata.",
+    "Llevaba un codo."
+   ],
+   "ratt": 0,
+   "why": "Fusklapp = la chuleta."
+  },
+  {
+   "sit": "Du sa något dumt till svärmor.",
+   "opts": [
+    "Metí la pata.",
+    "Metí los codos.",
+    "Metí la chuleta.",
+    "Metí el blanco."
+   ],
+   "ratt": 0,
+   "why": "Göra bort sig = meter la pata."
+  },
+  {
+   "sit": "Kusinen pratar oavbrutet.",
+   "opts": [
+    "Habla por los codos.",
+    "Habla por la pata.",
+    "Habla en blanco.",
+    "Habla chapurreando los codos."
+   ],
+   "ratt": 0,
+   "why": "Prata mycket = por los codos."
+  },
+  {
+   "sit": "Genom att läsa mycket lärde du dig.",
+   "opts": [
+    "A fuerza de leer, aprendí.",
+    "Puesto que de leer, aprendí.",
+    "Con lo que leer, aprendí.",
+    "A fuerza leer, aprendí."
+   ],
+   "ratt": 0,
+   "why": "A fuerza de + infinitiv."
+  },
+  {
+   "sit": "Ingen lektion, eftersom det var helgdag.",
+   "opts": [
+    "No hubo clase, puesto que era festivo.",
+    "No hubo clase, a fuerza de era festivo.",
+    "No hubo clase, puesto de que era festivo.",
+    "No hubo clase, con lo que de festivo."
+   ],
+   "ratt": 0,
+   "why": "Puesto que = eftersom."
+  },
+  {
+   "sit": "Du missade bussen, vilket gjorde att du kom sent.",
+   "opts": [
+    "Perdí el bus, con lo que llegué tarde.",
+    "Perdí el bus, a fuerza de llegué tarde.",
+    "Perdí el bus, puesto llegué tarde.",
+    "Perdí el bus, con que lo llegué tarde."
+   ],
+   "ratt": 0,
+   "why": "Con lo que = vilket gör att."
+  }
+ ]
+}

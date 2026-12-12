@@ -1,0 +1,637 @@
+{
+ "vecka_start": "2027-04-12",
+ "tema": "Familj och svärfamilj",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "los suegros",
+   "sv": "svärföräldrarna",
+   "ton": "Neutral",
+   "reg": "El suegro, la suegra; 'la familia política' = ingifta släktingar.",
+   "anv": "Svärföräldrarna (även om man inte är gift kallas partnerns föräldrar ofta så). 'La familia política' = den ingifta familjen. Klassiskt skämtämne.",
+   "uttal": "[ˈsweɣɾos] · SUE-gros",
+   "bojning": "Substantiv: el suegro, la suegra, los suegros (båda).",
+   "ex": "Este domingo comemos en casa de mis ___.",
+   "svar": "suegros",
+   "exSv": "På söndag äter vi hos mina svärföräldrar.",
+   "acc": [
+    "suegros",
+    "los suegros"
+   ],
+   "prov": [
+    {
+     "sit": "Ni äter hos svärföräldrarna.",
+     "opts": [
+      "Comemos en casa de mis suegros.",
+      "Comemos en casa de mis suegras (båda).",
+      "Comemos a casa de mis suegros."
+     ],
+     "ratt": 0,
+     "why": "Los suegros = båda; en casa de."
+    },
+    {
+     "sit": "Din svärmor är trevlig.",
+     "opts": [
+      "Mi suegra es majísima.",
+      "Mi suegra está majísima.",
+      "Mi suegro es majísima."
+     ],
+     "ratt": 0,
+     "why": "Majo (vecka 5)."
+    },
+    {
+     "sit": "Den ingifta familjen.",
+     "opts": [
+      "La familia política es enorme.",
+      "La familia política son enorme.",
+      "El familia política es enorme."
+     ],
+     "ratt": 0,
+     "why": "Singular."
+    },
+    {
+     "sit": "Svärmor skickar hem mat.",
+     "opts": [
+      "Mi suegra siempre me da tápers.",
+      "Mi suegra siempre me da táperes.",
+      "Mi suegra siempre me dé tápers."
+     ],
+     "ratt": 0,
+     "why": "Táper (vecka 4)."
+    },
+    {
+     "sit": "Svärmor pratar som om du vore hennes son.",
+     "opts": [
+      "Me habla como si fuera su hijo.",
+      "Me habla como si soy su hijo.",
+      "Me habla como si sea su hijo."
+     ],
+     "ratt": 0,
+     "why": "Como si + imperfekt subjunktiv."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "el cuñado",
+   "sv": "svåger; besserwisser (skämt)",
+   "ton": "Neutral / ironisk",
+   "reg": "I Spanien har 'cuñado' fått betydelsen besserwisser; 'cuñadismo'.",
+   "anv": "Svåger. I Spanien har ordet också blivit ett skämt om typen som vet allt bäst vid julbordet: 'no seas cuñado', 'eso es puro cuñadismo'.",
+   "uttal": "[kuˈɲaðo] · ku-NJA-do",
+   "bojning": "Substantiv: el cuñado, la cuñada, los cuñados. Cuñadismo, maskulinum.",
+   "ex": "Mi ___ siempre sabe más que nadie de todo.",
+   "svar": "cuñado",
+   "exSv": "Min svåger vet alltid mer än alla om allt.",
+   "acc": [
+    "cuñado",
+    "cunado",
+    "el cuñado",
+    "el cunado"
+   ],
+   "prov": [
+    {
+     "sit": "Din svåger vet allt bäst.",
+     "opts": [
+      "Mi cuñado siempre lo sabe todo.",
+      "Mi cuñado siempre sabe lo todo.",
+      "Mi cuñada siempre lo sabe todo (om honom)."
+     ],
+     "ratt": 0,
+     "why": "Lo sabe todo."
+    },
+    {
+     "sit": "Var inte en besserwisser.",
+     "opts": [
+      "No seas cuñado.",
+      "No eres cuñado.",
+      "No estés cuñado."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ: no seas."
+    },
+    {
+     "sit": "Det där är typisk besserwisser-attityd.",
+     "opts": [
+      "Eso es puro cuñadismo.",
+      "Eso es pura cuñadismo.",
+      "Eso está puro cuñadismo."
+     ],
+     "ratt": 0,
+     "why": "Puro + maskulinum."
+    },
+    {
+     "sit": "Din svägerska.",
+     "opts": [
+      "Mi cuñada vive en Sevilla.",
+      "Mi cuñado vive en Sevilla (om henne).",
+      "Mi cuñada vive a Sevilla."
+     ],
+     "ratt": 0,
+     "why": "Kongruens; vivir en."
+    },
+    {
+     "sit": "Svågern går som botgörare.",
+     "opts": [
+      "Mi cuñado sale de nazareno.",
+      "Mi cuñado sale como nazareno de.",
+      "Mi cuñado sale de nazarena."
+     ],
+     "ratt": 0,
+     "why": "Nazareno (vecka 15)."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "llevarse bien con alguien",
+   "sv": "komma bra överens med någon",
+   "ton": "Positiv",
+   "reg": "Motsats: 'llevarse mal'; 'llevarse fatal'.",
+   "anv": "Att ha en bra relation till någon: 'me llevo muy bien con mi suegro'. Motsats: 'llevarse mal/fatal'. Alltid reflexivt.",
+   "uttal": "[ʎeˈβaɾse ˈβjen] · je-BAR-se BJEN",
+   "bojning": "Regelbundet reflexivt: me llevo, te llevas, se lleva, nos llevamos, os lleváis; me llevé; me llevaba.",
+   "ex": "Me ___ genial con tu hermano.",
+   "svar": "llevo",
+   "exSv": "Jag kommer jättebra överens med din bror.",
+   "acc": [
+    "llevo",
+    "llevarse bien con alguien"
+   ],
+   "prov": [
+    {
+     "sit": "Du kommer bra överens med svärfar.",
+     "opts": [
+      "Me llevo muy bien con mi suegro.",
+      "Llevo muy bien con mi suegro.",
+      "Me llevo muy bueno con mi suegro."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt; bien."
+    },
+    {
+     "sit": "De kommer dåligt överens.",
+     "opts": [
+      "Se llevan fatal.",
+      "Llevan fatal.",
+      "Se lleva fatal (de två)."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt plural."
+    },
+    {
+     "sit": "Ni kom alltid bra överens.",
+     "opts": [
+      "Siempre nos hemos llevado bien.",
+      "Siempre hemos llevado bien.",
+      "Siempre nos hemos llevados bien."
+     ],
+     "ratt": 0,
+     "why": "Particip oböjligt."
+    },
+    {
+     "sit": "Förutom svågern kommer du överens med alla.",
+     "opts": [
+      "Aparte de mi cuñado, me llevo bien con todos.",
+      "Aparte mi cuñado, me llevo bien con todos.",
+      "Aparte de mi cuñado, llevo bien con todos."
+     ],
+     "ratt": 0,
+     "why": "Aparte de."
+    },
+    {
+     "sit": "Du hoppas att de kommer överens.",
+     "opts": [
+      "Espero que se lleven bien.",
+      "Espero que se llevan bien.",
+      "Espero que lleven bien."
+     ],
+     "ratt": 0,
+     "why": "Esperar que + subjunktiv."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "parecerse a alguien",
+   "sv": "likna någon",
+   "ton": "Neutral",
+   "reg": "'Se parece a su madre' = hon liknar sin mamma.",
+   "anv": "Att vara lik någon till utseende eller sätt: 'te pareces a tu padre'. Utan 'se' betyder parecer 'verka'.",
+   "uttal": "[paɾeˈθeɾse] · pa-re-THER-se",
+   "bojning": "c→zc i första person: me parezco, te pareces, se parece; me parecí; que me parezca.",
+   "ex": "Cada día te ___ más a tu madre.",
+   "svar": "pareces",
+   "exSv": "För varje dag liknar du din mamma mer.",
+   "acc": [
+    "pareces",
+    "parecerse a alguien"
+   ],
+   "prov": [
+    {
+     "sit": "Du liknar din pappa.",
+     "opts": [
+      "Me parezco a mi padre.",
+      "Me parezo a mi padre.",
+      "Parezco a mi padre."
+     ],
+     "ratt": 0,
+     "why": "Me parezco, reflexivt."
+    },
+    {
+     "sit": "Hon liknar sin mamma.",
+     "opts": [
+      "Se parece a su madre.",
+      "Parece a su madre.",
+      "Se parece con su madre."
+     ],
+     "ratt": 0,
+     "why": "Parecerse a."
+    },
+    {
+     "sit": "Syskonen liknar varandra.",
+     "opts": [
+      "Los hermanos se parecen mucho.",
+      "Los hermanos parecen mucho.",
+      "Los hermanos se parece mucho."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt plural."
+    },
+    {
+     "sit": "Han verkar trött (annan betydelse).",
+     "opts": [
+      "Parece cansado.",
+      "Se parece cansado.",
+      "Parece a cansado."
+     ],
+     "ratt": 0,
+     "why": "Parecer utan se = verka."
+    },
+    {
+     "sit": "Du hoppas att barnet liknar henne.",
+     "opts": [
+      "Ojalá se parezca a ti.",
+      "Ojalá se parece a ti.",
+      "Ojalá parezca a ti."
+     ],
+     "ratt": 0,
+     "why": "Ojalá + subjunktiv."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "malcriar",
+   "sv": "skämma bort (barn)",
+   "ton": "Negativ",
+   "reg": "'Un niño malcriado'. Starkare än mimar.",
+   "anv": "Att uppfostra dåligt genom att ge efter för allt: 'los abuelos lo malcrían'. Mer negativt än mimar (vecka 1), som är ömt.",
+   "uttal": "[malkɾiˈaɾ] · mal-kri-AR",
+   "bojning": "Betonat í: malcrío, malcrías, malcría, malcriamos, malcriáis, malcrían; malcrié; que malcríe; malcriado.",
+   "ex": "Los abuelos lo ___ todo el día.",
+   "svar": "malcrían",
+   "exSv": "Morföräldrarna skämmer bort honom hela dagen.",
+   "acc": [
+    "malcrían",
+    "malcrian",
+    "malcriar"
+   ],
+   "prov": [
+    {
+     "sit": "Farföräldrarna skämmer bort barnet.",
+     "opts": [
+      "Los abuelos lo malcrían.",
+      "Los abuelos lo malcrian.",
+      "Los abuelos le malcrían a él lo."
+     ],
+     "ratt": 0,
+     "why": "Accent: malcrían."
+    },
+    {
+     "sit": "Han är bortskämd.",
+     "opts": [
+      "Es un niño malcriado.",
+      "Es un niño malcriando.",
+      "Está un niño malcriado."
+     ],
+     "ratt": 0,
+     "why": "Particip."
+    },
+    {
+     "sit": "Skillnaden mot mimar.",
+     "opts": [
+      "Mimar es con cariño; malcriar es pasarse.",
+      "Mimar es con cariño; malcriar es pasar.",
+      "Mimar es con cariño; malcriar está pasarse."
+     ],
+     "ratt": 0,
+     "why": "Mimar (vecka 1) är ömt."
+    },
+    {
+     "sit": "Du ber henne inte skämma bort honom.",
+     "opts": [
+      "No lo malcríes.",
+      "No lo malcrías.",
+      "No lo malcrees."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ: no malcríes."
+    },
+    {
+     "sit": "Ni har skämt bort hunden.",
+     "opts": [
+      "Hemos malcriado al perro.",
+      "Hemos malcriados al perro.",
+      "Hemos malcriado el perro a."
+     ],
+     "ratt": 0,
+     "why": "Personligt a till djur man är fäst vid."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "el benjamín",
+   "sv": "yngsta barnet i familjen",
+   "ton": "Positiv",
+   "reg": "Även 'la benjamina'.",
+   "anv": "Det yngsta barnet eller den yngsta i en grupp: 'soy el benjamín de la familia'. Ofta med lite skämt om att vara bortskämd.",
+   "uttal": "[beŋxaˈmin] · beng-cha-MIN",
+   "bojning": "Substantiv: el benjamín, la benjamina, los benjamines.",
+   "ex": "Como es la ___, todos la miman.",
+   "svar": "benjamina",
+   "exSv": "Eftersom hon är yngst skämmer alla bort henne.",
+   "acc": [
+    "benjamina",
+    "el benjamín",
+    "el benjamin"
+   ],
+   "prov": [
+    {
+     "sit": "Du är yngst.",
+     "opts": [
+      "Soy el benjamín de la familia.",
+      "Estoy el benjamín de la familia.",
+      "Soy la benjamín de la familia."
+     ],
+     "ratt": 0,
+     "why": "Ser; maskulinum om man."
+    },
+    {
+     "sit": "Hon är yngst.",
+     "opts": [
+      "Es la benjamina.",
+      "Es el benjamín (om henne).",
+      "Es la benjamín."
+     ],
+     "ratt": 0,
+     "why": "Femininform benjamina."
+    },
+    {
+     "sit": "Eftersom hon är yngst skäms hon bort.",
+     "opts": [
+      "Como es la benjamina, todos la miman.",
+      "Como es la benjamina, todos le miman a ella la.",
+      "Como sea la benjamina, todos la miman."
+     ],
+     "ratt": 0,
+     "why": "Como (vecka 5) + indikativ."
+    },
+    {
+     "sit": "Yngst i laget.",
+     "opts": [
+      "Es el benjamín del equipo.",
+      "Es el benjamín de la equipo.",
+      "Es benjamín del equipo el."
+     ],
+     "ratt": 0,
+     "why": "El equipo."
+    },
+    {
+     "sit": "Plural.",
+     "opts": [
+      "Los benjamines siempre se salen con la suya.",
+      "Los benjamínes siempre se salen con la suya.",
+      "Los benjamines siempre salen con la suya se."
+     ],
+     "ratt": 0,
+     "why": "Pluralen saknar accent."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "la oveja negra",
+   "sv": "det svarta fåret",
+   "ton": "Negativ, skämtsam",
+   "reg": "Samma bild som på svenska.",
+   "anv": "Den i familjen som avviker eller anses ha misslyckats: 'soy la oveja negra de la familia'. Alltid femininum, även om en man.",
+   "uttal": "[oˈβexa ˈneɣɾa] · o-BE-cha NE-gra",
+   "bojning": "Substantiv, femininum: la oveja negra (även om man).",
+   "ex": "Mi primo es la ___ de la familia.",
+   "svar": "oveja negra",
+   "exSv": "Min kusin är familjens svarta får.",
+   "acc": [
+    "oveja negra",
+    "la oveja negra"
+   ],
+   "prov": [
+    {
+     "sit": "Din kusin är det svarta fåret.",
+     "opts": [
+      "Mi primo es la oveja negra.",
+      "Mi primo es el oveja negro.",
+      "Mi primo está la oveja negra."
+     ],
+     "ratt": 0,
+     "why": "Alltid femininum."
+    },
+    {
+     "sit": "Du skämtar om dig själv.",
+     "opts": [
+      "Yo siempre he sido la oveja negra.",
+      "Yo siempre he estado la oveja negra.",
+      "Yo siempre he sido el oveja negra."
+     ],
+     "ratt": 0,
+     "why": "Ser; femininum."
+    },
+    {
+     "sit": "Han slutade vara det svarta fåret.",
+     "opts": [
+      "Dejó de ser la oveja negra.",
+      "Dejó ser la oveja negra.",
+      "Dejó de estar la oveja negra."
+     ],
+     "ratt": 0,
+     "why": "Dejar de + ser."
+    },
+    {
+     "sit": "Han är arbetslös och det svarta fåret.",
+     "opts": [
+      "Está en paro y es la oveja negra.",
+      "Es en paro y es la oveja negra.",
+      "Está en paro y está la oveja negra."
+     ],
+     "ratt": 0,
+     "why": "En paro (vecka 12)."
+    },
+    {
+     "sit": "När allt kommer omkring är han familj.",
+     "opts": [
+      "Al fin y al cabo, la oveja negra también es familia.",
+      "Al fin y al cabo, el oveja negro también es familia.",
+      "Al fin al cabo, la oveja negra también es familia."
+     ],
+     "ratt": 0,
+     "why": "Al fin y al cabo."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "al fin y al cabo",
+   "sv": "när allt kommer omkring",
+   "ex": "Discutimos mucho, pero ___ somos familia.",
+   "svar": "al fin y al cabo",
+   "exSv": "Vi bråkar mycket, men när allt kommer omkring är vi familj.",
+   "acc": [
+    "al fin y al cabo"
+   ]
+  },
+  {
+   "es": "aparte de",
+   "sv": "förutom",
+   "ex": "___ mi cuñado, todos son majos.",
+   "svar": "Aparte de",
+   "exSv": "Förutom min svåger är alla trevliga.",
+   "acc": [
+    "aparte de"
+   ]
+  },
+  {
+   "es": "como si",
+   "sv": "som om (+ imperfekt subjunktiv)",
+   "ex": "Mi suegra me habla ___ fuera su hijo.",
+   "svar": "como si",
+   "exSv": "Min svärmor pratar med mig som om jag vore hennes son.",
+   "acc": [
+    "como si"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Ni äter hos hennes föräldrar.",
+   "opts": [
+    "Comemos con mis suegros.",
+    "Comemos con mis cuñados de suegra.",
+    "Comemos con la oveja negra suegra.",
+    "Comemos con el benjamín suegro."
+   ],
+   "ratt": 0,
+   "why": "Svärföräldrar = suegros."
+  },
+  {
+   "sit": "Hennes bror vet alltid bäst.",
+   "opts": [
+    "Mi cuñado lo sabe todo.",
+    "Mi benjamín lo sabe todo de cuñado.",
+    "Mi suegra lo sabe todo cuñadismo.",
+    "Mi oveja lo sabe todo."
+   ],
+   "ratt": 0,
+   "why": "Svåger = cuñado."
+  },
+  {
+   "sit": "Du och svärfar har det bra ihop.",
+   "opts": [
+    "Me llevo bien con mi suegro.",
+    "Me parezco bien con mi suegro.",
+    "Me malcrío bien con mi suegro.",
+    "Me benjamín bien con mi suegro."
+   ],
+   "ratt": 0,
+   "why": "Komma överens = llevarse bien."
+  },
+  {
+   "sit": "Hon är lik sin mamma.",
+   "opts": [
+    "Se parece a su madre.",
+    "Se lleva a su madre.",
+    "Se malcría a su madre.",
+    "Se cuñada a su madre."
+   ],
+   "ratt": 0,
+   "why": "Likna = parecerse a."
+  },
+  {
+   "sit": "Morföräldrarna ger barnet allt.",
+   "opts": [
+    "Lo malcrían.",
+    "Lo parecen.",
+    "Lo llevan bien.",
+    "Lo benjamín."
+   ],
+   "ratt": 0,
+   "why": "Skämma bort = malcriar."
+  },
+  {
+   "sit": "Hon är yngst av syskonen.",
+   "opts": [
+    "Es la benjamina.",
+    "Es la oveja negra de edad.",
+    "Es la suegra.",
+    "Es la cuñada pequeña de malcriar."
+   ],
+   "ratt": 0,
+   "why": "Yngst = benjamín/benjamina."
+  },
+  {
+   "sit": "Kusinen som alltid ställer till det.",
+   "opts": [
+    "Es la oveja negra.",
+    "Es el benjamín negro.",
+    "Es el cuñado negro.",
+    "Es la suegra negra."
+   ],
+   "ratt": 0,
+   "why": "Svarta fåret = la oveja negra."
+  },
+  {
+   "sit": "Ni bråkar men är familj.",
+   "opts": [
+    "Al fin y al cabo, somos familia.",
+    "Aparte de, somos familia.",
+    "Como si somos familia.",
+    "Al fin y cabo, somos familia."
+   ],
+   "ratt": 0,
+   "why": "Al fin y al cabo."
+  },
+  {
+   "sit": "Förutom svågern är alla trevliga.",
+   "opts": [
+    "Aparte de mi cuñado, todos son majos.",
+    "Al fin y al cabo mi cuñado, todos son majos.",
+    "Como si mi cuñado, todos son majos.",
+    "Aparte mi cuñado de, todos son majos."
+   ],
+   "ratt": 0,
+   "why": "Aparte de = förutom."
+  },
+  {
+   "sit": "Hon pratar som om hon vore din mamma.",
+   "opts": [
+    "Me habla como si fuera mi madre.",
+    "Me habla como si es mi madre.",
+    "Me habla como si sea mi madre.",
+    "Me habla como si fuese mi suegra madre de."
+   ],
+   "ratt": 0,
+   "why": "Como si + imperfekt subjunktiv."
+  }
+ ]
+}

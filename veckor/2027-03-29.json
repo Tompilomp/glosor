@@ -1,0 +1,632 @@
+{
+ "vecka_start": "2027-03-29",
+ "tema": "Mobil, sociala medier och chattslang",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "el wasap",
+   "sv": "WhatsApp-meddelande",
+   "ton": "Neutral, vardaglig",
+   "reg": "RAE/Fundéu godkänner 'wasap' och verbet 'wasapear'.",
+   "anv": "Ett meddelande på WhatsApp: 'te mando un wasap'. Fundéu rekommenderar stavningen wasap (plural wasaps) och verbet wasapear.",
+   "uttal": "[waˈsap] · ua-SAP",
+   "bojning": "Substantiv, maskulinum: el wasap, los wasaps. Wasapear: wasapeo, wasapeas; wasapeé.",
+   "ex": "Cuando llegues, mándame un ___.",
+   "svar": "wasap",
+   "exSv": "När du kommer fram, skicka ett WhatsApp till mig.",
+   "acc": [
+    "wasap",
+    "el wasap"
+   ],
+   "prov": [
+    {
+     "sit": "Du ber henne skicka ett meddelande.",
+     "opts": [
+      "Mándame un wasap cuando llegues.",
+      "Mándame un wasap cuando llegas.",
+      "Mándame una wasap cuando llegues."
+     ],
+     "ratt": 0,
+     "why": "Cuando + subjunktiv om framtid."
+    },
+    {
+     "sit": "Du fick många meddelanden.",
+     "opts": [
+      "Tengo veinte wasaps sin leer.",
+      "Tengo veinte wasapes sin leer.",
+      "Tengo veinte wasaps sin leído."
+     ],
+     "ratt": 0,
+     "why": "Plural wasaps; sin + infinitiv."
+    },
+    {
+     "sit": "Ni chattar hela dagen.",
+     "opts": [
+      "Nos pasamos el día wasapeando.",
+      "Nos pasamos el día wasapeado.",
+      "Pasamos nos el día wasapeando."
+     ],
+     "ratt": 0,
+     "why": "Gerundium."
+    },
+    {
+     "sit": "Du skickade ett meddelande för säkerhets skull.",
+     "opts": [
+      "Te mandé un wasap por si acaso.",
+      "Te mandé un wasap para si acaso.",
+      "Te mandé una wasap por si acaso."
+     ],
+     "ratt": 0,
+     "why": "Por si acaso (vecka 9)."
+    },
+    {
+     "sit": "Formellt: skicka ett meddelande.",
+     "opts": [
+      "Le enviaré un mensaje.",
+      "Le enviaré un wasap, atentamente señor.",
+      "Le enviaré una mensaje."
+     ],
+     "ratt": 0,
+     "why": "Formellt: mensaje."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "dejar en visto",
+   "sv": "lämna på läst (inte svara)",
+   "ton": "Negativ, vardaglig",
+   "reg": "Om de blå bockarna i WhatsApp.",
+   "anv": "När någon läst ditt meddelande men inte svarar: 'me ha dejado en visto'. Kommer från 'visto' (läst) i chattappar.",
+   "uttal": "[deˈxaɾ en ˈbisto] · de-CHAR en BIS-to",
+   "bojning": "Regelbundet -ar-verb: me deja en visto; me dejó en visto; no me dejes en visto.",
+   "ex": "Le escribí a las nueve y me ha dejado en ___.",
+   "svar": "visto",
+   "exSv": "Jag skrev till honom klockan nio och han har lämnat mig på läst.",
+   "acc": [
+    "visto",
+    "dejar en visto"
+   ],
+   "prov": [
+    {
+     "sit": "Han lämnade dig på läst.",
+     "opts": [
+      "Me ha dejado en visto.",
+      "Me ha dejado a visto.",
+      "Me ha dejado en vista."
+     ],
+     "ratt": 0,
+     "why": "Dejar en visto."
+    },
+    {
+     "sit": "Du ber henne inte lämna dig på läst.",
+     "opts": [
+      "No me dejes en visto, cari.",
+      "No me dejas en visto, cari.",
+      "No me dejes al visto, cari."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ: no me dejes."
+    },
+    {
+     "sit": "Det gjorde dig sur.",
+     "opts": [
+      "Me mosqueé porque me dejó en visto.",
+      "Me mosqueé porque me dejó en vista.",
+      "Mosqueé porque me dejó en visto."
+     ],
+     "ratt": 0,
+     "why": "Mosquearse (vecka 1)."
+    },
+    {
+     "sit": "Han lämnar dig ändå på läst.",
+     "opts": [
+      "No le escribas, total, te va a dejar en visto.",
+      "No le escribes, total, te va a dejar en visto.",
+      "No le escribas, total, te va dejar en visto."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ; ir a + infinitiv."
+    },
+    {
+     "sit": "Du ältar varför hon inte svarar.",
+     "opts": [
+      "Le doy vueltas a por qué me ha dejado en visto.",
+      "Doy vueltas a por qué me ha dejado en visto.",
+      "Le doy vueltas a porque me ha dejado en visto."
+     ],
+     "ratt": 0,
+     "why": "Darle vueltas (vecka 1); por qué."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "el audio",
+   "sv": "röstmeddelande",
+   "ton": "Neutral, vardaglig",
+   "reg": "I Spanien säger man 'mandar un audio'.",
+   "anv": "Röstmeddelande i chattappar: 'te mando un audio'. Ett ständigt skämt i Spanien om folk som skickar audios på fem minuter.",
+   "uttal": "[ˈawðjo] · AU-djo",
+   "bojning": "Substantiv, maskulinum: el audio, los audios.",
+   "ex": "Te mando un ___, que no me apetece escribir.",
+   "svar": "audio",
+   "exSv": "Jag skickar ett röstmeddelande, jag orkar inte skriva.",
+   "acc": [
+    "audio",
+    "el audio"
+   ],
+   "prov": [
+    {
+     "sit": "Du skickar ett röstmeddelande.",
+     "opts": [
+      "Te mando un audio.",
+      "Te mando una audia.",
+      "Te mando un audio de voz a ti."
+     ],
+     "ratt": 0,
+     "why": "Un audio."
+    },
+    {
+     "sit": "Hon skickar långa röstmeddelanden.",
+     "opts": [
+      "Me manda audios de cinco minutos.",
+      "Me manda audias de cinco minutos.",
+      "Me mandan audios de cinco minutos (om henne)."
+     ],
+     "ratt": 0,
+     "why": "Plural audios, singular verb."
+    },
+    {
+     "sit": "Du kan inte lyssna nu.",
+     "opts": [
+      "Ahora no puedo escuchar el audio.",
+      "Ahora no puedo oír al audio.",
+      "Ahora no puedo escuchando el audio."
+     ],
+     "ratt": 0,
+     "why": "Escuchar + infinitiv."
+    },
+    {
+     "sit": "Du ber honom skriva i stället.",
+     "opts": [
+      "No me mandes audios, escríbeme.",
+      "No me mandas audios, escríbeme.",
+      "No me mandes audios, escribe me."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ; pronomen fästs i positiv."
+    },
+    {
+     "sit": "Du lyssnade på röstmeddelandet i pendeln.",
+     "opts": [
+      "Escuché tu audio en el cercanías.",
+      "Escuché tu audio en la cercanías.",
+      "Escuchaba tu audio en el cercanías ayer una vez."
+     ],
+     "ratt": 0,
+     "why": "Cercanías (vecka 8)."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "cotillear",
+   "sv": "skvallra; snoka",
+   "ton": "Neutral, vardaglig",
+   "reg": "'Cotilla' = skvallerbytta; 'el cotilleo' = skvaller.",
+   "anv": "Att skvallra eller nyfiket snoka i andras liv, t.ex. på sociala medier: 'cotillear el Instagram de alguien'. En 'cotilla' är en skvallerbytta.",
+   "uttal": "[kotiʎeˈaɾ] · ko-ti-je-AR",
+   "bojning": "Regelbundet -ar-verb: cotilleo, cotilleas; cotilleé; que cotillee; cotilleado.",
+   "ex": "Deja de ___ el Instagram de tu ex.",
+   "svar": "cotillear",
+   "exSv": "Sluta snoka på din ex Instagram.",
+   "acc": [
+    "cotillear"
+   ],
+   "prov": [
+    {
+     "sit": "Hon snokar på din ex Instagram.",
+     "opts": [
+      "Está cotilleando el Instagram de mi ex.",
+      "Está cotilleado el Instagram de mi ex.",
+      "Está cotilleando a Instagram de mi ex."
+     ],
+     "ratt": 0,
+     "why": "Gerundium."
+    },
+    {
+     "sit": "Din granne är en skvallerbytta.",
+     "opts": [
+      "Mi vecina es una cotilla.",
+      "Mi vecina es un cotilla.",
+      "Mi vecina está una cotilla."
+     ],
+     "ratt": 0,
+     "why": "Una cotilla."
+    },
+    {
+     "sit": "Berätta skvallret!",
+     "opts": [
+      "¡Cuéntame el cotilleo!",
+      "¡Cuéntame la cotilleo!",
+      "¡Cuentame el cotilleo!"
+     ],
+     "ratt": 0,
+     "why": "Accent i cuéntame."
+    },
+    {
+     "sit": "Ni skvallrade hela kvällen.",
+     "opts": [
+      "Estuvimos toda la noche cotilleando.",
+      "Estuvimos toda la noche cotilleados.",
+      "Estábamos toda la noche cotilleando ayer una vez."
+     ],
+     "ratt": 0,
+     "why": "Estar + gerundium."
+    },
+    {
+     "sit": "Sluta snoka.",
+     "opts": [
+      "Deja de cotillear.",
+      "Deja cotillear.",
+      "Deja de cotilleando."
+     ],
+     "ratt": 0,
+     "why": "Dejar de + infinitiv."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "el postureo",
+   "sv": "poserande, fejkad image (sociala medier)",
+   "ton": "Negativ, ironisk",
+   "reg": "Mycket spanskt modeord; 'eso es puro postureo'.",
+   "anv": "Att göra saker mest för att visa upp sig, särskilt på sociala medier: 'eso es puro postureo'. Ett spanskt modeord som Fundéu tagit upp.",
+   "uttal": "[postuˈɾeo] · pås-tu-RE-o",
+   "bojning": "Substantiv, maskulinum, oräknebart: el postureo.",
+   "ex": "Va al gimnasio solo por ___, para subir fotos.",
+   "svar": "postureo",
+   "exSv": "Han går på gymmet bara för att posera, för att lägga upp bilder.",
+   "acc": [
+    "postureo",
+    "el postureo"
+   ],
+   "prov": [
+    {
+     "sit": "Det är bara poserande.",
+     "opts": [
+      "Eso es puro postureo.",
+      "Eso es pura postureo.",
+      "Eso está puro postureo."
+     ],
+     "ratt": 0,
+     "why": "Puro + maskulinum."
+    },
+    {
+     "sit": "Hon tar bilder bara för att posera.",
+     "opts": [
+      "Se hace fotos por postureo.",
+      "Se hace fotos para postureo.",
+      "Hace se fotos por postureo."
+     ],
+     "ratt": 0,
+     "why": "Por = på grund av."
+    },
+    {
+     "sit": "Mycket poserande på Instagram.",
+     "opts": [
+      "En Instagram hay mucho postureo.",
+      "En Instagram hay mucha postureo.",
+      "En Instagram está mucho postureo."
+     ],
+     "ratt": 0,
+     "why": "Mucho + maskulinum."
+    },
+    {
+     "sit": "Han går uppklädd bara för att posera.",
+     "opts": [
+      "Va hecho un pincel por puro postureo.",
+      "Va hecho una pincel por puro postureo.",
+      "Va hecho un pincel para puro postureo."
+     ],
+     "ratt": 0,
+     "why": "Hecho un pincel (vecka 11)."
+    },
+    {
+     "sit": "Du erkänner att det var poserande.",
+     "opts": [
+      "Vale, lo admito, fue postureo.",
+      "Vale, lo admito, era postureo una vez.",
+      "Vale, la admito, fue postureo."
+     ],
+     "ratt": 0,
+     "why": "Avslutat: fue."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "estar enganchado",
+   "sv": "vara beroende, fast (vid något)",
+   "ton": "Negativ, vardaglig",
+   "reg": "'Enganchado al móvil', 'a una serie'.",
+   "anv": "Att vara beroende eller inte kunna sluta: 'estoy enganchado a esta serie', 'está enganchada al móvil'. Kongruerar i genus.",
+   "uttal": "[eŋɡanˈtʃaðo] · eng-gan-TJA-do",
+   "bojning": "Adjektiv/particip: enganchado, enganchada. Engancharse: me engancho, me enganché.",
+   "ex": "Está ___ al móvil todo el día.",
+   "svar": "enganchado",
+   "exSv": "Han sitter fast vid mobilen hela dagen.",
+   "acc": [
+    "enganchado",
+    "estar enganchado"
+   ],
+   "prov": [
+    {
+     "sit": "Han är fast vid mobilen.",
+     "opts": [
+      "Está enganchado al móvil.",
+      "Está enganchado del móvil.",
+      "Es enganchado al móvil."
+     ],
+     "ratt": 0,
+     "why": "Enganchado a."
+    },
+    {
+     "sit": "Hon är beroende av en serie.",
+     "opts": [
+      "Está enganchada a una serie.",
+      "Está enganchado a una serie (om henne).",
+      "Está enganchada en una serie."
+     ],
+     "ratt": 0,
+     "why": "Kongruens; a."
+    },
+    {
+     "sit": "Du fastnade för serien direkt.",
+     "opts": [
+      "Me enganché a la serie enseguida.",
+      "Enganché a la serie enseguida.",
+      "Me enganchaba a la serie enseguida una vez."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt; preteritum."
+    },
+    {
+     "sit": "Kort sagt är han beroende.",
+     "opts": [
+      "Vamos, que está enganchado.",
+      "Vamos, que es enganchado.",
+      "Vamos, que está enganchando."
+     ],
+     "ratt": 0,
+     "why": "Vamos = kort sagt."
+    },
+    {
+     "sit": "Ditt nyårslöfte är att släppa mobilen.",
+     "opts": [
+      "Mi propósito es no estar tan enganchado al móvil.",
+      "Mi propósito es no ser tan enganchado al móvil.",
+      "Mi propósito es no estar tanto enganchado al móvil."
+     ],
+     "ratt": 0,
+     "why": "Propósito (vecka 3); tan + adjektiv."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "subir una foto",
+   "sv": "lägga upp en bild",
+   "ton": "Neutral",
+   "reg": "'Subir' om att publicera på nätet; motsats 'descargar/bajar'.",
+   "anv": "Att publicera en bild eller video på sociala medier: 'he subido una foto a Instagram'. 'Subir una historia' = lägga upp en story.",
+   "uttal": "[suˈβiɾ ˈuna ˈfoto] · su-BIR U-na FO-to",
+   "bojning": "Regelbundet -ir-verb: subo, subes, subís; subí; subía; que suba; subido.",
+   "ex": "No ___ esa foto, que salgo fatal.",
+   "svar": "subas",
+   "exSv": "Lägg inte upp den bilden, jag ser hemsk ut.",
+   "acc": [
+    "subas",
+    "subir una foto"
+   ],
+   "prov": [
+    {
+     "sit": "Du ber henne inte lägga upp bilden.",
+     "opts": [
+      "No subas esa foto, que salgo fatal.",
+      "No subes esa foto, que salgo fatal.",
+      "No subas esa foto, que salo fatal."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ: no subas."
+    },
+    {
+     "sit": "Hon lade upp en story.",
+     "opts": [
+      "Ha subido una historia a Instagram.",
+      "Ha subido una historia en Instagram de.",
+      "Ha subida una historia a Instagram."
+     ],
+     "ratt": 0,
+     "why": "Subir a; particip oböjligt."
+    },
+    {
+     "sit": "Du lade upp bilder från processionen.",
+     "opts": [
+      "Subí fotos de la procesión.",
+      "Subí fotos del procesión.",
+      "Subía fotos de la procesión ayer una vez."
+     ],
+     "ratt": 0,
+     "why": "Procesión (vecka 15)."
+    },
+    {
+     "sit": "Han lägger upp allt för att posera.",
+     "opts": [
+      "Sube fotos por postureo.",
+      "Sube fotos para postureo.",
+      "Sube fotos por la postureo."
+     ],
+     "ratt": 0,
+     "why": "Postureo (samma vecka)."
+    },
+    {
+     "sit": "Ladda ner (motsats).",
+     "opts": [
+      "Descárgate la app.",
+      "Súbete la app.",
+      "Descargate la app."
+     ],
+     "ratt": 0,
+     "why": "Ladda ner = descargar."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "igual",
+   "sv": "kanske (vardagligt)",
+   "ex": "___ te llamo luego, que ahora estoy liado.",
+   "svar": "Igual",
+   "exSv": "Jag kanske ringer dig sen, nu är jag upptagen.",
+   "acc": [
+    "igual"
+   ]
+  },
+  {
+   "es": "total",
+   "sv": "ändå, hur som helst (uppgivet)",
+   "ex": "No le escribas más, ___, te va a dejar en visto.",
+   "svar": "total",
+   "exSv": "Skriv inte mer till honom, han lämnar dig ändå på läst.",
+   "acc": [
+    "total"
+   ]
+  },
+  {
+   "es": "vamos",
+   "sv": "alltså, kort sagt",
+   "ex": "Se pasa el día con el móvil; ___, que está enganchado.",
+   "svar": "vamos",
+   "exSv": "Han håller på med mobilen hela dagen; kort sagt är han beroende.",
+   "acc": [
+    "vamos"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Du skickar ett WhatsApp-meddelande.",
+   "opts": [
+    "Te mando un wasap.",
+    "Te mando un postureo.",
+    "Te mando un visto.",
+    "Te mando un cotilleo enganchado."
+   ],
+   "ratt": 0,
+   "why": "WhatsApp-meddelande = wasap."
+  },
+  {
+   "sit": "Han har läst men inte svarat.",
+   "opts": [
+    "Me ha dejado en visto.",
+    "Me ha dejado en audio.",
+    "Me ha dejado en postureo.",
+    "Me ha dejado enganchado en wasap."
+   ],
+   "ratt": 0,
+   "why": "Lämna på läst = dejar en visto."
+  },
+  {
+   "sit": "Hon pratar in ett meddelande.",
+   "opts": [
+    "Me manda un audio.",
+    "Me manda un visto.",
+    "Me manda un postureo.",
+    "Me manda una foto de voz subida."
+   ],
+   "ratt": 0,
+   "why": "Röstmeddelande = audio."
+  },
+  {
+   "sit": "Grannen snokar i allas liv.",
+   "opts": [
+    "Le encanta cotillear.",
+    "Le encanta subir.",
+    "Le encanta dejar en visto.",
+    "Le encanta enganchar."
+   ],
+   "ratt": 0,
+   "why": "Snoka/skvallra = cotillear."
+  },
+  {
+   "sit": "Han lägger upp gymbilder bara för att synas.",
+   "opts": [
+    "Es puro postureo.",
+    "Es puro cotilleo de audio.",
+    "Es puro visto.",
+    "Es puro wasap."
+   ],
+   "ratt": 0,
+   "why": "Poserande = postureo."
+  },
+  {
+   "sit": "Du kan inte släppa serien.",
+   "opts": [
+    "Estoy enganchado a la serie.",
+    "Estoy en visto a la serie.",
+    "Estoy de postureo a la serie.",
+    "Estoy subido a la serie."
+   ],
+   "ratt": 0,
+   "why": "Beroende = enganchado."
+  },
+  {
+   "sit": "Du publicerar en bild från semestern.",
+   "opts": [
+    "Subo una foto de las vacaciones.",
+    "Cotilleo una foto de las vacaciones.",
+    "Dejo en visto una foto de las vacaciones.",
+    "Engancho una foto de las vacaciones."
+   ],
+   "ratt": 0,
+   "why": "Lägga upp = subir."
+  },
+  {
+   "sit": "Du kanske ringer senare.",
+   "opts": [
+    "Igual te llamo luego.",
+    "Igual te dejo en visto luego por audio.",
+    "Igual te cotilleo luego.",
+    "Igual te postureo luego."
+   ],
+   "ratt": 0,
+   "why": "Igual = kanske."
+  },
+  {
+   "sit": "Skriv inte, han lämnar dig ändå på läst.",
+   "opts": [
+    "No le escribas; total, te va a dejar en visto.",
+    "No le escribas; total, te va a subir en visto.",
+    "No le escribas; total, te va a cotillear el audio.",
+    "No le escribas; total, te va a enganchar."
+   ],
+   "ratt": 0,
+   "why": "Total = ändå."
+  },
+  {
+   "sit": "Kort sagt är hon mobilberoende.",
+   "opts": [
+    "Vamos, que está enganchada al móvil.",
+    "Vamos, que está en visto al móvil.",
+    "Vamos, que es postureo al móvil.",
+    "Vamos, que sube el móvil."
+   ],
+   "ratt": 0,
+   "why": "Vamos = kort sagt."
+  }
+ ]
+}

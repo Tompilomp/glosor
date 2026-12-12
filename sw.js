@@ -1,5 +1,5 @@
-const C='glosor-v8';
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll([new Request('./',{cache:'reload'}),new Request('index.html',{cache:'reload'}),new Request('glosdata.json',{cache:'reload'}),'manifest.webmanifest','icon-192.png'])))});
+const C='glosor-v9';
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll([new Request('./',{cache:'reload'}),new Request('index.html',{cache:'reload'}),new Request('veckor/index.json',{cache:'reload'}),'manifest.webmanifest','icon-192.png'])))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;
   const fresh=e.request.mode==='navigate'||/\.(html|json|webmanifest)$|\/$/.test(new URL(e.request.url).pathname);

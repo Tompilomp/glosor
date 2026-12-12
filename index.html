@@ -127,7 +127,21 @@ footer{font-size:13px;color:var(--mut);text-align:center;padding:0 16px 30px}
 </main>
 <footer>Ett nytt ord låses upp varje morgon kl 07:30, samtidigt som dagens ord kommer. Bara ord som redan har kommit finns med.</footer>
 <script>
-window.__PWA=1;fetch('glosdata.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>caches.match('glosdata.json').then(r=>r.json())).then(d=>{window.__D=d;run();});
+function weekFor(idx){
+  const hm=location.hash.match(/^#datum-(\d{4}-\d{2}-\d{2})(?:-(\d{2})(\d{2}))?$/);
+  const p=Object.fromEntries(new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  const today=hm?hm[1]:`${p.year}-${p.month}-${p.day}`, hhmm=hm?(hm[2]?hm[2]+hm[3]:'1200'):p.hour+p.minute;
+  const u=s=>{const [y,m,d]=s.split('-').map(Number);return Date.UTC(y,m-1,d);}, iso=x=>new Date(x).toISOString().slice(0,10), D7=7*864e5;
+  let t=u(today); if(hhmm<'0730') t-=864e5;
+  const mon=t-((new Date(t).getUTCDay()+6)%7)*864e5, first=u(idx[0].start);
+  if(mon<first) return {src:idx[0].start,start:idx[0].start,rep:false};
+  const ex=idx.find(w=>w.start===iso(mon)); if(ex) return {src:ex.start,start:ex.start,rep:false};
+  const k=Math.round((mon-first)/D7)%idx.length;
+  return {src:idx[k].start,start:iso(mon),rep:true};
+}
+function prepWeek(d,c){return c.rep?Object.assign({},d,{vecka_start:c.start,tema:d.tema+' (repetition)'}):d;}
+window.__PWA=1;const J=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(()=>caches.match(u).then(r=>r.json()));
+J('veckor/index.json').then(idx=>{const c=weekFor(idx);return J('veckor/'+c.src+'.json').then(d=>{window.__D=prepWeek(d,c);run();});}).catch(()=>J('glosdata.json').then(d=>{window.__D=d;run();}));
 if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl){rl=true;location.reload();}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});}
 function run(){
 const D = window.__D;
@@ -178,7 +192,6 @@ $('tema').textContent = 'Tema: ' + D.tema;
 $('days').innerHTML = ['M','T','O','T','F','L','S'].map((n, i) => `<div class="day${i < unlocked ? ' on' : ''}${i + 1 === dayNum ? ' now' : ''}" title="Dag ${i + 1}">${n}</div>`).join('');
 const nextFmt = s => new Date(utc(s)).toLocaleDateString('sv-SE', {timeZone:'UTC', weekday:'long', day:'numeric', month:'long'});
 $('note').textContent = unlocked === 0 ? `Första ordet kommer ${nextFmt(D.vecka_start)} kl 07:30.`
-  : dayNum > 7 ? 'Veckans nya ord har inte kommit än, så du övar på förra veckans ord.'
   : `${unlocked} av 7 ord upplåsta. Nästa ord kommer ${unlocked < 7 ? 'i morgon' : 'med nästa veckas lista'} kl 07:30.`;
 $('list').innerHTML = items.length ? items.map(w => `<div class="w"><b>${esc(w.es)}</b><span>${esc(w.sv)}</span></div>`).join('') : '<p class="sub">Inga ord än.</p>';
 const paco = (m, t) => { $('hbull').innerHTML = bull(m); if (t) $('hbub').textContent = t; };
@@ -197,7 +210,7 @@ const kort = () => {
   const w = items[ki];
   const inner = front
     ? `<div><div class="big">${esc(w.es)}</div><p class="sub">Tryck för att vända</p></div>`
-    : `<div><div class="big">${esc(w.sv)}</div><span class="tone ${tone(w)}">${tone(w)}</span><p class="sub">${esc(w.ton)}</p><div class="anv"><b>Så används ordet</b>${esc(w.anv || w.reg)}</div><p class="ex"><i>${esc(w.ex.replace('___', w.svar))}</i></p><p class="sub">${esc(w.exSv)}</p></div>`;
+    : `<div><div class="big">${esc(w.sv)}</div><span class="tone ${tone(w)}">${tone(w)}</span><p class="sub">${esc(w.ton)}</p><div class="anv"><b>Så används ordet</b>${esc(w.anv || w.reg)}</div>${w.uttal ? `<div class="anv"><b>Uttal</b>${esc(w.uttal)}</div>` : ''}${w.bojning ? `<div class="anv"><b>Böjning</b>${esc(w.bojning)}</div>` : ''}<p class="ex"><i>${esc(w.ex.replace('___', w.svar))}</i></p><p class="sub">${esc(w.exSv)}</p></div>`;
   st.innerHTML = `<div class="score"><span>Kort ${ki + 1} av ${items.length}</span><span></span></div><div class="flash" id="fl" role="button" tabindex="0">${inner}</div><div class="row"><button id="pv">Föregående</button><button class="primary" id="nx">Nästa</button></div>`;
   const flip = () => { front = !front; kort(); };
   $('fl').onclick = flip; $('fl').onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } };

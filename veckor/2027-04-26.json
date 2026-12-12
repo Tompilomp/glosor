@@ -1,0 +1,636 @@
+{
+ "vecka_start": "2027-04-26",
+ "tema": "Nyheter, politik och samhälle",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "el telediario",
+   "sv": "tv-nyheterna",
+   "ton": "Neutral",
+   "reg": "Spanskt ord för tv-nyheterna, särskilt kl. 15 och 21 på TVE.",
+   "anv": "Nyhetssändningen på tv. Många spanjorer äter lunch och middag med telediario på: 'lo han dicho en el telediario'.",
+   "uttal": "[teleˈðjaɾjo] · te-le-DJA-rjo",
+   "bojning": "Substantiv, maskulinum: el telediario, los telediarios.",
+   "ex": "Lo han dicho esta noche en el ___.",
+   "svar": "telediario",
+   "exSv": "De sa det i tv-nyheterna i kväll.",
+   "acc": [
+    "telediario",
+    "el telediario"
+   ],
+   "prov": [
+    {
+     "sit": "Det sades på nyheterna.",
+     "opts": [
+      "Lo han dicho en el telediario.",
+      "Lo han dicho a el telediario.",
+      "Lo han decido en el telediario."
+     ],
+     "ratt": 0,
+     "why": "Dicho; en el."
+    },
+    {
+     "sit": "Ni äter middag med nyheterna på.",
+     "opts": [
+      "Cenamos con el telediario puesto.",
+      "Cenamos con el telediario puesta.",
+      "Cenamos con la telediario puesto."
+     ],
+     "ratt": 0,
+     "why": "Puesto kongruerar med telediario."
+    },
+    {
+     "sit": "Nyheterna börjar klockan nio.",
+     "opts": [
+      "El telediario empieza a las nueve.",
+      "El telediario empeza a las nueve.",
+      "El telediario empieza en las nueve."
+     ],
+     "ratt": 0,
+     "why": "Empezar e→ie; a las."
+    },
+    {
+     "sit": "Svärfar ser alltid på nyheterna.",
+     "opts": [
+      "Mi suegro siempre ve el telediario.",
+      "Mi suegro siempre mira a el telediario.",
+      "Mi suegro siempre vee el telediario."
+     ],
+     "ratt": 0,
+     "why": "Suegro (vecka 18)."
+    },
+    {
+     "sit": "Du såg det inte, du hade somnat.",
+     "opts": [
+      "No lo vi, me había quedado dormido.",
+      "No lo ví, me había quedado dormido.",
+      "No lo vi, me había quedado dormiendo."
+     ],
+     "ratt": 0,
+     "why": "Vi utan accent."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "el bulo",
+   "sv": "falsk nyhet, rykte",
+   "ton": "Negativ",
+   "reg": "Spanskt standardord för fake news och desinformation.",
+   "anv": "En lögn som sprids som nyhet, ofta via wasap: 'eso es un bulo, no lo reenvíes'. Spanska motsvarigheten till fake news.",
+   "uttal": "[ˈbulo] · BU-lo",
+   "bojning": "Substantiv, maskulinum: el bulo, los bulos.",
+   "ex": "No reenvíes eso, es un ___.",
+   "svar": "bulo",
+   "exSv": "Vidarebefordra inte det där, det är en falsk nyhet.",
+   "acc": [
+    "bulo",
+    "el bulo"
+   ],
+   "prov": [
+    {
+     "sit": "Det där är en falsk nyhet.",
+     "opts": [
+      "Eso es un bulo.",
+      "Eso es una bula.",
+      "Eso está un bulo."
+     ],
+     "ratt": 0,
+     "why": "Maskulinum; ser."
+    },
+    {
+     "sit": "Skicka inte vidare.",
+     "opts": [
+      "No lo reenvíes.",
+      "No lo reenvías.",
+      "No lo reenvía tú."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ: no reenvíes."
+    },
+    {
+     "sit": "Ryktet spreds i familjegruppen.",
+     "opts": [
+      "El bulo corrió por el grupo de la familia.",
+      "El bulo corrió para el grupo de la familia.",
+      "La bulo corrió por el grupo de la familia."
+     ],
+     "ratt": 0,
+     "why": "Correr por."
+    },
+    {
+     "sit": "Mamma skickade en fejkad ljudfil.",
+     "opts": [
+      "Mi madre mandó un audio que era un bulo.",
+      "Mi madre mandó un audio que era una bulo.",
+      "Mi madre mandó un audio que fue un bulo siempre."
+     ],
+     "ratt": 0,
+     "why": "Audio (vecka 16)."
+    },
+    {
+     "sit": "Du kollar om det är sant.",
+     "opts": [
+      "Voy a comprobar si es un bulo.",
+      "Voy a comprobar si sea un bulo.",
+      "Voy comprobar si es un bulo."
+     ],
+     "ratt": 0,
+     "why": "Si + indikativ; ir a."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "la polémica",
+   "sv": "kontrovers, debatt",
+   "ton": "Neutral",
+   "reg": "Adjektiv 'polémico'. 'Estar en el centro de la polémica'.",
+   "anv": "Offentlig strid eller kontrovers: 'la polémica del día', 'una decisión polémica'. Typiskt ord i nyhetsrubriker.",
+   "uttal": "[poˈlemika] · po-LE-mi-ka",
+   "bojning": "Substantiv, femininum; adjektiv polémico/polémica.",
+   "ex": "Su comentario ha causado mucha ___.",
+   "svar": "polémica",
+   "exSv": "Hans kommentar har väckt stor debatt.",
+   "acc": [
+    "polémica",
+    "polemica",
+    "la polémica",
+    "la polemica"
+   ],
+   "prov": [
+    {
+     "sit": "Kommentaren väckte stor kontrovers.",
+     "opts": [
+      "El comentario causó mucha polémica.",
+      "El comentario causó mucho polémica.",
+      "El comentario causó muchas polémico."
+     ],
+     "ratt": 0,
+     "why": "Femininum: mucha."
+    },
+    {
+     "sit": "Ett kontroversiellt beslut.",
+     "opts": [
+      "Una decisión polémica.",
+      "Una decisión polémico.",
+      "Un decisión polémica."
+     ],
+     "ratt": 0,
+     "why": "Adjektivet kongruerar."
+    },
+    {
+     "sit": "Hon står mitt i stormen.",
+     "opts": [
+      "Está en el centro de la polémica.",
+      "Es en el centro de la polémica.",
+      "Está en el centro del polémica."
+     ],
+     "ratt": 0,
+     "why": "Estar för plats."
+    },
+    {
+     "sit": "Du vill inte röra i kontroversen.",
+     "opts": [
+      "No quiero entrar en polémicas.",
+      "No quiero entrar a polémicas de.",
+      "No quiero entrar en polémicos."
+     ],
+     "ratt": 0,
+     "why": "Entrar en polémicas."
+    },
+    {
+     "sit": "Svågern älskar debatter vid bordet.",
+     "opts": [
+      "A mi cuñado le encanta la polémica.",
+      "A mi cuñado le encantan la polémica.",
+      "Mi cuñado le encanta la polémica."
+     ],
+     "ratt": 0,
+     "why": "Cuñado (vecka 18); a + le."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "dimitir",
+   "sv": "avgå",
+   "ton": "Neutral",
+   "reg": "'La dimisión' = avgången. '¡Dimisión!' ropas på demonstrationer.",
+   "anv": "Att lämna en post frivilligt (eller under tryck): 'el ministro ha dimitido'. Även på jobbet: 'dimití de mi puesto'.",
+   "uttal": "[dimiˈtiɾ] · di-mi-TIR",
+   "bojning": "Regelbundet -ir: dimito, dimites, dimite; dimití, dimitió; ha dimitido; que dimita.",
+   "ex": "El ministro ha ___ esta mañana.",
+   "svar": "dimitido",
+   "exSv": "Ministern har avgått i morse.",
+   "acc": [
+    "dimitido",
+    "dimitir"
+   ],
+   "prov": [
+    {
+     "sit": "Ministern har avgått.",
+     "opts": [
+      "El ministro ha dimitido.",
+      "El ministro se ha dimitido.",
+      "El ministro ha dimido."
+     ],
+     "ratt": 0,
+     "why": "Inte reflexivt."
+    },
+    {
+     "sit": "Folk kräver att hon avgår.",
+     "opts": [
+      "La gente pide que dimita.",
+      "La gente pide que dimite.",
+      "La gente pide a dimitir que."
+     ],
+     "ratt": 0,
+     "why": "Pedir que + subjunktiv."
+    },
+    {
+     "sit": "Han lämnade sin post.",
+     "opts": [
+      "Dimitió de su cargo.",
+      "Dimitió a su cargo.",
+      "Se dimitió de su cargo."
+     ],
+     "ratt": 0,
+     "why": "Dimitir de."
+    },
+    {
+     "sit": "Hon var utbränd och sa upp sig.",
+     "opts": [
+      "Estaba quemada y dimitió.",
+      "Era quemada y dimitió.",
+      "Estaba quemada y dimitía (en gång)."
+     ],
+     "ratt": 0,
+     "why": "Quemado (vecka 12)."
+    },
+    {
+     "sit": "Avgången var oväntad.",
+     "opts": [
+      "La dimisión fue inesperada.",
+      "El dimisión fue inesperada.",
+      "La dimitida fue inesperada."
+     ],
+     "ratt": 0,
+     "why": "La dimisión."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "el chanchullo",
+   "sv": "fiffel, skumt trixande",
+   "ton": "Negativ, vardaglig",
+   "reg": "Vardagligt om korruption i liten eller stor skala.",
+   "anv": "Skumma affärer och fusk, ofta politiskt: 'aquí hay chanchullo'. Mer vardagligt än 'corrupción'.",
+   "uttal": "[tʃanˈtʃuʎo] · tjan-TJU-jo",
+   "bojning": "Substantiv, maskulinum: el chanchullo, los chanchullos.",
+   "ex": "Seguro que ahí hay algún ___.",
+   "svar": "chanchullo",
+   "exSv": "Där finns säkert något fiffel.",
+   "acc": [
+    "chanchullo",
+    "el chanchullo"
+   ],
+   "prov": [
+    {
+     "sit": "Det här är skumt.",
+     "opts": [
+      "Aquí hay chanchullo.",
+      "Aquí está chanchullo.",
+      "Aquí hay chanchulla."
+     ],
+     "ratt": 0,
+     "why": "Hay; maskulinum."
+    },
+    {
+     "sit": "Han fick jobbet genom kontakter och fiffel.",
+     "opts": [
+      "Le dieron el puesto por enchufe y chanchullos.",
+      "Le dieron el puesto por enchufe y chanchullas.",
+      "Le dieron el puesto para enchufe y chanchullos."
+     ],
+     "ratt": 0,
+     "why": "Enchufe (vecka 12)."
+    },
+    {
+     "sit": "Politikerna och deras fiffel.",
+     "opts": [
+      "Los políticos y sus chanchullos.",
+      "Los políticos y sus chanchullo.",
+      "Los políticos y su chanchullos."
+     ],
+     "ratt": 0,
+     "why": "Plural kongruens."
+    },
+    {
+     "sit": "Du vill inte vara med i trixandet.",
+     "opts": [
+      "No quiero meterme en chanchullos.",
+      "No quiero meter en chanchullos.",
+      "No quiero meterme a chanchullos."
+     ],
+     "ratt": 0,
+     "why": "Meterse en."
+    },
+    {
+     "sit": "Det verkar som en bluff, inte bara fiffel.",
+     "opts": [
+      "Esto ya no es un chanchullo, es un timo.",
+      "Esto ya no es una chanchullo, es un timo.",
+      "Esto ya no está un chanchullo, es un timo."
+     ],
+     "ratt": 0,
+     "why": "Timo (vecka 14)."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "la mani",
+   "sv": "demo(nstration)",
+   "ton": "Vardaglig",
+   "reg": "Förkortning av 'la manifestación'. 'Ir a la mani'.",
+   "anv": "Vardagligt för demonstration: 'el domingo vamos a la mani'. Verbet är 'manifestarse'.",
+   "uttal": "[ˈmani] · MA-ni",
+   "bojning": "Substantiv, femininum: la mani, las manis (manifestación). Manifestarse e→ie: me manifiesto.",
+   "ex": "El sábado hay una ___ por la vivienda.",
+   "svar": "mani",
+   "exSv": "På lördag är det en demo för bostäder.",
+   "acc": [
+    "mani",
+    "la mani"
+   ],
+   "prov": [
+    {
+     "sit": "Ni går på demon på söndag.",
+     "opts": [
+      "El domingo vamos a la mani.",
+      "El domingo vamos en la mani.",
+      "El domingo vamos al mani."
+     ],
+     "ratt": 0,
+     "why": "Ir a la."
+    },
+    {
+     "sit": "Tusentals demonstrerade.",
+     "opts": [
+      "Miles de personas se manifestaron.",
+      "Miles de personas manifestaron.",
+      "Miles de personas se manifiestaron."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt; preteritum regelbundet."
+    },
+    {
+     "sit": "Demon var enorm.",
+     "opts": [
+      "La mani fue enorme.",
+      "El mani fue enorme.",
+      "La mani estuvo enorma."
+     ],
+     "ratt": 0,
+     "why": "Femininum."
+    },
+    {
+     "sit": "Du demonstrerar mot hyrorna.",
+     "opts": [
+      "Me manifiesto contra los alquileres.",
+      "Me manifesto contra los alquileres.",
+      "Manifiesto contra los alquileres me."
+     ],
+     "ratt": 0,
+     "why": "E→ie: manifiesto."
+    },
+    {
+     "sit": "Från och med i morgon är det demo varje dag.",
+     "opts": [
+      "A partir de mañana hay mani todos los días.",
+      "A partir mañana hay mani todos los días.",
+      "A partir de mañana están mani todos los días."
+     ],
+     "ratt": 0,
+     "why": "A partir de."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "mojarse",
+   "sv": "ta ställning, våga säga sin åsikt",
+   "ton": "Neutral",
+   "reg": "Bokstavligt 'bli blöt'. 'No se moja' = tar inte ställning.",
+   "anv": "Att våga ta ställning i en känslig fråga: 'mójate, ¿a quién votas?'. Motsats: 'no mojarse' = hålla sig neutral.",
+   "uttal": "[moˈxaɾse] · mo-CHAR-se",
+   "bojning": "Regelbundet reflexivt: me mojo, te mojas, se moja; me mojé; ¡mójate!; que me moje.",
+   "ex": "Venga, ___: ¿qué opinas tú?",
+   "svar": "mójate",
+   "exSv": "Kom igen, ta ställning: vad tycker du?",
+   "acc": [
+    "mójate",
+    "mojate",
+    "mojarse"
+   ],
+   "prov": [
+    {
+     "sit": "Kom igen, säg vad du tycker!",
+     "opts": [
+      "¡Venga, mójate!",
+      "¡Venga, mojate!",
+      "¡Venga, te moja!"
+     ],
+     "ratt": 0,
+     "why": "Imperativ med accent: mójate."
+    },
+    {
+     "sit": "Politikern tar aldrig ställning.",
+     "opts": [
+      "Ese político nunca se moja.",
+      "Ese político nunca moja.",
+      "Ese político nunca se mojea."
+     ],
+     "ratt": 0,
+     "why": "Reflexivt."
+    },
+    {
+     "sit": "Du vill inte ta ställning.",
+     "opts": [
+      "Prefiero no mojarme.",
+      "Prefiero no mojar.",
+      "Prefiero no mojarse yo."
+     ],
+     "ratt": 0,
+     "why": "Mojarme, eget pronomen."
+    },
+    {
+     "sit": "Hon tog ställning offentligt.",
+     "opts": [
+      "Se mojó públicamente.",
+      "Se mojé públicamente (hon).",
+      "Mojó públicamente."
+     ],
+     "ratt": 0,
+     "why": "Tredje person: se mojó."
+    },
+    {
+     "sit": "Han blev blöt i skuren (bokstavligt).",
+     "opts": [
+      "Se mojó con el chaparrón.",
+      "Se mojó por el chaparrón de.",
+      "Mojó con el chaparrón."
+     ],
+     "ratt": 0,
+     "why": "Chaparrón (vecka 17)."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "no obstante",
+   "sv": "emellertid, likväl",
+   "ex": "Es una buena medida; ___, llega tarde.",
+   "svar": "no obstante",
+   "exSv": "Det är en bra åtgärd; den kommer emellertid sent.",
+   "acc": [
+    "no obstante"
+   ]
+  },
+  {
+   "es": "dado que",
+   "sv": "eftersom, med tanke på att",
+   "ex": "___ nadie dimite, la gente protesta.",
+   "svar": "Dado que",
+   "exSv": "Eftersom ingen avgår protesterar folk.",
+   "acc": [
+    "dado que"
+   ]
+  },
+  {
+   "es": "a partir de",
+   "sv": "från och med",
+   "ex": "___ mañana sube el precio de la luz.",
+   "svar": "A partir de",
+   "exSv": "Från och med i morgon höjs elpriset.",
+   "acc": [
+    "a partir de"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Ni tittar på kvällsnyheterna.",
+   "opts": [
+    "Vemos el telediario.",
+    "Vemos el bulo.",
+    "Vemos la mani.",
+    "Vemos el chanchullo."
+   ],
+   "ratt": 0,
+   "why": "Tv-nyheterna = el telediario."
+  },
+  {
+   "sit": "Det där klippet är fejk.",
+   "opts": [
+    "Es un bulo.",
+    "Es una polémica falsa.",
+    "Es un telediario.",
+    "Es una mani."
+   ],
+   "ratt": 0,
+   "why": "Falsk nyhet = el bulo."
+  },
+  {
+   "sit": "Beslutet väckte stor debatt.",
+   "opts": [
+    "Causó mucha polémica.",
+    "Causó mucho bulo de debate.",
+    "Causó mucha mani.",
+    "Causó mucho chanchullo de opinión."
+   ],
+   "ratt": 0,
+   "why": "Kontrovers = la polémica."
+  },
+  {
+   "sit": "Ministern lämnade sin post.",
+   "opts": [
+    "Dimitió.",
+    "Se mojó.",
+    "Se manifestó.",
+    "Hizo polémica."
+   ],
+   "ratt": 0,
+   "why": "Avgå = dimitir."
+  },
+  {
+   "sit": "Det finns något skumt bakom.",
+   "opts": [
+    "Hay chanchullo.",
+    "Hay telediario.",
+    "Hay mani.",
+    "Hay dimisión de bulo."
+   ],
+   "ratt": 0,
+   "why": "Fiffel = el chanchullo."
+  },
+  {
+   "sit": "Ni går och demonstrerar.",
+   "opts": [
+    "Vamos a la mani.",
+    "Vamos al bulo.",
+    "Vamos a la polémica.",
+    "Vamos al telediario."
+   ],
+   "ratt": 0,
+   "why": "Demo = la mani."
+  },
+  {
+   "sit": "Du ber kompisen säga vad hen tycker.",
+   "opts": [
+    "¡Mójate!",
+    "¡Dimite!",
+    "¡Manifiéstate de opinión!",
+    "¡Polémica!"
+   ],
+   "ratt": 0,
+   "why": "Ta ställning = mojarse."
+  },
+  {
+   "sit": "Bra idé; den kommer emellertid sent.",
+   "opts": [
+    "Es buena idea; no obstante, llega tarde.",
+    "Es buena idea; dado que, llega tarde.",
+    "Es buena idea; a partir de, llega tarde.",
+    "Es buena idea; no obstanto, llega tarde."
+   ],
+   "ratt": 0,
+   "why": "No obstante = emellertid."
+  },
+  {
+   "sit": "Eftersom ingen lyssnar protesterar vi.",
+   "opts": [
+    "Dado que nadie escucha, protestamos.",
+    "No obstante nadie escucha, protestamos.",
+    "A partir de nadie escucha, protestamos.",
+    "Dado de que nadie escucha, protestamos."
+   ],
+   "ratt": 0,
+   "why": "Dado que = eftersom."
+  },
+  {
+   "sit": "Från och med måndag är det nya regler.",
+   "opts": [
+    "A partir del lunes hay nuevas normas.",
+    "Dado que el lunes hay nuevas normas desde.",
+    "No obstante el lunes hay nuevas normas.",
+    "A partir el lunes hay nuevas normas."
+   ],
+   "ratt": 0,
+   "why": "A partir de + del."
+  }
+ ]
+}

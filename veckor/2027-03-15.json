@@ -1,0 +1,635 @@
+{
+ "vecka_start": "2027-03-15",
+ "tema": "Pengar, köp och ekonomi",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "estar sin blanca",
+   "sv": "vara pank",
+   "ton": "Negativ, vardaglig",
+   "reg": "Spanien; även 'estar tieso' (slang).",
+   "anv": "Att inte ha några pengar alls: 'estoy sin blanca hasta que cobre'. Blanca var ett gammalt mynt. Slangsynonym: 'estar tieso'.",
+   "uttal": "[sin ˈblaŋka] · sin BLANG-ka",
+   "bojning": "Estar: estoy, estás; estuve; estaba; que esté. Oböjligt uttryck.",
+   "ex": "No puedo salir, estoy ___ blanca.",
+   "svar": "sin",
+   "exSv": "Jag kan inte gå ut, jag är pank.",
+   "acc": [
+    "sin",
+    "estar sin blanca"
+   ],
+   "prov": [
+    {
+     "sit": "Du är pank.",
+     "opts": [
+      "Estoy sin blanca.",
+      "Soy sin blanca.",
+      "Estoy sin blanco."
+     ],
+     "ratt": 0,
+     "why": "Estar sin blanca, femininum."
+    },
+    {
+     "sit": "Du är pank tills lönen kommer.",
+     "opts": [
+      "Estoy sin blanca hasta que cobre la nómina.",
+      "Estoy sin blanca hasta que cobro la nómina.",
+      "Estoy sin blanca hasta cobre la nómina."
+     ],
+     "ratt": 0,
+     "why": "Hasta que + subjunktiv; nómina (vecka 12)."
+    },
+    {
+     "sit": "Ni var panka som studenter.",
+     "opts": [
+      "De estudiantes estábamos siempre sin blanca.",
+      "De estudiantes estuvimos siempre sin blanca una vez.",
+      "De estudiantes estábamos siempre sin blancas."
+     ],
+     "ratt": 0,
+     "why": "Vana: imperfekt."
+    },
+    {
+     "sit": "Eftersom du är pank bjuder hon.",
+     "opts": [
+      "Ya que estás sin blanca, invito yo.",
+      "Ya que estés sin blanca, invito yo.",
+      "Ya que estás sin blanca, invite yo."
+     ],
+     "ratt": 0,
+     "why": "Ya que + indikativ."
+    },
+    {
+     "sit": "Slang: han är pank.",
+     "opts": [
+      "Está tieso.",
+      "Es tieso.",
+      "Está tiesa (om honom)."
+     ],
+     "ratt": 0,
+     "why": "Estar tieso, kongruens."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "la pasta",
+   "sv": "stålar, pengar (slang)",
+   "ton": "Neutral, vardaglig",
+   "reg": "Supervanligt i Spanien för pengar.",
+   "anv": "Vardagligt för pengar i Spanien: 'no tengo pasta', 'gana mucha pasta'. Betyder också pasta (mat), så sammanhanget avgör.",
+   "uttal": "[ˈpasta] · PAS-ta",
+   "bojning": "Substantiv, femininum, oräknebart: la pasta.",
+   "ex": "Ese piso cuesta mucha ___.",
+   "svar": "pasta",
+   "exSv": "Den lägenheten kostar mycket stålar.",
+   "acc": [
+    "pasta",
+    "la pasta"
+   ],
+   "prov": [
+    {
+     "sit": "Han tjänar mycket pengar.",
+     "opts": [
+      "Gana mucha pasta.",
+      "Gana mucho pasta.",
+      "Gana muchas pastas."
+     ],
+     "ratt": 0,
+     "why": "Oräknebart femininum."
+    },
+    {
+     "sit": "Du har inga pengar.",
+     "opts": [
+      "No tengo pasta.",
+      "No tengo pastas.",
+      "No estoy pasta."
+     ],
+     "ratt": 0,
+     "why": "Oräknebart."
+    },
+    {
+     "sit": "Du frågar vad det kostade (slang).",
+     "opts": [
+      "¿Cuánta pasta te ha costado?",
+      "¿Cuánto pasta te ha costado?",
+      "¿Cuánta pasta te han costado?"
+     ],
+     "ratt": 0,
+     "why": "Cuánta + femininum."
+    },
+    {
+     "sit": "Han fick jobbet via kontakter och tjänar massor.",
+     "opts": [
+      "Entró por enchufe y gana una pasta.",
+      "Entró por enchufe y gana un pasta.",
+      "Entró para enchufe y gana una pasta."
+     ],
+     "ratt": 0,
+     "why": "Enchufe (vecka 12)."
+    },
+    {
+     "sit": "I ett formellt mejl.",
+     "opts": [
+      "No dispongo de suficiente dinero.",
+      "No dispongo de suficiente pasta, atentamente.",
+      "No dispongo suficiente dinero."
+     ],
+     "ratt": 0,
+     "why": "Formellt: dinero."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "un pastón",
+   "sv": "en förmögenhet, massor av pengar",
+   "ton": "Neutral, vardaglig",
+   "reg": "Augmentativ av pasta.",
+   "anv": "Väldigt mycket pengar: 'me costó un pastón'. Vardagligt och förstärkande, maskulinum trots att pasta är femininum.",
+   "uttal": "[pasˈton] · pas-TON",
+   "bojning": "Substantiv, maskulinum: un pastón, pastones.",
+   "ex": "El viaje nos costó un ___.",
+   "svar": "pastón",
+   "exSv": "Resan kostade oss en förmögenhet.",
+   "acc": [
+    "pastón",
+    "paston",
+    "un pastón",
+    "un paston"
+   ],
+   "prov": [
+    {
+     "sit": "Resan kostade en förmögenhet.",
+     "opts": [
+      "El viaje costó un pastón.",
+      "El viaje costó una pastona.",
+      "El viaje costó un pastones."
+     ],
+     "ratt": 0,
+     "why": "Un pastón, maskulinum."
+    },
+    {
+     "sit": "Du gjorde av med mycket på rean.",
+     "opts": [
+      "Me gasté un pastón en las rebajas.",
+      "Gasté me un pastón en las rebajas.",
+      "Me gasté una pastón en las rebajas."
+     ],
+     "ratt": 0,
+     "why": "Gastarse; rebajas (vecka 11)."
+    },
+    {
+     "sit": "Han tjänar massor.",
+     "opts": [
+      "Gana un pastón.",
+      "Gana un pastona.",
+      "Gana pastón un."
+     ],
+     "ratt": 0,
+     "why": "Un pastón."
+    },
+    {
+     "sit": "Du gjorde av med massor, så du sparar inget.",
+     "opts": [
+      "Gasté un pastón, de modo que no ahorro nada.",
+      "Gasté un pastón, de modo que no ahorre nada ayer.",
+      "Gasté una pastón, de modo que no ahorro nada."
+     ],
+     "ratt": 0,
+     "why": "De modo que."
+    },
+    {
+     "sit": "Det kostar inte en förmögenhet.",
+     "opts": [
+      "Tampoco cuesta un pastón.",
+      "Tampoco cuesta una pastón.",
+      "Tampoco cuesta un pastones."
+     ],
+     "ratt": 0,
+     "why": "Tampoco + indikativ."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "llegar a fin de mes",
+   "sv": "få pengarna att räcka månaden ut",
+   "ton": "Negativ",
+   "reg": "Ofta i negation: 'no llego a fin de mes'.",
+   "anv": "Att klara sig ekonomiskt till nästa lön: 'con este sueldo no llego a fin de mes'. Vanligt i samtal om ekonomi och samhälle.",
+   "uttal": "[ʎeˈɣaɾ a fin de ˈmes] · je-GAR a fin de MES",
+   "bojning": "Llegar, g→gu före e: llego, llegas; llegué; que llegue; llegado.",
+   "ex": "Con lo que cobra no ___ a fin de mes.",
+   "svar": "llega",
+   "exSv": "Med det han tjänar får han inte pengarna att räcka.",
+   "acc": [
+    "llega",
+    "llegar a fin de mes"
+   ],
+   "prov": [
+    {
+     "sit": "Du får inte pengarna att räcka.",
+     "opts": [
+      "No llego a fin de mes.",
+      "No llego al fin del mes.",
+      "No llego en fin de mes."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck."
+    },
+    {
+     "sit": "Förra månaden klarade du det knappt.",
+     "opts": [
+      "El mes pasado llegué justo a fin de mes.",
+      "El mes pasado llegé justo a fin de mes.",
+      "El mes pasado llegaba justo a fin de mes una vez."
+     ],
+     "ratt": 0,
+     "why": "g→gu: llegué."
+    },
+    {
+     "sit": "Många familjer klarar sig inte.",
+     "opts": [
+      "Muchas familias no llegan a fin de mes.",
+      "Muchas familias no llega a fin de mes.",
+      "Muchas familias no lleguen a fin de mes."
+     ],
+     "ratt": 0,
+     "why": "Plural, indikativ."
+    },
+    {
+     "sit": "Han är arbetslös och klarar sig inte.",
+     "opts": [
+      "Está en paro y no llega a fin de mes.",
+      "Es en paro y no llega a fin de mes.",
+      "Está en paro y no llegue a fin de mes."
+     ],
+     "ratt": 0,
+     "why": "En paro (vecka 12)."
+    },
+    {
+     "sit": "Du hoppas klara dig.",
+     "opts": [
+      "Ojalá lleguemos a fin de mes.",
+      "Ojalá llegamos a fin de mes.",
+      "Ojalá lleguemos al fin de mes."
+     ],
+     "ratt": 0,
+     "why": "Ojalá + subjunktiv."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "ahorrar",
+   "sv": "spara (pengar)",
+   "ton": "Positiv",
+   "reg": "'Los ahorros' = besparingar.",
+   "anv": "Att spara pengar eller tid: 'estoy ahorrando para el viaje'. 'Los ahorros' = besparingarna. 'Ahorrarse algo' = slippa något.",
+   "uttal": "[aoˈraɾ] · a-o-RRAR (rullat r)",
+   "bojning": "Regelbundet -ar-verb: ahorro, ahorras, ahorráis; ahorré; ahorraba; que ahorre; ahorrado.",
+   "ex": "Estoy ___ para ir a Madrid en verano.",
+   "svar": "ahorrando",
+   "exSv": "Jag sparar för att åka till Madrid i sommar.",
+   "acc": [
+    "ahorrando",
+    "ahorrar"
+   ],
+   "prov": [
+    {
+     "sit": "Du sparar till resan.",
+     "opts": [
+      "Estoy ahorrando para el viaje.",
+      "Estoy ahorrado para el viaje.",
+      "Estoy ahorrando por el viaje."
+     ],
+     "ratt": 0,
+     "why": "Gerundium; para = syfte."
+    },
+    {
+     "sit": "Du sparade lite förra året.",
+     "opts": [
+      "El año pasado ahorré algo.",
+      "El año pasado ahoré algo.",
+      "El año pasado ahorraba algo una vez."
+     ],
+     "ratt": 0,
+     "why": "Dubbel-r: ahorré."
+    },
+    {
+     "sit": "Du slapp kön.",
+     "opts": [
+      "Me ahorré la cola.",
+      "Ahorré me la cola.",
+      "Me ahorró la cola (om dig)."
+     ],
+     "ratt": 0,
+     "why": "Ahorrarse = slippa."
+    },
+    {
+     "sit": "Era besparingar.",
+     "opts": [
+      "Tenemos algunos ahorros.",
+      "Tenemos algunas ahorros.",
+      "Tenemos algunos ahorrados de."
+     ],
+     "ratt": 0,
+     "why": "Los ahorros, maskulinum."
+    },
+    {
+     "sit": "Med distansarbete sparar du på resor.",
+     "opts": [
+      "Con el teletrabajo ahorro en transporte.",
+      "Con la teletrabajo ahorro en transporte.",
+      "Con el teletrabajo ahorre en transporte."
+     ],
+     "ratt": 0,
+     "why": "Teletrabajo (vecka 12)."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "el timo",
+   "sv": "bluff, lurendrejeri; ocker",
+   "ton": "Negativ, vardaglig",
+   "reg": "'¡Es un timo!' om något överprisat.",
+   "anv": "Bedrägeri eller när man blir blåst: 'ese bar es un timo' (ockerpriser). Verbet timar = lura. Vanligt utrop om höga priser.",
+   "uttal": "[ˈtimo] · TI-mo",
+   "bojning": "Substantiv, maskulinum: el timo, los timos. Timar: timo, timas; timé.",
+   "ex": "¿Doce euros por una caña? ¡Esto es un ___!",
+   "svar": "timo",
+   "exSv": "Tolv euro för en öl? Det här är rena ockret!",
+   "acc": [
+    "timo",
+    "el timo"
+   ],
+   "prov": [
+    {
+     "sit": "Priset är ocker.",
+     "opts": [
+      "¡Esto es un timo!",
+      "¡Esto es una tima!",
+      "¡Esto está un timo!"
+     ],
+     "ratt": 0,
+     "why": "Ser un timo."
+    },
+    {
+     "sit": "De lurade dig.",
+     "opts": [
+      "Me timaron en la tienda.",
+      "Me timeron en la tienda.",
+      "Me timaban en la tienda una vez."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: timaron."
+    },
+    {
+     "sit": "Det var ett telefonbedrägeri.",
+     "opts": [
+      "Fue un timo telefónico.",
+      "Fue una timo telefónica.",
+      "Era un timo telefónico ayer una vez."
+     ],
+     "ratt": 0,
+     "why": "Maskulinum."
+    },
+    {
+     "sit": "Du känner dig blåst.",
+     "opts": [
+      "Me siento timado.",
+      "Me siento timando.",
+      "Siento me timado."
+     ],
+     "ratt": 0,
+     "why": "Particip."
+    },
+    {
+     "sit": "Hon säger att det inte är ocker, det är en fynd.",
+     "opts": [
+      "No es un timo, es un chollo.",
+      "No es un timo, es una cholla.",
+      "No está un timo, es un chollo."
+     ],
+     "ratt": 0,
+     "why": "Chollo (samma vecka)."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "el chollo",
+   "sv": "fynd, kap; lätt jobb",
+   "ton": "Positiv, vardaglig",
+   "reg": "Supervanligt i Spanien; 'qué chollo'.",
+   "anv": "Ett fynd eller kap: 'este piso es un chollo'. Även om ett väldigt bekvämt jobb eller en situation: 'tu curro es un chollo'.",
+   "uttal": "[ˈtʃoʎo] · TJO-jo",
+   "bojning": "Substantiv, maskulinum: el chollo, los chollos.",
+   "ex": "¡Veinte euros por el abrigo! Es un ___.",
+   "svar": "chollo",
+   "exSv": "Tjugo euro för rocken! Det är ett fynd.",
+   "acc": [
+    "chollo",
+    "el chollo"
+   ],
+   "prov": [
+    {
+     "sit": "Rocken var ett fynd.",
+     "opts": [
+      "El abrigo fue un chollo.",
+      "El abrigo fue una cholla.",
+      "El abrigo estuvo un chollo."
+     ],
+     "ratt": 0,
+     "why": "Un chollo."
+    },
+    {
+     "sit": "Hans jobb är superbekvämt.",
+     "opts": [
+      "Su curro es un chollo.",
+      "Su curro está un chollo.",
+      "Su curro es una chollo."
+     ],
+     "ratt": 0,
+     "why": "Ser un chollo."
+    },
+    {
+     "sit": "Du hittade flera fynd på rean.",
+     "opts": [
+      "En las rebajas encontré varios chollos.",
+      "En las rebajas encontré varias chollas.",
+      "En las rebajas encontré varios chollo."
+     ],
+     "ratt": 0,
+     "why": "Plural chollos."
+    },
+    {
+     "sit": "Vilket kap!",
+     "opts": [
+      "¡Qué chollo!",
+      "¡Qué cholla!",
+      "¡Qué un chollo!"
+     ],
+     "ratt": 0,
+     "why": "Qué + substantiv."
+    },
+    {
+     "sit": "Ni hittade ett billigt flyg utan mellanlandning.",
+     "opts": [
+      "Un vuelo directo por treinta euros, un chollo.",
+      "Un vuelo directo por treinta euros, una chollo.",
+      "Un vuelo directo para treinta euros, un chollo."
+     ],
+     "ratt": 0,
+     "why": "Por + pris; escala (vecka 8)."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "ya que",
+   "sv": "eftersom",
+   "ex": "___ estás sin blanca, invito yo.",
+   "svar": "Ya que",
+   "exSv": "Eftersom du är pank bjuder jag.",
+   "acc": [
+    "ya que"
+   ]
+  },
+  {
+   "es": "de modo que",
+   "sv": "så att, alltså",
+   "ex": "Gasté un pastón en rebajas, ___ este mes no ahorro nada.",
+   "svar": "de modo que",
+   "exSv": "Jag gjorde av med en förmögenhet på rean, så den här månaden sparar jag ingenting.",
+   "acc": [
+    "de modo que"
+   ]
+  },
+  {
+   "es": "a cambio de",
+   "sv": "i utbyte mot",
+   "ex": "Te friego los platos ___ que me hagas croquetas.",
+   "svar": "a cambio de",
+   "exSv": "Jag diskar åt dig i utbyte mot att du gör kroketter.",
+   "acc": [
+    "a cambio de"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Du har inga pengar alls.",
+   "opts": [
+    "Estoy sin blanca.",
+    "Estoy un chollo.",
+    "Estoy un pastón.",
+    "Estoy ahorrando timo."
+   ],
+   "ratt": 0,
+   "why": "Pank = sin blanca."
+  },
+  {
+   "sit": "Han tjänar mycket stålar.",
+   "opts": [
+    "Gana mucha pasta.",
+    "Gana mucho timo.",
+    "Gana mucho chollo.",
+    "Gana mucha blanca."
+   ],
+   "ratt": 0,
+   "why": "Stålar = pasta."
+  },
+  {
+   "sit": "Bröllopet kostade en förmögenhet.",
+   "opts": [
+    "La boda costó un pastón.",
+    "La boda costó un chollo.",
+    "La boda costó sin blanca.",
+    "La boda costó un ahorro."
+   ],
+   "ratt": 0,
+   "why": "Förmögenhet = un pastón."
+  },
+  {
+   "sit": "Lönen räcker inte månaden ut.",
+   "opts": [
+    "No llego a fin de mes.",
+    "No llego a pastón.",
+    "No llego a chollo.",
+    "No llego a timo de mes."
+   ],
+   "ratt": 0,
+   "why": "Klara sig = llegar a fin de mes."
+  },
+  {
+   "sit": "Du lägger undan pengar till resan.",
+   "opts": [
+    "Ahorro para el viaje.",
+    "Timo para el viaje.",
+    "Chollo para el viaje.",
+    "Llego para el viaje."
+   ],
+   "ratt": 0,
+   "why": "Spara = ahorrar."
+  },
+  {
+   "sit": "Tolv euro för en öl är ocker.",
+   "opts": [
+    "Es un timo.",
+    "Es un chollo.",
+    "Es sin blanca.",
+    "Es un ahorro."
+   ],
+   "ratt": 0,
+   "why": "Ocker = timo."
+  },
+  {
+   "sit": "Rocken kostade bara tjugo euro.",
+   "opts": [
+    "Fue un chollo.",
+    "Fue un timo.",
+    "Fue un pastón.",
+    "Fue sin blanca."
+   ],
+   "ratt": 0,
+   "why": "Fynd = chollo."
+  },
+  {
+   "sit": "Eftersom du är pank bjuder hon.",
+   "opts": [
+    "Ya que estás sin blanca, invito yo.",
+    "Ya que estás un chollo, invito yo.",
+    "Ya que estás un timo, invito yo.",
+    "Ya que estás ahorrando un pastón, invito yo."
+   ],
+   "ratt": 0,
+   "why": "Ya que = eftersom."
+  },
+  {
+   "sit": "Du gjorde av med massor, så du kan inte spara.",
+   "opts": [
+    "Gasté un pastón, de modo que no puedo ahorrar.",
+    "Gasté un chollo, de modo que no puedo ahorrar.",
+    "Gasté un timo, de modo que no puedo ahorrar.",
+    "Gasté sin blanca, de modo que no puedo ahorrar."
+   ],
+   "ratt": 0,
+   "why": "De modo que = så att."
+  },
+  {
+   "sit": "Du diskar i utbyte mot kroketter.",
+   "opts": [
+    "Friego a cambio de croquetas.",
+    "Friego a cambio de timo.",
+    "Friego a cambio de sin blanca.",
+    "Ahorro a cambio de fregar croquetas."
+   ],
+   "ratt": 0,
+   "why": "A cambio de; fregar (vecka 6)."
+  }
+ ]
+}

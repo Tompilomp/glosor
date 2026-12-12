@@ -1,0 +1,632 @@
+{
+ "vecka_start": "2027-05-17",
+ "tema": "Känslor och relationer",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "sentirse dolido",
+   "sv": "känna sig sårad",
+   "ton": "Negativ",
+   "reg": "'Dolido' = sårad (känslomässigt), inte fysiskt skadad.",
+   "anv": "Att vara sårad av något någon sagt eller gjort: 'me sentí dolida por su comentario'. Lite mjukare än 'herido'.",
+   "uttal": "[senˈtiɾse ðoˈliðo] · sen-TIR-se do-LI-do",
+   "bojning": "Sentir e→ie/i: me siento, te sientes; me sentí, se sintió; dolido/dolida kongruerar.",
+   "ex": "Se sintió muy ___ por lo que le dijiste.",
+   "svar": "dolido",
+   "exSv": "Han kände sig mycket sårad av det du sa till honom.",
+   "acc": [
+    "dolido",
+    "sentirse dolido"
+   ],
+   "prov": [
+    {
+     "sit": "Hon kände sig sårad.",
+     "opts": [
+      "Se sintió dolida.",
+      "Se sintió dolido (hon).",
+      "Se sentió dolida."
+     ],
+     "ratt": 0,
+     "why": "Sintió; kongruens."
+    },
+    {
+     "sit": "Du är sårad av kommentaren.",
+     "opts": [
+      "Me siento dolido por su comentario.",
+      "Me sento dolido por su comentario.",
+      "Me siento dolido para su comentario."
+     ],
+     "ratt": 0,
+     "why": "Siento; por = orsak."
+    },
+    {
+     "sit": "Han var sårad i flera dagar.",
+     "opts": [
+      "Estuvo dolido varios días.",
+      "Fue dolido varios días.",
+      "Estuvo dolidos varios días."
+     ],
+     "ratt": 0,
+     "why": "Estar för känslotillstånd."
+    },
+    {
+     "sit": "Hon är sårad för att han glömde.",
+     "opts": [
+      "Está dolida porque se le olvidó.",
+      "Está dolida porque se la olvidó.",
+      "Es dolida porque se le olvidó."
+     ],
+     "ratt": 0,
+     "why": "Se le olvidó."
+    },
+    {
+     "sit": "Han kastade det i ansiktet på henne, hon blev sårad.",
+     "opts": [
+      "Se lo echó en cara y ella se sintió dolida.",
+      "Se lo echó a cara y ella se sintió dolida.",
+      "Se lo echó en cara y ella se sentía dolida una vez."
+     ],
+     "ratt": 0,
+     "why": "Echar en cara (vecka 1)."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "sacar de quicio",
+   "sv": "göra någon tokig, reta gallfeber på",
+   "ton": "Negativ",
+   "reg": "'Quicio' = dörrens gångjärnssida. Även 'sacar las cosas de quicio' = överdriva.",
+   "anv": "Att irritera någon till max: 'me saca de quicio cuando hace eso'. 'Sacar las cosas de quicio' = förstora upp saker.",
+   "uttal": "[saˈkaɾ ðe ˈkiθjo] · sa-KAR de KI-thjo",
+   "bojning": "Sacar c→qu: saco, sacas; saqué, sacó; que saque.",
+   "ex": "Me saca de ___ que llegue siempre tarde.",
+   "svar": "quicio",
+   "exSv": "Det gör mig tokig att han alltid kommer sent.",
+   "acc": [
+    "quicio",
+    "sacar de quicio"
+   ],
+   "prov": [
+    {
+     "sit": "Det gör dig galen.",
+     "opts": [
+      "Me saca de quicio.",
+      "Me saca del quicio.",
+      "Me saca a quicio."
+     ],
+     "ratt": 0,
+     "why": "Fast: de quicio."
+    },
+    {
+     "sit": "Hon gjorde dig tokig igår.",
+     "opts": [
+      "Ayer me sacó de quicio.",
+      "Ayer me sacé de quicio (hon).",
+      "Ayer me sacaba de quicio una vez."
+     ],
+     "ratt": 0,
+     "why": "Sacó."
+    },
+    {
+     "sit": "Överdriv inte!",
+     "opts": [
+      "No saques las cosas de quicio.",
+      "No sacas las cosas de quicio.",
+      "No saques las cosas del quicio."
+     ],
+     "ratt": 0,
+     "why": "Negativ imperativ: saques."
+    },
+    {
+     "sit": "Det gör dig tokig att han kommer sent.",
+     "opts": [
+      "Me saca de quicio que llegue tarde.",
+      "Me saca de quicio que llega tarde.",
+      "Me saca de quicio de que llegue tarde."
+     ],
+     "ratt": 0,
+     "why": "Que + subjunktiv efter känsla."
+    },
+    {
+     "sit": "Besserwisser-svågern gör dig tokig.",
+     "opts": [
+      "Mi cuñado me saca de quicio.",
+      "Mi cuñado me saca de quicios.",
+      "Mi cuñado se saca de quicio a mí."
+     ],
+     "ratt": 0,
+     "why": "Cuñado (vecka 18)."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "rencoroso",
+   "sv": "långsint",
+   "ton": "Negativ",
+   "reg": "'El rencor' = agg. 'Guardar rencor' = bära agg.",
+   "anv": "Om någon som inte glömmer oförrätter: 'no soy rencorosa'. 'Guardar rencor a alguien' = bära agg mot någon.",
+   "uttal": "[reŋkoˈɾoso] · rreng-ko-RO-so",
+   "bojning": "Adjektiv: rencoroso, rencorosa, rencorosos, rencorosas.",
+   "ex": "Ella no es nada ___, perdona enseguida.",
+   "svar": "rencorosa",
+   "exSv": "Hon är inte alls långsint, hon förlåter direkt.",
+   "acc": [
+    "rencorosa",
+    "rencoroso"
+   ],
+   "prov": [
+    {
+     "sit": "Du är inte långsint.",
+     "opts": [
+      "No soy rencoroso.",
+      "No estoy rencoroso.",
+      "No soy rencorosa (om dig som man)."
+     ],
+     "ratt": 0,
+     "why": "Ser för egenskap."
+    },
+    {
+     "sit": "Han bär agg mot dig.",
+     "opts": [
+      "Me guarda rencor.",
+      "Me tiene rencor guardado de.",
+      "Me guarda rencoroso."
+     ],
+     "ratt": 0,
+     "why": "Guardar rencor."
+    },
+    {
+     "sit": "Hon är väldigt långsint.",
+     "opts": [
+      "Es muy rencorosa.",
+      "Es muy rencoroso (hon).",
+      "Está muy rencorosa."
+     ],
+     "ratt": 0,
+     "why": "Kongruens; ser."
+    },
+    {
+     "sit": "Han är långsint, inte förlåtande.",
+     "opts": [
+      "Es rencoroso, no comprensivo.",
+      "Es rencoroso, no comprensiva (han).",
+      "Es rencorosa, no comprensivo (han)."
+     ],
+     "ratt": 0,
+     "why": "Kongruens."
+    },
+    {
+     "sit": "Trots allt bär du inget agg.",
+     "opts": [
+      "Pese a todo, no le guardo rencor.",
+      "Pese todo, no le guardo rencor.",
+      "Pese a todo, no le guardo rencoroso."
+     ],
+     "ratt": 0,
+     "why": "Pese a."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "desahogarse",
+   "sv": "lätta sitt hjärta, ösa ur sig",
+   "ton": "Neutral",
+   "reg": "'El desahogo' = lättnad.",
+   "anv": "Att prata av sig eller gråta ut för att må bättre: 'necesito desahogarme'. Ofta med en vän.",
+   "uttal": "[desaoˈɣaɾse] · de-sa-o-GAR-se",
+   "bojning": "g→gu framför e: me desahogo; me desahogué; que me desahogue.",
+   "ex": "Llámame si necesitas ___.",
+   "svar": "desahogarte",
+   "exSv": "Ring mig om du behöver lätta ditt hjärta.",
+   "acc": [
+    "desahogarte",
+    "desahogarse"
+   ],
+   "prov": [
+    {
+     "sit": "Du behöver prata av dig.",
+     "opts": [
+      "Necesito desahogarme.",
+      "Necesito desahogar.",
+      "Necesito desahogarse yo."
+     ],
+     "ratt": 0,
+     "why": "Eget pronomen."
+    },
+    {
+     "sit": "Du pratade ut med en vän.",
+     "opts": [
+      "Me desahogué con una amiga.",
+      "Me desahogé con una amiga.",
+      "Me desahogué a una amiga."
+     ],
+     "ratt": 0,
+     "why": "Preteritum: desahogué."
+    },
+    {
+     "sit": "Ring om du behöver.",
+     "opts": [
+      "Llámame si necesitas desahogarte.",
+      "Llámame si necesites desahogarte.",
+      "Llámeme si necesitas desahogarte (du)."
+     ],
+     "ratt": 0,
+     "why": "Si + indikativ."
+    },
+    {
+     "sit": "Hon grät för att få ur sig det.",
+     "opts": [
+      "Lloró para desahogarse.",
+      "Lloró por desahogarse.",
+      "Lloró para desahogarla."
+     ],
+     "ratt": 0,
+     "why": "Para = syfte."
+    },
+    {
+     "sit": "Det var en lättnad.",
+     "opts": [
+      "Fue un desahogo.",
+      "Fue una desahoga.",
+      "Estuvo un desahogo."
+     ],
+     "ratt": 0,
+     "why": "El desahogo."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "dar el brazo a torcer",
+   "sv": "ge med sig, erkänna sig besegrad",
+   "ton": "Neutral",
+   "reg": "Oftast negerat: 'no da su brazo a torcer'.",
+   "anv": "Att ge efter i en diskussion: 'es muy cabezota, nunca da su brazo a torcer'. Används oftast med 'no'.",
+   "uttal": "[ˈdaɾ el ˈβɾaθo a toɾˈθeɾ] · DAR el BRA-tho a tor-THER",
+   "bojning": "Dar: doy, das, da; di, dio. Possessiv kan bytas: su/mi brazo.",
+   "ex": "Es tan cabezota que nunca da su brazo a ___.",
+   "svar": "torcer",
+   "exSv": "Han är så envis att han aldrig ger med sig.",
+   "acc": [
+    "torcer",
+    "dar el brazo a torcer"
+   ],
+   "prov": [
+    {
+     "sit": "Han ger aldrig med sig.",
+     "opts": [
+      "Nunca da su brazo a torcer.",
+      "Nunca da su brazo para torcer.",
+      "Nunca da su brazo a torcido."
+     ],
+     "ratt": 0,
+     "why": "A torcer."
+    },
+    {
+     "sit": "Till slut gav du med dig.",
+     "opts": [
+      "Al final di mi brazo a torcer.",
+      "Al final dí mi brazo a torcer.",
+      "Al final di su brazo a torcer (jag)."
+     ],
+     "ratt": 0,
+     "why": "Di; mi."
+    },
+    {
+     "sit": "Hon vägrar ge med sig.",
+     "opts": [
+      "No quiere dar su brazo a torcer.",
+      "No quiere dar sus brazos a torcer.",
+      "No quiere dar su brazo a torcer se."
+     ],
+     "ratt": 0,
+     "why": "Singular brazo."
+    },
+    {
+     "sit": "Ni gav båda med er och blev sams.",
+     "opts": [
+      "Los dos dimos nuestro brazo a torcer.",
+      "Los dos dimos nuestros brazo a torcer.",
+      "Los dos dieron nuestro brazo a torcer."
+     ],
+     "ratt": 0,
+     "why": "Vi: dimos."
+    },
+    {
+     "sit": "Om det inte vore för henne hade du inte gett med dig.",
+     "opts": [
+      "De no ser por ella, no habría dado mi brazo a torcer.",
+      "De no ser por ella, no habría dado mi brazo para torcer.",
+      "De no ser ella, no habría dado mi brazo a torcer."
+     ],
+     "ratt": 0,
+     "why": "De no ser por."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "comprensivo",
+   "sv": "förstående",
+   "ton": "Positiv",
+   "reg": "OBS: 'comprensivo' = förstående; 'comprensible' = begriplig.",
+   "anv": "Om någon som visar förståelse och tålamod: 'mi jefa es muy comprensiva'. Förväxla inte med comprensible (begriplig).",
+   "uttal": "[kompɾenˈsiβo] · kom-pren-SI-bo",
+   "bojning": "Adjektiv: comprensivo, comprensiva, comprensivos, comprensivas.",
+   "ex": "Gracias por ser tan ___ conmigo.",
+   "svar": "comprensivo",
+   "exSv": "Tack för att du är så förstående mot mig.",
+   "acc": [
+    "comprensivo"
+   ],
+   "prov": [
+    {
+     "sit": "Chefen är förstående.",
+     "opts": [
+      "Mi jefa es muy comprensiva.",
+      "Mi jefa es muy comprensible.",
+      "Mi jefa está muy comprensiva."
+     ],
+     "ratt": 0,
+     "why": "Comprensiva = förstående."
+    },
+    {
+     "sit": "Tack för att du är förstående.",
+     "opts": [
+      "Gracias por ser tan comprensivo.",
+      "Gracias por estar tan comprensible.",
+      "Gracias para ser tan comprensivo."
+     ],
+     "ratt": 0,
+     "why": "Ser; por."
+    },
+    {
+     "sit": "Det är begripligt att du är arg.",
+     "opts": [
+      "Es comprensible que estés enfadado.",
+      "Es comprensivo que estés enfadado.",
+      "Es comprensible que estás enfadado."
+     ],
+     "ratt": 0,
+     "why": "Comprensible = begripligt; + subjunktiv."
+    },
+    {
+     "sit": "Svärföräldrarna var förstående.",
+     "opts": [
+      "Mis suegros fueron muy comprensivos.",
+      "Mis suegros fueron muy comprensivo.",
+      "Mis suegros fueron muy comprensibles."
+     ],
+     "ratt": 0,
+     "why": "Plural."
+    },
+    {
+     "sit": "Hon var förstående när du var sjuk.",
+     "opts": [
+      "Fue comprensiva cuando estuve pachucho.",
+      "Fue comprensiva cuando estuve pachucha (du man).",
+      "Fue comprensible cuando estuve pachucho."
+     ],
+     "ratt": 0,
+     "why": "Pachucho (vecka 13)."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "estar hecho polvo",
+   "sv": "vara helt slut (fysiskt eller psykiskt)",
+   "ton": "Vardaglig",
+   "reg": "Bokstavligt 'vara gjord till damm'.",
+   "anv": "Att vara utmattad eller nedbruten: 'estoy hecha polvo después del viaje'; 'la ruptura lo dejó hecho polvo'.",
+   "uttal": "[esˈtaɾ ˈetʃo ˈpolβo] · es-TAR E-tjo POL-bo",
+   "bojning": "Hecho kongruerar: hecho, hecha, hechos, hechas polvo.",
+   "ex": "Después del viaje estoy hecha ___.",
+   "svar": "polvo",
+   "exSv": "Efter resan är jag helt slut.",
+   "acc": [
+    "polvo",
+    "estar hecho polvo"
+   ],
+   "prov": [
+    {
+     "sit": "Hon är helt slut.",
+     "opts": [
+      "Está hecha polvo.",
+      "Está hecho polvo (hon).",
+      "Es hecha polvo."
+     ],
+     "ratt": 0,
+     "why": "Hecha; estar."
+    },
+    {
+     "sit": "Uppbrottet förstörde honom.",
+     "opts": [
+      "La ruptura lo dejó hecho polvo.",
+      "La ruptura lo dejó hecha polvo.",
+      "La ruptura le dejó hecho polvos."
+     ],
+     "ratt": 0,
+     "why": "Kongruens; singular polvo."
+    },
+    {
+     "sit": "Ni är helt slut efter festen.",
+     "opts": [
+      "Estamos hechos polvo después de la fiesta.",
+      "Estamos hecho polvo después de la fiesta.",
+      "Somos hechos polvo después de la fiesta."
+     ],
+     "ratt": 0,
+     "why": "Plural."
+    },
+    {
+     "sit": "Du är slut efter att ha jobbat övertid.",
+     "opts": [
+      "Estoy hecho polvo de echar horas.",
+      "Estoy hecho polvo de echar hora.",
+      "Estoy hecho polvo por echo horas."
+     ],
+     "ratt": 0,
+     "why": "Echar horas (vecka 12)."
+    },
+    {
+     "sit": "Han var slut och lättade sitt hjärta.",
+     "opts": [
+      "Estaba hecho polvo y se desahogó conmigo.",
+      "Estaba hecho polvo y se desahogó a mí.",
+      "Era hecho polvo y se desahogó conmigo."
+     ],
+     "ratt": 0,
+     "why": "Conmigo."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "pese a",
+   "sv": "trots",
+   "ex": "___ todo, sigo confiando en ella.",
+   "svar": "Pese a",
+   "exSv": "Trots allt litar jag fortfarande på henne.",
+   "acc": [
+    "pese a"
+   ]
+  },
+  {
+   "es": "de no ser por",
+   "sv": "om det inte vore för",
+   "ex": "___ ti, me habría rendido.",
+   "svar": "De no ser por",
+   "exSv": "Om det inte vore för dig hade jag gett upp.",
+   "acc": [
+    "de no ser por"
+   ]
+  },
+  {
+   "es": "lo cual",
+   "sv": "vilket",
+   "ex": "No me llamó, ___ me dolió bastante.",
+   "svar": "lo cual",
+   "exSv": "Hon ringde inte, vilket sårade mig ganska mycket.",
+   "acc": [
+    "lo cual"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Kommentaren sårade dig.",
+   "opts": [
+    "Me sentí dolido.",
+    "Me sentí comprensivo.",
+    "Me sentí rencoroso de dolor.",
+    "Me sentí hecho quicio."
+   ],
+   "ratt": 0,
+   "why": "Sårad = dolido."
+  },
+  {
+   "sit": "Ljudet gör dig galen.",
+   "opts": [
+    "Me saca de quicio.",
+    "Me saca de polvo.",
+    "Me saca de brazo.",
+    "Me desahoga de quicio."
+   ],
+   "ratt": 0,
+   "why": "Göra tokig = sacar de quicio."
+  },
+  {
+   "sit": "Han glömmer aldrig en oförrätt.",
+   "opts": [
+    "Es rencoroso.",
+    "Es comprensivo.",
+    "Es dolido.",
+    "Es hecho polvo."
+   ],
+   "ratt": 0,
+   "why": "Långsint = rencoroso."
+  },
+  {
+   "sit": "Du behöver prata av dig.",
+   "opts": [
+    "Necesito desahogarme.",
+    "Necesito sacarme de quicio.",
+    "Necesito dar el brazo.",
+    "Necesito rencorarme."
+   ],
+   "ratt": 0,
+   "why": "Lätta hjärtat = desahogarse."
+  },
+  {
+   "sit": "Hon ger sig aldrig i en diskussion.",
+   "opts": [
+    "No da su brazo a torcer.",
+    "No da su quicio a torcer.",
+    "No da su polvo a torcer.",
+    "No da su brazo a torcido."
+   ],
+   "ratt": 0,
+   "why": "Dar el brazo a torcer."
+  },
+  {
+   "sit": "Din vän visar mycket förståelse.",
+   "opts": [
+    "Es muy comprensiva.",
+    "Es muy comprensible.",
+    "Es muy rencorosa.",
+    "Es muy dolida."
+   ],
+   "ratt": 0,
+   "why": "Förstående = comprensivo."
+  },
+  {
+   "sit": "Efter veckan är du helt slut.",
+   "opts": [
+    "Estoy hecho polvo.",
+    "Estoy hecho quicio.",
+    "Estoy dolido de polvo.",
+    "Soy hecho polvo."
+   ],
+   "ratt": 0,
+   "why": "Vara slut = estar hecho polvo."
+  },
+  {
+   "sit": "Trots regnet gick ni ut.",
+   "opts": [
+    "Pese a la lluvia, salimos.",
+    "De no ser por la lluvia, salimos.",
+    "Lo cual la lluvia, salimos.",
+    "Pese la lluvia, salimos."
+   ],
+   "ratt": 0,
+   "why": "Pese a = trots."
+  },
+  {
+   "sit": "Om det inte vore för dig hade du gett upp.",
+   "opts": [
+    "De no ser por ti, me habría rendido.",
+    "Pese a ti, me habría rendido.",
+    "Lo cual ti, me habría rendido.",
+    "De no ser para ti, me habría rendido."
+   ],
+   "ratt": 0,
+   "why": "De no ser por."
+  },
+  {
+   "sit": "Han ljög, vilket gjorde dig ledsen.",
+   "opts": [
+    "Mintió, lo cual me entristeció.",
+    "Mintió, lo que cual me entristeció.",
+    "Mintió, pese a me entristeció.",
+    "Mintió, la cual me entristeció."
+   ],
+   "ratt": 0,
+   "why": "Lo cual syftar på hela satsen."
+  }
+ ]
+}

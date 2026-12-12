@@ -1,0 +1,630 @@
+{
+ "vecka_start": "2027-01-04",
+ "tema": "Mat, smaker och måltider",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "tapear",
+   "sv": "gå runt och äta tapas",
+   "ton": "Positiv, vardaglig",
+   "reg": "Även 'ir de tapas'. Typiskt i Madrid på helgen, t.ex. i La Latina.",
+   "anv": "Att gå mellan barer och äta små rätter med en dryck. Lika vanligt: 'ir de tapas'. Det är en social aktivitet, mer än en måltid.",
+   "uttal": "[tapeˈaɾ] · ta-pe-AR",
+   "bojning": "Regelbundet -ar-verb: tapeo, tapeas, tapeáis; tapeamos (pret.); tapeábamos; que tapeemos; tapeado.",
+   "ex": "El domingo nos fuimos a ___ por La Latina.",
+   "svar": "tapear",
+   "exSv": "I söndags gick vi runt och åt tapas i La Latina.",
+   "acc": [
+    "tapear"
+   ],
+   "prov": [
+    {
+     "sit": "Du föreslår att ni går och äter tapas.",
+     "opts": [
+      "¿Vamos a tapear esta noche?",
+      "¿Vamos a tapeamos esta noche?",
+      "¿Vamos de tapear esta noche?"
+     ],
+     "ratt": 0,
+     "why": "Ir a + infinitiv; eller ir de tapas."
+    },
+    {
+     "sit": "Du berättar vad ni gjorde i helgen.",
+     "opts": [
+      "El sábado estuvimos tapeando por el centro.",
+      "El sábado estuvimos tapeado por el centro.",
+      "El sábado estuvimos a tapear por el centro todo."
+     ],
+     "ratt": 0,
+     "why": "Estar + gerundium: tapeando."
+    },
+    {
+     "sit": "Du säger att det är din favoritgrej i Madrid.",
+     "opts": [
+      "Lo que más me gusta de Madrid es ir de tapas.",
+      "Lo que más me gusta de Madrid es ir a tapas.",
+      "Lo que más me gusta de Madrid es ir de tapeo las tapas."
+     ],
+     "ratt": 0,
+     "why": "Uttrycket är ir de tapas."
+    },
+    {
+     "sit": "Ni blev proppmätta av tapas.",
+     "opts": [
+      "Tapeando nos pusimos las botas.",
+      "Tapeando pusimos las botas.",
+      "Tapeando nos pusimos los botas."
+     ],
+     "ratt": 0,
+     "why": "Ponerse las botas (vecka 2)."
+    },
+    {
+     "sit": "Du ber vännerna följa med.",
+     "opts": [
+      "Venid a tapear con nosotros.",
+      "Venís a tapear con nosotros.",
+      "Venid de tapear con nosotros."
+     ],
+     "ratt": 0,
+     "why": "Imperativ vosotros: venid."
+    }
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "de rechupete",
+   "sv": "jättegott, smaskigt",
+   "ton": "Positiv, vardaglig",
+   "reg": "Lite gammaldags och gulligt; säger farmor och barn, men alla förstår.",
+   "anv": "Vardagligt uttryck för att något är väldigt gott: 'está de rechupete'. Det har en mysig, hemtrevlig ton och passar särskilt om hemlagad mat.",
+   "uttal": "[de retʃuˈpete] · de re-tju-PE-te",
+   "bojning": "Oböjligt uttryck: está de rechupete, estaban de rechupete.",
+   "ex": "Las croquetas de tu madre están ___.",
+   "svar": "de rechupete",
+   "exSv": "Din mammas kroketter är jättegoda.",
+   "acc": [
+    "de rechupete"
+   ],
+   "prov": [
+    {
+     "sit": "Du berömmer din svärmors kroketter.",
+     "opts": [
+      "Las croquetas están de rechupete.",
+      "Las croquetas son de rechupete.",
+      "Las croquetas están rechupetes."
+     ],
+     "ratt": 0,
+     "why": "Estar de rechupete, oböjligt."
+    },
+    {
+     "sit": "Du säger att middagen var jättegod.",
+     "opts": [
+      "La cena estuvo de rechupete.",
+      "La cena fue rechupete.",
+      "La cena estuvo de rechupetes."
+     ],
+     "ratt": 0,
+     "why": "Oböjligt, med de."
+    },
+    {
+     "sit": "Du beskriver mammas paella i ett chattmeddelande.",
+     "opts": [
+      "La paella de mi madre, de rechupete 😋",
+      "La paella de mi madre, al rechupete 😋",
+      "La paella de mi madre, de rechupeta 😋"
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck de rechupete."
+    },
+    {
+     "sit": "Du vill vara mer formell inför en kock.",
+     "opts": [
+      "Estaba exquisito, de verdad.",
+      "Estaba de rechupete, señor chef, exquisitamente.",
+      "Estaba exquisita el plato, de verdad."
+     ],
+     "ratt": 0,
+     "why": "Formellt passar exquisito bättre; de rechupete är vardagligt."
+    },
+    {
+     "sit": "Trettondagskakan var supergod.",
+     "opts": [
+      "El roscón estaba de rechupete.",
+      "El roscón estaba de rechupeto.",
+      "El roscón era de rechupete ayer."
+     ],
+     "ratt": 0,
+     "why": "Roscón (vecka 3); estar de rechupete."
+    }
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "soso",
+   "sv": "smaklös, osaltad; tråkig (person)",
+   "ton": "Negativ",
+   "reg": "Om mat: saknar salt/smak. Om person: tråkig, utan gnista.",
+   "anv": "Om mat betyder det att den saknar salt eller smak. Om en person betyder det tråkig och utan gnista: 'es muy soso'. Motsatsen om mat är 'salado' (för salt).",
+   "uttal": "[ˈsoso] · SO-so",
+   "bojning": "Adjektiv: soso, sosa, sosos, sosas.",
+   "ex": "Al guiso le falta sal, está un poco ___.",
+   "svar": "soso",
+   "exSv": "Grytan behöver salt, den är lite smaklös.",
+   "acc": [
+    "soso"
+   ],
+   "prov": [
+    {
+     "sit": "Soppan behöver salt.",
+     "opts": [
+      "La sopa está sosa.",
+      "La sopa está soso.",
+      "La sopa es sosa hoy."
+     ],
+     "ratt": 0,
+     "why": "Kongruens: la sopa → sosa; tillfälligt: estar."
+    },
+    {
+     "sit": "Din väns nya pojkvän är tråkig.",
+     "opts": [
+      "Su novio es un soso.",
+      "Su novio está un soso.",
+      "Su novio es un sosa."
+     ],
+     "ratt": 0,
+     "why": "Om personlighet: ser un soso."
+    },
+    {
+     "sit": "Du säger att maten är för salt, inte smaklös.",
+     "opts": [
+      "No está soso, está salado.",
+      "No está soso, está salada el guiso.",
+      "No es soso, está salado mañana."
+     ],
+     "ratt": 0,
+     "why": "Motsatsen till soso är salado."
+    },
+    {
+     "sit": "Du förklarar varför du blev sur på restaurangen.",
+     "opts": [
+      "Me mosqueé porque la comida estaba sosísima.",
+      "Me mosqueé porque la comida estaba sososísima.",
+      "Me mosqueé porque la comida era sosísimo."
+     ],
+     "ratt": 0,
+     "why": "Superlativ sosísima; mosquearse (vecka 1)."
+    },
+    {
+     "sit": "Du ber om salt.",
+     "opts": [
+      "¿Me pasas la sal? Esto está un poco soso.",
+      "¿Me pasas el sal? Esto está un poco soso.",
+      "¿Me pasas la sal? Esto está un poco sosa."
+     ],
+     "ratt": 0,
+     "why": "La sal är femininum; esto är neutrum → soso."
+    }
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "el táper",
+   "sv": "matlåda (plastburk)",
+   "ton": "Neutral, vardaglig",
+   "reg": "Från Tupperware; RAE godkänner stavningen 'táper'. 'Llevar táper' till jobbet.",
+   "anv": "Matlåda av plast. I Spanien tar många med 'el táper' till jobbet. Familjer skickar hem gäster med mat 'en un táper'. RAE rekommenderar stavningen táper.",
+   "uttal": "[ˈtapeɾ] · TA-per",
+   "bojning": "Substantiv, maskulinum: el táper, los tápers.",
+   "ex": "Mi madre siempre me da un ___ con lentejas.",
+   "svar": "táper",
+   "exSv": "Min mamma ger mig alltid en matlåda med linser.",
+   "acc": [
+    "táper",
+    "taper",
+    "el táper",
+    "el taper"
+   ],
+   "prov": [
+    {
+     "sit": "Du tar med matlåda till jobbet.",
+     "opts": [
+      "Llevo táper al curro todos los días.",
+      "Llevo la táper al curro todos los días.",
+      "Llevo táperes al curro todos los días."
+     ],
+     "ratt": 0,
+     "why": "Maskulinum; plural tápers."
+    },
+    {
+     "sit": "Din svärmor skickar hem mat.",
+     "opts": [
+      "Mi suegra siempre nos manda a casa con tápers.",
+      "Mi suegra siempre nos manda a casa con táperes.",
+      "Mi suegra siempre nos manda a casa con las táper."
+     ],
+     "ratt": 0,
+     "why": "Pluralen är tápers."
+    },
+    {
+     "sit": "Du ber att få resterna i en låda.",
+     "opts": [
+      "¿Me lo pones en un táper?",
+      "¿Me lo pones en una táper?",
+      "¿Me la pones en un táper el guiso?"
+     ],
+     "ratt": 0,
+     "why": "Lo syftar på maten; un táper."
+    },
+    {
+     "sit": "Du kan inte hitta locket.",
+     "opts": [
+      "No encuentro la tapa del táper.",
+      "No encuentro el tapa del táper.",
+      "No encuentro la tapa de la táper."
+     ],
+     "ratt": 0,
+     "why": "La tapa, el táper."
+    },
+    {
+     "sit": "Svärmor skämmer bort dig med matlådor.",
+     "opts": [
+      "Mi suegra me mima con tápers de cocido.",
+      "Mi suegra me mima con tápers del cocida.",
+      "Mi suegra me mimas con tápers de cocido."
+     ],
+     "ratt": 0,
+     "why": "Mimar (vecka 1) i tredje person: mima."
+    }
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "rebozar",
+   "sv": "panera, doppa i smet",
+   "ton": "Neutral",
+   "reg": "Typiskt calamares rebozados; 'rebozado' som substantiv om paneringen.",
+   "anv": "Att doppa i mjöl och ägg (eller smet) innan man friterar: 'calamares rebozados'. Skämtsamt: 'rebozarse en el barro' (rulla sig i leran).",
+   "uttal": "[reβoˈθaɾ] · re-bo-THAR",
+   "bojning": "Regelbundet -ar-verb med z→c före e: rebozo, rebozas; rebocé (pret. jag); que reboce; rebozado.",
+   "ex": "Primero hay que ___ el pescado en harina y huevo.",
+   "svar": "rebozar",
+   "exSv": "Först måste man panera fisken i mjöl och ägg.",
+   "acc": [
+    "rebozar"
+   ],
+   "prov": [
+    {
+     "sit": "Du förklarar hur man gör calamares.",
+     "opts": [
+      "Rebozas los calamares y los fríes.",
+      "Rebozas los calamares y los freís tú.",
+      "Rebozes los calamares y los fríes."
+     ],
+     "ratt": 0,
+     "why": "Tú: rebozas, fríes."
+    },
+    {
+     "sit": "Du panerade fisken i går.",
+     "opts": [
+      "Ayer rebocé el pescado.",
+      "Ayer rebozé el pescado.",
+      "Ayer reboza el pescado."
+     ],
+     "ratt": 0,
+     "why": "z blir c före é: rebocé."
+    },
+    {
+     "sit": "Din flickvän ber dig panera köttet.",
+     "opts": [
+      "Rebózame la carne, porfa.",
+      "Rebozame la carne, porfa.",
+      "Rebócame la carne, porfa."
+     ],
+     "ratt": 0,
+     "why": "Imperativ med pronomen får accent: rebózame; z behålls före a."
+    },
+    {
+     "sit": "Du beställer friterad bläckfisk.",
+     "opts": [
+      "Una ración de calamares rebozados, por favor.",
+      "Una ración de calamares rebozadas, por favor.",
+      "Una ración de calamares rebozando, por favor."
+     ],
+     "ratt": 0,
+     "why": "Calamares är maskulint plural: rebozados."
+    },
+    {
+     "sit": "Du vill att hon panerar, medan du hellre grillar.",
+     "opts": [
+      "Tú quieres rebozarlo, mientras que yo prefiero la plancha.",
+      "Tú quieres rebozarlo, mientras yo que prefiero la plancha.",
+      "Tú quieres rebozándolo, mientras que yo prefiero la plancha."
+     ],
+     "ratt": 0,
+     "why": "Mientras que = medan; querer + infinitiv."
+    }
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "a fuego lento",
+   "sv": "på låg värme, långsamt",
+   "ton": "Neutral",
+   "reg": "Även bildligt: något som utvecklas långsamt.",
+   "anv": "Matlagningsuttryck: koka eller steka på låg värme länge. Bildligt om något som får mogna i lugn takt: 'una relación a fuego lento'. Motsats: a fuego vivo/fuerte.",
+   "uttal": "[a ˈfweɣo ˈlento] · a FUE-go LEN-to",
+   "bojning": "Oböjligt uttryck.",
+   "ex": "El cocido tiene que hacerse ___ durante tres horas.",
+   "svar": "a fuego lento",
+   "exSv": "Grytan måste koka på låg värme i tre timmar.",
+   "acc": [
+    "a fuego lento"
+   ],
+   "prov": [
+    {
+     "sit": "Du förklarar hur man gör grytan.",
+     "opts": [
+      "Déjalo a fuego lento dos horas.",
+      "Déjalo en fuego lento dos horas.",
+      "Déjalo al fuego lento dos horas."
+     ],
+     "ratt": 0,
+     "why": "Fast uttryck: a fuego lento."
+    },
+    {
+     "sit": "Du ska bryna köttet snabbt först.",
+     "opts": [
+      "Primero a fuego fuerte y luego a fuego lento.",
+      "Primero a fuego lento y luego a fuego rápido.",
+      "Primero en fuego fuerte y luego en fuego lento."
+     ],
+     "ratt": 0,
+     "why": "Motsats: a fuego fuerte/vivo."
+    },
+    {
+     "sit": "Om ert förhållande som växte långsamt.",
+     "opts": [
+      "Lo nuestro fue a fuego lento.",
+      "Lo nuestro fue al fuego lento.",
+      "Lo nuestro fue a fuego lenta."
+     ],
+     "ratt": 0,
+     "why": "Bildligt, samma oböjliga uttryck."
+    },
+    {
+     "sit": "Du säger åt henne att sänka värmen.",
+     "opts": [
+      "Baja el fuego, que esto va a fuego lento.",
+      "Baja la fuego, que esto va a fuego lento.",
+      "Baja el fuego, que esto va en fuego lento."
+     ],
+     "ratt": 0,
+     "why": "El fuego (maskulinum)."
+    },
+    {
+     "sit": "Du ältar ett problem långsamt.",
+     "opts": [
+      "Le estoy dando vueltas a fuego lento.",
+      "Le estoy dando vueltas en fuego lento.",
+      "Estoy dando vueltas a fuego lento le."
+     ],
+     "ratt": 0,
+     "why": "Darle vueltas (vecka 1); pronomenet före eller fäst vid gerundiet."
+    }
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "el picoteo",
+   "sv": "plockmat, småätande",
+   "ton": "Positiv, vardaglig",
+   "reg": "Även verbet picotear (småäta).",
+   "anv": "Plockmat: små saker att äta medan man pratar, t.ex. ost, skinka och oliver. 'Hacer una cena de picoteo' = middag med plockmat. Verbet picotear = småäta mellan måltiderna.",
+   "uttal": "[pikoˈteo] · pi-ko-TE-o",
+   "bojning": "Substantiv, maskulinum: el picoteo. Verbet picotear: picoteo, picoteas; picoteé.",
+   "ex": "Esta noche no cocino, hacemos un ___ con queso y jamón.",
+   "svar": "picoteo",
+   "exSv": "I kväll lagar jag ingen mat, vi kör plockmat med ost och skinka.",
+   "acc": [
+    "picoteo",
+    "el picoteo"
+   ],
+   "prov": [
+    {
+     "sit": "Du föreslår plockmat i kväll.",
+     "opts": [
+      "¿Hacemos una cena de picoteo?",
+      "¿Hacemos una cena de picoteos?",
+      "¿Hacemos un cena de picoteo?"
+     ],
+     "ratt": 0,
+     "why": "Una cena de picoteo, singular."
+    },
+    {
+     "sit": "Du småäter hela dagen.",
+     "opts": [
+      "Me paso el día picoteando.",
+      "Me paso el día picoteado.",
+      "Me paso el día a picotear todo."
+     ],
+     "ratt": 0,
+     "why": "Pasarse el día + gerundium."
+    },
+    {
+     "sit": "Du tar fram plockmat till gästerna.",
+     "opts": [
+      "He preparado algo de picoteo para empezar.",
+      "He preparado alguna de picoteo para empezar.",
+      "He preparado algo del picoteo para empezar siempre."
+     ],
+     "ratt": 0,
+     "why": "Algo de picoteo."
+    },
+    {
+     "sit": "Du har ätit för mycket plockmat.",
+     "opts": [
+      "Con tanto picoteo ya no tengo hambre.",
+      "Con tanta picoteo ya no tengo hambre.",
+      "Con tanto picoteo ya no estoy hambre."
+     ],
+     "ratt": 0,
+     "why": "Tanto + maskulinum; tener hambre."
+    },
+    {
+     "sit": "Picoteo innan ni går på tapas.",
+     "opts": [
+      "Un poco de picoteo y luego nos vamos a tapear.",
+      "Un poco de picoteo y luego nos vamos a tapeando.",
+      "Un poco del picoteo y luego vamos de tapear."
+     ],
+     "ratt": 0,
+     "why": "Irse a + infinitiv."
+    }
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "siempre y cuando",
+   "sv": "förutsatt att (+ subjunktiv)",
+   "ex": "Cocino yo, ___ friegues tú.",
+   "svar": "siempre y cuando",
+   "exSv": "Jag lagar maten, förutsatt att du diskar.",
+   "acc": [
+    "siempre y cuando"
+   ]
+  },
+  {
+   "es": "por lo tanto",
+   "sv": "alltså, därför",
+   "ex": "El guiso está soso; ___, hay que echarle sal.",
+   "svar": "por lo tanto",
+   "exSv": "Grytan är smaklös; alltså måste man salta den.",
+   "acc": [
+    "por lo tanto"
+   ]
+  },
+  {
+   "es": "mientras que",
+   "sv": "medan, däremot",
+   "ex": "A mí me encanta rebozar todo, ___ ella lo prefiere a la plancha.",
+   "svar": "mientras que",
+   "exSv": "Jag älskar att panera allt, medan hon föredrar det stekt på plattan.",
+   "acc": [
+    "mientras que"
+   ]
+  }
+ ],
+ "vecko": [
+  {
+   "sit": "Ni går mellan barer och äter små rätter.",
+   "opts": [
+    "Nos vamos a tapear.",
+    "Nos vamos a rebozar.",
+    "Nos vamos a fuego lento.",
+    "Nos vamos a un táper."
+   ],
+   "ratt": 0,
+   "why": "Tapear = gå runt och äta tapas."
+  },
+  {
+   "sit": "Mammas kroketter är jättegoda.",
+   "opts": [
+    "Están de rechupete.",
+    "Están sosas.",
+    "Están a fuego lento.",
+    "Están de picoteo."
+   ],
+   "ratt": 0,
+   "why": "De rechupete = jättegott."
+  },
+  {
+   "sit": "Soppan behöver salt.",
+   "opts": [
+    "Está sosa.",
+    "Está de rechupete.",
+    "Está rebozada.",
+    "Está de táper."
+   ],
+   "ratt": 0,
+   "why": "Soso/sosa = smaklös."
+  },
+  {
+   "sit": "Du tar med lunch i en burk till jobbet.",
+   "opts": [
+    "Llevo táper.",
+    "Llevo picoteo de cristal.",
+    "Llevo fuego lento.",
+    "Llevo rechupete."
+   ],
+   "ratt": 0,
+   "why": "Matlåda = el táper."
+  },
+  {
+   "sit": "Du doppar bläckfisken i mjöl och ägg.",
+   "opts": [
+    "Rebozo los calamares.",
+    "Tapeo los calamares.",
+    "Soseo los calamares.",
+    "Picoteo los calamares en harina."
+   ],
+   "ratt": 0,
+   "why": "Panera = rebozar."
+  },
+  {
+   "sit": "Grytan ska puttra i tre timmar.",
+   "opts": [
+    "El cocido va a fuego lento.",
+    "El cocido va de rechupete tres horas.",
+    "El cocido va rebozado tres horas.",
+    "El cocido va de tapeo tres horas."
+   ],
+   "ratt": 0,
+   "why": "A fuego lento = på låg värme."
+  },
+  {
+   "sit": "Ni äter ost, skinka och oliver i soffan.",
+   "opts": [
+    "Cenamos de picoteo.",
+    "Cenamos de táper en el sofá con rebozado.",
+    "Cenamos a fuego lento.",
+    "Cenamos de soso."
+   ],
+   "ratt": 0,
+   "why": "Plockmat = picoteo."
+  },
+  {
+   "sit": "Grytan är smaklös, alltså behöver den salt.",
+   "opts": [
+    "Está soso; por lo tanto, le echo sal.",
+    "Está de rechupete; por lo tanto, le echo sal.",
+    "Está tapeado; por lo tanto, le echo sal.",
+    "Está a fuego lento; por lo tanto, le echo sal."
+   ],
+   "ratt": 0,
+   "why": "Por lo tanto = alltså; smaklös = soso."
+  },
+  {
+   "sit": "Du lagar mat förutsatt att hon diskar.",
+   "opts": [
+    "Cocino yo, siempre y cuando friegues tú.",
+    "Cocino yo, siempre y cuando friegas tú.",
+    "Tapeo yo, siempre y cuando friegues tú.",
+    "Rebozo yo, siempre y cuando friegas tú."
+   ],
+   "ratt": 0,
+   "why": "Siempre y cuando + subjunktiv (friegues)."
+  },
+  {
+   "sit": "Ni åt er proppmätta på tapasrundan.",
+   "opts": [
+    "Tapeando nos pusimos las botas.",
+    "Rebozando nos pusimos las botas.",
+    "A fuego lento nos pusimos las botas.",
+    "Sosos nos pusimos las botas."
+   ],
+   "ratt": 0,
+   "why": "Tapear + ponerse las botas (vecka 2)."
+  }
+ ]
+}

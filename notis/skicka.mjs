@@ -1,0 +1,40 @@
+// Morgonnotisen kl 07:30 (Stockholm). Körs av .github/workflows/morgonnotis.yml.
+// Hemligheter (Settings > Secrets and variables > Actions): VAPID_PRIVATE_KEY, PUSH_SUBSCRIPTIONS.
+import fs from 'node:fs';
+import webpush from 'web-push';
+const PUBLIC = 'BHkvMtAXhiV1hTcr0gV40Al5jFcQvBore3DGX9zxY2M4See8y3XIfdxMsyhgS67XJOQ2fe3ToZgSpoMYNZtkZD4';
+const sthlm = (d = new Date()) => Object.fromEntries(new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Stockholm', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(d).map(p => [p.type, p.value]));
+const manual = process.env.EVENT === 'workflow_dispatch';
+
+if (!manual) {
+  // Två cron-tider (04:00 och 05:00 UTC) täcker sommar- och vintertid; bara den som motsvarar 06:00 i Stockholm fortsätter.
+  const offset = Number(sthlm().hour) - new Date().getUTCHours();
+  const want = ((offset + 24) % 24) === 2 ? '0 4 * * *' : '0 5 * * *';
+  if (process.env.SCHEDULE && process.env.SCHEDULE !== want) { console.log('Fel tidszonskörning, hoppar över.'); process.exit(0); }
+  // Vänta till 07:30 Stockholm.
+  for (;;) { const p = sthlm(); if (p.hour + p.minute >= '0730') break; await new Promise(r => setTimeout(r, 30000)); }
+}
+
+const p = sthlm(), today = process.env.TODAY || `${p.year}-${p.month}-${p.day}`;
+const u = s => { const [y, m, d] = s.split('-').map(Number); return Date.UTC(y, m - 1, d); };
+const iso = x => new Date(x).toISOString().slice(0, 10);
+const idx = JSON.parse(fs.readFileSync(new URL('../veckor/index.json', import.meta.url)));
+const t = u(today), dag = (new Date(t).getUTCDay() + 6) % 7 + 1, mon = t - (dag - 1) * 864e5, first = u(idx[0].start);
+let title = '¡Buenos días! ☀️', body = 'Dagens ord väntar i appen.';
+if (mon >= first) {
+  const vecka = idx.find(w => w.start === iso(mon)) || idx[Math.round((mon - first) / (7 * 864e5)) % idx.length];
+  const w = JSON.parse(fs.readFileSync(new URL(`../veckor/${vecka.start}.json`, import.meta.url))).ord[dag - 1];
+  body = `Dagens ord: ${w.es} – ${w.sv}` + (dag === 1 ? `\nVeckans tema: ${vecka.tema}` : dag === 7 ? '\nSöndagsförhöret är öppet!' : '');
+}
+console.log(title, '|', body);
+if (process.env.DRY) process.exit(0);
+
+const subs = JSON.parse(process.env.PUSH_SUBSCRIPTIONS || '[]');
+if (!subs.length || !process.env.VAPID_PRIVATE_KEY) { console.log('Hemligheterna saknas.'); process.exit(1); }
+webpush.setVapidDetails('https://tompilomp.github.io/glosor/', PUBLIC, process.env.VAPID_PRIVATE_KEY);
+let ok = 0;
+for (const s of subs) {
+  try { const r = await webpush.sendNotification(s, JSON.stringify({ title, body, url: '/glosor/' }), { TTL: 6 * 3600, urgency: 'high' }); console.log('Skickad:', r.statusCode); ok++; }
+  catch (e) { console.log('Fel:', e.statusCode, e.body || e.message); }
+}
+if (!ok) process.exit(1);
