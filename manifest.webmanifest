@@ -1,8 +1,8 @@
 {
  "name": "Veckans glosor",
  "short_name": "Glosor",
- "start_url": "./",
- "scope": "./",
+ "start_url": "/glosor/",
+ "scope": "/glosor/",
  "display": "fullscreen",
  "display_override": [
   "fullscreen",
@@ -31,5 +31,11 @@
    "type": "image/png",
    "purpose": "maskable"
   }
- ]
+ ],
+ "id": "/glosor/",
+ "description": "Öva veckans spanska glosor med quiz och minispel.",
+ "categories": [
+  "education"
+ ],
+ "prefer_related_applications": false
 }

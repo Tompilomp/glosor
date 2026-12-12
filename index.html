@@ -75,7 +75,7 @@ footer{font-size:13px;color:var(--mut);text-align:center;padding:0 16px 30px}
 <button data-g="quiz">Quiz</button>
 <button data-g="lucka">Lucktext</button>
 <button data-g="par">Para ihop</button>
-<button data-g="skriv">Skriv ordet</button>
+<button data-g="skriv">Översätt meningen</button>
 <button data-g="ton">Positiv eller negativ?</button>
 </nav>
 <main>
@@ -193,20 +193,10 @@ G.par = () => {
 };
 
 G.skriv = () => {
-  if (!items.length) return st.innerHTML = lock('Inga ord upplåsta än.');
-  const w = pick(items); let hint = 0;
-  st.innerHTML = head() + `<p class="sub">Skriv på spanska (accenter behövs inte)</p><div class="big">${esc(w.sv)}</div><form id="f"><input id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Ditt svar"><div class="row"><button class="primary" type="submit">Kolla</button><button type="button" id="h">Ledtråd</button><button type="button" id="nx">Nästa</button></div></form><p class="fb" id="fb"></p>`;
-  $('in').focus();
-  $('h').onclick = () => { hint++; const a = w.acc[0]; $('fb').className = 'fb'; $('fb').textContent = 'Börjar med: ' + a.slice(0, hint + 1) + '…'; };
-  $('nx').onclick = G.skriv;
-  $('f').onsubmit = e => {
-    e.preventDefault(); if (st.dataset.done) return G.skriv();
-    const v = norm($('in').value); if (!v) return;
-    const ok = w.acc.some(a => norm(a) === v) || norm(w.es) === v; bump(ok); st.dataset.done = 1;
-    const fb = $('fb'); fb.className = 'fb ' + (ok ? 'ok' : 'bad'); fb.textContent = (ok ? 'Rätt! ' : 'Rätt svar: ') + w.es + '. ' + w.ex.replace('___', w.svar);
-    st.querySelector('.score').outerHTML = head();
-  };
-  delete st.dataset.done;
+  const pool = items.filter(w => w.exSv);
+  if (pool.length < 2) return st.innerHTML = lock('Översättningsspelet behöver minst två ord. Kom tillbaka i morgon!');
+  const w = pick(pool), others = pool.filter(x => x !== w);
+  choice(w.ex.replace('___', w.svar), 'Vad betyder meningen?', w.exSv, others.map(x => x.exSv), `Ordet var ${w.es} (${w.sv}).`);
 };
 
 const tone = w => /^positiv/i.test(w.ton) ? 'Positiv' : /negativ/i.test(w.ton) ? 'Negativ' : 'Neutral';
