@@ -500,5 +500,117 @@
     "en cuanto"
    ]
   }
+ ],
+ "vecko": [
+  {
+   "sit": "Din flickvän tror att du glömt hennes födelsedag, men du hade bara skrivit fel datum i kalendern. Hur förklarar du?",
+   "opts": [
+    "Ha sido un malentendido, te lo juro.",
+    "Ha sido una bronca, te lo juro.",
+    "Ha sido un mimo, te lo juro.",
+    "Han sido unas paces, te lo juro."
+   ],
+   "why": "Ett missförstånd är un malentendido.",
+   "ratt": 0
+  },
+  {
+   "sit": "Ni har grälat och du vill bli sams igen. Vad föreslår du?",
+   "opts": [
+    "¿Hacemos las paces?",
+    "¿Echamos las paces?",
+    "¿Nos mosqueamos?",
+    "¿Le damos vueltas?"
+   ],
+   "why": "Att bli sams heter hacer las paces, alltid i plural.",
+   "ratt": 0
+  },
+  {
+   "sit": "Din vän har ältat chefens kommentar hela veckan. Vad säger du till honom?",
+   "opts": [
+    "Deja de darle vueltas, no tiene importancia.",
+    "Deja de echarle en cara, no tiene importancia.",
+    "Deja de mimarlo, no tiene importancia.",
+    "Deja de hacer las paces, no tiene importancia."
+   ],
+   "why": "Darle vueltas a algo betyder att älta eller grubbla på något.",
+   "ratt": 0
+  },
+  {
+   "sit": "Din flickvän blev sur för att du kom en timme sent. Hur berättar du det för en kompis?",
+   "opts": [
+    "Se mosqueó porque llegué una hora tarde.",
+    "Se mimó porque llegué una hora tarde.",
+    "Hizo las paces porque llegué una hora tarde.",
+    "Me echó en cara porque llegué una hora tarde."
+   ],
+   "why": "Mosquearse är vardagligt för att bli sur. Echar en cara behöver ett objekt (vad man förebrår).",
+   "ratt": 0
+  },
+  {
+   "sit": "Du är sjuk och din flickvän pysslar om dig med te och filt. Vad skriver du till henne?",
+   "opts": [
+    "Gracias por mimarme tanto, cariño.",
+    "Gracias por echarme en cara tanto, cariño.",
+    "Gracias por mosquearme tanto, cariño.",
+    "Gracias por darme la bronca tanto, cariño."
+   ],
+   "why": "Mimar betyder att pyssla om eller skämma bort.",
+   "ratt": 0
+  },
+  {
+   "sit": "Hon påminner dig hela tiden om att du glömde hämta hennes mamma på flygplatsen. Hur klagar du?",
+   "opts": [
+    "Siempre me echas en cara lo del aeropuerto.",
+    "Siempre me mimas lo del aeropuerto.",
+    "Siempre me haces las paces lo del aeropuerto.",
+    "Siempre me mosqueas lo del aeropuerto."
+   ],
+   "why": "Echarle algo en cara a alguien betyder att förebrå någon för något.",
+   "ratt": 0
+  },
+  {
+   "sit": "Grannarna hade ett högljutt gräl i natt. Hur berättar du det?",
+   "opts": [
+    "Los vecinos tuvieron una bronca tremenda anoche.",
+    "Los vecinos se mimaron tremendamente anoche.",
+    "Los vecinos hicieron las paces a gritos anoche.",
+    "Los vecinos le dieron vueltas a gritos anoche."
+   ],
+   "why": "Tener una bronca betyder att gräla.",
+   "ratt": 0
+  },
+  {
+   "sit": "Hur mycket du än förklarar är hon fortfarande sur. Hur säger du det?",
+   "opts": [
+    "Por mucho que se lo explique, sigue mosqueada.",
+    "Por mucho que se lo explique, sigue mimada.",
+    "Por mucho que se lo explique, sigue haciendo las paces.",
+    "Por mucho que se lo explique, sigue echada en cara."
+   ],
+   "why": "Mosqueada = sur. Por mucho que står här med subjunktiv.",
+   "ratt": 0
+  },
+  {
+   "sit": "Allt började med ett missförstånd, och efter det grälade ni. Hur berättar du det?",
+   "opts": [
+    "A raíz de un malentendido, tuvimos una bronca.",
+    "A raíz de una bronca, tuvimos un malentendido.",
+    "A raíz de un mimo, tuvimos una bronca.",
+    "A raíz de un malentendido, hicimos una bronca."
+   ],
+   "why": "Missförståndet kom först (a raíz de = till följd av), och man säger tener una bronca.",
+   "ratt": 0
+  },
+  {
+   "sit": "Så fort ni blev sams började hon skämma bort dig igen. Hur säger du det?",
+   "opts": [
+    "En cuanto hicimos las paces, volvió a mimarme.",
+    "En cuanto echamos las paces, volvió a mimarme.",
+    "En cuanto hicimos la paz, volvió a mimarme.",
+    "En cuanto hicimos las paces, volvió a mosquearme."
+   ],
+   "why": "Uttrycket är hacer las paces, och mimar = skämma bort.",
+   "ratt": 0
+  }
  ]
 }

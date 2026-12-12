@@ -83,6 +83,21 @@ footer{font-size:13px;color:var(--mut);text-align:center;padding:0 16px 30px}
 .anv b{display:block;margin-bottom:2px}
 .sit{font-size:18px;font-weight:500;margin:6px 0 4px}
 .end{text-align:center}.end .mini{width:120px;margin:0 auto}.end .mini svg{width:100%;height:auto}
+.tabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.tabs button{font-size:14px;padding:0 2px}
+.vtile{border-color:var(--yel);background:color-mix(in srgb,var(--yel) 22%,var(--card))}
+.seg{display:flex;gap:8px;margin-bottom:14px}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.calhead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}.calhead b{font-size:19px;text-transform:capitalize}.calhead button{min-width:44px;padding:0}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cal .dn{text-align:center;font-size:12px;font-weight:700;color:var(--mut)}
+.cal .c{aspect-ratio:1;border-radius:9px;display:grid;place-items:center;font-size:14px;font-weight:500;position:relative}
+.cal .c.out{opacity:.35}.cal .c.td{outline:3px solid var(--ink);outline-offset:-1px}
+.cal .c i{position:absolute;bottom:1px;right:4px;font-style:normal;font-size:11px;font-weight:800}
+.yr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.yr .m b{display:block;font-size:13px;text-transform:capitalize;margin-bottom:3px}
+.yr .cal{gap:2px}.yr .cal .c{border-radius:3px;font-size:0}.yr .cal .c.out{visibility:hidden}
+.tile{flex-wrap:wrap}.tile>span:first-child{flex:1 1 150px}
+.legend{display:flex;align-items:center;gap:4px;font-size:12px;color:var(--mut);margin:14px 0 4px;flex-wrap:wrap}.legend span{width:18px;height:14px;border-radius:4px;display:inline-block}
+.wk{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:10px 0}.wk small{display:block;color:var(--mut)}
 .prog{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin-bottom:12px}.prog i{display:block;height:100%;background:var(--yel)}
 </style>
 </head>
@@ -98,6 +113,7 @@ footer{font-size:13px;color:var(--mut);text-align:center;padding:0 16px 30px}
 <button data-t="kort">Ordkort</button>
 <button data-t="ovning">Ejercicio</button>
 <button data-t="prov">Läxförhör</button>
+<button data-t="hist">Historik</button>
 </div>
 <main>
 <div class="stage" id="stage" aria-live="polite"></div>
@@ -142,12 +158,15 @@ const unlocked = Math.max(0, Math.min(dayNum, 7));
 const items = D.ord.filter(w => w.dag <= unlocked);
 const W = D.vecka_start;
 
-let P = { games: {}, prov: {} };
+let P = { games: {}, prov: {}, dag: {}, vecko: {}, tema: {} };
 try { P = Object.assign(P, JSON.parse(localStorage.getItem('glosor-progress') || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem('glosor-progress', JSON.stringify(P)); } catch (e) {} };
 const passes = g => (P.games[W] || {})[g] || 0;
 const addPass = g => { (P.games[W] = P.games[W] || {})[g] = passes(g) + 1; save(); };
 const provKey = w => W + '|' + w.es;
+P.dag[W] = P.dag[W] || {};
+D.ord.forEach(w => { const d = P.prov[provKey(w)]; if (d && !P.dag[W][w.dag]) P.dag[W][w.dag] = d; });
+P.tema[W] = D.tema; save();
 
 $('tema').textContent = 'Tema: ' + D.tema;
 $('days').innerHTML = ['M','T','O','T','F','L','S'].map((n, i) => `<div class="day${i < unlocked ? ' on' : ''}${i + 1 === dayNum ? ' now' : ''}" title="Dag ${i + 1}">${n}</div>`).join('');
@@ -195,7 +214,7 @@ const menu = () => {
   st.querySelectorAll('.tile').forEach(b => b.onclick = () => start(b.dataset.g));
 };
 const ask = (q, head, done) => {
-  const opts = shuf([q.r, ...shuf([...new Set(q.x.filter(x => x !== q.r))]).slice(0, 2)]);
+  const opts = shuf([q.r, ...shuf([...new Set(q.x.filter(x => x !== q.r))]).slice(0, q.all ? 9 : 2)]);
   st.innerHTML = head + `<p class="sub">${esc(q.sub)}</p><div class="${q.sit ? 'sit' : 'big'}">${esc(q.p)}</div><div class="opts">${opts.map((o, i) => `<button data-i="${i}">${esc(o)}</button>`).join('')}</div><div class="react"><div class="mini" id="mini"></div><p class="fb" id="fb"></p></div><div class="row"><button class="primary" id="nx" hidden>Nästa</button></div>`;
   $('mini').innerHTML = bull('ok');
   let answered = false, ok = false;
@@ -246,8 +265,11 @@ const par = () => {
 /* Läxförhör */
 const provMenu = () => {
   if (!items.length) return lock('Läxförhören låses upp när första ordet har kommit.');
-  st.innerHTML = `<p class="sub">Fem scenarier per ord där du ska välja hur ordet används rätt. Alla fem måste vara rätt för godkänt.</p><div class="tiles">${items.map((w, k) => { const d = P.prov[provKey(w)]; return `<button class="tile" data-k="${k}"><span><b>${esc(w.es)}</b><small>${esc(w.sv)}</small></span><span class="badge${d ? ' pass' : ''}">${d ? 'Godkänt den ' + esc(fmtDate(d)) : (w.prov ? 'Ej godkänt' : 'Saknas')}</span></button>`; }).join('')}</div>`;
-  st.querySelectorAll('.tile').forEach(b => b.onclick = () => prov(items[b.dataset.k]));
+  const vd = P.vecko[W], vOpen = unlocked === 7;
+  const vt = `<button class="tile vtile" id="vk"><span><b>Söndagsförhör: hela veckan</b><small>${vQs().length} scenarier med alla veckans ord</small></span><span class="badge${vd ? ' pass' : ''}">${vd ? 'Godkänt den ' + esc(fmtDate(vd)) : vOpen ? 'Ej klarat' : 'Öppnar söndag 07:30'}</span></button>`;
+  st.innerHTML = `<p class="sub">Fem scenarier per ord där du ska välja hur ordet används rätt. Alla fem måste vara rätt för godkänt. På söndag öppnar ett större förhör med alla veckans ord.</p><div class="tiles">${vt}${items.map((w, k) => { const d = P.prov[provKey(w)]; return `<button class="tile" data-k="${k}"><span><b>${esc(w.es)}</b><small>${esc(w.sv)}</small></span><span class="badge${d ? ' pass' : ''}">${d ? 'Godkänt den ' + esc(fmtDate(d)) : (w.prov ? 'Ej godkänt' : 'Saknas')}</span></button>`; }).join('')}</div>`;
+  st.querySelectorAll('.tile[data-k]').forEach(b => b.onclick = () => prov(items[b.dataset.k]));
+  $('vk').onclick = () => vOpen ? vecko() : lock('Söndagsförhöret öppnar söndag kl 07:30, när veckans sista ord har kommit.');
 };
 const prov = w => {
   if (!w.prov || !w.prov.length) return lock('Läxförhöret för det här ordet saknas.');
@@ -255,7 +277,7 @@ const prov = w => {
   const next = () => {
     if (i === qs.length) {
       const ok = right === qs.length;
-      if (ok) { P.prov[provKey(w)] = today; save(); }
+      if (ok) { P.prov[provKey(w)] = today; P.dag[W][w.dag] = P.dag[W][w.dag] || today; save(); }
       return finish(ok, ok ? `Alla ${qs.length} rätt! Godkänt den ${fmtDate(today)}.` : `${right} av ${qs.length} rätt. Alla måste vara rätt för godkänt.`, () => prov(w), provMenu);
     }
     const s = qs[i];
@@ -264,7 +286,54 @@ const prov = w => {
   next();
 };
 
-const views = { kort, ovning: menu, prov: provMenu };
+/* Söndagsförhör */
+const vQs = () => D.vecko && D.vecko.length ? D.vecko : D.ord.flatMap(w => shuf(w.prov || []).slice(0, 2));
+const vecko = () => {
+  const qs = shuf(vQs()), need = qs.length - 1; let i = 0, right = 0;
+  const next = () => {
+    if (i === qs.length) {
+      const ok = right >= need;
+      if (ok && !P.vecko[W]) { P.vecko[W] = today; save(); }
+      return finish(ok, ok ? `${right} av ${qs.length} rätt! Söndagsförhöret godkänt den ${fmtDate(P.vecko[W])}.` : `${right} av ${qs.length} rätt. Du behöver ${need} rätt för godkänt.`, vecko, provMenu);
+    }
+    const s = qs[i];
+    ask({ sit: 1, all: 1, sub: 'Scenario ' + (i + 1) + ' av ' + qs.length + ': välj det som är rätt', p: s.sit, r: s.opts[s.ratt], x: s.opts.filter((_, k) => k !== s.ratt), e: s.why }, prog(i, qs.length) + `<div class="score"><span>Söndagsförhör</span><span>${right} rätt</span></div>`, ok => { if (ok) right++; i++; next(); });
+  };
+  next();
+};
+
+/* Historik */
+const iso = t => new Date(t).toISOString().slice(0, 10);
+const monday = s => { const t = utc(s), wd = (new Date(t).getUTCDay() + 6) % 7; return iso(t - wd * 864e5); };
+const pct = w => { if (w > today) return null; const n = Object.keys(P.dag[w] || {}).length; const known = P.tema[w] || Object.keys(P.dag[w] || {}).length; return known ? Math.round(n / 7 * 100) : null; };
+const col = p => p === null ? 'color-mix(in srgb,var(--line) 40%,transparent)' : p === 0 ? 'var(--line)' : p >= 100 ? 'var(--red)' : `color-mix(in srgb,var(--red) ${Math.round(18 + p * .6)}%,var(--yel))`;
+const ink = p => p !== null && p >= 50 ? '#fff' : 'var(--ink)';
+const dayDone = s => { const m = monday(s), k = (utc(s) - utc(m)) / 864e5 + 1; return !!(P.dag[m] || {})[k]; };
+const H = { v: 'man', y: +today.slice(0, 4), m: +today.slice(5, 7) };
+const monthGrid = (y, m, small) => {
+  const first = `${y}-${String(m).padStart(2, '0')}-01`;
+  let t = utc(monday(first)); const cells = [];
+  do { for (let k = 0; k < 7; k++, t += 864e5) { const s = iso(t), p = pct(monday(s)), out = +s.slice(5, 7) !== m;
+      cells.push(`<div class="c${out ? ' out' : ''}${s === today ? ' td' : ''}" style="background:${col(p)};color:${ink(p)}" title="${s}${p === null ? '' : ': veckan ' + p + ' %'}">${small ? '' : +s.slice(8)}${!small && dayDone(s) ? '<i>✓</i>' : ''}</div>`); }
+  } while (+iso(t).slice(5, 7) === m);
+  return `<div class="cal">${small ? '' : ['M','T','O','T','F','L','S'].map(d => `<div class="dn">${d}</div>`).join('')}${cells.join('')}</div>`;
+};
+const mName = (y, m, o) => new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString('sv-SE', Object.assign({ timeZone: 'UTC' }, o));
+const hist = () => {
+  const legend = `<div class="legend">Andel av veckans ord med godkänt läxförhör: <span style="background:var(--line)"></span>0 % ${[25, 50, 75].map(p => `<span style="background:${col(p)}"></span>`).join('')}<span style="background:var(--red)"></span>100 %</div>`;
+  const view = H.v === 'man'
+    ? `<div class="calhead"><button id="hp" aria-label="Föregående månad">‹</button><b>${mName(H.y, H.m, { month: 'long', year: 'numeric' })}</b><button id="hn" aria-label="Nästa månad">›</button></div>${monthGrid(H.y, H.m)}`
+    : `<div class="calhead"><button id="hp" aria-label="Föregående år">‹</button><b>${H.y}</b><button id="hn" aria-label="Nästa år">›</button></div><div class="yr">${Array.from({ length: 12 }, (_, i) => `<div class="m"><b>${mName(H.y, i + 1, { month: 'short' })}</b>${monthGrid(H.y, i + 1, 1)}</div>`).join('')}</div>`;
+  const weeks = Object.keys(Object.assign({}, P.tema, P.dag)).filter(w => w <= today).sort().reverse();
+  const list = weeks.map(w => { const p = pct(w) || 0, n = Object.keys(P.dag[w] || {}).length;
+    return `<div class="wk"><span><b>Vecka ${esc(fmtDate(w).replace(/ \d{4}$/, ''))}</b><small>${esc(P.tema[w] || '')}${P.vecko[w] ? ' · Söndagsförhör godkänt' : ''}</small></span><span class="badge" style="background:${col(p)};color:${ink(p)}">${n} av 7 · ${p} %</span></div>`; }).join('');
+  st.innerHTML = `<div class="seg"><button data-v="man" aria-pressed="${H.v === 'man'}">Månad</button><button data-v="ar" aria-pressed="${H.v === 'ar'}">År</button></div>${view}${legend}<p class="sub">✓ = dagens ord klarat (läxförhöret godkänt).</p><h2 style="font-size:19px;margin:18px 0 4px">Veckor</h2>${list || '<p class="sub">Inga veckor än.</p>'}`;
+  st.querySelectorAll('.seg button').forEach(b => b.onclick = () => { H.v = b.dataset.v; hist(); });
+  $('hp').onclick = () => { if (H.v === 'ar') H.y--; else if (--H.m < 1) { H.m = 12; H.y--; } hist(); };
+  $('hn').onclick = () => { if (H.v === 'ar') H.y++; else if (++H.m > 12) { H.m = 1; H.y++; } hist(); };
+};
+
+const views = { kort, ovning: menu, prov: provMenu, hist };
 const go = t => { S.t = t; $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t)); views[t](); };
 $('tabs').querySelectorAll('button').forEach(b => b.onclick = () => go(b.dataset.t));
 go('kort');
