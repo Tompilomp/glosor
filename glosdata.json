@@ -1,0 +1,133 @@
+{
+ "vecka_start": "2026-12-14",
+ "tema": "Bråk, missförstånd och försoning",
+ "ord": [
+  {
+   "dag": 1,
+   "es": "la bronca",
+   "sv": "gräl, utskällning",
+   "ton": "Negativ, vardaglig",
+   "reg": "Echar la bronca a alguien = skälla ut någon. Armar bronca = ställa till bråk.",
+   "ex": "Anoche tuvimos una ___ por una tontería.",
+   "svar": "bronca",
+   "exSv": "I går kväll grälade vi om en struntsak.",
+   "acc": [
+    "bronca",
+    "la bronca"
+   ]
+  },
+  {
+   "dag": 2,
+   "es": "el malentendido",
+   "sv": "missförstånd",
+   "ton": "Neutral, diplomatisk",
+   "reg": "Aclarar un malentendido = reda ut ett missförstånd.",
+   "ex": "Tranquila, fue solo un ___.",
+   "svar": "malentendido",
+   "exSv": "Lugn, det var bara ett missförstånd.",
+   "acc": [
+    "malentendido",
+    "el malentendido"
+   ]
+  },
+  {
+   "dag": 3,
+   "es": "echar en cara",
+   "sv": "köra upp i ansiktet, förebrå",
+   "ton": "Negativ, anklagande",
+   "reg": "Med pronomen: me lo echas en cara.",
+   "ex": "Siempre me ___ que llego tarde.",
+   "svar": "echas en cara",
+   "exSv": "Du kör alltid upp i ansiktet på mig att jag kommer sent.",
+   "acc": [
+    "echar en cara"
+   ]
+  },
+  {
+   "dag": 4,
+   "es": "mosquearse",
+   "sv": "bli sur, bli irriterad",
+   "ton": "Negativ men lätt, vardaglig",
+   "reg": "Estar mosqueado = vara sur. Me mosquea que… = det känns misstänkt att…",
+   "ex": "Se ___ porque no le contesté en todo el día.",
+   "svar": "mosqueó",
+   "exSv": "Hon blev sur för att jag inte svarade på hela dagen.",
+   "acc": [
+    "mosquearse"
+   ]
+  },
+  {
+   "dag": 5,
+   "es": "darle vueltas a algo",
+   "sv": "älta, grubbla på något",
+   "ton": "Lätt negativ",
+   "reg": "Le estoy dando vueltas = jag grubblar på det.",
+   "ex": "Deja de ___ a lo que pasó.",
+   "svar": "darle vueltas",
+   "exSv": "Sluta älta det som hände.",
+   "acc": [
+    "darle vueltas",
+    "darle vueltas a algo",
+    "dar vueltas"
+   ]
+  },
+  {
+   "dag": 6,
+   "es": "hacer las paces",
+   "sv": "bli sams, sluta fred",
+   "ton": "Positiv",
+   "reg": "Hacer las paces con alguien.",
+   "ex": "Al final ___ y nos fuimos a cenar.",
+   "svar": "hicimos las paces",
+   "exSv": "Till slut blev vi sams och gick ut och åt.",
+   "acc": [
+    "hacer las paces"
+   ]
+  },
+  {
+   "dag": 7,
+   "es": "mimar",
+   "sv": "skämma bort med ömhet, gosa",
+   "ton": "Positiv, kärleksfull",
+   "reg": "Mimado/a = bortskämd (negativt om barn). Obs: engreído betyder högfärdig.",
+   "ex": "Hoy quiero que me ___ un poquito.",
+   "svar": "mimes",
+   "exSv": "I dag vill jag att du skämmer bort mig lite.",
+   "acc": [
+    "mimar"
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "es": "por mucho que",
+   "sv": "hur mycket … än (+ subjunktiv)",
+   "ex": "___ me lo eches en cara, no voy a cambiar.",
+   "svar": "Por mucho que",
+   "exSv": "Hur mycket du än kör upp det i ansiktet på mig tänker jag inte ändra mig.",
+   "acc": [
+    "por mucho que"
+   ]
+  },
+  {
+   "es": "a raíz de",
+   "sv": "till följd av, efter",
+   "ex": "___ aquel malentendido, hablamos más.",
+   "svar": "A raíz de",
+   "exSv": "Efter det där missförståndet pratar vi mer.",
+   "acc": [
+    "a raiz de"
+   ]
+  },
+  {
+   "es": "en cuanto",
+   "sv": "så fort",
+   "ex": "___ llegues, me escribes.",
+   "svar": "En cuanto",
+   "exSv": "Så fort du kommer fram skriver du till mig.",
+   "acc": [
+    "en cuanto"
+   ]
+  }
+ ]
+}

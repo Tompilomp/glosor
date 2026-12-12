@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1557c0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Veckans glosor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1428);--ink:light-dark(#0d1b33,#eef3ff);--red:light-dark(#1557c0,#0f3f8c);--yel:#ff6a3d;--card:light-dark(#f3f7fe,#13213d);--line:light-dark(#d3e0f5,#2a3c63);--mut:light-dark(#4a5a78,#a9b8d6);--ok:light-dark(#137a3e,#5fd08d);--bad:light-dark(#d23a1a,#ff8a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--red);color:#fff;padding:calc(22px + env(safe-area-inset-top,0px)) max(16px,5vw) 18px;position:relative;overflow:hidden}
+header svg.deco{position:absolute;right:-40px;top:-10px;width:200px;transform:rotate(8deg);pointer-events:none}
+h1{font-size:clamp(32px,7vw,48px);line-height:1.05;margin:0 0 6px;font-weight:800;max-width:70%}
+.tema{margin:0;font-size:17px;max-width:75%}
+.days{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
+.day{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;background:rgba(255,255,255,.18);color:#fff}
+.day.on{background:var(--yel);color:#fff}
+.day.now{outline:3px solid #fff;outline-offset:2px}
+.note{font-size:14px;margin:10px 0 0;opacity:.95}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px max(16px,5vw);border-bottom:1px solid var(--line);scrollbar-width:none}
+nav button{flex:none}
+button{font:inherit;font-weight:500;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{padding:18px max(16px,5vw) 40px;max-width:760px;margin:0 auto}
+.stage{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:22px;min-height:320px}
+.score{display:flex;justify-content:space-between;font-size:14px;color:var(--mut);margin-bottom:12px}
+.big{font-size:clamp(28px,7vw,40px);font-weight:800;line-height:1.1;margin:6px 0 10px}
+.sub{color:var(--mut);margin:0 0 6px}
+.opts{display:grid;gap:10px;margin-top:16px}
+.opts button{border-radius:14px;text-align:left;padding:10px 16px;font-size:17px}
+.opts button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--card))}
+.opts button.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--card))}
+.fb{min-height:24px;margin:14px 0 0;font-weight:500}
+.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.primary{background:var(--red);border-color:var(--red);color:#fff}
+.flash{min-height:230px;display:grid;place-items:center;text-align:center;border-radius:18px;background:var(--bg);border:2px dashed var(--line);padding:18px;cursor:pointer}
+.flash .ex{font-style:italic}
+.tag{display:inline-block;background:var(--yel);color:#fff;border-radius:10px;padding:2px 10px;font-size:13px;font-weight:700;margin:4px 0}
+.pairs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.pairs button{border-radius:14px;min-height:56px;padding:8px 10px;font-size:15px;line-height:1.25}
+.pairs button.sel{border-color:var(--yel);background:color-mix(in srgb,var(--yel) 25%,var(--card))}
+.pairs button.done{opacity:.35;pointer-events:none;border-color:var(--ok)}
+.pairs button.bad{border-color:var(--bad)}
+input{font:inherit;font-size:18px;width:100%;min-height:48px;padding:8px 14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.lock{text-align:center;color:var(--mut);padding:40px 10px}
+.list{margin-top:22px}
+.list h2{font-size:20px;margin:0 0 8px}
+.w{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:9px 0;flex-wrap:wrap}
+.w b{font-weight:700}.w span{color:var(--mut)}
+footer{font-size:13px;color:var(--mut);text-align:center;padding:0 16px 30px}
+@media (prefers-reduced-motion:no-preference){.opts button,.pairs button{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<header>
+<svg class="deco" viewBox="0 0 220 200" aria-hidden="true"><g transform="translate(70 10)"><rect width="140" height="140" rx="10" fill="#fff"/><rect x="8" y="8" width="124" height="124" rx="6" fill="none" stroke="#1557c0" stroke-width="4"/><circle cx="70" cy="70" r="22" fill="#ff6a3d"/><g fill="#1557c0"><ellipse cx="70" cy="30" rx="10" ry="16"/><ellipse cx="70" cy="110" rx="10" ry="16"/><ellipse cx="30" cy="70" rx="16" ry="10"/><ellipse cx="110" cy="70" rx="16" ry="10"/><path d="M8 8h22L8 30zM132 8h-22l22 22zM8 132h22L8 110zM132 132h-22l22-22z"/></g><circle cx="70" cy="70" r="8" fill="#fff"/></g></svg>
+<h1>Veckans glosor</h1>
+<p class="tema" id="tema"></p>
+<div class="days" id="days" aria-label="Veckans dagar"></div>
+<p class="note" id="note"></p>
+</header>
+<nav id="nav" aria-label="Spel">
+<button data-g="kort">Ordkort</button>
+<button data-g="quiz">Quiz</button>
+<button data-g="lucka">Lucktext</button>
+<button data-g="par">Para ihop</button>
+<button data-g="skriv">Skriv ordet</button>
+<button data-g="ton">Positiv eller negativ?</button>
+</nav>
+<main>
+<div class="stage" id="stage" aria-live="polite"></div>
+<section class="list"><h2>Upplåsta ord</h2><div id="list"></div></section>
+</main>
+<footer>Ett nytt ord låses upp varje morgon kl 07:30, samtidigt som dagens ord kommer. Bara ord som redan har kommit finns med i spelen.</footer>
+
+
+<script>
+fetch('glosdata.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>caches.match('glosdata.json').then(r=>r.json())).then(d=>{window.__D=d;run();});
+if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+function run(){
+const D = window.__D;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/^(el|la|los|las)\s+/,'').replace(/[¡!¿?.,]/g,'').replace(/\s+/g,' ').trim();
+const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+
+const hm = location.hash.match(/^#datum-(\d{4}-\d{2}-\d{2})(?:-(\d{2})(\d{2}))?$/);
+const parts = Object.fromEntries(new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Stockholm', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hourCycle:'h23'}).formatToParts(new Date()).map(p => [p.type, p.value]));
+const today = hm ? hm[1] : `${parts.year}-${parts.month}-${parts.day}`;
+const hhmm = hm ? (hm[2] ? hm[2] + hm[3] : '1200') : parts.hour + parts.minute;
+const utc = s => { const [y,m,d] = s.split('-').map(Number); return Date.UTC(y, m - 1, d); };
+let dayNum = Math.floor((utc(today) - utc(D.vecka_start)) / 864e5) + 1;
+if (hhmm < '0730') dayNum--;
+const names = ['M','T','O','T','F','L','S'];
+const unlocked = Math.max(0, Math.min(dayNum, 7));
+const items = D.ord.filter(w => w.dag <= unlocked);
+
+$('tema').textContent = 'Tema: ' + D.tema;
+$('days').innerHTML = names.map((n, i) => `<div class="day${i < unlocked ? ' on' : ''}${i + 1 === dayNum ? ' now' : ''}" title="Dag ${i + 1}">${n}</div>`).join('');
+const fmt = s => new Date(utc(s)).toLocaleDateString('sv-SE', {timeZone:'UTC', weekday:'long', day:'numeric', month:'long'});
+$('note').textContent = unlocked === 0
+  ? `Första ordet kommer ${fmt(D.vecka_start)} kl 07:30.`
+  : dayNum > 7 ? 'Veckans nya ord har inte kommit än, så du övar på förra veckans ord.'
+  : `${unlocked} av 7 ord upplåsta. Nästa ord kommer ${unlocked < 7 ? 'i morgon' : 'med nästa veckas lista'} kl 07:30.`;
+
+$('list').innerHTML = items.length ? items.map(w => `<div class="w"><b>${esc(w.es)}</b><span>${esc(w.sv)}</span></div>`).join('') : '<p class="sub">Inga ord än.</p>';
+
+let best = 0;
+try { best = Number(localStorage.getItem('glosor-best') || 0); } catch (e) {}
+const S = { g: 'kort', score: 0, total: 0, streak: 0 };
+const bump = ok => {
+  S.total++; if (ok) { S.score++; S.streak++; } else S.streak = 0;
+  if (S.streak > best) { best = S.streak; try { localStorage.setItem('glosor-best', best); } catch (e) {} }
+};
+const head = () => `<div class="score"><span>Rätt: ${S.score} av ${S.total}</span><span>Svit: ${S.streak} · Bästa: ${best}</span></div>`;
+const lock = msg => `<div class="lock">${esc(msg)}</div>`;
+const st = $('stage');
+
+const G = {};
+let ki = 0, front = true, firstEs = true;
+G.kort = () => {
+  if (!items.length) return st.innerHTML = lock('Inga ord upplåsta än. Första ordet kommer på måndag kl 07:30.');
+  const w = items[ki % items.length];
+  const f = firstEs ? `<div class="big">${esc(w.es)}</div><p class="sub">Tryck för att vända</p>`
+    : `<div class="big">${esc(w.sv)}</div><p class="sub">Tryck för att vända</p>`;
+  const b = `<div><div class="big">${esc(firstEs ? w.sv : w.es)}</div>${w.ton ? `<span class="tag">${esc(w.ton)}</span>` : ''}<p class="sub">${esc(w.reg || '')}</p><p class="ex">${esc(w.ex.replace('___', w.svar))}</p><p class="sub">${esc(w.exSv)}</p></div>`;
+  st.innerHTML = `<div class="score"><span>Kort ${ki % items.length + 1} av ${items.length}</span><span></span></div><div class="flash" id="fl" role="button" tabindex="0">${front ? f : b}</div><div class="row"><button id="pv">Föregående</button><button class="primary" id="nx">Nästa</button><button id="sw">${firstEs ? 'Svenska först' : 'Spanska först'}</button></div>`;
+  const flip = () => { front = !front; G.kort(); };
+  $('fl').onclick = flip; $('fl').onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } };
+  $('nx').onclick = () => { ki++; front = true; G.kort(); };
+  $('pv').onclick = () => { ki = (ki - 1 + items.length) % items.length; front = true; G.kort(); };
+  $('sw').onclick = () => { firstEs = !firstEs; front = true; G.kort(); };
+};
+
+const choice = (prompt, sub, right, wrongs, explain) => {
+  const opts = shuf([right, ...shuf(wrongs).slice(0, 2)]);
+  st.innerHTML = head() + `<p class="sub">${esc(sub)}</p><div class="big">${esc(prompt)}</div><div class="opts">${opts.map((o, i) => `<button data-i="${i}">${esc(o)}</button>`).join('')}</div><p class="fb" id="fb"></p><div class="row"><button class="primary" id="nx" hidden>Nästa</button></div>`;
+  st.querySelectorAll('.opts button').forEach(b => b.onclick = () => {
+    if (st.dataset.done) return; st.dataset.done = 1;
+    const ok = opts[b.dataset.i] === right; bump(ok);
+    b.classList.add(ok ? 'ok' : 'bad');
+    st.querySelectorAll('.opts button').forEach(x => { if (opts[x.dataset.i] === right) x.classList.add('ok'); });
+    const fb = $('fb'); fb.className = 'fb ' + (ok ? 'ok' : 'bad'); fb.textContent = (ok ? 'Rätt! ' : 'Inte riktigt. ') + explain;
+    st.querySelector('.score').outerHTML = head();
+    $('nx').hidden = false; $('nx').focus();
+  });
+  delete st.dataset.done;
+  $('nx').onclick = () => G[S.g]();
+};
+
+G.quiz = () => {
+  if (items.length < 2) return st.innerHTML = lock('Quizet behöver minst två ord. Kom tillbaka i morgon!');
+  const w = pick(items), others = items.filter(x => x !== w);
+  if (Math.random() < .5) choice(w.es, 'Vad betyder', w.sv, others.map(x => x.sv), `${w.es} = ${w.sv}.`);
+  else choice(w.sv, 'Hur säger man på spanska', w.es, others.map(x => x.es), `${w.sv} = ${w.es}.`);
+};
+
+G.lucka = () => {
+  if (items.length < 2) return st.innerHTML = lock('Lucktexten behöver minst två ord. Kom tillbaka i morgon!');
+  const w = pick(items), others = items.filter(x => x !== w);
+  choice(w.ex, 'Vilket ord passar i luckan?', w.svar, others.map(x => x.svar), w.exSv);
+};
+
+let sel = null;
+G.par = () => {
+  if (items.length < 2) return st.innerHTML = lock('Para ihop behöver minst två ord. Kom tillbaka i morgon!');
+  const set = shuf(items).slice(0, 5);
+  const L = shuf(set.map((w, i) => ({ i, t: w.es }))), R = shuf(set.map((w, i) => ({ i, t: w.sv })));
+  let left = set.length; sel = null;
+  st.innerHTML = head() + `<p class="sub">Tryck på ett spanskt ord och sedan på rätt översättning.</p><div class="pairs">${L.map((l, k) => `<button data-s="L" data-i="${l.i}" style="grid-column:1;grid-row:${k + 1}">${esc(l.t)}</button>`).join('')}${R.map((r, k) => `<button data-s="R" data-i="${r.i}" style="grid-column:2;grid-row:${k + 1}">${esc(r.t)}</button>`).join('')}</div><p class="fb" id="fb"></p><div class="row"><button class="primary" id="nx">Ny omgång</button></div>`;
+  $('nx').onclick = G.par;
+  st.querySelectorAll('.pairs button').forEach(b => b.onclick = () => {
+    if (!sel || sel.dataset.s === b.dataset.s) { if (sel) sel.classList.remove('sel'); sel = b; b.classList.add('sel'); return; }
+    const ok = sel.dataset.i === b.dataset.i; bump(ok);
+    if (ok) { sel.classList.add('done'); b.classList.add('done'); left--; }
+    else { const a = sel; a.classList.add('bad'); b.classList.add('bad'); setTimeout(() => { a.classList.remove('bad'); b.classList.remove('bad'); }, 600); }
+    sel.classList.remove('sel'); sel = null;
+    st.querySelector('.score').outerHTML = head();
+    const fb = $('fb'); fb.className = 'fb ok'; fb.textContent = left ? '' : '¡Perfecto! Alla par klara.';
+  });
+};
+
+G.skriv = () => {
+  if (!items.length) return st.innerHTML = lock('Inga ord upplåsta än.');
+  const w = pick(items); let hint = 0;
+  st.innerHTML = head() + `<p class="sub">Skriv på spanska (accenter behövs inte)</p><div class="big">${esc(w.sv)}</div><form id="f"><input id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Ditt svar"><div class="row"><button class="primary" type="submit">Kolla</button><button type="button" id="h">Ledtråd</button><button type="button" id="nx">Nästa</button></div></form><p class="fb" id="fb"></p>`;
+  $('in').focus();
+  $('h').onclick = () => { hint++; const a = w.acc[0]; $('fb').className = 'fb'; $('fb').textContent = 'Börjar med: ' + a.slice(0, hint + 1) + '…'; };
+  $('nx').onclick = G.skriv;
+  $('f').onsubmit = e => {
+    e.preventDefault(); if (st.dataset.done) return G.skriv();
+    const v = norm($('in').value); if (!v) return;
+    const ok = w.acc.some(a => norm(a) === v) || norm(w.es) === v; bump(ok); st.dataset.done = 1;
+    const fb = $('fb'); fb.className = 'fb ' + (ok ? 'ok' : 'bad'); fb.textContent = (ok ? 'Rätt! ' : 'Rätt svar: ') + w.es + '. ' + w.ex.replace('___', w.svar);
+    st.querySelector('.score').outerHTML = head();
+  };
+  delete st.dataset.done;
+};
+
+const tone = w => /^positiv/i.test(w.ton) ? 'Positiv' : /negativ/i.test(w.ton) ? 'Negativ' : 'Neutral';
+G.ton = () => {
+  if (!items.length) return st.innerHTML = lock('Inga ord upplåsta än.');
+  const w = pick(items), r = tone(w);
+  choice(w.es, 'Vilken underton har ordet?', r, ['Positiv','Negativ','Neutral'].filter(x => x !== r), `${w.es}: ${w.ton.toLowerCase()}. ${w.reg}`);
+};
+
+const nav = $('nav');
+const go = g => {
+  S.g = g;
+  nav.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === g));
+  G[g]();
+};
+nav.querySelectorAll('button').forEach(b => b.onclick = () => go(b.dataset.g));
+const start = d => { if (d && d.score != null) Object.assign(S, d); go(G[S.g] ? S.g : 'kort'); };
+start({});
+}
+</script>
+</body>
+</html>
