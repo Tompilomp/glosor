@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Vi utan accent."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi padre ve el ___ mientras come.",
+     "svar": "telediario",
+     "exSv": "Pappa tittar på nyheterna medan han äter."
+    },
+    {
+     "ex": "Ha salido en el ___ de las nueve.",
+     "svar": "telediario",
+     "exSv": "Det var med i niornyheterna."
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Si + indikativ; ir a."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Eso del cierre del metro es un ___.",
+     "svar": "bulo",
+     "exSv": "Det där om att tunnelbanan stänger är en falsk nyhet."
+    },
+    {
+     "ex": "En los grupos de la familia circulan muchos ___.",
+     "svar": "bulos",
+     "exSv": "I familjegrupperna sprids många falska nyheter."
     }
    ]
   },
@@ -209,6 +233,18 @@
      "ratt": 0,
      "why": "Cuñado (vecka 18); a + le."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Hay mucha ___ con el nuevo estadio.",
+     "svar": "polémica",
+     "exSv": "Det är mycket debatt kring den nya arenan."
+    },
+    {
+     "ex": "Fue una decisión muy ___.",
+     "svar": "polémica",
+     "exSv": "Det var ett väldigt kontroversiellt beslut."
+    }
    ]
   },
   {
@@ -277,6 +313,18 @@
      ],
      "ratt": 0,
      "why": "La dimisión."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Pidieron que el alcalde ___.",
+     "svar": "dimitiera",
+     "exSv": "De krävde att borgmästaren skulle avgå."
+    },
+    {
+     "ex": "No pienso ___, dijo el ministro.",
+     "svar": "dimitir",
+     "exSv": "Jag tänker inte avgå, sa ministern."
     }
    ]
   },
@@ -347,6 +395,18 @@
      "ratt": 0,
      "why": "Timo (vecka 14)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Ese concurso fue un ___, ganó el sobrino del jefe.",
+     "svar": "chanchullo",
+     "exSv": "Den tävlingen var fiffel, chefens brorson vann."
+    },
+    {
+     "ex": "Está metido en ___ con las facturas.",
+     "svar": "chanchullos",
+     "exSv": "Han är inblandad i skumt trixande med fakturorna."
+    }
    ]
   },
   {
@@ -415,6 +475,18 @@
      ],
      "ratt": 0,
      "why": "A partir de."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Vienes a la ___ del domingo?",
+     "svar": "mani",
+     "exSv": "Följer du med på demon på söndag?"
+    },
+    {
+     "ex": "Había miles de personas en la ___.",
+     "svar": "mani",
+     "exSv": "Det var tusentals människor på demonstrationen."
     }
    ]
   },
@@ -485,6 +557,18 @@
      ],
      "ratt": 0,
      "why": "Chaparrón (vecka 17)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi jefe nunca se ___ en las reuniones.",
+     "svar": "moja",
+     "exSv": "Min chef tar aldrig ställning på mötena."
+    },
+    {
+     "ex": "No quiero ___ con ese tema.",
+     "svar": "mojarme",
+     "exSv": "Jag vill inte ta ställning i den frågan."
     }
    ]
   }

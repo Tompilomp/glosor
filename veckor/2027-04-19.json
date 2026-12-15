@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Mosquear (vecka 1)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Hay que hacer ___ para entrar al museo.",
+     "svar": "cola",
+     "exSv": "Man måste köa för att komma in på museet."
+    },
+    {
+     "ex": "No me gusta ___ cola en el banco.",
+     "svar": "hacer",
+     "exSv": "Jag gillar inte att stå i kö på banken."
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Dentro de (jfr dentro de nada, vecka 10)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Para renovar el DNI hay que pedir ___ previa.",
+     "svar": "cita",
+     "exSv": "För att förnya id-kortet måste man boka tid i förväg."
+    },
+    {
+     "ex": "Sin cita ___ no te atienden.",
+     "svar": "previa",
+     "exSv": "Utan tidsbokning får man ingen hjälp."
     }
    ]
   },
@@ -207,6 +231,18 @@
      "ratt": 0,
      "why": "Merecer la pena."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "El ___ para casarse es eterno.",
+     "svar": "papeleo",
+     "exSv": "Pappersarbetet för att gifta sig tar en evighet."
+    },
+    {
+     "ex": "Mi gestor se encarga de todo el ___.",
+     "svar": "papeleo",
+     "exSv": "Min redovisningskonsult sköter all byråkrati."
+    }
    ]
   },
   {
@@ -275,6 +311,18 @@
      ],
      "ratt": 0,
      "why": "Compartir piso (vecka 6); imperfekt."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Ya te has ___ en el piso nuevo?",
+     "svar": "empadronado",
+     "exSv": "Har du folkbokfört dig i den nya lägenheten än?"
+    },
+    {
+     "ex": "Para ___ necesitas el contrato de alquiler.",
+     "svar": "empadronarte",
+     "exSv": "För att folkbokföra dig behöver du hyreskontraktet."
     }
    ]
   },
@@ -345,6 +393,18 @@
      "ratt": 0,
      "why": "I fordon heter det ventanilla."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Pase a la ___ número tres.",
+     "svar": "ventanilla",
+     "exSv": "Gå till lucka nummer tre."
+    },
+    {
+     "ex": "En esa ___ solo atienden por la mañana.",
+     "svar": "ventanilla",
+     "exSv": "Vid den luckan tar de bara emot på förmiddagen."
+    }
    ]
   },
   {
@@ -414,6 +474,18 @@
      "ratt": 0,
      "why": "Por lo visto."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Me está dando ___, no quiere quedar.",
+     "svar": "largas",
+     "exSv": "Han drar ut på det, han vill inte ses."
+    },
+    {
+     "ex": "No me des más ___ y dime que sí o que no.",
+     "svar": "largas",
+     "exSv": "Ge mig inga fler undanflykter och säg ja eller nej."
+    }
    ]
   },
   {
@@ -482,6 +554,18 @@
      ],
      "ratt": 0,
      "why": "Estar de huelga."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "El ___ me dijo que volviera mañana.",
+     "svar": "funcionario",
+     "exSv": "Tjänstemannen sa att jag skulle komma tillbaka i morgon."
+    },
+    {
+     "ex": "Muchos ___ trabajan solo por la mañana.",
+     "svar": "funcionarios",
+     "exSv": "Många statstjänstemän jobbar bara på förmiddagen."
     }
    ]
   }

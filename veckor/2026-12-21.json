@@ -68,6 +68,18 @@
      "ratt": 0,
      "why": "Ironiskt 'sí, hombre' + tocarle el Gordo a alguien, utan a före el Gordo."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Ojalá nos toque ___ este año.",
+     "svar": "el Gordo",
+     "exSv": "Tänk om vi vinner högsta vinsten i år."
+    },
+    {
+     "ex": "Con este piso te ha tocado ___.",
+     "svar": "el Gordo",
+     "exSv": "Med den här lägenheten har du haft jättetur."
+    }
    ]
   },
   {
@@ -139,6 +151,18 @@
      "ratt": 0,
      "why": "Rätt genus: un décimo."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi suegra nos regala un ___ cada Navidad.",
+     "svar": "décimo",
+     "exSv": "Min svärmor ger oss en lott varje jul."
+    },
+    {
+     "ex": "¿Compartimos un ___ entre los cuatro?",
+     "svar": "décimo",
+     "exSv": "Ska vi dela på en lott, vi fyra?"
+    }
    ]
   },
   {
@@ -207,6 +231,18 @@
      ],
      "ratt": 0,
      "why": "Instrument tocas, sånger cantas."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "En el cole los niños cantan ___ antes de las vacaciones.",
+     "svar": "villancicos",
+     "exSv": "I skolan sjunger barnen julsånger före lovet."
+    },
+    {
+     "ex": "Ese ___ se me ha pegado y no me lo quito de la cabeza.",
+     "svar": "villancico",
+     "exSv": "Den där julsången har fastnat och jag får den inte ur huvudet."
     }
    ]
   },
@@ -277,6 +313,18 @@
      "ratt": 0,
      "why": "I Spanien används vosotros: ponéis."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "En la Plaza Mayor ponen un ___ enorme.",
+     "svar": "belén",
+     "exSv": "På Plaza Mayor ställer de upp en enorm julkrubba."
+    },
+    {
+     "ex": "Mi sobrino ha puesto un dinosaurio en el ___.",
+     "svar": "belén",
+     "exSv": "Min brorson har ställt en dinosaurie i julkrubban."
+    }
    ]
   },
   {
@@ -344,6 +392,18 @@
      ],
      "ratt": 0,
      "why": "Allmän sanning: presens indikativ, quedarse."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Este viernes tengo la ___ de empresa.",
+     "svar": "cena",
+     "exSv": "På fredag har jag jobbets julmiddag."
+    },
+    {
+     "ex": "Lo que pasa en la cena de ___ se queda en la cena.",
+     "svar": "empresa",
+     "exSv": "Det som händer på julfesten stannar på julfesten."
     }
    ]
   },
@@ -413,6 +473,18 @@
      "ratt": 0,
      "why": "A quién me ha tocado, med a."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Me ha tocado mi jefe en el ___ invisible.",
+     "svar": "amigo",
+     "exSv": "Jag fick min chef i julklappsleken."
+    },
+    {
+     "ex": "¿Qué le regalo a mi ___ invisible por diez euros?",
+     "svar": "amigo",
+     "exSv": "Vad ska jag ge min hemliga tomte för tio euro?"
+    }
    ]
   },
   {
@@ -481,6 +553,18 @@
      ],
      "ratt": 0,
      "why": "Imperativ tú: mímame; uttrycket saknar preposition."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "En la boda nos ___ las botas con el jamón.",
+     "svar": "pusimos",
+     "exSv": "På bröllopet frossade vi i skinkan."
+    },
+    {
+     "ex": "Hoy hay bufé libre, me voy a poner las ___.",
+     "svar": "botas",
+     "exSv": "Idag är det buffé, jag ska äta mig proppmätt."
     }
    ]
   }

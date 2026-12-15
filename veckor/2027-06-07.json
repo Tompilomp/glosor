@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Chollo (vecka 14)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Nos tomamos unas cañas en el ___.",
+     "svar": "chiringuito",
+     "exSv": "Vi tog några öl på strandbaren."
+    },
+    {
+     "ex": "El ___ cierra en octubre.",
+     "svar": "chiringuito",
+     "exSv": "Strandbaren stänger i oktober."
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Operación salida (vecka 15)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Dónde ___ este año?",
+     "svar": "veraneáis",
+     "exSv": "Var semestrar ni i år?"
+    },
+    {
+     "ex": "De pequeño ___ en un pueblo de Ávila.",
+     "svar": "veraneaba",
+     "exSv": "Som liten tillbringade jag somrarna i en by i Ávila."
     }
    ]
   },
@@ -209,6 +233,18 @@
      "ratt": 0,
      "why": "Bochorno (vecka 17)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Hace un calor horrible, me voy a dar un ___.",
+     "svar": "chapuzón",
+     "exSv": "Det är fruktansvärt varmt, jag ska ta ett dopp."
+    },
+    {
+     "ex": "Nos ___ un chapuzón en el río.",
+     "svar": "dimos",
+     "exSv": "Vi tog ett dopp i floden."
+    }
    ]
   },
   {
@@ -277,6 +313,18 @@
      ],
      "ratt": 0,
      "why": "A la vez que."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Me pongo ___ muy rápido.",
+     "svar": "moreno",
+     "exSv": "Jag blir brun väldigt snabbt."
+    },
+    {
+     "ex": "¡Qué ___ te has puesto en la playa!",
+     "svar": "morena",
+     "exSv": "Vad brun du har blivit på stranden!"
     }
    ]
   },
@@ -347,6 +395,18 @@
      "ratt": 0,
      "why": "Pegársele las sábanas (vecka 10)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Los domingos me ___ una siesta de dos horas.",
+     "svar": "echo",
+     "exSv": "På söndagar tar jag en tupplur på två timmar."
+    },
+    {
+     "ex": "¿Te has echado la ___? Tienes la cara marcada.",
+     "svar": "siesta",
+     "exSv": "Har du tagit en tupplur? Du har märken i ansiktet."
+    }
    ]
   },
   {
@@ -416,6 +476,18 @@
      "ratt": 0,
      "why": "Estar; maskulinum."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "En el chiringuito pedimos dos ___ de verano.",
+     "svar": "tintos",
+     "exSv": "På strandbaren beställde vi två sommarviner."
+    },
+    {
+     "ex": "El tinto de ___ se hace con vino y gaseosa.",
+     "svar": "verano",
+     "exSv": "Tinto de verano görs med vin och läsk."
+    }
    ]
   },
   {
@@ -484,6 +556,18 @@
      ],
      "ratt": 0,
      "why": "Antes de que + subjunktiv."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Ponte debajo de la ___, que te vas a quemar.",
+     "svar": "sombrilla",
+     "exSv": "Ställ dig under parasollet, annars bränner du dig."
+    },
+    {
+     "ex": "Alquilamos dos hamacas y una ___.",
+     "svar": "sombrilla",
+     "exSv": "Vi hyrde två solstolar och ett parasoll."
     }
    ]
   }

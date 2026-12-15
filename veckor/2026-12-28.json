@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Preteritum indikativ här; la bronca är femininum (vecka 1)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Este año nos tomamos las ___ en la Puerta del Sol.",
+     "svar": "uvas",
+     "exSv": "I år äter vi druvorna på Puerta del Sol."
+    },
+    {
+     "ex": "Me atraganté al ___ las uvas.",
+     "svar": "tomarme",
+     "exSv": "Jag satte i halsen när jag åt druvorna."
+    }
    ]
   },
   {
@@ -136,6 +148,18 @@
      ],
      "ratt": 0,
      "why": "Darle vueltas a algo (vecka 1); fakta tar indikativ."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Pon la tele, que ya empiezan ___.",
+     "svar": "las campanadas",
+     "exSv": "Sätt på tv:n, nu börjar tolvslagen."
+    },
+    {
+     "ex": "Con cada una de las ___ te comes una uva.",
+     "svar": "campanadas",
+     "exSv": "För varje klockslag äter man en druva."
     }
    ]
   },
@@ -208,6 +232,18 @@
      "ratt": 0,
      "why": "Ponerse las botas (vecka 2) är reflexivt; a + el = al."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Compramos gorritos y matasuegras en la tienda de ___.",
+     "svar": "cotillón",
+     "exSv": "Vi köpte hattar och tutor i festbutiken."
+    },
+    {
+     "ex": "La entrada del ___ incluye barra libre.",
+     "svar": "cotillón",
+     "exSv": "Inträdet till nyårsfesten inkluderar fri bar."
+    }
    ]
   },
   {
@@ -279,6 +315,18 @@
      "ratt": 0,
      "why": "Mimar (vecka 1) i indikativ; roscón är maskulint."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "El 6 de enero desayunamos ___ con chocolate.",
+     "svar": "roscón",
+     "exSv": "Den 6 januari äter vi trettondagskaka med choklad till frukost."
+    },
+    {
+     "ex": "Me ha tocado la sorpresa del ___ de Reyes.",
+     "svar": "roscón",
+     "exSv": "Jag fick överraskningen i trettondagskakan."
+    }
    ]
   },
   {
@@ -346,6 +394,18 @@
      ],
      "ratt": 0,
      "why": "Darle vueltas a algo i första person preteritum: le di."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Los Reyes Magos tiran caramelos desde ___.",
+     "svar": "la cabalgata",
+     "exSv": "De tre vise männen kastar godis från paraden."
+    },
+    {
+     "ex": "Hay que ir pronto para ver bien la ___.",
+     "svar": "cabalgata",
+     "exSv": "Man måste gå tidigt för att se paraden ordentligt."
     }
    ]
   },
@@ -418,6 +478,18 @@
      "ratt": 0,
      "why": "Echar en cara (vecka 1); dejar de + infinitiv."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi ___ de Año Nuevo es ir al gimnasio.",
+     "svar": "propósito",
+     "exSv": "Mitt nyårslöfte är att gå till gymmet."
+    },
+    {
+     "ex": "En febrero ya nadie se acuerda de sus ___.",
+     "svar": "propósitos",
+     "exSv": "I februari minns ingen längre sina nyårslöften."
+    }
    ]
   },
   {
@@ -486,6 +558,18 @@
      ],
      "ratt": 0,
      "why": "Bildligt: en plena resaca de las fiestas."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Tengo una ___ tremenda, no bebo más.",
+     "svar": "resaca",
+     "exSv": "Jag är så bakis, jag dricker aldrig mer."
+    },
+    {
+     "ex": "Para la ___, un buen caldo.",
+     "svar": "resaca",
+     "exSv": "Mot baksmälla hjälper en god buljong."
     }
    ]
   }

@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Estar tieso, kongruens."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Hasta que cobre estoy sin ___.",
+     "svar": "blanca",
+     "exSv": "Tills jag får lön är jag pank."
+    },
+    {
+     "ex": "Me quedé sin ___ después del viaje.",
+     "svar": "blanca",
+     "exSv": "Jag blev pank efter resan."
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Formellt: dinero."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Cuánta ___ te ha costado el móvil?",
+     "svar": "pasta",
+     "exSv": "Hur mycket stålar kostade mobilen?"
+    },
+    {
+     "ex": "Ganar ___ no lo es todo.",
+     "svar": "pasta",
+     "exSv": "Att tjäna pengar är inte allt."
     }
    ]
   },
@@ -209,6 +233,18 @@
      "ratt": 0,
      "why": "Tampoco + indikativ."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "La boda les costó un ___.",
+     "svar": "pastón",
+     "exSv": "Bröllopet kostade dem en förmögenhet."
+    },
+    {
+     "ex": "Se gasta un ___ en ropa.",
+     "svar": "pastón",
+     "exSv": "Hon lägger massor av pengar på kläder."
+    }
    ]
   },
   {
@@ -277,6 +313,18 @@
      ],
      "ratt": 0,
      "why": "Ojalá + subjunktiv."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Con el alquiler tan alto, cuesta llegar a fin de ___.",
+     "svar": "mes",
+     "exSv": "Med så hög hyra är det svårt att få pengarna att räcka."
+    },
+    {
+     "ex": "Muchas familias no ___ a fin de mes.",
+     "svar": "llegan",
+     "exSv": "Många familjer får inte pengarna att räcka månaden ut."
     }
    ]
   },
@@ -347,6 +395,18 @@
      "ratt": 0,
      "why": "Teletrabajo (vecka 12)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Si cocinas en casa, ___ mucho.",
+     "svar": "ahorras",
+     "exSv": "Om du lagar mat hemma sparar du mycket."
+    },
+    {
+     "ex": "Hemos ___ para la entrada del piso.",
+     "svar": "ahorrado",
+     "exSv": "Vi har sparat till kontantinsatsen för lägenheten."
+    }
    ]
   },
   {
@@ -416,6 +476,18 @@
      "ratt": 0,
      "why": "Chollo (samma vecka)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Ese curso online es un ___.",
+     "svar": "timo",
+     "exSv": "Den där onlinekursen är en bluff."
+    },
+    {
+     "ex": "Cuidado con ese mensaje, es un ___ para robar datos.",
+     "svar": "timo",
+     "exSv": "Akta dig för det meddelandet, det är en bluff för att stjäla uppgifter."
+    }
    ]
   },
   {
@@ -484,6 +556,18 @@
      ],
      "ratt": 0,
      "why": "Por + pris; escala (vecka 8)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "He encontrado un ___ de vuelo a Lima.",
+     "svar": "chollo",
+     "exSv": "Jag har hittat ett fynd på flyg till Lima."
+    },
+    {
+     "ex": "Su trabajo es un ___, apenas hace nada.",
+     "svar": "chollo",
+     "exSv": "Hans jobb är en latmanssyssla, han gör knappt något."
     }
    ]
   }

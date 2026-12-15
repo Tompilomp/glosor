@@ -70,6 +70,18 @@
      "ratt": 0,
      "why": "Hace mucho frío."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "En Burgos hace un frío que ___.",
+     "svar": "pela",
+     "exSv": "I Burgos är det bitande kallt."
+    },
+    {
+     "ex": "Hoy hace un ___ que pela, no salgas sin bufanda.",
+     "svar": "frío",
+     "exSv": "Idag är det bitande kallt, gå inte ut utan halsduk."
+    }
    ]
   },
   {
@@ -141,6 +153,18 @@
      "ratt": 0,
      "why": "Esperar a que + subjunktiv."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Espera a que pase el ___.",
+     "svar": "chaparrón",
+     "exSv": "Vänta tills skyfallet går över."
+    },
+    {
+     "ex": "¡Menudo ___ ha caído!",
+     "svar": "chaparrón",
+     "exSv": "Vilket skyfall det blev!"
+    }
    ]
   },
   {
@@ -209,6 +233,18 @@
      ],
      "ratt": 0,
      "why": "Cena de empresa (vecka 2)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Abre la ventana, que hay un ___ horrible.",
+     "svar": "bochorno",
+     "exSv": "Öppna fönstret, det är hemskt kvavt."
+    },
+    {
+     "ex": "¡Qué ___! Me caí delante de todos.",
+     "svar": "bochorno",
+     "exSv": "Så pinsamt! Jag ramlade inför alla."
     }
    ]
   },
@@ -279,6 +315,18 @@
      "ratt": 0,
      "why": "Teletrabajo (vecka 12)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "La ___ de calor durará hasta el domingo.",
+     "svar": "ola",
+     "exSv": "Värmeböljan håller i sig till söndag."
+    },
+    {
+     "ex": "En agosto hubo dos olas de ___.",
+     "svar": "calor",
+     "exSv": "I augusti var det två värmeböljor."
+    }
    ]
   },
   {
@@ -346,6 +394,18 @@
      ],
      "ratt": 0,
      "why": "Según (vecka 15)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "El cielo está ___, vamos a la playa.",
+     "svar": "despejado",
+     "exSv": "Himlen är klar, vi går till stranden."
+    },
+    {
+     "ex": "Por la tarde se ___ y salió el sol.",
+     "svar": "despejó",
+     "exSv": "På eftermiddagen klarnade det upp och solen kom fram."
     }
    ]
   },
@@ -416,6 +476,18 @@
      "ratt": 0,
      "why": "Tender (vecka 6)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Empieza a ___, coge la chaqueta.",
+     "svar": "chispear",
+     "exSv": "Det börjar dugga, ta jackan."
+    },
+    {
+     "ex": "Solo ___, no te vas a mojar.",
+     "svar": "chispea",
+     "exSv": "Det duggar bara, du blir inte blöt."
+    }
    ]
   },
   {
@@ -484,6 +556,18 @@
      ],
      "ratt": 0,
      "why": "Frío que pela (samma vecka)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "En invierno vamos a esquiar a la ___.",
+     "svar": "sierra",
+     "exSv": "På vintern åker vi skidor i bergen."
+    },
+    {
+     "ex": "La ___ de Guadarrama está a una hora de Madrid.",
+     "svar": "sierra",
+     "exSv": "Guadarramabergen ligger en timme från Madrid."
     }
    ]
   }

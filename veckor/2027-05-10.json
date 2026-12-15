@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "A última hora (vecka 10)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Si no ___, no vas a aprobar.",
+     "svar": "empollas",
+     "exSv": "Om du inte pluggar kommer du inte att klara det."
+    },
+    {
+     "ex": "Mi hermana siempre ha sido muy ___.",
+     "svar": "empollona",
+     "exSv": "Min syster har alltid varit väldigt plugghäst."
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "A fuerza de; dejar de."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi padre ___ un poco de alemán.",
+     "svar": "chapurrea",
+     "exSv": "Pappa pratar lite knagglig tyska."
+    },
+    {
+     "ex": "Solo sé ___ el italiano.",
+     "svar": "chapurrear",
+     "exSv": "Jag kan bara bryta på italienska."
     }
    ]
   },
@@ -207,6 +231,18 @@
      "ratt": 0,
      "why": "Miedo de + infinitiv."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Si ___ mates, no hay vacaciones.",
+     "svar": "suspendes",
+     "exSv": "Om du kuggar matten blir det ingen semester."
+    },
+    {
+     "ex": "Este año no he ___ ninguna.",
+     "svar": "suspendido",
+     "exSv": "I år har jag inte blivit underkänd i något ämne."
+    }
    ]
   },
   {
@@ -275,6 +311,18 @@
      ],
      "ratt": 0,
      "why": "Agotado (vecka 21)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Cuando me preguntó el nombre, me quedé en ___.",
+     "svar": "blanco",
+     "exSv": "När hon frågade efter namnet blev jag helt tom."
+    },
+    {
+     "ex": "Tranquilo, es normal ___ en blanco con los nervios.",
+     "svar": "quedarse",
+     "exSv": "Lugn, det är normalt att få blackout när man är nervös."
     }
    ]
   },
@@ -345,6 +393,18 @@
      "ratt": 0,
      "why": "Empollón."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Hizo una ___ en la mano.",
+     "svar": "chuleta",
+     "exSv": "Han skrev en fusklapp i handen."
+    },
+    {
+     "ex": "Me pillaron copiando de una ___.",
+     "svar": "chuleta",
+     "exSv": "De tog mig när jag fuskade från en fusklapp."
+    }
    ]
   },
   {
@@ -414,6 +474,18 @@
      "ratt": 0,
      "why": "Hacer las paces (vecka 1)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "No digas nada de la fiesta, no ___ la pata.",
+     "svar": "metas",
+     "exSv": "Säg inget om festen, gör inte bort dig."
+    },
+    {
+     "ex": "¡Qué metedura de ___! Le pregunté si estaba embarazada.",
+     "svar": "pata",
+     "exSv": "Vilken tabbe! Jag frågade om hon var gravid."
+    }
    ]
   },
   {
@@ -482,6 +554,18 @@
      ],
      "ratt": 0,
      "why": "Imperfekt för vana."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "En clase siempre hablaba por los ___.",
+     "svar": "codos",
+     "exSv": "I skolan pratade jag alltid hål i huvudet på folk."
+    },
+    {
+     "ex": "Tu abuelo ___ por los codos.",
+     "svar": "habla",
+     "exSv": "Din farfar pratar oavbrutet."
     }
    ]
   }

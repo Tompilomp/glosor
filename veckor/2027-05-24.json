@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Recomendó."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Qué pasa, ___? ¿Cómo va todo?",
+     "svar": "colega",
+     "exSv": "Hur är läget, polarn? Hur går det?"
+    },
+    {
+     "ex": "Es un ___ del gimnasio.",
+     "svar": "colega",
+     "exSv": "Han är en kompis från gymmet."
+    }
    ]
   },
   {
@@ -139,6 +151,18 @@
      "ratt": 0,
      "why": "En realidad."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Mis hijos son ___ y carne.",
+     "svar": "uña",
+     "exSv": "Mina barn är som ler och långhalm."
+    },
+    {
+     "ex": "Antes eran uña y ___, pero ahora no se hablan.",
+     "svar": "carne",
+     "exSv": "Förr var de oskiljaktiga, men nu pratar de inte med varandra."
+    }
    ]
   },
   {
@@ -208,6 +232,18 @@
      "ratt": 0,
      "why": "Por más que + subjunktiv."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Si necesitas algo, te echo una ___.",
+     "svar": "mano",
+     "exSv": "Om du behöver något hjälper jag dig."
+    },
+    {
+     "ex": "¿Me ___ una mano con la cena?",
+     "svar": "echas",
+     "exSv": "Kan du hjälpa mig med middagen?"
+    }
    ]
   },
   {
@@ -276,6 +312,18 @@
      ],
      "ratt": 0,
      "why": "Comprensivo (vecka 23)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "___ conmigo para la fiesta.",
+     "svar": "Contad",
+     "exSv": "Räkna med mig till festen."
+    },
+    {
+     "ex": "No ___ con él, siempre llega tarde.",
+     "svar": "cuentes",
+     "exSv": "Räkna inte med honom, han kommer alltid sent."
     }
    ]
   },
@@ -348,6 +396,18 @@
      "ratt": 0,
      "why": "Ser tarde."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Llamé a mi prima para ponerme al ___.",
+     "svar": "día",
+     "exSv": "Jag ringde min kusin för att prata ikapp."
+    },
+    {
+     "ex": "Después de las vacaciones tengo que ___ al día con el correo.",
+     "svar": "ponerme",
+     "exSv": "Efter semestern måste jag komma ikapp med mejlen."
+    }
    ]
   },
   {
@@ -417,6 +477,18 @@
      "ratt": 0,
      "why": "Plural."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "No me dejes ___, que te necesito.",
+     "svar": "tirado",
+     "exSv": "Lämna mig inte i sticket, jag behöver dig."
+    },
+    {
+     "ex": "El coche nos dejó ___ en mitad de la autovía.",
+     "svar": "tirados",
+     "exSv": "Bilen lämnade oss strandsatta mitt på motorvägen."
+    }
    ]
   },
   {
@@ -485,6 +557,18 @@
      ],
      "ratt": 0,
      "why": "Ahora bien; pesado (vecka 5)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Tu jefe me ___ fatal.",
+     "svar": "cae",
+     "exSv": "Jag gillar inte alls din chef."
+    },
+    {
+     "ex": "Creo que le he caído ___ a tu madre.",
+     "svar": "bien",
+     "exSv": "Jag tror att din mamma gillar mig."
     }
    ]
   }

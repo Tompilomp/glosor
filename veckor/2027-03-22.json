@@ -71,6 +71,18 @@
      "ratt": 0,
      "why": "Darle vueltas (vecka 1)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "La ___ pasa por nuestra calle a medianoche.",
+     "svar": "procesión",
+     "exSv": "Processionen går förbi vår gata vid midnatt."
+    },
+    {
+     "ex": "En Semana Santa hay ___ todos los días.",
+     "svar": "procesiones",
+     "exSv": "Under påskveckan är det processioner varje dag."
+    }
    ]
   },
   {
@@ -139,6 +151,18 @@
      ],
      "ratt": 0,
      "why": "Paso a paso."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Cuando sale el ___, todo el mundo se calla.",
+     "svar": "paso",
+     "exSv": "När processionsfiguren kommer ut tystnar alla."
+    },
+    {
+     "ex": "Ese ___ pesa más de dos toneladas.",
+     "svar": "paso",
+     "exSv": "Den där processionsfiguren väger över två ton."
     }
    ]
   },
@@ -209,6 +233,18 @@
      "ratt": 0,
      "why": "Avgränsat: estuvo."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi primo sale de ___ cada año.",
+     "svar": "nazareno",
+     "exSv": "Min kusin går som botgörare varje år."
+    },
+    {
+     "ex": "Los ___ caminan descalzos en algunas cofradías.",
+     "svar": "nazarenos",
+     "exSv": "Botgörarna går barfota i vissa brödraskap."
+    }
    ]
   },
   {
@@ -278,6 +314,18 @@
      "ratt": 0,
      "why": "Tal y como; las = torrijas."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Las ___ se hacen con pan del día anterior.",
+     "svar": "torrijas",
+     "exSv": "Fattiga riddare görs på bröd från dagen innan."
+    },
+    {
+     "ex": "¿Te pongo otra ___?",
+     "svar": "torrija",
+     "exSv": "Vill du ha en fattig riddare till?"
+    }
    ]
   },
   {
@@ -346,6 +394,18 @@
      ],
      "ratt": 0,
      "why": "Preteritum: oímos."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Se me puso la piel de gallina con la ___.",
+     "svar": "saeta",
+     "exSv": "Jag fick gåshud av sången."
+    },
+    {
+     "ex": "Cantar una ___ es muy difícil.",
+     "svar": "saeta",
+     "exSv": "Att sjunga en saeta är väldigt svårt."
     }
    ]
   },
@@ -418,6 +478,18 @@
      "ratt": 0,
      "why": "Avisar de algo."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Salimos el martes para evitar la ___ salida.",
+     "svar": "operación",
+     "exSv": "Vi åker på tisdagen för att undvika storutflykten."
+    },
+    {
+     "ex": "La DGT prepara la operación ___ de verano.",
+     "svar": "salida",
+     "exSv": "Trafikverket förbereder sommarens storutflykt."
+    }
    ]
   },
   {
@@ -488,6 +560,18 @@
      ],
      "ratt": 0,
      "why": "Según + indikativ."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Cada ___ tiene su propio paso.",
+     "svar": "cofradía",
+     "exSv": "Varje brödraskap har sin egen processionsfigur."
+    },
+    {
+     "ex": "Las ___ ensayan durante meses.",
+     "svar": "cofradías",
+     "exSv": "Brödraskapen övar i flera månader."
     }
    ]
   }

@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Aunque sea; venir a."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Los domingos echamos un ___ de fútbol en el parque.",
+     "svar": "partido",
+     "exSv": "På söndagarna spelar vi en fotbollsmatch i parken."
+    },
+    {
+     "ex": "¿Te apetece ___ un partido de tenis?",
+     "svar": "echar",
+     "exSv": "Har du lust att spela en tennismatch?"
+    }
    ]
   },
   {
@@ -138,6 +150,18 @@
      "ratt": 0,
      "why": "Conforme + indikativ för vana."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi abuelo está en ___, corre cinco kilómetros.",
+     "svar": "forma",
+     "exSv": "Farfar är i form, han springer fem kilometer."
+    },
+    {
+     "ex": "Para subir la montaña hay que ___ en forma.",
+     "svar": "estar",
+     "exSv": "För att ta sig upp på berget måste man vara i form."
+    }
    ]
   },
   {
@@ -206,6 +230,18 @@
      ],
      "ratt": 0,
      "why": "Buen rollo (vecka 5)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Entre el Madrid y el Barça siempre hay ___.",
+     "svar": "pique",
+     "exSv": "Mellan Madrid och Barça finns det alltid rivalitet."
+    },
+    {
+     "ex": "Tengo un ___ sano con mi hermano jugando al pádel.",
+     "svar": "pique",
+     "exSv": "Jag har en sund tävlingsanda med min bror när vi spelar padel."
     }
    ]
   },
@@ -277,6 +313,18 @@
      "ratt": 0,
      "why": "El final = slutet."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "El árbitro no ___ la falta.",
+     "svar": "pitó",
+     "exSv": "Domaren blåste inte för frisparken."
+    },
+    {
+     "ex": "¡Deja de ___, que no podemos movernos!",
+     "svar": "pitar",
+     "exSv": "Sluta tuta, vi kan inte röra oss!"
+    }
    ]
   },
   {
@@ -345,6 +393,18 @@
      ],
      "ratt": 0,
      "why": "El Gordo (vecka 2)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Si acertamos la ___, nos vamos de viaje.",
+     "svar": "quiniela",
+     "exSv": "Om vi får rätt på tipset åker vi på resa."
+    },
+    {
+     "ex": "Mi tío rellena la ___ cada jueves.",
+     "svar": "quiniela",
+     "exSv": "Min farbror fyller i tipset varje torsdag."
     }
    ]
   },
@@ -415,6 +475,18 @@
      "ratt": 0,
      "why": "Hacer un frío que pela (vecka 17)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Me encanta hacer ___ en Asturias.",
+     "svar": "senderismo",
+     "exSv": "Jag älskar att vandra i Asturien."
+    },
+    {
+     "ex": "¿Vamos a ___ senderismo el sábado?",
+     "svar": "hacer",
+     "exSv": "Ska vi gå och vandra på lördag?"
+    }
    ]
   },
   {
@@ -483,6 +555,18 @@
      ],
      "ratt": 0,
      "why": "Eso sí."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Te ___ a la cena del viernes?",
+     "svar": "apuntas",
+     "exSv": "Hänger du på middagen på fredag?"
+    },
+    {
+     "ex": "Me he ___ a clases de baile.",
+     "svar": "apuntado",
+     "exSv": "Jag har anmält mig till danslektioner."
     }
    ]
   }

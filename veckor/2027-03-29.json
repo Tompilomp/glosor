@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Formellt: mensaje."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "No me has contestado al ___.",
+     "svar": "wasap",
+     "exSv": "Du har inte svarat på mitt meddelande."
+    },
+    {
+     "ex": "Te mando un ___ cuando salga del curro.",
+     "svar": "wasap",
+     "exSv": "Jag skickar ett meddelande när jag går från jobbet."
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Darle vueltas (vecka 1); por qué."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Odio que me dejen en ___.",
+     "svar": "visto",
+     "exSv": "Jag hatar när folk lämnar mig på läst."
+    },
+    {
+     "ex": "Me has ___ en visto toda la tarde.",
+     "svar": "dejado",
+     "exSv": "Du har lämnat mig på läst hela eftermiddagen."
     }
    ]
   },
@@ -207,6 +231,18 @@
      "ratt": 0,
      "why": "Cercanías (vecka 8)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Tu madre me ha mandado un ___ de cinco minutos.",
+     "svar": "audio",
+     "exSv": "Din mamma har skickat mig ett röstmeddelande på fem minuter."
+    },
+    {
+     "ex": "No puedo escuchar ___ ahora, estoy en una reunión.",
+     "svar": "audios",
+     "exSv": "Jag kan inte lyssna på röstmeddelanden nu, jag sitter i möte."
+    }
    ]
   },
   {
@@ -274,6 +310,18 @@
      ],
      "ratt": 0,
      "why": "Dejar de + infinitiv."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Me encanta ___ con mi hermana.",
+     "svar": "cotillear",
+     "exSv": "Jag älskar att skvallra med min syster."
+    },
+    {
+     "ex": "¿Estás ___ mi móvil?",
+     "svar": "cotilleando",
+     "exSv": "Snokar du i min mobil?"
     }
    ]
   },
@@ -344,6 +392,18 @@
      "ratt": 0,
      "why": "Avslutat: fue."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Ese viaje fue puro ___.",
+     "svar": "postureo",
+     "exSv": "Den resan var bara för att posera."
+    },
+    {
+     "ex": "Hay mucho ___ en Instagram.",
+     "svar": "postureo",
+     "exSv": "Det är mycket poserande på Instagram."
+    }
    ]
   },
   {
@@ -413,6 +473,18 @@
      "ratt": 0,
      "why": "Propósito (vecka 3); tan + adjektiv."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Estoy ___ a esta serie, no puedo parar.",
+     "svar": "enganchado",
+     "exSv": "Jag har fastnat för den här serien, jag kan inte sluta."
+    },
+    {
+     "ex": "Los niños están muy ___ a las pantallas.",
+     "svar": "enganchados",
+     "exSv": "Barnen sitter fast framför skärmarna."
+    }
    ]
   },
   {
@@ -481,6 +553,18 @@
      ],
      "ratt": 0,
      "why": "Ladda ner = descargar."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Has ___ las fotos de la boda?",
+     "svar": "subido",
+     "exSv": "Har du lagt upp bilderna från bröllopet?"
+    },
+    {
+     "ex": "Voy a ___ una foto de la paella.",
+     "svar": "subir",
+     "exSv": "Jag ska lägga upp en bild på paellan."
     }
    ]
   }

@@ -68,6 +68,18 @@
      "ratt": 0,
      "why": "En cuanto a; la maleta → facturarla."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Solo llevo mochila, no tengo que ___.",
+     "svar": "facturar",
+     "exSv": "Jag har bara ryggsäck, jag behöver inte checka in något."
+    },
+    {
+     "ex": "¿Has ___ ya la maleta?",
+     "svar": "facturado",
+     "exSv": "Har du checkat in resväskan än?"
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      "ratt": 0,
      "why": "Si + indikativ."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Prefiero un vuelo sin ___, aunque sea más caro.",
+     "svar": "escalas",
+     "exSv": "Jag föredrar ett direktflyg, även om det är dyrare."
+    },
+    {
+     "ex": "Tenemos una ___ de tres horas en Barcelona.",
+     "svar": "escala",
+     "exSv": "Vi har en mellanlandning på tre timmar i Barcelona."
+    }
    ]
   },
   {
@@ -205,6 +229,18 @@
      ],
      "ratt": 0,
      "why": "Salir de marcha (vecka 7)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Este ___ nos vamos a ver a tus padres.",
+     "svar": "puente",
+     "exSv": "Den här långhelgen åker vi och hälsar på dina föräldrar."
+    },
+    {
+     "ex": "Si el jueves es fiesta, hacemos ___ el viernes.",
+     "svar": "puente",
+     "exSv": "Om torsdagen är helgdag tar vi klämdag på fredagen."
     }
    ]
   },
@@ -277,6 +313,18 @@
      "ratt": 0,
      "why": "Dar plantón (vecka 7)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "El ___ va lleno a las ocho de la mañana.",
+     "svar": "cercanías",
+     "exSv": "Pendeltåget är fullt klockan åtta på morgonen."
+    },
+    {
+     "ex": "Cogemos el ___ hasta Alcalá.",
+     "svar": "cercanías",
+     "exSv": "Vi tar pendeln till Alcalá."
+    }
    ]
   },
   {
@@ -344,6 +392,18 @@
      ],
      "ratt": 0,
      "why": "La escala, el transbordo."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "En Nuevos Ministerios hay que hacer ___.",
+     "svar": "transbordo",
+     "exSv": "På Nuevos Ministerios måste man byta."
+    },
+    {
+     "ex": "Este tren es directo, no tienes que ___ transbordo.",
+     "svar": "hacer",
+     "exSv": "Det här tåget går direkt, du behöver inte byta."
     }
    ]
   },
@@ -414,6 +474,18 @@
      "ratt": 0,
      "why": "Por = på grund av."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Salimos a las seis para evitar el ___.",
+     "svar": "atasco",
+     "exSv": "Vi åker klockan sex för att undvika köerna."
+    },
+    {
+     "ex": "Los viernes hay ___ en todas las salidas de Madrid.",
+     "svar": "atascos",
+     "exSv": "På fredagar är det köer vid alla utfarter från Madrid."
+    }
    ]
   },
   {
@@ -482,6 +554,18 @@
      ],
      "ratt": 0,
      "why": "Plural: tarjetas de embarque."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Me enseña la ___ de embarque, por favor?",
+     "svar": "tarjeta",
+     "exSv": "Kan jag få se ditt boardingkort, tack?"
+    },
+    {
+     "ex": "He impreso las tarjetas de ___ por si acaso.",
+     "svar": "embarque",
+     "exSv": "Jag har skrivit ut boardingkorten för säkerhets skull."
     }
    ]
   }

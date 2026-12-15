@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Imperativ darse prisa: date prisa."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Vamos con el tiempo ___, coge un taxi.",
+     "svar": "justo",
+     "exSv": "Vi har ont om tid, ta en taxi."
+    },
+    {
+     "ex": "Siempre voy con el ___ justo a todas partes.",
+     "svar": "tiempo",
+     "exSv": "Jag är alltid sent ute överallt."
+    }
    ]
   },
   {
@@ -140,6 +152,18 @@
      "ratt": 0,
      "why": "Fast uttryck."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Cancelaron el concierto a ___ hora.",
+     "svar": "última",
+     "exSv": "De ställde in konserten i sista minuten."
+    },
+    {
+     "ex": "Lo compré a última ___ y salió carísimo.",
+     "svar": "hora",
+     "exSv": "Jag köpte det i sista minuten och det blev jättedyrt."
+    }
    ]
   },
   {
@@ -209,6 +233,18 @@
      "ratt": 0,
      "why": "Negativ imperativ: no aplaces; fregar (vecka 6)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Podemos ___ la cena a la semana que viene?",
+     "svar": "aplazar",
+     "exSv": "Kan vi skjuta upp middagen till nästa vecka?"
+    },
+    {
+     "ex": "El partido se ha ___ por la lluvia.",
+     "svar": "aplazado",
+     "exSv": "Matchen har skjutits upp på grund av regnet."
+    }
    ]
   },
   {
@@ -276,6 +312,18 @@
      ],
      "ratt": 0,
      "why": "Fast ordspråk."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "No me gusta nada ___ los domingos.",
+     "svar": "madrugar",
+     "exSv": "Jag gillar inte alls att gå upp tidigt på söndagar."
+    },
+    {
+     "ex": "Mañana ___ para coger el primer tren.",
+     "svar": "madrugo",
+     "exSv": "I morgon går jag upp tidigt för att hinna med första tåget."
     }
    ]
   },
@@ -347,6 +395,18 @@
      "ratt": 0,
      "why": "Madrugar inte reflexivt."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Se le ___ las sábanas y perdió el vuelo.",
+     "svar": "pegaron",
+     "exSv": "Han försov sig och missade flyget."
+    },
+    {
+     "ex": "Pon dos alarmas, que no se te peguen las ___.",
+     "svar": "sábanas",
+     "exSv": "Ställ två larm så att du inte försover dig."
+    }
    ]
   },
   {
@@ -415,6 +475,18 @@
      "ratt": 0,
      "why": "A esas alturas om det förflutna; colado (vecka 9)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "A estas ___ ya deberías saberlo.",
+     "svar": "alturas",
+     "exSv": "Så här långt borde du redan veta det."
+    },
+    {
+     "ex": "¿Cambiar de piso a estas ___? Ni hablar.",
+     "svar": "alturas",
+     "exSv": "Byta lägenhet i det här läget? Inte en chans."
+    }
    ]
   },
   {
@@ -482,6 +554,18 @@
      ],
      "ratt": 0,
      "why": "Cabalgata (vecka 3)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Dentro de ___ es Navidad otra vez.",
+     "svar": "nada",
+     "exSv": "Snart är det jul igen."
+    },
+    {
+     "ex": "Espera, que salgo ___ de nada.",
+     "svar": "dentro",
+     "exSv": "Vänta, jag kommer ut alldeles strax."
     }
    ]
   }

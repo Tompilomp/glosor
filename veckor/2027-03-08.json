@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Mimar (vecka 1): mímame."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "El niño está un poco ___, hoy no va al cole.",
+     "svar": "pachucho",
+     "exSv": "Pojken är lite krasslig, han går inte till skolan idag."
+    },
+    {
+     "ex": "Me siento ___ desde ayer.",
+     "svar": "pachucha",
+     "exSv": "Jag har känt mig lite krasslig sedan i går."
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Tener un resfriado."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "No salgas sin abrigo, que vas a pillar un ___.",
+     "svar": "catarro",
+     "exSv": "Gå inte ut utan kappa, då blir du förkyld."
+    },
+    {
+     "ex": "Cada invierno ___ un catarro.",
+     "svar": "pillo",
+     "exSv": "Varje vinter blir jag förkyld."
     }
    ]
   },
@@ -207,6 +231,18 @@
      "ratt": 0,
      "why": "En caso de que + subjunktiv."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi compañera está de ___ por maternidad.",
+     "svar": "baja",
+     "exSv": "Min kollega är föräldraledig."
+    },
+    {
+     "ex": "Lleva dos semanas de ___ por la espalda.",
+     "svar": "baja",
+     "exSv": "Han har varit sjukskriven i två veckor för ryggen."
+    }
    ]
   },
   {
@@ -275,6 +311,18 @@
      ],
      "ratt": 0,
      "why": "A + el = al."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Pide cita en el centro de ___.",
+     "svar": "salud",
+     "exSv": "Boka tid på vårdcentralen."
+    },
+    {
+     "ex": "El ___ de salud abre a las ocho.",
+     "svar": "centro",
+     "exSv": "Vårdcentralen öppnar klockan åtta."
     }
    ]
   },
@@ -345,6 +393,18 @@
      "ratt": 0,
      "why": "Tantas + femininum plural."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Después de la mudanza tengo ___ en todo el cuerpo.",
+     "svar": "agujetas",
+     "exSv": "Efter flytten har jag träningsvärk i hela kroppen."
+    },
+    {
+     "ex": "Si no estiras, mañana ___ agujetas.",
+     "svar": "tendrás",
+     "exSv": "Om du inte stretchar får du träningsvärk i morgon."
+    }
    ]
   },
   {
@@ -414,6 +474,18 @@
      "ratt": 0,
      "why": "Subjunktiv: te marees."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "En el barco me ___ muchísimo.",
+     "svar": "mareé",
+     "exSv": "På båten blev jag jättesjösjuk."
+    },
+    {
+     "ex": "Siéntate, que te vas a ___.",
+     "svar": "marear",
+     "exSv": "Sätt dig, annars blir du yr."
+    }
    ]
   },
   {
@@ -482,6 +554,18 @@
      ],
      "ratt": 0,
      "why": "Rebozar (vecka 4)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "La médica me ha hecho una ___ para el jarabe.",
+     "svar": "receta",
+     "exSv": "Läkaren har skrivit ut ett recept på hostmedicinen."
+    },
+    {
+     "ex": "¿Me pasas la ___ de la tortilla de tu madre?",
+     "svar": "receta",
+     "exSv": "Kan du skicka receptet på din mammas tortilla?"
     }
    ]
   }

@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Ir hecho un pincel (vecka 11)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Fuimos al ___ de la obra en la Gran Vía.",
+     "svar": "estreno",
+     "exSv": "Vi gick på premiären av pjäsen på Gran Vía."
+    },
+    {
+     "ex": "Esta semana hay tres ___ en el cine.",
+     "svar": "estrenos",
+     "exSv": "Den här veckan har tre filmer premiär på bio."
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Wasap (vecka 16)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi hermano me ha ___ la serie.",
+     "svar": "destripado",
+     "exSv": "Min bror har spoilat serien för mig."
+    },
+    {
+     "ex": "Sin ___ nada, el final es increíble.",
+     "svar": "destripar",
+     "exSv": "Utan att spoila något, slutet är otroligt."
     }
    ]
   },
@@ -207,6 +231,18 @@
      "ratt": 0,
      "why": "Pastón (vecka 14)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "La nueva peli de Almodóvar ha sido un ___.",
+     "svar": "taquillazo",
+     "exSv": "Almodóvars nya film har blivit en kassasuccé."
+    },
+    {
+     "ex": "Los ___ de verano suelen ser de superhéroes.",
+     "svar": "taquillazos",
+     "exSv": "Sommarens kassasuccéer brukar handla om superhjältar."
+    }
    ]
   },
   {
@@ -275,6 +311,18 @@
      ],
      "ratt": 0,
      "why": "Hacer cola (vecka 19)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "La clase de hoy ha sido un ___.",
+     "svar": "rollo",
+     "exSv": "Dagens lektion var jättetråkig."
+    },
+    {
+     "ex": "¡Qué ___! Otra vez reunión.",
+     "svar": "rollo",
+     "exSv": "Vad segt! Möte igen."
     }
    ]
   },
@@ -346,6 +394,18 @@
      "ratt": 0,
      "why": "Enganchado (vecka 16)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Vas a ___ con las vistas desde la terraza.",
+     "svar": "flipar",
+     "exSv": "Du kommer att bli helt paff av utsikten från terrassen."
+    },
+    {
+     "ex": "Mi madre ___ con el regalo.",
+     "svar": "flipó",
+     "exSv": "Mamma blev helt till sig av presenten."
+    }
    ]
   },
   {
@@ -416,6 +476,18 @@
      "ratt": 0,
      "why": "A lo mejor + indikativ."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Este cine solo pone pelis en versión ___.",
+     "svar": "original",
+     "exSv": "Den här bion visar bara filmer på originalspråk."
+    },
+    {
+     "ex": "¿La vemos en ___ original con subtítulos?",
+     "svar": "versión",
+     "exSv": "Ska vi se den på originalspråk med undertexter?"
+    }
    ]
   },
   {
@@ -484,6 +556,18 @@
      ],
      "ratt": 0,
      "why": "A última hora (vecka 10)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Las entradas para el concierto están ___.",
+     "svar": "agotadas",
+     "exSv": "Biljetterna till konserten är slutsålda."
+    },
+    {
+     "ex": "Compra ya, que se van a ___ las entradas.",
+     "svar": "agotar",
+     "exSv": "Köp nu, annars tar biljetterna slut."
     }
    ]
   }

@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Plantón (vecka 7)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Para la boda iba ___ un pincel.",
+     "svar": "hecho",
+     "exSv": "Han var jättesnyggt uppklädd på bröllopet."
+    },
+    {
+     "ex": "¿Adónde vas tan hecho un ___?",
+     "svar": "pincel",
+     "exSv": "Vart ska du så uppklädd?"
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Plural subjekt."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "El bolso ___ juego con los zapatos.",
+     "svar": "hace",
+     "exSv": "Väskan matchar skorna."
+    },
+    {
+     "ex": "Busco unos pendientes que hagan ___ con el vestido.",
+     "svar": "juego",
+     "exSv": "Jag letar efter örhängen som passar till klänningen."
     }
    ]
   },
@@ -207,6 +231,18 @@
      "ratt": 0,
      "why": "Por cierto = förresten."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Esos vaqueros te ___ muy bien.",
+     "svar": "quedan",
+     "exSv": "De där jeansen sitter jättebra på dig."
+    },
+    {
+     "ex": "El rojo no me ___ nada bien.",
+     "svar": "queda",
+     "exSv": "Rött klär mig inte alls."
+    }
    ]
   },
   {
@@ -275,6 +311,18 @@
      ],
      "ratt": 0,
      "why": "Por = på grund av."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Con estas ___ parece que no he dormido en un mes.",
+     "svar": "ojeras",
+     "exSv": "Med de här ringarna under ögonen ser det ut som om jag inte sovit på en månad."
+    },
+    {
+     "ex": "Este corrector tapa bien las ___.",
+     "svar": "ojeras",
+     "exSv": "Det här concealern döljer ringarna under ögonen bra."
     }
    ]
   },
@@ -345,6 +393,18 @@
      "ratt": 0,
      "why": "Formellt: musculoso/a."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Tu primo está muy ___, ¿hace pesas?",
+     "svar": "cachas",
+     "exSv": "Din kusin är så vältränad, lyfter han vikter?"
+    },
+    {
+     "ex": "Quiero ponerme ___ para el verano.",
+     "svar": "cachas",
+     "exSv": "Jag vill bli muskulös till sommaren."
+    }
    ]
   },
   {
@@ -414,6 +474,18 @@
      "ratt": 0,
      "why": "Opersonligt había."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Dónde están los ___?",
+     "svar": "probadores",
+     "exSv": "Var är provhytterna?"
+    },
+    {
+     "ex": "Solo puedes llevar seis prendas al ___.",
+     "svar": "probador",
+     "exSv": "Man får bara ta med sex plagg in i provhytten."
+    }
    ]
   },
   {
@@ -482,6 +554,18 @@
      ],
      "ratt": 0,
      "why": "Estar en rebajas."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "En enero empiezan las ___.",
+     "svar": "rebajas",
+     "exSv": "I januari börjar rean."
+    },
+    {
+     "ex": "Estos zapatos estaban de ___, a mitad de precio.",
+     "svar": "rebajas",
+     "exSv": "De här skorna var på rea, till halva priset."
     }
    ]
   }
