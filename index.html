@@ -36,6 +36,8 @@ h1{font-size:clamp(32px,7vw,48px);line-height:1.05;margin:0 0 6px;font-weight:80
 .day{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;background:rgba(255,255,255,.18);color:#fff}
 .day.on{background:var(--yel);color:#2a0c10}
 .day.now{outline:3px solid #fff;outline-offset:2px}
+.days button.day{min-height:0;padding:0;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:13px}
+.day.sel{background:#fff;color:#c60b1e;transform:scale(1.15)}
 .note{font-size:14px;margin:10px 0 0;opacity:.95}
 nav{display:flex;gap:8px;overflow-x:auto;padding:14px max(16px,5vw);border-bottom:1px solid var(--line);scrollbar-width:none}
 nav button{flex:none}
@@ -192,7 +194,7 @@ const tidigare = sshuf(B.filter(b => !b.b && b.w < D.vecka_start && !weekEs.has(
 const extra = tidigare.length < repN ? sshuf(B.filter(b => !b.b && b.w > D.vecka_start && !weekEs.has(b.es))).slice(0, repN - tidigare.length) : [];
 const repOrd = REP && unlocked ? [...tidigare.map(b => Object.assign({ rep: 1 }, b)), ...extra.map(b => Object.assign({ rep: 1, ny: 1 }, b))].slice(0, repN) : [];
 const pool = [...veckoOrd, ...bindOrd, ...repOrd];
-const dagens = items[items.length - 1];
+let dagens = items[items.length - 1];
 const exs = w => [{ ex: w.ex, svar: w.svar, exSv: w.exSv }, ...(w.exempel || [])];
 const fill = e => e.ex.replace('___', e.svar);
 let lastQ = null;
@@ -212,7 +214,11 @@ D.ord.forEach(w => { const d = P.prov[provKey(w)]; if (d && !P.dag[W][w.dag]) P.
 P.tema[W] = D.tema; save();
 
 $('tema').textContent = 'Tema: ' + D.tema;
-$('days').innerHTML = ['M','T','O','T','F','L','S'].map((n, i) => `<div class="day${i < unlocked ? ' on' : ''}${i + 1 === dayNum ? ' now' : ''}" title="Dag ${i + 1}">${n}</div>`).join('');
+const DN = ['måndag','tisdag','onsdag','torsdag','fredag','lördag','söndag'];
+const days = () => { $('days').innerHTML = ['M','T','O','T','F','L','S'].map((n, i) => i < unlocked
+  ? `<button class="day on${i + 1 === dayNum ? ' now' : ''}${dagens && dagens.dag === i + 1 ? ' sel' : ''}" data-d="${i + 1}" aria-pressed="${!!(dagens && dagens.dag === i + 1)}" aria-label="Dag ${i + 1}, ${DN[i]}">${n}</button>`
+  : `<div class="day${i + 1 === dayNum ? ' now' : ''}" title="Dag ${i + 1}, låst">${n}</div>`).join('');
+  $('days').querySelectorAll('button').forEach(b => b.onclick = () => { dagens = D.ord[b.dataset.d - 1]; lastQ = null; front = true; days(); go(S.t === 'hist' ? 'kort' : S.t); }); };
 const nextFmt = s => new Date(utc(s)).toLocaleDateString('sv-SE', {timeZone:'UTC', weekday:'long', day:'numeric', month:'long'});
 $('note').textContent = unlocked === 0 ? `Första ordet kommer ${nextFmt(D.vecka_start)} kl 07:30.`
   : `Dagens ord: ${dagens.es}. ${ALLA ? 'Alla veckans ord och bindeord finns med i övningarna' : unlocked + ' av 7 ord upplåsta'}${REP && repOrd.length ? ', plus bindeord och ' + repOrd.length + (repOrd.some(w => w.ny) ? ' extraord' : ' repetitionsord') : ''}. Nästa ord kommer ${unlocked < 7 ? 'i morgon' : 'med nästa veckas lista'} kl 07:30.`;
@@ -227,26 +233,22 @@ const tone = w => /^positiv/i.test(w.ton) ? 'Positivt' : /negativ/i.test(w.ton) 
 const S = { t: 'kort' };
 
 /* Ordkort */
-let ki = 0, front = true;
-const cards = dagens ? [dagens, ...items.slice(0, -1).reverse(), ...(ALLA ? D.ord.filter(w => w.dag > unlocked) : []), ...bindOrd, ...repOrd] : [];
 const ordRot = w => (w.svar + ' ' + w.es).toLowerCase().split(/[^a-záéíóúñü]+/).filter(t => t.length >= 4 && !['algo','alguien','hacer','estar','tener','poner','echar'].includes(t)).map(t => t.slice(0, Math.max(4, t.length - 2)));
 const flerEx = w => { const a = exs(w).map(e => ({ es: fill(e), sv: e.exSv })); const rot = ordRot(w);
   (w.prov || []).forEach(p => { const t = p.opts[p.ratt]; if (a.length < 5 && rot.some(r => t.toLowerCase().includes(r)) && !a.some(x => x.es === t)) a.push({ es: t, sv: p.sit }); });
   return a; };
+let front = true;
 const kort = () => {
-  if (!cards.length) return lock('Inga ord upplåsta än. Första ordet kommer på måndag kl 07:30.');
-  ki = (ki + cards.length) % cards.length;
-  const w = cards[ki];
-  const lbl = w === dagens ? 'Dagens ord' : w.bind ? 'Bindeord' : w.ny ? 'Extraord' : w.rep ? 'Repetition' : w.dag > unlocked ? 'Kommer dag ' + w.dag : 'Veckans ord';
+  if (!dagens) return lock('Inga ord upplåsta än. Första ordet kommer på måndag kl 07:30.');
+  const w = dagens;
+  const lbl = 'Dag ' + w.dag + ', ' + DN[w.dag - 1] + (w.dag === unlocked && unlocked === Math.min(dayNum, 7) ? ' · dagens ord' : '');
   const exHtml = `<div class="anv"><b>Exempel</b>${flerEx(w).map(e => `<p class="ex" style="margin:6px 0 0"><i>${esc(e.es)}</i></p><p class="sub" style="margin:0">${esc(e.sv)}</p>`).join('')}</div>`;
   const inner = front
     ? `<div><span class="tag">${esc(lbl)}</span><div class="big">${esc(w.es)}</div><p class="sub">Tryck för att vända</p></div>`
     : `<div><div class="big">${esc(w.sv)}</div>${w.ton ? `<span class="tone ${tone(w)}">${tone(w)}</span><p class="sub">${esc(w.ton)}</p>` : ''}${w.anv || w.reg ? `<div class="anv"><b>Så används ordet</b>${esc(w.anv || w.reg)}</div>` : ''}${w.uttal ? `<div class="anv"><b>Uttal</b>${esc(w.uttal)}</div>` : ''}${w.bojning ? `<div class="anv"><b>Böjning</b>${esc(w.bojning)}</div>` : ''}${exHtml}</div>`;
-  st.innerHTML = `<div class="score"><span>Kort ${ki + 1} av ${cards.length}</span><span></span></div><div class="flash" id="fl" role="button" tabindex="0">${inner}</div><div class="row"><button id="pv">Föregående</button><button class="primary" id="nx">Nästa</button></div>`;
+  st.innerHTML = `<div class="score"><span>Kort ${w.dag} av 7</span><span></span></div><div class="flash" id="fl" role="button" tabindex="0">${inner}</div>${unlocked > 1 ? '<p class="sub" style="text-align:center">Tryck på en dag högst upp för att se den dagens ord.</p>' : ''}`;
   const flip = () => { front = !front; kort(); };
   $('fl').onclick = flip; $('fl').onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } };
-  $('nx').onclick = () => { ki++; front = true; kort(); };
-  $('pv').onclick = () => { ki--; front = true; kort(); };
 };
 /* Ejercicio */
 const GAMES = {
@@ -316,7 +318,7 @@ const provMenu = () => {
   if (!items.length) return lock('Läxförhören låses upp när första ordet har kommit.');
   const vd = P.vecko[W], vOpen = unlocked === 7;
   const vt = `<button class="tile vtile" id="vk"><span><b>Söndagsförhör: hela veckan</b><small>10 frågor om veckans ord, 8 rätt för godkänt</small></span><span class="badge${vd ? ' pass' : ''}">${vd ? 'Godkänt den ' + esc(fmtDate(vd)) : vOpen ? 'Ej klarat' : 'Öppnar söndag 07:30'}</span></button>`;
-  st.innerHTML = `<p class="sub">Fem frågor per ord: vad ordet betyder, två exempelmeningar och två vardagssituationer. 4 av 5 rätt ger godkänt. På söndag öppnar ett större förhör med alla veckans ord.</p><div class="tiles">${vt}${items.map((w, k) => { const d = P.prov[provKey(w)]; return `<button class="tile" data-k="${k}"><span><b>${esc(w.es)}</b><small>${esc(w.sv)}</small></span><span class="badge${d ? ' pass' : ''}">${d ? 'Godkänt den ' + esc(fmtDate(d)) : (w.prov ? 'Ej godkänt' : 'Saknas')}</span></button>`; }).join('')}</div>`;
+  st.innerHTML = `<p class="sub">Fem frågor per ord: vad ordet betyder, två exempelmeningar och två vardagssituationer. 4 av 5 rätt ger godkänt. Har du missat en dag kan du klara den dagens ord här i efterhand. På söndag öppnar ett större förhör med alla veckans ord.</p><div class="tiles">${vt}${items.map((w, k) => [w, k]).sort((x, y) => (y[0] === dagens) - (x[0] === dagens)).map(([w, k]) => { const d = P.prov[provKey(w)]; return `<button class="tile${w === dagens ? ' vtile' : ''}" data-k="${k}"><span><b>${esc(w.es)}</b><small>Dag ${w.dag}, ${DN[w.dag - 1]} · ${esc(w.sv)}</small></span><span class="badge${d ? ' pass' : ''}">${d ? 'Godkänt den ' + esc(fmtDate(d)) : (w.prov ? 'Ej godkänt' : 'Saknas')}</span></button>`; }).join('')}</div>`;
   st.querySelectorAll('.tile[data-k]').forEach(b => b.onclick = () => prov(items[b.dataset.k]));
   $('vk').onclick = () => vOpen ? vecko() : lock('Söndagsförhöret öppnar söndag kl 07:30, när veckans sista ord har kommit.');
 };
@@ -411,6 +413,7 @@ notis();
 const views = { kort, ovning: menu, prov: provMenu, hist };
 const go = t => { S.t = t; $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t)); views[t](); };
 $('tabs').querySelectorAll('button').forEach(b => b.onclick = () => go(b.dataset.t));
+days();
 go('kort');
 }
 </script>
