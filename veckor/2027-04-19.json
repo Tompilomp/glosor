@@ -80,6 +80,41 @@
      "ex": "No me gusta ___ cola en el banco.",
      "svar": "hacer",
      "exSv": "Jag gillar inte att stå i kö på banken."
+    },
+    {
+     "ex": "Hicimos ___ dos horas para entrar al concierto.",
+     "svar": "cola",
+     "exSv": "Vi köade i två timmar för att komma in på konserten."
+    },
+    {
+     "ex": "En el supermercado siempre ___ cola a las siete.",
+     "svar": "hay",
+     "exSv": "I mataffären är det alltid kö klockan sju."
+    },
+    {
+     "ex": "Odio ___ cola en la Seguridad Social.",
+     "svar": "hacer",
+     "exSv": "Jag hatar att köa på Försäkringskassan."
+    },
+    {
+     "ex": "Estamos haciendo ___ para la churrería.",
+     "svar": "cola",
+     "exSv": "Vi står i kö till churroståndet."
+    },
+    {
+     "ex": "¿Esta es la ___ para los billetes?",
+     "svar": "cola",
+     "exSv": "Är det här kön till biljetterna?"
+    },
+    {
+     "ex": "Se coló en la ___ y la gente se enfadó.",
+     "svar": "cola",
+     "exSv": "Han trängde sig i kön och folk blev arga."
+    },
+    {
+     "ex": "Si vas pronto, no tienes que ___ cola.",
+     "svar": "hacer",
+     "exSv": "Om du går tidigt behöver du inte köa."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Sin cita ___ no te atienden.",
      "svar": "previa",
      "exSv": "Utan tidsbokning får man ingen hjälp."
+    },
+    {
+     "ex": "Para el pasaporte tienes que ___ cita previa.",
+     "svar": "pedir",
+     "exSv": "För passet måste du boka tid i förväg."
+    },
+    {
+     "ex": "No hay ___ hasta dentro de un mes.",
+     "svar": "citas",
+     "exSv": "Det finns inga tider förrän om en månad."
+    },
+    {
+     "ex": "___ cita previa en el médico por teléfono.",
+     "svar": "Pedí",
+     "exSv": "Jag bokade tid hos läkaren per telefon."
+    },
+    {
+     "ex": "En Extranjería solo atienden con cita ___.",
+     "svar": "previa",
+     "exSv": "På migrationskontoret tar de bara emot med tidsbokning."
+    },
+    {
+     "ex": "¿Has pedido ___ previa para la ITV?",
+     "svar": "cita",
+     "exSv": "Har du bokat tid för bilbesiktningen?"
+    },
+    {
+     "ex": "Es imposible conseguir cita ___ en Madrid.",
+     "svar": "previa",
+     "exSv": "Det är omöjligt att få en tid i Madrid."
+    },
+    {
+     "ex": "Mi abuela no sabe ___ cita por internet.",
+     "svar": "pedir",
+     "exSv": "Mormor kan inte boka tid på internet."
     }
    ]
   },
@@ -242,6 +312,41 @@
      "ex": "Mi gestor se encarga de todo el ___.",
      "svar": "papeleo",
      "exSv": "Min redovisningskonsult sköter all byråkrati."
+    },
+    {
+     "ex": "Para abrir una cuenta hay mucho ___.",
+     "svar": "papeleo",
+     "exSv": "Det är mycket pappersarbete för att öppna ett konto."
+    },
+    {
+     "ex": "El ___ de la herencia duró un año.",
+     "svar": "papeleo",
+     "exSv": "Pappersarbetet med arvet tog ett år."
+    },
+    {
+     "ex": "Odio el ___, prefiero que lo haga un gestor.",
+     "svar": "papeleo",
+     "exSv": "Jag hatar byråkrati, jag föredrar att en ombudsman gör det."
+    },
+    {
+     "ex": "Con tanto ___ se me ha olvidado comer.",
+     "svar": "papeleo",
+     "exSv": "Med så mycket pappersarbete har jag glömt att äta."
+    },
+    {
+     "ex": "El ___ para la boda en el extranjero es complicado.",
+     "svar": "papeleo",
+     "exSv": "Pappersarbetet för ett bröllop utomlands är krångligt."
+    },
+    {
+     "ex": "¿Ya has terminado con el ___ del piso?",
+     "svar": "papeleo",
+     "exSv": "Är du klar med pappersarbetet för lägenheten?"
+    },
+    {
+     "ex": "En España el ___ es lentísimo.",
+     "svar": "papeleo",
+     "exSv": "I Spanien går byråkratin jättelångsamt."
     }
    ]
   },
@@ -323,6 +428,41 @@
      "ex": "Para ___ necesitas el contrato de alquiler.",
      "svar": "empadronarte",
      "exSv": "För att folkbokföra dig behöver du hyreskontraktet."
+    },
+    {
+     "ex": "Me ___ en Madrid el mes pasado.",
+     "svar": "empadroné",
+     "exSv": "Jag folkbokförde mig i Madrid förra månaden."
+    },
+    {
+     "ex": "Hay que ___ para votar en las municipales.",
+     "svar": "empadronarse",
+     "exSv": "Man måste vara folkbokförd för att rösta i kommunalvalet."
+    },
+    {
+     "ex": "¿Dónde estás ___?",
+     "svar": "empadronado",
+     "exSv": "Var är du folkbokförd?"
+    },
+    {
+     "ex": "Nos ___ en el piso nuevo la semana que viene.",
+     "svar": "empadronamos",
+     "exSv": "Vi folkbokför oss i den nya lägenheten nästa vecka."
+    },
+    {
+     "ex": "Para ___ te piden el DNI y el contrato.",
+     "svar": "empadronarte",
+     "exSv": "För att folkbokföra dig vill de ha id-kortet och kontraktet."
+    },
+    {
+     "ex": "Mi novia todavía está ___ en casa de sus padres.",
+     "svar": "empadronada",
+     "exSv": "Min flickvän är fortfarande folkbokförd hemma hos sina föräldrar."
+    },
+    {
+     "ex": "Mucha gente no se ___ y luego tiene problemas.",
+     "svar": "empadrona",
+     "exSv": "Många folkbokför sig inte och får sedan problem."
     }
    ]
   },
@@ -404,6 +544,41 @@
      "ex": "En esa ___ solo atienden por la mañana.",
      "svar": "ventanilla",
      "exSv": "Vid den luckan tar de bara emot på förmiddagen."
+    },
+    {
+     "ex": "La ___ cierra a las dos.",
+     "svar": "ventanilla",
+     "exSv": "Luckan stänger klockan två."
+    },
+    {
+     "ex": "Pregunta en la ___ de información.",
+     "svar": "ventanilla",
+     "exSv": "Fråga i informationsluckan."
+    },
+    {
+     "ex": "Había una cola enorme delante de la ___.",
+     "svar": "ventanilla",
+     "exSv": "Det var en enorm kö framför luckan."
+    },
+    {
+     "ex": "En la ___ me dijeron que faltaba un papel.",
+     "svar": "ventanilla",
+     "exSv": "Vid luckan sa de att ett papper saknades."
+    },
+    {
+     "ex": "Compré los billetes en la ___ de la estación.",
+     "svar": "ventanilla",
+     "exSv": "Jag köpte biljetterna i stationens biljettlucka."
+    },
+    {
+     "ex": "Esa ___ solo es para pagos.",
+     "svar": "ventanilla",
+     "exSv": "Den luckan är bara för betalningar."
+    },
+    {
+     "ex": "Abre la ___ del coche, que hace calor.",
+     "svar": "ventanilla",
+     "exSv": "Öppna bilrutan, det är varmt."
     }
    ]
   },
@@ -485,6 +660,41 @@
      "ex": "No me des más ___ y dime que sí o que no.",
      "svar": "largas",
      "exSv": "Ge mig inga fler undanflykter och säg ja eller nej."
+    },
+    {
+     "ex": "El fontanero nos está dando ___.",
+     "svar": "largas",
+     "exSv": "Rörmokaren drar ut på det."
+    },
+    {
+     "ex": "Siempre me ___ largas cuando le pido el dinero.",
+     "svar": "da",
+     "exSv": "Han ger mig alltid undanflykter när jag ber om pengarna."
+    },
+    {
+     "ex": "Si te da ___, es que no quiere quedar.",
+     "svar": "largas",
+     "exSv": "Om hon drar ut på det betyder det att hon inte vill träffas."
+    },
+    {
+     "ex": "No me ___ más largas y dime la verdad.",
+     "svar": "des",
+     "exSv": "Ge mig inga fler undanflykter och säg sanningen."
+    },
+    {
+     "ex": "El banco me ha ___ largas durante meses.",
+     "svar": "dado",
+     "exSv": "Banken har dragit ut på det i månader."
+    },
+    {
+     "ex": "Le ___ largas a su jefe para no trabajar el sábado.",
+     "svar": "dio",
+     "exSv": "Hon gav sin chef undanflykter för att slippa jobba på lördag."
+    },
+    {
+     "ex": "Estoy cansado de que me ___ largas.",
+     "svar": "den",
+     "exSv": "Jag är trött på att de drar ut på det."
     }
    ]
   },
@@ -566,6 +776,41 @@
      "ex": "Muchos ___ trabajan solo por la mañana.",
      "svar": "funcionarios",
      "exSv": "Många statstjänstemän jobbar bara på förmiddagen."
+    },
+    {
+     "ex": "Mi madre es ___ en el Ministerio.",
+     "svar": "funcionaria",
+     "exSv": "Mamma är tjänsteman på departementet."
+    },
+    {
+     "ex": "Ser ___ da mucha estabilidad.",
+     "svar": "funcionario",
+     "exSv": "Att vara statstjänsteman ger stor trygghet."
+    },
+    {
+     "ex": "El ___ revisó todos mis papeles.",
+     "svar": "funcionario",
+     "exSv": "Tjänstemannen gick igenom alla mina papper."
+    },
+    {
+     "ex": "Estudia oposiciones para ser ___ de prisiones.",
+     "svar": "funcionario",
+     "exSv": "Han pluggar till uttagningsprov för att bli kriminalvårdare."
+    },
+    {
+     "ex": "Los ___ tienen vacaciones en agosto.",
+     "svar": "funcionarios",
+     "exSv": "Statstjänstemännen har semester i augusti."
+    },
+    {
+     "ex": "La ___ fue muy amable conmigo.",
+     "svar": "funcionaria",
+     "exSv": "Tjänstekvinnan var väldigt vänlig mot mig."
+    },
+    {
+     "ex": "Hay pocos ___ y mucha gente esperando.",
+     "svar": "funcionarios",
+     "exSv": "Det är få tjänstemän och många som väntar."
     }
    ]
   }

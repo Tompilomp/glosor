@@ -82,6 +82,41 @@
      "ex": "Después de las vacaciones siempre me da el ___.",
      "svar": "bajón",
      "exSv": "Efter semestern blir jag alltid deppig."
+    },
+    {
+     "ex": "Desde que se fue mi novia estoy de ___.",
+     "svar": "bajón",
+     "exSv": "Sedan min flickvän åkte är jag nere."
+    },
+    {
+     "ex": "Los domingos por la tarde siempre estoy de ___.",
+     "svar": "bajón",
+     "exSv": "På söndagseftermiddagar är jag alltid deppig."
+    },
+    {
+     "ex": "Mi amiga está de ___, vamos a animarla.",
+     "svar": "bajón",
+     "exSv": "Min väninna är nere, vi ska pigga upp henne."
+    },
+    {
+     "ex": "Cuando estoy de ___ me como una tableta de chocolate.",
+     "svar": "bajón",
+     "exSv": "När jag är deppig äter jag en hel chokladkaka."
+    },
+    {
+     "ex": "¿Qué te pasa? Te veo un poco de ___.",
+     "svar": "bajón",
+     "exSv": "Vad är det? Du verkar lite nere."
+    },
+    {
+     "ex": "En invierno, con tan poca luz, ___ de bajón.",
+     "svar": "estoy",
+     "exSv": "På vintern, med så lite ljus, är jag deppig."
+    },
+    {
+     "ex": "Ha tenido un ___ después de las fiestas.",
+     "svar": "bajón",
+     "exSv": "Hon har haft en dipp efter helgerna."
     }
    ]
   },
@@ -163,6 +198,41 @@
      "ex": "Por las mañanas tengo muy mala ___ hasta que tomo café.",
      "svar": "leche",
      "exSv": "På morgnarna har jag dåligt humör tills jag druckit kaffe."
+    },
+    {
+     "ex": "Ese conductor tiene muy mala ___.",
+     "svar": "leche",
+     "exSv": "Den där föraren är riktigt elak."
+    },
+    {
+     "ex": "No le hables ahora, que está de mala ___.",
+     "svar": "leche",
+     "exSv": "Prata inte med honom nu, han är på dåligt humör."
+    },
+    {
+     "ex": "¡Qué mala leche ___! Me ha cerrado la puerta en la cara.",
+     "svar": "tiene",
+     "exSv": "Vad elak han är! Han smällde igen dörren mitt framför mig."
+    },
+    {
+     "ex": "Lo dijo con muy mala ___.",
+     "svar": "leche",
+     "exSv": "Han sa det med ont uppsåt."
+    },
+    {
+     "ex": "Cuando tengo hambre tengo muy mala ___.",
+     "svar": "leche",
+     "exSv": "När jag är hungrig har jag väldigt dåligt humör."
+    },
+    {
+     "ex": "Mi gato tiene mala ___, araña a todo el mundo.",
+     "svar": "leche",
+     "exSv": "Min katt är elak, han klöser alla."
+    },
+    {
+     "ex": "Me ha puesto de mala ___ el tráfico.",
+     "svar": "leche",
+     "exSv": "Trafiken har gjort mig på dåligt humör."
     }
    ]
   },
@@ -244,6 +314,41 @@
      "ex": "¡Qué ___ eres! Ya te he contestado.",
      "svar": "pesada",
      "exSv": "Vad tjatig du är! Jag har redan svarat dig."
+    },
+    {
+     "ex": "Mi vecino es un ___, siempre se queja del ruido.",
+     "svar": "pesado",
+     "exSv": "Min granne är så jobbig, han klagar alltid på ljudet."
+    },
+    {
+     "ex": "No seas ___ y déjame dormir.",
+     "svar": "pesado",
+     "exSv": "Var inte så tjatig, låt mig sova."
+    },
+    {
+     "ex": "Mi hermana pequeña es una ___ con los videojuegos.",
+     "svar": "pesada",
+     "exSv": "Min lillasyster är så tjatig med tv-spelen."
+    },
+    {
+     "ex": "¡Qué ___ con el fútbol! Cambia de tema.",
+     "svar": "pesado",
+     "exSv": "Vad du tjatar om fotboll! Byt ämne."
+    },
+    {
+     "ex": "Ese vendedor fue muy ___, no me dejaba en paz.",
+     "svar": "pesado",
+     "exSv": "Den där försäljaren var väldigt påträngande, han lämnade mig inte i fred."
+    },
+    {
+     "ex": "Perdona que sea tan ___, pero ¿me contestas?",
+     "svar": "pesada",
+     "exSv": "Förlåt att jag tjatar, men kan du svara mig?"
+    },
+    {
+     "ex": "Mis primos son unos ___, siempre piden dinero.",
+     "svar": "pesados",
+     "exSv": "Mina kusiner är så jobbiga, de ber alltid om pengar."
     }
    ]
   },
@@ -325,6 +430,41 @@
      "ex": "Esa canción me ___ un montón.",
      "svar": "raya",
      "exSv": "Den där låten stör mig något enormt."
+    },
+    {
+     "ex": "Mi hermano está ___ con los exámenes.",
+     "svar": "rayado",
+     "exSv": "Min bror är stressad och ältar proven."
+    },
+    {
+     "ex": "No me ___ más con ese tema.",
+     "svar": "rayes",
+     "exSv": "Tjata inte mer på mig om det där."
+    },
+    {
+     "ex": "Me rayé porque no me contestaba y ___ dormido.",
+     "svar": "estaba",
+     "exSv": "Jag blev orolig för att hon inte svarade, men hon sov."
+    },
+    {
+     "ex": "Estoy un poco ___ porque mañana tengo entrevista.",
+     "svar": "rayada",
+     "exSv": "Jag är lite nervös för jag har intervju i morgon."
+    },
+    {
+     "ex": "Esa idea me ___ toda la noche.",
+     "svar": "rayó",
+     "exSv": "Den tanken plågade mig hela natten."
+    },
+    {
+     "ex": "Tranqui, no te ___ por eso.",
+     "svar": "rayes",
+     "exSv": "Lugn, oroa dig inte för det."
+    },
+    {
+     "ex": "Mi novio se ___ con cualquier cosa.",
+     "svar": "raya",
+     "exSv": "Min pojkvän fastnar i oro för minsta lilla sak."
     }
    ]
   },
@@ -406,6 +546,41 @@
      "ex": "El camarero ha sido muy ___ con nosotros.",
      "svar": "majo",
      "exSv": "Servitören var väldigt trevlig mot oss."
+    },
+    {
+     "ex": "Tu novio es muy ___, me cae genial.",
+     "svar": "majo",
+     "exSv": "Din pojkvän är väldigt trevlig, jag gillar honom."
+    },
+    {
+     "ex": "La dueña del piso es muy ___.",
+     "svar": "maja",
+     "exSv": "Lägenhetens ägare är väldigt trevlig."
+    },
+    {
+     "ex": "¡Qué ___ eres! Gracias por la ayuda.",
+     "svar": "majo",
+     "exSv": "Vad snäll du är! Tack för hjälpen."
+    },
+    {
+     "ex": "Los vecinos nuevos parecen muy ___.",
+     "svar": "majos",
+     "exSv": "De nya grannarna verkar väldigt trevliga."
+    },
+    {
+     "ex": "Tus amigas son majísimas, muy ___.",
+     "svar": "majas",
+     "exSv": "Dina väninnor är jättetrevliga, väldigt trevliga."
+    },
+    {
+     "ex": "Ese bebé es muy ___, no llora nunca.",
+     "svar": "majo",
+     "exSv": "Den där bebisen är väldigt gullig, den gråter aldrig."
+    },
+    {
+     "ex": "Sé ___ con tu abuela y llámala.",
+     "svar": "maja",
+     "exSv": "Var snäll mot din mormor och ring henne."
     }
    ]
   },
@@ -486,6 +661,41 @@
      "ex": "No te pongas ___, que el piso está limpio.",
      "svar": "tiquismiquis",
      "exSv": "Var inte så petig, lägenheten är ren."
+    },
+    {
+     "ex": "Mi jefe es un ___ con los informes.",
+     "svar": "tiquismiquis",
+     "exSv": "Min chef är en pedant när det gäller rapporterna."
+    },
+    {
+     "ex": "No seas tan ___ con la ropa.",
+     "svar": "tiquismiquis",
+     "exSv": "Var inte så kinkig med kläderna."
+    },
+    {
+     "ex": "Mi suegra es muy ___ con la limpieza.",
+     "svar": "tiquismiquis",
+     "exSv": "Min svärmor är väldigt petig med städningen."
+    },
+    {
+     "ex": "Los niños son muy ___ para comer.",
+     "svar": "tiquismiquis",
+     "exSv": "Barn är väldigt kinkiga med maten."
+    },
+    {
+     "ex": "¡Qué ___ eres! Solo es una manchita.",
+     "svar": "tiquismiquis",
+     "exSv": "Vad petig du är! Det är bara en liten fläck."
+    },
+    {
+     "ex": "Para los hoteles soy un poco ___.",
+     "svar": "tiquismiquis",
+     "exSv": "När det gäller hotell är jag lite kinkig."
+    },
+    {
+     "ex": "Déjate de ___ y cómete la verdura.",
+     "svar": "tiquismiquis",
+     "exSv": "Sluta tjafsa och ät upp grönsakerna."
     }
    ]
   },
@@ -567,6 +777,41 @@
      "ex": "Tu hermano me da muy ___ rollo.",
      "svar": "buen",
      "exSv": "Din bror ger mig en väldigt bra känsla."
+    },
+    {
+     "ex": "Entre los compañeros hay muy buen ___.",
+     "svar": "rollo",
+     "exSv": "Det är väldigt bra stämning mellan kollegorna."
+    },
+    {
+     "ex": "Me gusta la gente que transmite buen ___.",
+     "svar": "rollo",
+     "exSv": "Jag gillar folk som sprider positiv energi."
+    },
+    {
+     "ex": "La fiesta tuvo muy ___ rollo.",
+     "svar": "buen",
+     "exSv": "Festen hade väldigt bra stämning."
+    },
+    {
+     "ex": "Ese bar tiene ___ rollo y buena música.",
+     "svar": "buen",
+     "exSv": "Den baren har bra vibbar och bra musik."
+    },
+    {
+     "ex": "Venga, ___ rollo, que estamos de vacaciones.",
+     "svar": "buen",
+     "exSv": "Kom igen, bra stämning nu, vi har semester."
+    },
+    {
+     "ex": "Se nota el buen ___ entre vosotros dos.",
+     "svar": "rollo",
+     "exSv": "Man märker den goda kemin mellan er två."
+    },
+    {
+     "ex": "Mi equipo de pádel tiene muy buen ___.",
+     "svar": "rollo",
+     "exSv": "Mitt padellag har väldigt bra stämning."
     }
    ]
   }

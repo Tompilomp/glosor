@@ -82,6 +82,41 @@
      "ex": "En Semana Santa hay ___ todos los días.",
      "svar": "procesiones",
      "exSv": "Under påskveckan är det processioner varje dag."
+    },
+    {
+     "ex": "La ___ del Jueves Santo dura seis horas.",
+     "svar": "procesión",
+     "exSv": "Processionen på skärtorsdagen pågår i sex timmar."
+    },
+    {
+     "ex": "Nos quedamos sin sitio para ver la ___.",
+     "svar": "procesión",
+     "exSv": "Vi fick ingen plats att se processionen från."
+    },
+    {
+     "ex": "La ___ se suspendió por la lluvia.",
+     "svar": "procesión",
+     "exSv": "Processionen ställdes in på grund av regnet."
+    },
+    {
+     "ex": "Mi abuela no se pierde ninguna ___.",
+     "svar": "procesión",
+     "exSv": "Mormor missar aldrig en procession."
+    },
+    {
+     "ex": "Las ___ de Sevilla son famosas en todo el mundo.",
+     "svar": "procesiones",
+     "exSv": "Processionerna i Sevilla är kända över hela världen."
+    },
+    {
+     "ex": "Durante la ___ no se puede cruzar la calle.",
+     "svar": "procesión",
+     "exSv": "Under processionen får man inte korsa gatan."
+    },
+    {
+     "ex": "Vimos la ___ desde el balcón de mis tíos.",
+     "svar": "procesión",
+     "exSv": "Vi såg processionen från min farbrors balkong."
     }
    ]
   },
@@ -163,6 +198,41 @@
      "ex": "Ese ___ pesa más de dos toneladas.",
      "svar": "paso",
      "exSv": "Den där processionsfiguren väger över två ton."
+    },
+    {
+     "ex": "El ___ de la Virgen lleva cientos de velas.",
+     "svar": "paso",
+     "exSv": "Madonnans processionsfigur har hundratals ljus."
+    },
+    {
+     "ex": "Los costaleros mueven el ___ al ritmo de la música.",
+     "svar": "paso",
+     "exSv": "Bärarna rör processionsfiguren i takt med musiken."
+    },
+    {
+     "ex": "Este año salen doce ___ en Málaga.",
+     "svar": "pasos",
+     "exSv": "I år går tolv processionsfigurer ut i Málaga."
+    },
+    {
+     "ex": "El ___ no cabía por la puerta de la iglesia.",
+     "svar": "paso",
+     "exSv": "Processionsfiguren fick inte plats genom kyrkdörren."
+    },
+    {
+     "ex": "La gente aplaudió cuando el ___ salió del templo.",
+     "svar": "paso",
+     "exSv": "Folk applåderade när processionsfiguren kom ut ur kyrkan."
+    },
+    {
+     "ex": "Mi tío lleva el ___ desde hace veinte años.",
+     "svar": "paso",
+     "exSv": "Min farbror har burit processionsfiguren i tjugo år."
+    },
+    {
+     "ex": "Los ___ de Semana Santa son obras de arte.",
+     "svar": "pasos",
+     "exSv": "Påskens processionsfigurer är konstverk."
     }
    ]
   },
@@ -244,6 +314,41 @@
      "ex": "Los ___ caminan descalzos en algunas cofradías.",
      "svar": "nazarenos",
      "exSv": "Botgörarna går barfota i vissa brödraskap."
+    },
+    {
+     "ex": "El ___ llevaba una túnica morada.",
+     "svar": "nazareno",
+     "exSv": "Botgöraren bar en lila kåpa."
+    },
+    {
+     "ex": "Miles de ___ desfilan en Sevilla.",
+     "svar": "nazarenos",
+     "exSv": "Tusentals botgörare går i procession i Sevilla."
+    },
+    {
+     "ex": "Los niños vestidos de ___ reparten caramelos.",
+     "svar": "nazareno",
+     "exSv": "Barnen klädda som botgörare delar ut godis."
+    },
+    {
+     "ex": "Mi primo salió de ___ por primera vez este año.",
+     "svar": "nazareno",
+     "exSv": "Min kusin gick som botgörare för första gången i år."
+    },
+    {
+     "ex": "Los ___ caminan en silencio.",
+     "svar": "nazarenos",
+     "exSv": "Botgörarna går under tystnad."
+    },
+    {
+     "ex": "El capirote del ___ es muy alto.",
+     "svar": "nazareno",
+     "exSv": "Botgörarens spetsiga huva är väldigt hög."
+    },
+    {
+     "ex": "Mi abuelo fue ___ toda su vida.",
+     "svar": "nazareno",
+     "exSv": "Morfar var botgörare hela sitt liv."
     }
    ]
   },
@@ -325,6 +430,41 @@
      "ex": "¿Te pongo otra ___?",
      "svar": "torrija",
      "exSv": "Vill du ha en fattig riddare till?"
+    },
+    {
+     "ex": "En Semana Santa las pastelerías venden ___.",
+     "svar": "torrijas",
+     "exSv": "Under påskveckan säljer konditorierna fattiga riddare."
+    },
+    {
+     "ex": "Esta ___ está empapada en leche y canela.",
+     "svar": "torrija",
+     "exSv": "Den här fattiga riddaren är indränkt i mjölk och kanel."
+    },
+    {
+     "ex": "Me comí tres ___ y ahora me duele la tripa.",
+     "svar": "torrijas",
+     "exSv": "Jag åt tre fattiga riddare och nu har jag ont i magen."
+    },
+    {
+     "ex": "Mi suegra hace ___ con vino.",
+     "svar": "torrijas",
+     "exSv": "Min svärmor gör fattiga riddare med vin."
+    },
+    {
+     "ex": "La ___ es el dulce típico de Semana Santa.",
+     "svar": "torrija",
+     "exSv": "Fattig riddare är den typiska påsksötsaken."
+    },
+    {
+     "ex": "¿Me enseñas a hacer ___?",
+     "svar": "torrijas",
+     "exSv": "Kan du lära mig göra fattiga riddare?"
+    },
+    {
+     "ex": "Las ___ de esta panadería son las mejores de Madrid.",
+     "svar": "torrijas",
+     "exSv": "Fattiga riddarna på det här bageriet är de bästa i Madrid."
     }
    ]
   },
@@ -406,6 +546,41 @@
      "ex": "Cantar una ___ es muy difícil.",
      "svar": "saeta",
      "exSv": "Att sjunga en saeta är väldigt svårt."
+    },
+    {
+     "ex": "Un gitano cantó una ___ al paso de la Virgen.",
+     "svar": "saeta",
+     "exSv": "En rom sjöng en saeta när Madonnan passerade."
+    },
+    {
+     "ex": "La ___ hizo llorar a mi abuela.",
+     "svar": "saeta",
+     "exSv": "Saetan fick mormor att gråta."
+    },
+    {
+     "ex": "Todo el mundo se calló para escuchar la ___.",
+     "svar": "saeta",
+     "exSv": "Alla tystnade för att lyssna på saetan."
+    },
+    {
+     "ex": "Las ___ son típicas de Andalucía.",
+     "svar": "saetas",
+     "exSv": "Saetor är typiska för Andalusien."
+    },
+    {
+     "ex": "Antonio Machado escribió sobre la ___.",
+     "svar": "saeta",
+     "exSv": "Antonio Machado skrev om saetan."
+    },
+    {
+     "ex": "Mi tía canta ___ desde muy pequeña.",
+     "svar": "saetas",
+     "exSv": "Min faster har sjungit saetor sedan hon var liten."
+    },
+    {
+     "ex": "Se oyó una ___ desde una ventana.",
+     "svar": "saeta",
+     "exSv": "Man hörde en saeta från ett fönster."
     }
    ]
   },
@@ -489,6 +664,41 @@
      "ex": "La DGT prepara la operación ___ de verano.",
      "svar": "salida",
      "exSv": "Trafikverket förbereder sommarens storutflykt."
+    },
+    {
+     "ex": "La ___ salida empieza el miércoles por la tarde.",
+     "svar": "operación",
+     "exSv": "Storutflykten börjar på onsdagseftermiddagen."
+    },
+    {
+     "ex": "Con la operación ___ las autopistas están colapsadas.",
+     "svar": "salida",
+     "exSv": "Med storutflykten är motorvägarna helt igenkorkade."
+    },
+    {
+     "ex": "La DGT espera millones de viajes en esta ___ salida.",
+     "svar": "operación",
+     "exSv": "Trafikmyndigheten räknar med miljontals resor under storutflykten."
+    },
+    {
+     "ex": "Salimos antes de la ___ salida para no pillar atascos.",
+     "svar": "operación",
+     "exSv": "Vi åker före storutflykten för att slippa köerna."
+    },
+    {
+     "ex": "En la operación ___ de agosto todo el mundo se va a la playa.",
+     "svar": "salida",
+     "exSv": "Under storutflykten i augusti åker alla till stranden."
+    },
+    {
+     "ex": "Hay controles de tráfico durante la ___ salida.",
+     "svar": "operación",
+     "exSv": "Det är trafikkontroller under storutflykten."
+    },
+    {
+     "ex": "La operación ___ terminó sin accidentes graves.",
+     "svar": "salida",
+     "exSv": "Storutflykten slutade utan allvarliga olyckor."
     }
    ]
   },
@@ -572,6 +782,41 @@
      "ex": "Las ___ ensayan durante meses.",
      "svar": "cofradías",
      "exSv": "Brödraskapen övar i flera månader."
+    },
+    {
+     "ex": "La ___ prepara la procesión todo el año.",
+     "svar": "cofradía",
+     "exSv": "Brödraskapet förbereder processionen hela året."
+    },
+    {
+     "ex": "Me he apuntado a una ___ de mi barrio.",
+     "svar": "cofradía",
+     "exSv": "Jag har gått med i ett brödraskap i mitt kvarter."
+    },
+    {
+     "ex": "La ___ tiene más de trescientos años.",
+     "svar": "cofradía",
+     "exSv": "Brödraskapet är över trehundra år gammalt."
+    },
+    {
+     "ex": "Cada ___ tiene su color de túnica.",
+     "svar": "cofradía",
+     "exSv": "Varje brödraskap har sin färg på kåpan."
+    },
+    {
+     "ex": "En Sevilla hay decenas de ___.",
+     "svar": "cofradías",
+     "exSv": "I Sevilla finns det dussintals brödraskap."
+    },
+    {
+     "ex": "Los miembros de la ___ se llaman cofrades.",
+     "svar": "cofradía",
+     "exSv": "Medlemmarna i brödraskapet kallas cofrades."
+    },
+    {
+     "ex": "Mi padre es el hermano mayor de la ___.",
+     "svar": "cofradía",
+     "exSv": "Pappa är ordförande i brödraskapet."
     }
    ]
   }

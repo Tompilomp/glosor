@@ -80,6 +80,41 @@
      "ex": "Ha salido en el ___ de las nueve.",
      "svar": "telediario",
      "exSv": "Det var med i niornyheterna."
+    },
+    {
+     "ex": "En el ___ hablaron del accidente.",
+     "svar": "telediario",
+     "exSv": "På tv-nyheterna pratade de om olyckan."
+    },
+    {
+     "ex": "Mis padres cenan viendo el ___.",
+     "svar": "telediario",
+     "exSv": "Mina föräldrar äter middag framför nyheterna."
+    },
+    {
+     "ex": "¿Has visto el ___ de hoy?",
+     "svar": "telediario",
+     "exSv": "Har du sett dagens nyheter?"
+    },
+    {
+     "ex": "El ___ de las tres es el más visto.",
+     "svar": "telediario",
+     "exSv": "Nyheterna klockan tre är de mest sedda."
+    },
+    {
+     "ex": "Salí en el ___ porque estaba en la manifestación.",
+     "svar": "telediario",
+     "exSv": "Jag syntes på nyheterna för att jag var på demonstrationen."
+    },
+    {
+     "ex": "Ya no veo el ___, me informo por internet.",
+     "svar": "telediario",
+     "exSv": "Jag tittar inte längre på nyheterna, jag håller mig uppdaterad via internet."
+    },
+    {
+     "ex": "El presentador del ___ es muy serio.",
+     "svar": "telediario",
+     "exSv": "Nyhetsuppläsaren är väldigt seriös."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "En los grupos de la familia circulan muchos ___.",
      "svar": "bulos",
      "exSv": "I familjegrupperna sprids många falska nyheter."
+    },
+    {
+     "ex": "Ese ___ se ha hecho viral.",
+     "svar": "bulo",
+     "exSv": "Den falska nyheten har blivit viral."
+    },
+    {
+     "ex": "Hay que comprobar las noticias para no difundir ___.",
+     "svar": "bulos",
+     "exSv": "Man måste kontrollera nyheterna för att inte sprida falska rykten."
+    },
+    {
+     "ex": "Mi tío siempre reenvía ___ por WhatsApp.",
+     "svar": "bulos",
+     "exSv": "Min farbror vidarebefordrar alltid falska nyheter på WhatsApp."
+    },
+    {
+     "ex": "Resultó ser un ___, no era verdad.",
+     "svar": "bulo",
+     "exSv": "Det visade sig vara en falsk nyhet, det var inte sant."
+    },
+    {
+     "ex": "Los ___ en redes sociales son un problema.",
+     "svar": "bulos",
+     "exSv": "Falska nyheter på sociala medier är ett problem."
+    },
+    {
+     "ex": "No te creas ese ___.",
+     "svar": "bulo",
+     "exSv": "Tro inte på den där lögnen."
+    },
+    {
+     "ex": "Han desmentido el ___ sobre el cierre del colegio.",
+     "svar": "bulo",
+     "exSv": "De har dementerat ryktet om att skolan ska stänga."
     }
    ]
   },
@@ -244,6 +314,41 @@
      "ex": "Fue una decisión muy ___.",
      "svar": "polémica",
      "exSv": "Det var ett väldigt kontroversiellt beslut."
+    },
+    {
+     "ex": "El gol fue muy ___.",
+     "svar": "polémico",
+     "exSv": "Målet var väldigt omdiskuterat."
+    },
+    {
+     "ex": "La ___ duró semanas en los periódicos.",
+     "svar": "polémica",
+     "exSv": "Debatten pågick i veckor i tidningarna."
+    },
+    {
+     "ex": "No quiero entrar en ___.",
+     "svar": "polémicas",
+     "exSv": "Jag vill inte ge mig in i några kontroverser."
+    },
+    {
+     "ex": "Sus palabras han creado ___ en redes.",
+     "svar": "polémica",
+     "exSv": "Hans ord har skapat debatt på sociala medier."
+    },
+    {
+     "ex": "Es un tema ___, mejor no hablar de él en la cena.",
+     "svar": "polémico",
+     "exSv": "Det är ett kontroversiellt ämne, bäst att inte prata om det vid middagen."
+    },
+    {
+     "ex": "La ___ sobre los pisos turísticos sigue.",
+     "svar": "polémica",
+     "exSv": "Debatten om turistlägenheterna fortsätter."
+    },
+    {
+     "ex": "Ese programa siempre busca la ___.",
+     "svar": "polémica",
+     "exSv": "Det programmet söker alltid kontroverser."
     }
    ]
   },
@@ -325,6 +430,41 @@
      "ex": "No pienso ___, dijo el ministro.",
      "svar": "dimitir",
      "exSv": "Jag tänker inte avgå, sa ministern."
+    },
+    {
+     "ex": "El presidente del club ha ___.",
+     "svar": "dimitido",
+     "exSv": "Klubbens ordförande har avgått."
+    },
+    {
+     "ex": "Si no cambian las cosas, ___.",
+     "svar": "dimito",
+     "exSv": "Om saker inte förändras avgår jag."
+    },
+    {
+     "ex": "La ministra ___ tras el escándalo.",
+     "svar": "dimitió",
+     "exSv": "Ministern avgick efter skandalen."
+    },
+    {
+     "ex": "Piden que el alcalde ___.",
+     "svar": "dimita",
+     "exSv": "De kräver att borgmästaren avgår."
+    },
+    {
+     "ex": "Nadie quiere ___ en este país.",
+     "svar": "dimitir",
+     "exSv": "Ingen vill avgå i det här landet."
+    },
+    {
+     "ex": "Ha decidido ___ por motivos personales.",
+     "svar": "dimitir",
+     "exSv": "Hon har bestämt sig för att avgå av personliga skäl."
+    },
+    {
+     "ex": "¿Por qué no ___ el entrenador?",
+     "svar": "dimite",
+     "exSv": "Varför avgår inte tränaren?"
     }
    ]
   },
@@ -406,6 +546,41 @@
      "ex": "Está metido en ___ con las facturas.",
      "svar": "chanchullos",
      "exSv": "Han är inblandad i skumt trixande med fakturorna."
+    },
+    {
+     "ex": "Esa empresa tiene muchos ___ con el ayuntamiento.",
+     "svar": "chanchullos",
+     "exSv": "Det företaget har mycket fiffel med kommunen."
+    },
+    {
+     "ex": "Descubrieron el ___ de las facturas falsas.",
+     "svar": "chanchullo",
+     "exSv": "De avslöjade fifflet med de falska fakturorna."
+    },
+    {
+     "ex": "No quiero ___ en mi negocio.",
+     "svar": "chanchullos",
+     "exSv": "Jag vill inget skumt trixande i min verksamhet."
+    },
+    {
+     "ex": "Seguro que hay algún ___ detrás de esa obra.",
+     "svar": "chanchullo",
+     "exSv": "Det ligger säkert något fiffel bakom det där bygget."
+    },
+    {
+     "ex": "Se hizo rico con ___.",
+     "svar": "chanchullos",
+     "exSv": "Han blev rik på skumma affärer."
+    },
+    {
+     "ex": "Ese ___ le costó el puesto.",
+     "svar": "chanchullo",
+     "exSv": "Det där fifflet kostade honom jobbet."
+    },
+    {
+     "ex": "¿Qué ___ os traéis vosotros dos?",
+     "svar": "chanchullo",
+     "exSv": "Vad är det ni två håller på och trixar med?"
     }
    ]
   },
@@ -487,6 +662,41 @@
      "ex": "Había miles de personas en la ___.",
      "svar": "mani",
      "exSv": "Det var tusentals människor på demonstrationen."
+    },
+    {
+     "ex": "Mañana hay ___ por la sanidad pública.",
+     "svar": "mani",
+     "exSv": "I morgon är det demo för den offentliga vården."
+    },
+    {
+     "ex": "Fuimos a la ___ con pancartas.",
+     "svar": "mani",
+     "exSv": "Vi gick på demonstrationen med plakat."
+    },
+    {
+     "ex": "Han cortado la Gran Vía por la ___.",
+     "svar": "mani",
+     "exSv": "De har stängt av Gran Vía för demonstrationen."
+    },
+    {
+     "ex": "La ___ del 8 de marzo fue enorme.",
+     "svar": "mani",
+     "exSv": "Demonstrationen den 8 mars var enorm."
+    },
+    {
+     "ex": "¿Vas a ir a la ___ de los estudiantes?",
+     "svar": "mani",
+     "exSv": "Ska du gå på studenternas demo?"
+    },
+    {
+     "ex": "En la ___ había gente de todas las edades.",
+     "svar": "mani",
+     "exSv": "På demonstrationen var det folk i alla åldrar."
+    },
+    {
+     "ex": "Convocaron una ___ por internet.",
+     "svar": "mani",
+     "exSv": "De kallade till en demonstration via internet."
     }
    ]
   },
@@ -569,6 +779,41 @@
      "ex": "No quiero ___ con ese tema.",
      "svar": "mojarme",
      "exSv": "Jag vill inte ta ställning i den frågan."
+    },
+    {
+     "ex": "Es un político que nunca se ___.",
+     "svar": "moja",
+     "exSv": "Han är en politiker som aldrig tar ställning."
+    },
+    {
+     "ex": "No me quiero ___ en esa discusión familiar.",
+     "svar": "mojar",
+     "exSv": "Jag vill inte ta ställning i det där familjegrälet."
+    },
+    {
+     "ex": "¡___ de una vez! ¿Sí o no?",
+     "svar": "Mójate",
+     "exSv": "Ta ställning en gång för alla! Ja eller nej?"
+    },
+    {
+     "ex": "Mi jefa se ___ y defendió nuestra propuesta.",
+     "svar": "mojó",
+     "exSv": "Min chef tog ställning och försvarade vårt förslag."
+    },
+    {
+     "ex": "Hay que ___ por lo que uno cree.",
+     "svar": "mojarse",
+     "exSv": "Man måste stå upp för det man tror på."
+    },
+    {
+     "ex": "Prefiero no ___, no conozco bien el tema.",
+     "svar": "mojarme",
+     "exSv": "Jag föredrar att inte ta ställning, jag känner inte till ämnet."
+    },
+    {
+     "ex": "El árbitro no se ___ y no pitó nada.",
+     "svar": "mojó",
+     "exSv": "Domaren vågade inte och blåste inte för något."
     }
    ]
   }

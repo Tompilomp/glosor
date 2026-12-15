@@ -80,6 +80,41 @@
      "ex": "Estaba muy ___ con su hermano.",
      "svar": "dolida",
      "exSv": "Hon var väldigt sårad av sin bror."
+    },
+    {
+     "ex": "Me sentí ___ cuando no me llamaste en mi cumpleaños.",
+     "svar": "dolido",
+     "exSv": "Jag kände mig sårad när du inte ringde på min födelsedag."
+    },
+    {
+     "ex": "Mi madre se ___ dolida porque no fuimos a comer.",
+     "svar": "siente",
+     "exSv": "Mamma känner sig sårad för att vi inte kom på lunch."
+    },
+    {
+     "ex": "Está ___ con su mejor amiga por un comentario.",
+     "svar": "dolida",
+     "exSv": "Hon är sårad av sin bästa väninna på grund av en kommentar."
+    },
+    {
+     "ex": "No quiero que te ___ dolido, pero no puedo ir.",
+     "svar": "sientas",
+     "exSv": "Jag vill inte att du ska känna dig sårad, men jag kan inte komma."
+    },
+    {
+     "ex": "Se sintieron ___ porque no los invitaron a la boda.",
+     "svar": "dolidos",
+     "exSv": "De kände sig sårade för att de inte blev bjudna till bröllopet."
+    },
+    {
+     "ex": "Todavía me ___ dolido por lo que pasó.",
+     "svar": "siento",
+     "exSv": "Jag känner mig fortfarande sårad över det som hände."
+    },
+    {
+     "ex": "Si se siente ___, habla con él.",
+     "svar": "dolido",
+     "exSv": "Om han känner sig sårad, prata med honom."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "No me saques de ___, que estoy cansado.",
      "svar": "quicio",
      "exSv": "Reta mig inte, jag är trött."
+    },
+    {
+     "ex": "Los ruidos de la obra me sacan de ___.",
+     "svar": "quicio",
+     "exSv": "Ljudet från bygget gör mig tokig."
+    },
+    {
+     "ex": "Mi hermano me ___ de quicio con sus bromas.",
+     "svar": "saca",
+     "exSv": "Min bror retar gallfeber på mig med sina skämt."
+    },
+    {
+     "ex": "Me ___ de quicio que no contestes.",
+     "svar": "saca",
+     "exSv": "Det gör mig galen att du inte svarar."
+    },
+    {
+     "ex": "El tráfico de Madrid me saca de ___.",
+     "svar": "quicio",
+     "exSv": "Trafiken i Madrid gör mig tokig."
+    },
+    {
+     "ex": "Ese niño ___ de quicio a la profesora.",
+     "svar": "sacó",
+     "exSv": "Den pojken gjorde läraren tokig."
+    },
+    {
+     "ex": "No dejes que te ___ de quicio.",
+     "svar": "saquen",
+     "exSv": "Låt dem inte reta upp dig."
+    },
+    {
+     "ex": "Las colas me ___ de quicio.",
+     "svar": "sacan",
+     "exSv": "Köer gör mig galen."
     }
    ]
   },
@@ -242,6 +312,41 @@
      "ex": "Mi abuela era muy ___, no olvidaba nada.",
      "svar": "rencorosa",
      "exSv": "Mormor var väldigt långsint, hon glömde ingenting."
+    },
+    {
+     "ex": "Soy un poco ___, me cuesta perdonar.",
+     "svar": "rencoroso",
+     "exSv": "Jag är lite långsint, jag har svårt att förlåta."
+    },
+    {
+     "ex": "Mi abuelo es muy ___ con sus hermanos.",
+     "svar": "rencoroso",
+     "exSv": "Morfar är väldigt långsint mot sina syskon."
+    },
+    {
+     "ex": "No seas ___, fue hace años.",
+     "svar": "rencorosa",
+     "exSv": "Var inte så långsint, det var flera år sedan."
+    },
+    {
+     "ex": "Las personas ___ sufren más.",
+     "svar": "rencorosas",
+     "exSv": "Långsinta människor lider mer."
+    },
+    {
+     "ex": "Es buena gente, pero muy ___.",
+     "svar": "rencoroso",
+     "exSv": "Han är en bra människa, men väldigt långsint."
+    },
+    {
+     "ex": "Mis padres no son nada ___.",
+     "svar": "rencorosos",
+     "exSv": "Mina föräldrar är inte alls långsinta."
+    },
+    {
+     "ex": "Ella dice que no es ___, pero no olvida nada.",
+     "svar": "rencorosa",
+     "exSv": "Hon säger att hon inte är långsint, men hon glömmer ingenting."
     }
    ]
   },
@@ -323,6 +428,41 @@
      "ex": "Llora, que te vas a ___.",
      "svar": "desahogar",
      "exSv": "Gråt, då lättar det."
+    },
+    {
+     "ex": "Hablar con mi hermana me ayuda a ___.",
+     "svar": "desahogarme",
+     "exSv": "Att prata med min syster hjälper mig att lätta mitt hjärta."
+    },
+    {
+     "ex": "Se ___ llorando toda la tarde.",
+     "svar": "desahogó",
+     "exSv": "Hon lättade på trycket genom att gråta hela eftermiddagen."
+    },
+    {
+     "ex": "Escribir un diario sirve para ___.",
+     "svar": "desahogarse",
+     "exSv": "Att skriva dagbok hjälper en att få ur sig saker."
+    },
+    {
+     "ex": "Ven, ___ conmigo, te escucho.",
+     "svar": "desahógate",
+     "exSv": "Kom, berätta allt för mig, jag lyssnar."
+    },
+    {
+     "ex": "Después de ___ me sentí mucho mejor.",
+     "svar": "desahogarme",
+     "exSv": "Efter att ha fått ur mig allt kände jag mig mycket bättre."
+    },
+    {
+     "ex": "Necesito correr para ___.",
+     "svar": "desahogarme",
+     "exSv": "Jag måste springa för att få utlopp för det."
+    },
+    {
+     "ex": "Mi amigo se ___ conmigo por teléfono.",
+     "svar": "desahoga",
+     "exSv": "Min kompis lättar sitt hjärta för mig i telefon."
     }
    ]
   },
@@ -404,6 +544,41 @@
      "ex": "Ninguno de los dos quiere ___ su brazo a torcer.",
      "svar": "dar",
      "exSv": "Ingen av dem vill ge med sig."
+    },
+    {
+     "ex": "Mi padre nunca ___ su brazo a torcer.",
+     "svar": "da",
+     "exSv": "Pappa ger sig aldrig."
+    },
+    {
+     "ex": "Al final ___ mi brazo a torcer y fuimos a casa de su madre.",
+     "svar": "di",
+     "exSv": "Till slut gav jag med mig och vi åkte hem till hennes mamma."
+    },
+    {
+     "ex": "No pienso dar mi brazo a ___.",
+     "svar": "torcer",
+     "exSv": "Jag tänker inte ge mig."
+    },
+    {
+     "ex": "Después de horas de discusión, ___ su brazo a torcer.",
+     "svar": "dio",
+     "exSv": "Efter flera timmars diskussion gav han med sig."
+    },
+    {
+     "ex": "Es muy orgullosa y no da su ___ a torcer.",
+     "svar": "brazo",
+     "exSv": "Hon är väldigt stolt och ger sig inte."
+    },
+    {
+     "ex": "A veces hay que ___ el brazo a torcer.",
+     "svar": "dar",
+     "exSv": "Ibland måste man ge med sig."
+    },
+    {
+     "ex": "El sindicato no ___ su brazo a torcer.",
+     "svar": "dio",
+     "exSv": "Facket gav inte med sig."
     }
    ]
   },
@@ -484,6 +659,41 @@
      "ex": "Intenta ser más ___ con él.",
      "svar": "comprensivo",
      "exSv": "Försök vara mer förstående mot honom."
+    },
+    {
+     "ex": "Mi novia es muy ___ cuando trabajo hasta tarde.",
+     "svar": "comprensiva",
+     "exSv": "Min flickvän är väldigt förstående när jag jobbar sent."
+    },
+    {
+     "ex": "Necesito un jefe más ___.",
+     "svar": "comprensivo",
+     "exSv": "Jag behöver en mer förstående chef."
+    },
+    {
+     "ex": "Mis padres fueron muy ___ cuando dejé la carrera.",
+     "svar": "comprensivos",
+     "exSv": "Mina föräldrar var väldigt förstående när jag hoppade av utbildningen."
+    },
+    {
+     "ex": "Gracias por ser tan ___, de verdad.",
+     "svar": "comprensiva",
+     "exSv": "Tack för att du är så förstående, verkligen."
+    },
+    {
+     "ex": "El médico fue muy ___ con mi madre.",
+     "svar": "comprensivo",
+     "exSv": "Läkaren var väldigt förstående mot min mamma."
+    },
+    {
+     "ex": "Intenta ser ___, está pasando un mal momento.",
+     "svar": "comprensivo",
+     "exSv": "Försök vara förstående, han har det tungt just nu."
+    },
+    {
+     "ex": "Las profesoras de mi hijo son muy ___.",
+     "svar": "comprensivas",
+     "exSv": "Min sons lärare är väldigt förstående."
     }
    ]
   },
@@ -565,6 +775,41 @@
      "ex": "La mudanza nos ha dejado ___ polvo.",
      "svar": "hechos",
      "exSv": "Flytten har gjort oss helt slutkörda."
+    },
+    {
+     "ex": "Después de la mudanza estoy hecho ___.",
+     "svar": "polvo",
+     "exSv": "Efter flytten är jag helt slut."
+    },
+    {
+     "ex": "Mi madre está hecha ___ con tanto trabajo.",
+     "svar": "polvo",
+     "exSv": "Mamma är helt slutkörd av allt jobb."
+    },
+    {
+     "ex": "Volví del gimnasio ___ polvo.",
+     "svar": "hecho",
+     "exSv": "Jag kom hem från gymmet helt slut."
+    },
+    {
+     "ex": "Estamos hechos ___, nos vamos a dormir.",
+     "svar": "polvo",
+     "exSv": "Vi är helt slut, vi går och lägger oss."
+    },
+    {
+     "ex": "La ruptura la dejó hecha ___.",
+     "svar": "polvo",
+     "exSv": "Uppbrottet gjorde henne helt förkrossad."
+    },
+    {
+     "ex": "Este sofá está hecho ___, hay que cambiarlo.",
+     "svar": "polvo",
+     "exSv": "Den här soffan är helt sliten, den måste bytas."
+    },
+    {
+     "ex": "Después del vuelo de doce horas, ___ hecha polvo.",
+     "svar": "estoy",
+     "exSv": "Efter tolv timmars flygning är jag helt slut."
     }
    ]
   }

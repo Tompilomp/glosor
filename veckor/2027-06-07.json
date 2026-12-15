@@ -80,6 +80,41 @@
      "ex": "El ___ cierra en octubre.",
      "svar": "chiringuito",
      "exSv": "Strandbaren stänger i oktober."
+    },
+    {
+     "ex": "Trabajé de camarero en un ___ el verano pasado.",
+     "svar": "chiringuito",
+     "exSv": "Jag jobbade som servitör på en strandbar förra sommaren."
+    },
+    {
+     "ex": "El ___ tiene música en directo por las noches.",
+     "svar": "chiringuito",
+     "exSv": "Strandbaren har livemusik på kvällarna."
+    },
+    {
+     "ex": "En el ___ ponen unas sardinas buenísimas.",
+     "svar": "chiringuito",
+     "exSv": "På strandbaren serverar de jättegoda sardiner."
+    },
+    {
+     "ex": "Los ___ de Málaga son famosos por los espetos.",
+     "svar": "chiringuitos",
+     "exSv": "Strandbarerna i Málaga är kända för sina sardinspett."
+    },
+    {
+     "ex": "Quedamos en el ___ a las siete.",
+     "svar": "chiringuito",
+     "exSv": "Vi ses på strandbaren klockan sju."
+    },
+    {
+     "ex": "Ese ___ está siempre lleno de turistas.",
+     "svar": "chiringuito",
+     "exSv": "Den strandbaren är alltid full av turister."
+    },
+    {
+     "ex": "Vamos al ___ a por un helado.",
+     "svar": "chiringuito",
+     "exSv": "Vi går till strandbaren och köper en glass."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "De pequeño ___ en un pueblo de Ávila.",
      "svar": "veraneaba",
      "exSv": "Som liten tillbringade jag somrarna i en by i Ávila."
+    },
+    {
+     "ex": "Mis abuelos ___ en Benidorm desde hace treinta años.",
+     "svar": "veranean",
+     "exSv": "Mina morföräldrar har semestrat i Benidorm i trettio år."
+    },
+    {
+     "ex": "Este verano vamos a ___ en Galicia.",
+     "svar": "veranear",
+     "exSv": "Den här sommaren ska vi semestra i Galicien."
+    },
+    {
+     "ex": "¿Dónde ___ de pequeña?",
+     "svar": "veraneabas",
+     "exSv": "Var tillbringade du somrarna när du var liten?"
+    },
+    {
+     "ex": "Mucha gente de Madrid ___ en la costa.",
+     "svar": "veranea",
+     "exSv": "Många madrilenos semestrar vid kusten."
+    },
+    {
+     "ex": "Nunca he ___ en el extranjero.",
+     "svar": "veraneado",
+     "exSv": "Jag har aldrig semestrat utomlands."
+    },
+    {
+     "ex": "Los ricos ___ en Marbella.",
+     "svar": "veranean",
+     "exSv": "De rika semestrar i Marbella."
+    },
+    {
+     "ex": "Nos encanta ___ en el pueblo.",
+     "svar": "veranear",
+     "exSv": "Vi älskar att tillbringa sommaren i byn."
     }
    ]
   },
@@ -244,6 +314,41 @@
      "ex": "Nos ___ un chapuzón en el río.",
      "svar": "dimos",
      "exSv": "Vi tog ett dopp i floden."
+    },
+    {
+     "ex": "Al llegar al hotel nos ___ un chapuzón en la piscina.",
+     "svar": "dimos",
+     "exSv": "När vi kom till hotellet tog vi ett dopp i poolen."
+    },
+    {
+     "ex": "¡Qué calor! Me apetece darme un ___.",
+     "svar": "chapuzón",
+     "exSv": "Vad varmt! Jag har lust att ta ett dopp."
+    },
+    {
+     "ex": "Me ___ un chapuzón cada mañana en verano.",
+     "svar": "doy",
+     "exSv": "Jag tar ett dopp varje morgon på sommaren."
+    },
+    {
+     "ex": "¿Vamos a ___ un chapuzón al río?",
+     "svar": "darnos",
+     "exSv": "Ska vi gå och ta ett dopp i floden?"
+    },
+    {
+     "ex": "Después de la siesta, un ___ en la piscina.",
+     "svar": "chapuzón",
+     "exSv": "Efter siestan, ett dopp i poolen."
+    },
+    {
+     "ex": "El agua estaba helada, pero nos dimos un ___.",
+     "svar": "chapuzón",
+     "exSv": "Vattnet var iskallt, men vi tog ett dopp."
+    },
+    {
+     "ex": "Los niños se ___ un chapuzón en la fuente.",
+     "svar": "dieron",
+     "exSv": "Barnen tog ett dopp i fontänen."
     }
    ]
   },
@@ -325,6 +430,41 @@
      "ex": "¡Qué ___ te has puesto en la playa!",
      "svar": "morena",
      "exSv": "Vad brun du har blivit på stranden!"
+    },
+    {
+     "ex": "En una semana de playa me ___ muy moreno.",
+     "svar": "puse",
+     "exSv": "På en vecka på stranden blev jag väldigt brun."
+    },
+    {
+     "ex": "Quiero ponerme ___ antes de la boda.",
+     "svar": "morena",
+     "exSv": "Jag vill bli brun före bröllopet."
+    },
+    {
+     "ex": "Con esta crema te ___ moreno sin quemarte.",
+     "svar": "pones",
+     "exSv": "Med den här krämen blir du brun utan att bränna dig."
+    },
+    {
+     "ex": "¡Qué ___ estás! ¿Has estado de vacaciones?",
+     "svar": "moreno",
+     "exSv": "Vad brun du är! Har du varit på semester?"
+    },
+    {
+     "ex": "Yo no me pongo ___, me pongo rojo.",
+     "svar": "moreno",
+     "exSv": "Jag blir inte brun, jag blir röd."
+    },
+    {
+     "ex": "Se ha puesto muy ___ en el pueblo.",
+     "svar": "morena",
+     "exSv": "Hon har blivit jättebrun i byn."
+    },
+    {
+     "ex": "Los suecos en España se ___ morenos enseguida.",
+     "svar": "ponen",
+     "exSv": "Svenskar i Spanien blir bruna direkt."
     }
    ]
   },
@@ -406,6 +546,41 @@
      "ex": "¿Te has echado la ___? Tienes la cara marcada.",
      "svar": "siesta",
      "exSv": "Har du tagit en tupplur? Du har märken i ansiktet."
+    },
+    {
+     "ex": "En verano me ___ la siesta todos los días.",
+     "svar": "echo",
+     "exSv": "På sommaren tar jag siesta varje dag."
+    },
+    {
+     "ex": "No me llames a las cuatro, que me estoy echando la ___.",
+     "svar": "siesta",
+     "exSv": "Ring inte klockan fyra, då tar jag siesta."
+    },
+    {
+     "ex": "Mi abuelo se ___ la siesta en el sofá.",
+     "svar": "echa",
+     "exSv": "Morfar tar sin siesta i soffan."
+    },
+    {
+     "ex": "¿Te ___ la siesta o salimos?",
+     "svar": "echas",
+     "exSv": "Tar du en siesta eller går vi ut?"
+    },
+    {
+     "ex": "Me eché una ___ de tres horas, ¡qué vergüenza!",
+     "svar": "siesta",
+     "exSv": "Jag tog en tupplur på tre timmar, så pinsamt!"
+    },
+    {
+     "ex": "En la oficina no puedo ___ la siesta.",
+     "svar": "echarme",
+     "exSv": "På kontoret kan jag inte ta siesta."
+    },
+    {
+     "ex": "Los niños se ___ la siesta después de comer.",
+     "svar": "echan",
+     "exSv": "Barnen tar en tupplur efter lunchen."
     }
    ]
   },
@@ -487,6 +662,41 @@
      "ex": "El tinto de ___ se hace con vino y gaseosa.",
      "svar": "verano",
      "exSv": "Tinto de verano görs med vin och läsk."
+    },
+    {
+     "ex": "Dos ___ de verano con limón, por favor.",
+     "svar": "tintos",
+     "exSv": "Två sommarviner med citron, tack."
+    },
+    {
+     "ex": "En la terraza pedimos un tinto de ___.",
+     "svar": "verano",
+     "exSv": "På uteserveringen beställde vi ett sommarvin."
+    },
+    {
+     "ex": "El ___ de verano es más barato que la sangría.",
+     "svar": "tinto",
+     "exSv": "Tinto de verano är billigare än sangria."
+    },
+    {
+     "ex": "Me tomé tres tintos de ___ y acabé piripi.",
+     "svar": "verano",
+     "exSv": "Jag drack tre sommarviner och blev lite berusad."
+    },
+    {
+     "ex": "En verano, con calor, un ___ de verano bien frío.",
+     "svar": "tinto",
+     "exSv": "På sommaren, när det är varmt, ett iskallt sommarvin."
+    },
+    {
+     "ex": "Mi madre prepara el tinto de ___ con gaseosa.",
+     "svar": "verano",
+     "exSv": "Mamma gör sommarvinet med läsk."
+    },
+    {
+     "ex": "¿Prefieres caña o ___ de verano?",
+     "svar": "tinto",
+     "exSv": "Vill du hellre ha en öl eller ett sommarvin?"
     }
    ]
   },
@@ -568,6 +778,41 @@
      "ex": "Alquilamos dos hamacas y una ___.",
      "svar": "sombrilla",
      "exSv": "Vi hyrde två solstolar och ett parasoll."
+    },
+    {
+     "ex": "Olvidamos la ___ y nos quemamos.",
+     "svar": "sombrilla",
+     "exSv": "Vi glömde parasollet och brände oss."
+    },
+    {
+     "ex": "El viento se llevó la ___.",
+     "svar": "sombrilla",
+     "exSv": "Vinden tog parasollet."
+    },
+    {
+     "ex": "Pusimos la ___ cerca de la orilla.",
+     "svar": "sombrilla",
+     "exSv": "Vi satte parasollet nära strandkanten."
+    },
+    {
+     "ex": "En la terraza hay ___ para el sol.",
+     "svar": "sombrillas",
+     "exSv": "På uteserveringen finns det parasoll mot solen."
+    },
+    {
+     "ex": "La playa estaba llena de ___.",
+     "svar": "sombrillas",
+     "exSv": "Stranden var full av parasoll."
+    },
+    {
+     "ex": "Siéntate debajo de la ___, que hace mucho sol.",
+     "svar": "sombrilla",
+     "exSv": "Sätt dig under parasollet, solen är stark."
+    },
+    {
+     "ex": "Me he comprado una ___ nueva para la playa.",
+     "svar": "sombrilla",
+     "exSv": "Jag har köpt ett nytt parasoll till stranden."
     }
    ]
   }

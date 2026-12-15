@@ -80,6 +80,41 @@
      "ex": "Te mando un ___ cuando salga del curro.",
      "svar": "wasap",
      "exSv": "Jag skickar ett meddelande när jag går från jobbet."
+    },
+    {
+     "ex": "Te mando un ___ con la dirección.",
+     "svar": "wasap",
+     "exSv": "Jag skickar ett meddelande med adressen."
+    },
+    {
+     "ex": "Mi madre me manda veinte ___ al día.",
+     "svar": "wasaps",
+     "exSv": "Mamma skickar tjugo meddelanden om dagen till mig."
+    },
+    {
+     "ex": "¿Has leído mi ___?",
+     "svar": "wasap",
+     "exSv": "Har du läst mitt meddelande?"
+    },
+    {
+     "ex": "Me dejó por ___, ¡qué cobarde!",
+     "svar": "wasap",
+     "exSv": "Han gjorde slut via WhatsApp, vilken feg typ!"
+    },
+    {
+     "ex": "El grupo de ___ de la familia es un caos.",
+     "svar": "wasap",
+     "exSv": "Familjens WhatsApp-grupp är ett kaos."
+    },
+    {
+     "ex": "No me llames, mándame un ___.",
+     "svar": "wasap",
+     "exSv": "Ring inte, skicka ett meddelande."
+    },
+    {
+     "ex": "Tengo cien ___ sin leer.",
+     "svar": "wasaps",
+     "exSv": "Jag har hundra olästa meddelanden."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Me has ___ en visto toda la tarde.",
      "svar": "dejado",
      "exSv": "Du har lämnat mig på läst hela eftermiddagen."
+    },
+    {
+     "ex": "Mi hermano siempre me deja en ___.",
+     "svar": "visto",
+     "exSv": "Min bror lämnar mig alltid på läst."
+    },
+    {
+     "ex": "Me ha dejado en ___ desde ayer.",
+     "svar": "visto",
+     "exSv": "Han har lämnat mig på läst sedan i går."
+    },
+    {
+     "ex": "No me ___ en visto, contéstame.",
+     "svar": "dejes",
+     "exSv": "Lämna mig inte på läst, svara mig."
+    },
+    {
+     "ex": "Le escribí y me ___ en visto.",
+     "svar": "dejó",
+     "exSv": "Jag skrev till henne och hon lämnade mig på läst."
+    },
+    {
+     "ex": "Odio ___ a la gente en visto.",
+     "svar": "dejar",
+     "exSv": "Jag hatar att lämna folk på läst."
+    },
+    {
+     "ex": "Desactivé el doble check para no ___ en visto a nadie.",
+     "svar": "dejar",
+     "exSv": "Jag stängde av läskvittot för att inte lämna någon på läst."
+    },
+    {
+     "ex": "¿Por qué me has ___ en visto?",
+     "svar": "dejado",
+     "exSv": "Varför har du lämnat mig på läst?"
     }
    ]
   },
@@ -242,6 +312,41 @@
      "ex": "No puedo escuchar ___ ahora, estoy en una reunión.",
      "svar": "audios",
      "exSv": "Jag kan inte lyssna på röstmeddelanden nu, jag sitter i möte."
+    },
+    {
+     "ex": "Te escucho el ___ cuando salga del metro.",
+     "svar": "audio",
+     "exSv": "Jag lyssnar på röstmeddelandet när jag kommer ut från tunnelbanan."
+    },
+    {
+     "ex": "Mi novia me manda ___ larguísimos.",
+     "svar": "audios",
+     "exSv": "Min flickvän skickar mig jättelånga röstmeddelanden."
+    },
+    {
+     "ex": "Pon el ___ a doble velocidad.",
+     "svar": "audio",
+     "exSv": "Spela upp röstmeddelandet i dubbel hastighet."
+    },
+    {
+     "ex": "No me mandes ___, que estoy en la oficina.",
+     "svar": "audios",
+     "exSv": "Skicka inga röstmeddelanden, jag är på kontoret."
+    },
+    {
+     "ex": "Grabé un ___ para felicitar a mi abuela.",
+     "svar": "audio",
+     "exSv": "Jag spelade in ett röstmeddelande för att gratta mormor."
+    },
+    {
+     "ex": "El ___ se cortó a la mitad.",
+     "svar": "audio",
+     "exSv": "Röstmeddelandet bröts mitt i."
+    },
+    {
+     "ex": "Prefiero los ___ porque escribir me cansa.",
+     "svar": "audios",
+     "exSv": "Jag föredrar röstmeddelanden för att skriva tröttar ut mig."
     }
    ]
   },
@@ -322,6 +427,41 @@
      "ex": "¿Estás ___ mi móvil?",
      "svar": "cotilleando",
      "exSv": "Snokar du i min mobil?"
+    },
+    {
+     "ex": "A mi vecina le encanta ___ sobre todos.",
+     "svar": "cotillear",
+     "exSv": "Min granne älskar att skvallra om alla."
+    },
+    {
+     "ex": "Estuvimos toda la tarde ___ en el bar.",
+     "svar": "cotilleando",
+     "exSv": "Vi satt och skvallrade hela eftermiddagen i baren."
+    },
+    {
+     "ex": "Deja de ___ las fotos de tu ex.",
+     "svar": "cotillear",
+     "exSv": "Sluta snoka bland ditt ex bilder."
+    },
+    {
+     "ex": "Mi abuela ___ desde la ventana.",
+     "svar": "cotillea",
+     "exSv": "Mormor snokar från fönstret."
+    },
+    {
+     "ex": "¡No ___, que es un secreto!",
+     "svar": "cotillees",
+     "exSv": "Skvallra inte, det är en hemlighet!"
+    },
+    {
+     "ex": "Me pilló ___ su móvil.",
+     "svar": "cotilleando",
+     "exSv": "Hon kom på mig med att snoka i hennes mobil."
+    },
+    {
+     "ex": "En la peluquería todo el mundo ___.",
+     "svar": "cotillea",
+     "exSv": "På frisörsalongen skvallrar alla."
     }
    ]
   },
@@ -403,6 +543,41 @@
      "ex": "Hay mucho ___ en Instagram.",
      "svar": "postureo",
      "exSv": "Det är mycket poserande på Instagram."
+    },
+    {
+     "ex": "Su vida en redes es todo ___.",
+     "svar": "postureo",
+     "exSv": "Hennes liv på sociala medier är bara posering."
+    },
+    {
+     "ex": "Pidió el cóctel solo por ___.",
+     "svar": "postureo",
+     "exSv": "Han beställde cocktailen bara för att posera."
+    },
+    {
+     "ex": "El ___ en el gimnasio me pone de los nervios.",
+     "svar": "postureo",
+     "exSv": "Poserandet på gymmet gör mig galen."
+    },
+    {
+     "ex": "Ese restaurante es puro ___, la comida es normal.",
+     "svar": "postureo",
+     "exSv": "Den restaurangen är bara fasad, maten är medelmåttig."
+    },
+    {
+     "ex": "Hacer ___ en vacaciones es muy típico.",
+     "svar": "postureo",
+     "exSv": "Att posera på semestern är väldigt typiskt."
+    },
+    {
+     "ex": "Eso no es amor, es ___.",
+     "svar": "postureo",
+     "exSv": "Det där är inte kärlek, det är posering."
+    },
+    {
+     "ex": "Mucho ___ y poca realidad.",
+     "svar": "postureo",
+     "exSv": "Mycket posering och lite verklighet."
     }
    ]
   },
@@ -484,6 +659,41 @@
      "ex": "Los niños están muy ___ a las pantallas.",
      "svar": "enganchados",
      "exSv": "Barnen sitter fast framför skärmarna."
+    },
+    {
+     "ex": "Mi hermano ___ enganchado a los videojuegos.",
+     "svar": "está",
+     "exSv": "Min bror är beroende av tv-spel."
+    },
+    {
+     "ex": "Estoy ___ a este podcast.",
+     "svar": "enganchado",
+     "exSv": "Jag har fastnat för den här podden."
+    },
+    {
+     "ex": "Mi madre está ___ a las telenovelas.",
+     "svar": "enganchada",
+     "exSv": "Mamma är fast i såpoperorna."
+    },
+    {
+     "ex": "Estaba tan ___ al libro que no dormí.",
+     "svar": "enganchada",
+     "exSv": "Jag var så uppslukad av boken att jag inte sov."
+    },
+    {
+     "ex": "Mucha gente ___ enganchada al café.",
+     "svar": "está",
+     "exSv": "Många är beroende av kaffe."
+    },
+    {
+     "ex": "Me he quedado ___ al Wordle.",
+     "svar": "enganchado",
+     "exSv": "Jag har fastnat för Wordle."
+    },
+    {
+     "ex": "Los adolescentes están ___ a TikTok.",
+     "svar": "enganchados",
+     "exSv": "Tonåringarna är fast i TikTok."
     }
    ]
   },
@@ -565,6 +775,41 @@
      "ex": "Voy a ___ una foto de la paella.",
      "svar": "subir",
      "exSv": "Jag ska lägga upp en bild på paellan."
+    },
+    {
+     "ex": "¿Puedo ___ esta foto a Instagram?",
+     "svar": "subir",
+     "exSv": "Får jag lägga upp den här bilden på Instagram?"
+    },
+    {
+     "ex": "Mi novia ___ una foto nuestra ayer.",
+     "svar": "subió",
+     "exSv": "Min flickvän lade upp en bild på oss i går."
+    },
+    {
+     "ex": "No ___ fotos de los niños a internet.",
+     "svar": "subas",
+     "exSv": "Lägg inte upp bilder på barnen på internet."
+    },
+    {
+     "ex": "Acabo de ___ las fotos del viaje.",
+     "svar": "subir",
+     "exSv": "Jag har precis lagt upp bilderna från resan."
+    },
+    {
+     "ex": "Siempre ___ una foto de lo que come.",
+     "svar": "sube",
+     "exSv": "Han lägger alltid upp en bild på det han äter."
+    },
+    {
+     "ex": "Hemos ___ un álbum de la boda.",
+     "svar": "subido",
+     "exSv": "Vi har lagt upp ett album från bröllopet."
+    },
+    {
+     "ex": "___ la foto antes de que se te olvide.",
+     "svar": "Sube",
+     "exSv": "Lägg upp bilden innan du glömmer det."
     }
    ]
   }

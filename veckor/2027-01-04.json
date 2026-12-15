@@ -79,6 +79,41 @@
      "ex": "¿Nos vamos a ___ por el centro?",
      "svar": "tapear",
      "exSv": "Ska vi gå ut och äta tapas i centrum?"
+    },
+    {
+     "ex": "Los viernes salimos a ___ con los compañeros.",
+     "svar": "tapear",
+     "exSv": "På fredagar går vi ut och äter tapas med kollegorna."
+    },
+    {
+     "ex": "En León se ___ genial y barato.",
+     "svar": "tapea",
+     "exSv": "I León äter man tapas jättegott och billigt."
+    },
+    {
+     "ex": "Ayer estuvimos ___ por la calle Laurel en Logroño.",
+     "svar": "tapeando",
+     "exSv": "I går gick vi runt och åt tapas på calle Laurel i Logroño."
+    },
+    {
+     "ex": "¿Cenamos en casa o salimos a ___?",
+     "svar": "tapear",
+     "exSv": "Äter vi middag hemma eller går vi ut och äter tapas?"
+    },
+    {
+     "ex": "Cuando vienes a Madrid, te llevo a ___ por La Latina.",
+     "svar": "tapear",
+     "exSv": "När du kommer till Madrid tar jag dig ut på tapas i La Latina."
+    },
+    {
+     "ex": "Mis padres ___ todos los domingos antes de comer.",
+     "svar": "tapean",
+     "exSv": "Mina föräldrar äter tapas varje söndag före lunch."
+    },
+    {
+     "ex": "Nos encanta ___ en vez de sentarnos a cenar.",
+     "svar": "tapear",
+     "exSv": "Vi älskar att äta tapas i stället för att sätta oss och äta middag."
     }
    ]
   },
@@ -159,6 +194,41 @@
      "ex": "El cocido de mi abuela está de ___.",
      "svar": "rechupete",
      "exSv": "Mormors gryta är så god."
+    },
+    {
+     "ex": "Esta paella está ___.",
+     "svar": "de rechupete",
+     "exSv": "Den här paellan är jättegod."
+    },
+    {
+     "ex": "Las torrijas de mi abuela están de ___.",
+     "svar": "rechupete",
+     "exSv": "Mormors fattiga riddare är så goda."
+    },
+    {
+     "ex": "Ese restaurante tiene unos callos ___.",
+     "svar": "de rechupete",
+     "exSv": "Den restaurangen har en smaskig callos."
+    },
+    {
+     "ex": "¡Qué bueno! Te ha salido ___.",
+     "svar": "de rechupete",
+     "exSv": "Vad gott! Det blev jättegott."
+    },
+    {
+     "ex": "El jamón que trajiste estaba de ___.",
+     "svar": "rechupete",
+     "exSv": "Skinkan du hade med var så god."
+    },
+    {
+     "ex": "Mi madre hace un arroz con leche ___.",
+     "svar": "de rechupete",
+     "exSv": "Mamma gör en jättegod risgrynsgröt."
+    },
+    {
+     "ex": "Las gambas a la plancha estaban ___.",
+     "svar": "de rechupete",
+     "exSv": "De grillade räkorna var smaskiga."
     }
    ]
   },
@@ -239,6 +309,41 @@
      "ex": "Su novio es majo, pero un poco ___.",
      "svar": "soso",
      "exSv": "Hennes kille är trevlig men lite tråkig."
+    },
+    {
+     "ex": "Este pan es muy ___, no sabe a nada.",
+     "svar": "soso",
+     "exSv": "Det här brödet är väldigt smaklöst, det smakar ingenting."
+    },
+    {
+     "ex": "La fiesta fue un poco ___, nadie bailaba.",
+     "svar": "sosa",
+     "exSv": "Festen var lite tråkig, ingen dansade."
+    },
+    {
+     "ex": "No seas ___ y ven a cantar con nosotros.",
+     "svar": "soso",
+     "exSv": "Var inte så tråkig, kom och sjung med oss."
+    },
+    {
+     "ex": "Las patatas están ___, echa más sal.",
+     "svar": "sosas",
+     "exSv": "Potatisen är osaltad, salta mer."
+    },
+    {
+     "ex": "Su nueva novia es guapa pero un poco ___.",
+     "svar": "sosa",
+     "exSv": "Hans nya flickvän är snygg men lite tråkig."
+    },
+    {
+     "ex": "La comida del hospital siempre está ___.",
+     "svar": "sosa",
+     "exSv": "Sjukhusmaten är alltid smaklös."
+    },
+    {
+     "ex": "¡Qué chiste más ___!",
+     "svar": "soso",
+     "exSv": "Vilket tråkigt skämt!"
     }
    ]
   },
@@ -322,6 +427,41 @@
      "ex": "Devuélveme los ___, que ya no me quedan.",
      "svar": "táperes",
      "exSv": "Ge tillbaka matlådorna, jag har inga kvar."
+    },
+    {
+     "ex": "Siempre me olvido el ___ en la oficina.",
+     "svar": "táper",
+     "exSv": "Jag glömmer alltid matlådan på kontoret."
+    },
+    {
+     "ex": "Mete las sobras en un ___ y nos las comemos mañana.",
+     "svar": "táper",
+     "exSv": "Lägg resterna i en matlåda så äter vi dem i morgon."
+    },
+    {
+     "ex": "Mi madre me prepara ___ para toda la semana.",
+     "svar": "táperes",
+     "exSv": "Mamma gör matlådor åt mig för hela veckan."
+    },
+    {
+     "ex": "Este ___ no cierra bien y se ha salido la salsa.",
+     "svar": "táper",
+     "exSv": "Den här matlådan stänger inte ordentligt och såsen har läckt ut."
+    },
+    {
+     "ex": "En mi curro todos comemos de ___.",
+     "svar": "táper",
+     "exSv": "På mitt jobb äter alla matlåda."
+    },
+    {
+     "ex": "¿Me devuelves el ___ de las croquetas?",
+     "svar": "táper",
+     "exSv": "Kan du ge tillbaka matlådan från kroketterna?"
+    },
+    {
+     "ex": "Llevo un ___ de ensalada para la playa.",
+     "svar": "táper",
+     "exSv": "Jag tar med en matlåda med sallad till stranden."
     }
    ]
   },
@@ -402,6 +542,41 @@
      "ex": "Me encantan las berenjenas ___.",
      "svar": "rebozadas",
      "exSv": "Jag älskar friterad aubergine."
+    },
+    {
+     "ex": "Hay que ___ la carne en pan rallado.",
+     "svar": "rebozar",
+     "exSv": "Man måste panera köttet i ströbröd."
+    },
+    {
+     "ex": "¿Me ayudas a ___ los calamares?",
+     "svar": "rebozar",
+     "exSv": "Kan du hjälpa mig att panera bläckfisken?"
+    },
+    {
+     "ex": "Mi abuela ___ el bacalao como nadie.",
+     "svar": "reboza",
+     "exSv": "Mormor panerar torsken som ingen annan."
+    },
+    {
+     "ex": "Los boquerones ___ son típicos de Málaga.",
+     "svar": "rebozados",
+     "exSv": "Friterade boquerones är typiska för Málaga."
+    },
+    {
+     "ex": "Primero ___ el pollo y luego lo fríes.",
+     "svar": "rebozas",
+     "exSv": "Först panerar du kycklingen och sedan friterar du den."
+    },
+    {
+     "ex": "He ___ las croquetas con huevo y pan rallado.",
+     "svar": "rebozado",
+     "exSv": "Jag har panerat kroketterna i ägg och ströbröd."
+    },
+    {
+     "ex": "No me gusta la comida ___, es muy pesada.",
+     "svar": "rebozada",
+     "exSv": "Jag gillar inte panerad mat, den är så tung."
     }
    ]
   },
@@ -482,6 +657,41 @@
      "ex": "La salsa se hace a fuego ___, sin prisas.",
      "svar": "lento",
      "exSv": "Såsen görs på låg värme, utan stress."
+    },
+    {
+     "ex": "El estofado se hace a fuego ___.",
+     "svar": "lento",
+     "exSv": "Grytan lagas på låg värme."
+    },
+    {
+     "ex": "Cocina la cebolla a fuego ___ hasta que esté dorada.",
+     "svar": "lento",
+     "exSv": "Fräs löken på låg värme tills den är gyllene."
+    },
+    {
+     "ex": "Las cosas buenas se hacen a ___ lento.",
+     "svar": "fuego",
+     "exSv": "Bra saker tar tid."
+    },
+    {
+     "ex": "Deja la salsa a ___ lento veinte minutos.",
+     "svar": "fuego",
+     "exSv": "Låt såsen puttra på låg värme i tjugo minuter."
+    },
+    {
+     "ex": "El rabo de toro se cocina a fuego ___ durante horas.",
+     "svar": "lento",
+     "exSv": "Oxsvansen lagas på låg värme i flera timmar."
+    },
+    {
+     "ex": "Pon el arroz a ___ lento y tápalo.",
+     "svar": "fuego",
+     "exSv": "Sätt riset på låg värme och lägg på locket."
+    },
+    {
+     "ex": "Las alubias quedan mejor hechas a fuego ___.",
+     "svar": "lento",
+     "exSv": "Bönorna blir bättre när de kokas på låg värme."
     }
    ]
   },
@@ -563,6 +773,41 @@
      "ex": "Con tanto ___ ya no tengo hambre para cenar.",
      "svar": "picoteo",
      "exSv": "Med allt småätande är jag inte hungrig till middag."
+    },
+    {
+     "ex": "Para ver el partido, un poco de ___.",
+     "svar": "picoteo",
+     "exSv": "För att titta på matchen, lite plockmat."
+    },
+    {
+     "ex": "El ___ entre horas engorda mucho.",
+     "svar": "picoteo",
+     "exSv": "Småätande mellan målen gör att man går upp i vikt."
+    },
+    {
+     "ex": "En la boda hubo un ___ antes de la cena.",
+     "svar": "picoteo",
+     "exSv": "På bröllopet var det plockmat före middagen."
+    },
+    {
+     "ex": "Prepara algo de ___: aceitunas, queso, patatas...",
+     "svar": "picoteo",
+     "exSv": "Fixa lite plockmat: oliver, ost, chips ..."
+    },
+    {
+     "ex": "Con el ___ del aperitivo ya estoy lleno.",
+     "svar": "picoteo",
+     "exSv": "Med plockmaten till aperitifen är jag redan mätt."
+    },
+    {
+     "ex": "Los domingos por la noche hacemos ___ en vez de cenar.",
+     "svar": "picoteo",
+     "exSv": "På söndagskvällar äter vi plockmat i stället för middag."
+    },
+    {
+     "ex": "Me encanta un buen ___ con vermú.",
+     "svar": "picoteo",
+     "exSv": "Jag älskar lite god plockmat med vermouth."
     }
    ]
   }

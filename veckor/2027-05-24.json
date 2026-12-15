@@ -80,6 +80,41 @@
      "ex": "Es un ___ del gimnasio.",
      "svar": "colega",
      "exSv": "Han är en kompis från gymmet."
+    },
+    {
+     "ex": "Mis ___ del cole siguen siendo mis mejores amigos.",
+     "svar": "colegas",
+     "exSv": "Mina kompisar från skolan är fortfarande mina bästa vänner."
+    },
+    {
+     "ex": "Voy a ver el partido con unos ___.",
+     "svar": "colegas",
+     "exSv": "Jag ska se matchen med några polare."
+    },
+    {
+     "ex": "¡Venga, ___, no te enfades!",
+     "svar": "colega",
+     "exSv": "Kom igen, polarn, bli inte sur!"
+    },
+    {
+     "ex": "Un ___ me ha dejado su coche.",
+     "svar": "colega",
+     "exSv": "En kompis har lånat ut sin bil till mig."
+    },
+    {
+     "ex": "Somos ___ desde la universidad.",
+     "svar": "colegas",
+     "exSv": "Vi har varit polare sedan universitetet."
+    },
+    {
+     "ex": "Mis ___ de trabajo me regalaron una tarta.",
+     "svar": "colegas",
+     "exSv": "Mina jobbarkompisar gav mig en tårta."
+    },
+    {
+     "ex": "Mi ___ Javi siempre llega tarde.",
+     "svar": "colega",
+     "exSv": "Min polare Javi kommer alltid sent."
     }
    ]
   },
@@ -162,6 +197,41 @@
      "ex": "Antes eran uña y ___, pero ahora no se hablan.",
      "svar": "carne",
      "exSv": "Förr var de oskiljaktiga, men nu pratar de inte med varandra."
+    },
+    {
+     "ex": "Las dos primas ___ uña y carne.",
+     "svar": "son",
+     "exSv": "De två kusinerna är som ler och långhalm."
+    },
+    {
+     "ex": "Mi perro y mi hijo son ___ y carne.",
+     "svar": "uña",
+     "exSv": "Min hund och min son är oskiljaktiga."
+    },
+    {
+     "ex": "Desde la mili, son uña y ___.",
+     "svar": "carne",
+     "exSv": "Sedan lumpen har de varit oskiljaktiga."
+    },
+    {
+     "ex": "Eran ___ y carne hasta que se pelearon.",
+     "svar": "uña",
+     "exSv": "De var som ler och långhalm tills de blev osams."
+    },
+    {
+     "ex": "Mi novia y su hermana son uña y ___.",
+     "svar": "carne",
+     "exSv": "Min flickvän och hennes syster är oskiljaktiga."
+    },
+    {
+     "ex": "En el trabajo ___ uña y carne, siempre juntos.",
+     "svar": "somos",
+     "exSv": "På jobbet är vi som ler och långhalm, alltid tillsammans."
+    },
+    {
+     "ex": "Esos dos son uña y ___, no se separan nunca.",
+     "svar": "carne",
+     "exSv": "De två är oskiljaktiga, de skiljs aldrig åt."
     }
    ]
   },
@@ -243,6 +313,41 @@
      "ex": "¿Me ___ una mano con la cena?",
      "svar": "echas",
      "exSv": "Kan du hjälpa mig med middagen?"
+    },
+    {
+     "ex": "Mi vecino me ___ una mano con la mudanza.",
+     "svar": "echó",
+     "exSv": "Min granne gav mig ett handtag med flytten."
+    },
+    {
+     "ex": "¿Necesitas que te ___ una mano?",
+     "svar": "eche",
+     "exSv": "Behöver du hjälp?"
+    },
+    {
+     "ex": "Siempre está dispuesto a echar una ___.",
+     "svar": "mano",
+     "exSv": "Han är alltid redo att hjälpa till."
+    },
+    {
+     "ex": "Échame una ___ con estas bolsas.",
+     "svar": "mano",
+     "exSv": "Hjälp mig med de här kassarna."
+    },
+    {
+     "ex": "Mis padres nos ___ una mano con los niños.",
+     "svar": "echan",
+     "exSv": "Mina föräldrar hjälper oss med barnen."
+    },
+    {
+     "ex": "Gracias por ___ una mano, sin ti no lo consigo.",
+     "svar": "echarme",
+     "exSv": "Tack för hjälpen, utan dig hade jag inte klarat det."
+    },
+    {
+     "ex": "Si quieres, te echo una ___ con los deberes.",
+     "svar": "mano",
+     "exSv": "Om du vill hjälper jag dig med läxorna."
     }
    ]
   },
@@ -324,6 +429,41 @@
      "ex": "No ___ con él, siempre llega tarde.",
      "svar": "cuentes",
      "exSv": "Räkna inte med honom, han kommer alltid sent."
+    },
+    {
+     "ex": "Puedes ___ conmigo para todo.",
+     "svar": "contar",
+     "exSv": "Du kan räkna med mig för allt."
+    },
+    {
+     "ex": "___ con vosotros para la boda.",
+     "svar": "Contamos",
+     "exSv": "Vi räknar med er till bröllopet."
+    },
+    {
+     "ex": "No ___ con mi hermano, siempre falla.",
+     "svar": "cuentes",
+     "exSv": "Räkna inte med min bror, han sviker alltid."
+    },
+    {
+     "ex": "Siempre he ___ con mis amigos en los malos momentos.",
+     "svar": "contado",
+     "exSv": "Jag har alltid kunnat lita på mina vänner i svåra stunder."
+    },
+    {
+     "ex": "___ conmigo para la cena del sábado.",
+     "svar": "Cuenta",
+     "exSv": "Räkna med mig till middagen på lördag."
+    },
+    {
+     "ex": "¿Puedo ___ contigo para la mudanza?",
+     "svar": "contar",
+     "exSv": "Kan jag räkna med dig till flytten?"
+    },
+    {
+     "ex": "La empresa ___ con nosotros para el proyecto.",
+     "svar": "cuenta",
+     "exSv": "Företaget räknar med oss till projektet."
     }
    ]
   },
@@ -407,6 +547,41 @@
      "ex": "Después de las vacaciones tengo que ___ al día con el correo.",
      "svar": "ponerme",
      "exSv": "Efter semestern måste jag komma ikapp med mejlen."
+    },
+    {
+     "ex": "Quedamos para ___ al día después del verano.",
+     "svar": "ponernos",
+     "exSv": "Vi träffades för att prata ikapp efter sommaren."
+    },
+    {
+     "ex": "Tengo que ponerme al ___ con la serie.",
+     "svar": "día",
+     "exSv": "Jag måste komma ikapp med serien."
+    },
+    {
+     "ex": "Llamé a mi abuela para ___ al día.",
+     "svar": "ponerme",
+     "exSv": "Jag ringde mormor för att prata ikapp."
+    },
+    {
+     "ex": "Después de la baja tardé una semana en ponerme al ___.",
+     "svar": "día",
+     "exSv": "Efter sjukskrivningen tog det en vecka att komma ikapp."
+    },
+    {
+     "ex": "___ al día con las noticias leyendo el periódico.",
+     "svar": "Me pongo",
+     "exSv": "Jag håller mig uppdaterad om nyheterna genom att läsa tidningen."
+    },
+    {
+     "ex": "Nos pusimos al ___ con un café.",
+     "svar": "día",
+     "exSv": "Vi pratade ikapp över en kaffe."
+    },
+    {
+     "ex": "Tienes que ___ al día con las cuotas del gimnasio.",
+     "svar": "ponerte",
+     "exSv": "Du måste komma ikapp med gymavgifterna."
     }
    ]
   },
@@ -488,6 +663,41 @@
      "ex": "El coche nos dejó ___ en mitad de la autovía.",
      "svar": "tirados",
      "exSv": "Bilen lämnade oss strandsatta mitt på motorvägen."
+    },
+    {
+     "ex": "Mi socio me ___ tirado con el negocio.",
+     "svar": "dejó",
+     "exSv": "Min kompanjon lämnade mig i sticket med företaget."
+    },
+    {
+     "ex": "No te voy a dejar ___, tranquilo.",
+     "svar": "tirado",
+     "exSv": "Jag kommer inte att lämna dig i sticket, lugn."
+    },
+    {
+     "ex": "El autobús nos ___ tirados en mitad de la nada.",
+     "svar": "dejó",
+     "exSv": "Bussen lämnade oss strandsatta mitt i ingenstans."
+    },
+    {
+     "ex": "Me has dejado ___ otra vez.",
+     "svar": "tirada",
+     "exSv": "Du har lämnat mig i sticket igen."
+    },
+    {
+     "ex": "Un amigo de verdad no te ___ tirado.",
+     "svar": "deja",
+     "exSv": "En riktig vän lämnar dig inte i sticket."
+    },
+    {
+     "ex": "Nos dejaron ___ en el aeropuerto sin hotel.",
+     "svar": "tirados",
+     "exSv": "De lämnade oss strandsatta på flygplatsen utan hotell."
+    },
+    {
+     "ex": "No me ___ tirada el día del examen.",
+     "svar": "dejes",
+     "exSv": "Lämna mig inte i sticket dagen för provet."
     }
    ]
   },
@@ -569,6 +779,41 @@
      "ex": "Creo que le he caído ___ a tu madre.",
      "svar": "bien",
      "exSv": "Jag tror att din mamma gillar mig."
+    },
+    {
+     "ex": "Tu novia me ___ genial.",
+     "svar": "cae",
+     "exSv": "Jag gillar din flickvän jättemycket."
+    },
+    {
+     "ex": "Al principio no me caía ___, pero ahora sí.",
+     "svar": "bien",
+     "exSv": "I början gillade jag honom inte, men nu gör jag det."
+    },
+    {
+     "ex": "Los vecinos nuevos nos ___ muy bien.",
+     "svar": "caen",
+     "exSv": "Vi gillar de nya grannarna jättemycket."
+    },
+    {
+     "ex": "Creo que no le ___ bien a tu padre.",
+     "svar": "caigo",
+     "exSv": "Jag tror inte att din pappa gillar mig."
+    },
+    {
+     "ex": "Ese presentador me ___ fatal.",
+     "svar": "cae",
+     "exSv": "Jag tål inte den där programledaren."
+    },
+    {
+     "ex": "Le ___ muy bien a mi abuela desde el primer día.",
+     "svar": "caíste",
+     "exSv": "Min mormor gillade dig från första dagen."
+    },
+    {
+     "ex": "¿Qué tal te ___ tus compañeros nuevos?",
+     "svar": "caen",
+     "exSv": "Vad tycker du om dina nya kollegor?"
     }
    ]
   }

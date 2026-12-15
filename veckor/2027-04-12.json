@@ -80,6 +80,41 @@
      "ex": "Mi ___ cocina mejor que nadie.",
      "svar": "suegra",
      "exSv": "Min svärmor lagar mat bättre än någon annan."
+    },
+    {
+     "ex": "Pasamos la Navidad con mis ___.",
+     "svar": "suegros",
+     "exSv": "Vi firar jul med mina svärföräldrar."
+    },
+    {
+     "ex": "Mi ___ me regala siempre colonia.",
+     "svar": "suegro",
+     "exSv": "Min svärfar ger mig alltid parfym."
+    },
+    {
+     "ex": "Me llevo muy bien con mis ___.",
+     "svar": "suegros",
+     "exSv": "Jag kommer väldigt bra överens med mina svärföräldrar."
+    },
+    {
+     "ex": "Mis ___ viven en Lima.",
+     "svar": "suegros",
+     "exSv": "Mina svärföräldrar bor i Lima."
+    },
+    {
+     "ex": "Conocer a los ___ da nervios.",
+     "svar": "suegros",
+     "exSv": "Att träffa svärföräldrarna gör en nervös."
+    },
+    {
+     "ex": "Mi ___ dice que como poco.",
+     "svar": "suegra",
+     "exSv": "Min svärmor säger att jag äter för lite."
+    },
+    {
+     "ex": "Los ___ vienen a cenar el sábado.",
+     "svar": "suegros",
+     "exSv": "Svärföräldrarna kommer på middag på lördag."
     }
    ]
   },
@@ -163,6 +198,41 @@
      "ex": "Mi ___ está casada con mi hermano.",
      "svar": "cuñada",
      "exSv": "Min svägerska är gift med min bror."
+    },
+    {
+     "ex": "Mi ___ es fontanero y nos arregló el baño.",
+     "svar": "cuñado",
+     "exSv": "Min svåger är rörmokare och fixade vårt badrum."
+    },
+    {
+     "ex": "En las cenas de Navidad siempre hay un ___ que lo sabe todo.",
+     "svar": "cuñado",
+     "exSv": "På julmiddagar finns det alltid en besserwisser som vet allt."
+    },
+    {
+     "ex": "Mis ___ vienen a pasar el verano.",
+     "svar": "cuñados",
+     "exSv": "Mina svågrar kommer och tillbringar sommaren här."
+    },
+    {
+     "ex": "¡No seas ___! Tú no sabes de medicina.",
+     "svar": "cuñado",
+     "exSv": "Spela inte besserwisser! Du kan inget om medicin."
+    },
+    {
+     "ex": "Mi ___ y yo vamos juntas de compras.",
+     "svar": "cuñada",
+     "exSv": "Min svägerska och jag går och shoppar tillsammans."
+    },
+    {
+     "ex": "Tu ___ es muy majo.",
+     "svar": "cuñado",
+     "exSv": "Din svåger är väldigt trevlig."
+    },
+    {
+     "ex": "Ese comentario es muy de ___.",
+     "svar": "cuñado",
+     "exSv": "Den kommentaren är typisk besserwisser."
     }
    ]
   },
@@ -244,6 +314,41 @@
      "ex": "Mis hermanos se llevan fatal, pero yo me llevo ___ con los dos.",
      "svar": "bien",
      "exSv": "Mina syskon kommer inte alls överens, men jag kommer bra överens med båda."
+    },
+    {
+     "ex": "Me ___ bien con todos mis compañeros.",
+     "svar": "llevo",
+     "exSv": "Jag kommer bra överens med alla mina kollegor."
+    },
+    {
+     "ex": "Mi madre y mi novia se ___ muy bien.",
+     "svar": "llevan",
+     "exSv": "Min mamma och min flickvän kommer väldigt bra överens."
+    },
+    {
+     "ex": "De pequeños nos ___ fatal, pero ahora somos amigos.",
+     "svar": "llevábamos",
+     "exSv": "Som små kom vi inte alls överens, men nu är vi vänner."
+    },
+    {
+     "ex": "Es importante ___ bien con los vecinos.",
+     "svar": "llevarse",
+     "exSv": "Det är viktigt att komma bra överens med grannarna."
+    },
+    {
+     "ex": "¿Os lleváis ___ con vuestros suegros?",
+     "svar": "bien",
+     "exSv": "Kommer ni bra överens med era svärföräldrar?"
+    },
+    {
+     "ex": "El perro y el gato se ___ genial.",
+     "svar": "llevan",
+     "exSv": "Hunden och katten kommer jättebra överens."
+    },
+    {
+     "ex": "Me ___ bien con él desde el primer día.",
+     "svar": "llevé",
+     "exSv": "Jag kom bra överens med honom från första dagen."
     }
    ]
   },
@@ -325,6 +430,41 @@
      "ex": "Las dos hermanas no se ___ en nada.",
      "svar": "parecen",
      "exSv": "De två systrarna är inte alls lika."
+    },
+    {
+     "ex": "Mi hijo se ___ a mi padre.",
+     "svar": "parece",
+     "exSv": "Min son är lik min pappa."
+    },
+    {
+     "ex": "Las gemelas se ___ muchísimo.",
+     "svar": "parecen",
+     "exSv": "Tvillingarna är jättelika."
+    },
+    {
+     "ex": "No me ___ nada a mi hermano.",
+     "svar": "parezco",
+     "exSv": "Jag är inte alls lik min bror."
+    },
+    {
+     "ex": "Te ___ a un actor famoso.",
+     "svar": "pareces",
+     "exSv": "Du är lik en känd skådespelare."
+    },
+    {
+     "ex": "Cada día se ___ más a su madre.",
+     "svar": "parece",
+     "exSv": "För varje dag blir hon mer lik sin mamma."
+    },
+    {
+     "ex": "¿A quién te ___, a tu padre o a tu madre?",
+     "svar": "pareces",
+     "exSv": "Vem är du lik, din pappa eller din mamma?"
+    },
+    {
+     "ex": "De pequeño me ___ mucho a mi abuelo.",
+     "svar": "parecía",
+     "exSv": "Som liten var jag väldigt lik min farfar."
     }
    ]
   },
@@ -407,6 +547,41 @@
      "ex": "Es un niño muy ___.",
      "svar": "malcriado",
      "exSv": "Han är ett väldigt bortskämt barn."
+    },
+    {
+     "ex": "No ___ al niño con tantos regalos.",
+     "svar": "malcríes",
+     "exSv": "Skäm inte bort pojken med så många presenter."
+    },
+    {
+     "ex": "Mis padres me ___ un poco.",
+     "svar": "malcriaron",
+     "exSv": "Mina föräldrar skämde bort mig lite."
+    },
+    {
+     "ex": "Ese perro está muy ___.",
+     "svar": "malcriado",
+     "exSv": "Den där hunden är väldigt bortskämd."
+    },
+    {
+     "ex": "Los abuelos siempre ___ a los nietos.",
+     "svar": "malcrían",
+     "exSv": "Far- och morföräldrar skämmer alltid bort barnbarnen."
+    },
+    {
+     "ex": "Si le das todo, lo vas a ___.",
+     "svar": "malcriar",
+     "exSv": "Om du ger honom allt kommer du att skämma bort honom."
+    },
+    {
+     "ex": "Es una niña ___ que no comparte nada.",
+     "svar": "malcriada",
+     "exSv": "Hon är en bortskämd flicka som inte delar med sig av något."
+    },
+    {
+     "ex": "No quiero ___ a mis hijos.",
+     "svar": "malcriar",
+     "exSv": "Jag vill inte skämma bort mina barn."
     }
    ]
   },
@@ -489,6 +664,41 @@
      "ex": "El ___ de la familia siempre se libra de todo.",
      "svar": "benjamín",
      "exSv": "Den yngste i familjen kommer alltid undan med allt."
+    },
+    {
+     "ex": "Es el ___ del equipo, solo tiene dieciocho años.",
+     "svar": "benjamín",
+     "exSv": "Han är lagets yngsta, han är bara arton år."
+    },
+    {
+     "ex": "Mi sobrina es la ___ de la familia.",
+     "svar": "benjamina",
+     "exSv": "Min brorsdotter är den yngsta i familjen."
+    },
+    {
+     "ex": "Como ___, siempre me han protegido.",
+     "svar": "benjamín",
+     "exSv": "Som den yngste har jag alltid blivit beskyddad."
+    },
+    {
+     "ex": "El ___ de la casa se va a estudiar fuera.",
+     "svar": "benjamín",
+     "exSv": "Familjens yngsta flyttar iväg för att studera."
+    },
+    {
+     "ex": "Todos miman al ___.",
+     "svar": "benjamín",
+     "exSv": "Alla skämmer bort den yngste."
+    },
+    {
+     "ex": "Soy la ___ de cuatro hermanas.",
+     "svar": "benjamina",
+     "exSv": "Jag är yngst av fyra systrar."
+    },
+    {
+     "ex": "El ___ de la clase es muy listo.",
+     "svar": "benjamín",
+     "exSv": "Den yngste i klassen är väldigt smart."
     }
    ]
   },
@@ -570,6 +780,41 @@
      "ex": "Todas las familias tienen una ___ negra.",
      "svar": "oveja",
      "exSv": "Alla familjer har ett svart får."
+    },
+    {
+     "ex": "Era la oveja ___ porque no quería estudiar.",
+     "svar": "negra",
+     "exSv": "Han var det svarta fåret för att han inte ville plugga."
+    },
+    {
+     "ex": "Mi tío es la ___ negra, nadie habla de él.",
+     "svar": "oveja",
+     "exSv": "Min farbror är det svarta fåret, ingen pratar om honom."
+    },
+    {
+     "ex": "En el equipo, yo era la oveja ___.",
+     "svar": "negra",
+     "exSv": "I laget var jag det svarta fåret."
+    },
+    {
+     "ex": "Siempre hay una oveja ___ en cada grupo.",
+     "svar": "negra",
+     "exSv": "Det finns alltid ett svart får i varje grupp."
+    },
+    {
+     "ex": "No quiero ser la ___ negra de la familia.",
+     "svar": "oveja",
+     "exSv": "Jag vill inte vara familjens svarta får."
+    },
+    {
+     "ex": "Me llaman la oveja ___ porque soy artista.",
+     "svar": "negra",
+     "exSv": "De kallar mig det svarta fåret för att jag är konstnär."
+    },
+    {
+     "ex": "La ___ negra de la familia ahora es millonaria.",
+     "svar": "oveja",
+     "exSv": "Familjens svarta får är nu miljonär."
     }
    ]
   }

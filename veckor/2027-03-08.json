@@ -80,6 +80,41 @@
      "ex": "Me siento ___ desde ayer.",
      "svar": "pachucha",
      "exSv": "Jag har känt mig lite krasslig sedan i går."
+    },
+    {
+     "ex": "Hoy estoy ___, me quedo en la cama.",
+     "svar": "pachucho",
+     "exSv": "Idag är jag krasslig, jag stannar i sängen."
+    },
+    {
+     "ex": "Mi abuela está un poco ___ con el frío.",
+     "svar": "pachucha",
+     "exSv": "Mormor är lite krasslig av kylan."
+    },
+    {
+     "ex": "El perro está ___, no quiere comer.",
+     "svar": "pachucho",
+     "exSv": "Hunden är lite dålig, han vill inte äta."
+    },
+    {
+     "ex": "Estuve ___ toda la semana pasada.",
+     "svar": "pachucho",
+     "exSv": "Jag var krasslig hela förra veckan."
+    },
+    {
+     "ex": "Si estás ___, no vengas a trabajar.",
+     "svar": "pachucho",
+     "exSv": "Om du är krasslig, kom inte till jobbet."
+    },
+    {
+     "ex": "Me siento un poco ___ después del viaje.",
+     "svar": "pachucha",
+     "exSv": "Jag känner mig lite krasslig efter resan."
+    },
+    {
+     "ex": "Los niños están ___ por el cambio de tiempo.",
+     "svar": "pachuchos",
+     "exSv": "Barnen är krassliga av väderomslaget."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Cada invierno ___ un catarro.",
      "svar": "pillo",
      "exSv": "Varje vinter blir jag förkyld."
+    },
+    {
+     "ex": "En el avión ___ un catarro.",
+     "svar": "pillé",
+     "exSv": "Jag blev förkyld på planet."
+    },
+    {
+     "ex": "Tápate, que vas a ___ un catarro.",
+     "svar": "pillar",
+     "exSv": "Klä på dig, annars blir du förkyld."
+    },
+    {
+     "ex": "Mi hijo ha pillado un ___ en el cole.",
+     "svar": "catarro",
+     "exSv": "Min son har blivit förkyld i skolan."
+    },
+    {
+     "ex": "Siempre ___ un catarro en otoño.",
+     "svar": "pillo",
+     "exSv": "Jag blir alltid förkyld på hösten."
+    },
+    {
+     "ex": "¿Has ___ un catarro? Tienes la voz rara.",
+     "svar": "pillado",
+     "exSv": "Har du blivit förkyld? Du låter konstig på rösten."
+    },
+    {
+     "ex": "Con el aire acondicionado es fácil pillar un ___.",
+     "svar": "catarro",
+     "exSv": "Med luftkonditioneringen är det lätt att bli förkyld."
+    },
+    {
+     "ex": "No quiero ___ un catarro antes del viaje.",
+     "svar": "pillar",
+     "exSv": "Jag vill inte bli förkyld före resan."
     }
    ]
   },
@@ -242,6 +312,41 @@
      "ex": "Lleva dos semanas de ___ por la espalda.",
      "svar": "baja",
      "exSv": "Han har varit sjukskriven i två veckor för ryggen."
+    },
+    {
+     "ex": "Desde el accidente ___ de baja.",
+     "svar": "estoy",
+     "exSv": "Sedan olyckan är jag sjukskriven."
+    },
+    {
+     "ex": "El médico le dio la ___ por ansiedad.",
+     "svar": "baja",
+     "exSv": "Läkaren sjukskrev henne för ångest."
+    },
+    {
+     "ex": "Mi jefe está de ___ y no hay quien decida nada.",
+     "svar": "baja",
+     "exSv": "Min chef är sjukskriven och ingen kan fatta beslut."
+    },
+    {
+     "ex": "Estuve de ___ tres semanas por la gripe.",
+     "svar": "baja",
+     "exSv": "Jag var sjukskriven i tre veckor för influensan."
+    },
+    {
+     "ex": "¿Cuánto tiempo vas a estar de ___?",
+     "svar": "baja",
+     "exSv": "Hur länge kommer du att vara sjukskriven?"
+    },
+    {
+     "ex": "Mi compañera ha cogido la ___ por la espalda.",
+     "svar": "baja",
+     "exSv": "Min kollega har sjukskrivit sig för ryggen."
+    },
+    {
+     "ex": "Media oficina está de ___ con la gripe.",
+     "svar": "baja",
+     "exSv": "Halva kontoret är sjukskrivet med influensa."
     }
    ]
   },
@@ -323,6 +428,41 @@
      "ex": "El ___ de salud abre a las ocho.",
      "svar": "centro",
      "exSv": "Vårdcentralen öppnar klockan åtta."
+    },
+    {
+     "ex": "Mi médica de cabecera está en el ___ de salud del barrio.",
+     "svar": "centro",
+     "exSv": "Min husläkare finns på vårdcentralen i kvarteret."
+    },
+    {
+     "ex": "En el centro de ___ me pusieron la vacuna.",
+     "svar": "salud",
+     "exSv": "På vårdcentralen fick jag vaccinet."
+    },
+    {
+     "ex": "El ___ de salud está cerrado los domingos.",
+     "svar": "centro",
+     "exSv": "Vårdcentralen är stängd på söndagar."
+    },
+    {
+     "ex": "Fui al centro de ___ por el dolor de oído.",
+     "svar": "salud",
+     "exSv": "Jag gick till vårdcentralen för öronvärken."
+    },
+    {
+     "ex": "Pide la cita del ___ de salud por la app.",
+     "svar": "centro",
+     "exSv": "Boka tid på vårdcentralen via appen."
+    },
+    {
+     "ex": "La enfermera del centro de ___ es muy maja.",
+     "svar": "salud",
+     "exSv": "Sköterskan på vårdcentralen är väldigt trevlig."
+    },
+    {
+     "ex": "Hay mucha espera en el centro de ___.",
+     "svar": "salud",
+     "exSv": "Det är lång väntetid på vårdcentralen."
     }
    ]
   },
@@ -404,6 +544,41 @@
      "ex": "Si no estiras, mañana ___ agujetas.",
      "svar": "tendrás",
      "exSv": "Om du inte stretchar får du träningsvärk i morgon."
+    },
+    {
+     "ex": "Después de esquiar tenía ___ en las piernas.",
+     "svar": "agujetas",
+     "exSv": "Efter skidåkningen hade jag träningsvärk i benen."
+    },
+    {
+     "ex": "Tengo tantas ___ que no puedo subir las escaleras.",
+     "svar": "agujetas",
+     "exSv": "Jag har så mycket träningsvärk att jag inte kan gå uppför trappan."
+    },
+    {
+     "ex": "Si haces deporte poco a poco, no ___ agujetas.",
+     "svar": "tienes",
+     "exSv": "Om du tränar lite i taget får du ingen träningsvärk."
+    },
+    {
+     "ex": "¡Qué ___! Ayer hice pilates por primera vez.",
+     "svar": "agujetas",
+     "exSv": "Vilken träningsvärk! I går körde jag pilates för första gången."
+    },
+    {
+     "ex": "Me reí tanto que tengo ___ en la barriga.",
+     "svar": "agujetas",
+     "exSv": "Jag skrattade så mycket att jag har träningsvärk i magen."
+    },
+    {
+     "ex": "Mañana ___ agujetas, ya verás.",
+     "svar": "tendrás",
+     "exSv": "I morgon får du träningsvärk, ska du se."
+    },
+    {
+     "ex": "Las ___ duran dos o tres días.",
+     "svar": "agujetas",
+     "exSv": "Träningsvärk håller i sig två eller tre dagar."
     }
    ]
   },
@@ -485,6 +660,41 @@
      "ex": "Siéntate, que te vas a ___.",
      "svar": "marear",
      "exSv": "Sätt dig, annars blir du yr."
+    },
+    {
+     "ex": "En el coche siempre me ___ si leo.",
+     "svar": "mareo",
+     "exSv": "I bilen blir jag alltid åksjuk om jag läser."
+    },
+    {
+     "ex": "Me ___ cuando me levanto muy rápido.",
+     "svar": "mareo",
+     "exSv": "Jag blir yr när jag reser mig för snabbt."
+    },
+    {
+     "ex": "Se ___ en la montaña rusa.",
+     "svar": "mareó",
+     "exSv": "Han blev illamående i berg-och-dal-banan."
+    },
+    {
+     "ex": "Tómate esta pastilla para no ___ en el barco.",
+     "svar": "marearte",
+     "exSv": "Ta den här tabletten så att du inte blir sjösjuk på båten."
+    },
+    {
+     "ex": "Estoy ___, necesito sentarme.",
+     "svar": "mareado",
+     "exSv": "Jag är yr, jag måste sätta mig."
+    },
+    {
+     "ex": "Con tanto calor es normal ___.",
+     "svar": "marearse",
+     "exSv": "I sådan värme är det normalt att bli yr."
+    },
+    {
+     "ex": "No me ___ con tantas preguntas.",
+     "svar": "marees",
+     "exSv": "Gör mig inte snurrig med så många frågor."
     }
    ]
   },
@@ -566,6 +776,41 @@
      "ex": "¿Me pasas la ___ de la tortilla de tu madre?",
      "svar": "receta",
      "exSv": "Kan du skicka receptet på din mammas tortilla?"
+    },
+    {
+     "ex": "El farmacéutico me pidió la ___.",
+     "svar": "receta",
+     "exSv": "Apotekaren bad om receptet."
+    },
+    {
+     "ex": "Esta es la ___ de la tarta de queso de mi abuela.",
+     "svar": "receta",
+     "exSv": "Det här är receptet på mormors cheesecake."
+    },
+    {
+     "ex": "Sin ___ no te venden antibióticos.",
+     "svar": "receta",
+     "exSv": "Utan recept säljer de inte antibiotika till dig."
+    },
+    {
+     "ex": "Busco una ___ fácil para la cena.",
+     "svar": "receta",
+     "exSv": "Jag söker ett enkelt recept till middagen."
+    },
+    {
+     "ex": "La ___ electrónica aparece en la tarjeta sanitaria.",
+     "svar": "receta",
+     "exSv": "E-receptet syns på sjukvårdskortet."
+    },
+    {
+     "ex": "Mi madre nunca sigue la ___, lo hace a ojo.",
+     "svar": "receta",
+     "exSv": "Mamma följer aldrig receptet, hon gör det på känn."
+    },
+    {
+     "ex": "La médica me ha renovado la ___.",
+     "svar": "receta",
+     "exSv": "Läkaren har förnyat mitt recept."
     }
    ]
   }

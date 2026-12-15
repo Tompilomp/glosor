@@ -81,6 +81,41 @@
      "ex": "Hoy hace un ___ que pela, no salgas sin bufanda.",
      "svar": "frío",
      "exSv": "Idag är det bitande kallt, gå inte ut utan halsduk."
+    },
+    {
+     "ex": "En la sierra ___ un frío que pela.",
+     "svar": "hace",
+     "exSv": "I bergen är det bitande kallt."
+    },
+    {
+     "ex": "Hacía un frío que ___ en el estadio.",
+     "svar": "pelaba",
+     "exSv": "Det var bitande kallt på arenan."
+    },
+    {
+     "ex": "Ponte el gorro, que hace un ___ que pela.",
+     "svar": "frío",
+     "exSv": "Ta på dig mössan, det är bitande kallt."
+    },
+    {
+     "ex": "En Estocolmo en enero hace un frío que ___.",
+     "svar": "pela",
+     "exSv": "I Stockholm i januari är det bitande kallt."
+    },
+    {
+     "ex": "Esta mañana ___ un frío que pelaba.",
+     "svar": "hacía",
+     "exSv": "I morse var det bitande kallt."
+    },
+    {
+     "ex": "¡Qué frío! Hace un frío que ___.",
+     "svar": "pela",
+     "exSv": "Vad kallt! Det är bitande kallt."
+    },
+    {
+     "ex": "Por la noche en el desierto hace un ___ que pela.",
+     "svar": "frío",
+     "exSv": "På natten i öknen är det bitande kallt."
     }
    ]
   },
@@ -164,6 +199,41 @@
      "ex": "¡Menudo ___ ha caído!",
      "svar": "chaparrón",
      "exSv": "Vilket skyfall det blev!"
+    },
+    {
+     "ex": "Nos refugiamos en un portal del ___.",
+     "svar": "chaparrón",
+     "exSv": "Vi sökte skydd i en port undan skyfallet."
+    },
+    {
+     "ex": "Cayó un ___ y nos empapamos.",
+     "svar": "chaparrón",
+     "exSv": "Det kom ett skyfall och vi blev genomblöta."
+    },
+    {
+     "ex": "Después del ___ salió el sol.",
+     "svar": "chaparrón",
+     "exSv": "Efter skyfallet kom solen fram."
+    },
+    {
+     "ex": "En abril hay muchos ___.",
+     "svar": "chaparrones",
+     "exSv": "I april är det många skurar."
+    },
+    {
+     "ex": "Se suspendió el partido por un ___.",
+     "svar": "chaparrón",
+     "exSv": "Matchen avbröts på grund av ett skyfall."
+    },
+    {
+     "ex": "El ___ duró solo diez minutos.",
+     "svar": "chaparrón",
+     "exSv": "Skyfallet varade bara tio minuter."
+    },
+    {
+     "ex": "Mi jefe me echó un buen ___ por el error.",
+     "svar": "chaparrón",
+     "exSv": "Min chef gav mig en rejäl utskällning för misstaget."
     }
    ]
   },
@@ -245,6 +315,41 @@
      "ex": "¡Qué ___! Me caí delante de todos.",
      "svar": "bochorno",
      "exSv": "Så pinsamt! Jag ramlade inför alla."
+    },
+    {
+     "ex": "En agosto en Madrid hace un ___ terrible.",
+     "svar": "bochorno",
+     "exSv": "I augusti i Madrid är det fruktansvärt kvavt."
+    },
+    {
+     "ex": "Con este ___ no se puede dormir.",
+     "svar": "bochorno",
+     "exSv": "Med den här kvavheten kan man inte sova."
+    },
+    {
+     "ex": "Antes de la tormenta había mucho ___.",
+     "svar": "bochorno",
+     "exSv": "Före åskvädret var det väldigt kvavt."
+    },
+    {
+     "ex": "Qué ___, se me olvidó su nombre delante de todos.",
+     "svar": "bochorno",
+     "exSv": "Så pinsamt, jag glömde hans namn inför alla."
+    },
+    {
+     "ex": "Pasé un ___ horrible cuando sonó mi móvil en el teatro.",
+     "svar": "bochorno",
+     "exSv": "Jag skämdes hemskt när min mobil ringde på teatern."
+    },
+    {
+     "ex": "El ___ de la tarde me deja sin energía.",
+     "svar": "bochorno",
+     "exSv": "Eftermiddagens kvav värme tar all min energi."
+    },
+    {
+     "ex": "Abrimos las ventanas para quitar el ___.",
+     "svar": "bochorno",
+     "exSv": "Vi öppnade fönstren för att få bort kvavheten."
     }
    ]
   },
@@ -326,6 +431,41 @@
      "ex": "En agosto hubo dos olas de ___.",
      "svar": "calor",
      "exSv": "I augusti var det två värmeböljor."
+    },
+    {
+     "ex": "Durante la ___ de calor cierran los parques.",
+     "svar": "ola",
+     "exSv": "Under värmeböljan stänger de parkerna."
+    },
+    {
+     "ex": "Esta ola de ___ es la peor en años.",
+     "svar": "calor",
+     "exSv": "Den här värmeböljan är den värsta på flera år."
+    },
+    {
+     "ex": "Nos fuimos a la playa para huir de la ___ de calor.",
+     "svar": "ola",
+     "exSv": "Vi åkte till stranden för att fly värmeböljan."
+    },
+    {
+     "ex": "La ___ de calor llega el lunes.",
+     "svar": "ola",
+     "exSv": "Värmeböljan kommer på måndag."
+    },
+    {
+     "ex": "Cada verano hay más ___ de calor.",
+     "svar": "olas",
+     "exSv": "Varje sommar blir det fler värmeböljor."
+    },
+    {
+     "ex": "En plena ola de ___ se rompió el aire acondicionado.",
+     "svar": "calor",
+     "exSv": "Mitt i värmeböljan gick luftkonditioneringen sönder."
+    },
+    {
+     "ex": "Las personas mayores sufren mucho con la ___ de calor.",
+     "svar": "ola",
+     "exSv": "Äldre lider mycket under värmeböljan."
     }
    ]
   },
@@ -406,6 +546,41 @@
      "ex": "Por la tarde se ___ y salió el sol.",
      "svar": "despejó",
      "exSv": "På eftermiddagen klarnade det upp och solen kom fram."
+    },
+    {
+     "ex": "Hoy el cielo está completamente ___.",
+     "svar": "despejado",
+     "exSv": "Idag är himlen helt klar."
+    },
+    {
+     "ex": "Con el cielo ___ se ven las estrellas.",
+     "svar": "despejado",
+     "exSv": "När himlen är klar syns stjärnorna."
+    },
+    {
+     "ex": "Mañana amanecerá ___ en el norte.",
+     "svar": "despejado",
+     "exSv": "I morgon blir det klart väder i norr på morgonen."
+    },
+    {
+     "ex": "Después de la lluvia se ha ___.",
+     "svar": "despejado",
+     "exSv": "Efter regnet har det klarnat upp."
+    },
+    {
+     "ex": "Me tomé un café para ___ la cabeza.",
+     "svar": "despejar",
+     "exSv": "Jag tog en kaffe för att klarna i huvudet."
+    },
+    {
+     "ex": "El fin de semana estará ___ y hará calor.",
+     "svar": "despejado",
+     "exSv": "I helgen blir det klart och varmt."
+    },
+    {
+     "ex": "Un cielo ___ es perfecto para volar.",
+     "svar": "despejado",
+     "exSv": "En klar himmel är perfekt för att flyga."
     }
    ]
   },
@@ -487,6 +662,41 @@
      "ex": "Solo ___, no te vas a mojar.",
      "svar": "chispea",
      "exSv": "Det duggar bara, du blir inte blöt."
+    },
+    {
+     "ex": "Está ___, pero no hace falta paraguas.",
+     "svar": "chispeando",
+     "exSv": "Det duggar, men man behöver inget paraply."
+    },
+    {
+     "ex": "Empezó a ___ cuando salimos del cine.",
+     "svar": "chispear",
+     "exSv": "Det började dugga när vi kom ut från bion."
+    },
+    {
+     "ex": "Solo ___ un poco, vamos andando.",
+     "svar": "chispea",
+     "exSv": "Det duggar bara lite, vi går."
+    },
+    {
+     "ex": "Ayer ___ toda la tarde.",
+     "svar": "chispeó",
+     "exSv": "I går duggade det hela eftermiddagen."
+    },
+    {
+     "ex": "Si ___, nos sentamos dentro.",
+     "svar": "chispea",
+     "exSv": "Om det duggar sätter vi oss inne."
+    },
+    {
+     "ex": "Parece que va a ___.",
+     "svar": "chispear",
+     "exSv": "Det ser ut som att det kommer att dugga."
+    },
+    {
+     "ex": "Estaba ___ y la terraza estaba vacía.",
+     "svar": "chispeando",
+     "exSv": "Det duggade och uteserveringen var tom."
     }
    ]
   },
@@ -568,6 +778,41 @@
      "ex": "La ___ de Guadarrama está a una hora de Madrid.",
      "svar": "sierra",
      "exSv": "Guadarramabergen ligger en timme från Madrid."
+    },
+    {
+     "ex": "En verano la ___ es más fresca que Madrid.",
+     "svar": "sierra",
+     "exSv": "På sommaren är det svalare i bergen än i Madrid."
+    },
+    {
+     "ex": "Mis padres tienen una casa en la ___.",
+     "svar": "sierra",
+     "exSv": "Mina föräldrar har ett hus i bergen."
+    },
+    {
+     "ex": "La ___ Nevada está cerca de Granada.",
+     "svar": "Sierra",
+     "exSv": "Sierra Nevada ligger nära Granada."
+    },
+    {
+     "ex": "Subimos a la ___ para ver la nieve.",
+     "svar": "sierra",
+     "exSv": "Vi åkte upp till bergen för att se snön."
+    },
+    {
+     "ex": "Los domingos la ___ se llena de ciclistas.",
+     "svar": "sierra",
+     "exSv": "På söndagar fylls bergen av cyklister."
+    },
+    {
+     "ex": "Desde aquí se ve la ___ nevada.",
+     "svar": "sierra",
+     "exSv": "Härifrån ser man de snötäckta bergen."
+    },
+    {
+     "ex": "El tren de Cercedilla sube a la ___.",
+     "svar": "sierra",
+     "exSv": "Tåget från Cercedilla går upp i bergen."
     }
    ]
   }

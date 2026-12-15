@@ -79,6 +79,41 @@
      "ex": "¿Has ___ ya la maleta?",
      "svar": "facturado",
      "exSv": "Har du checkat in resväskan än?"
+    },
+    {
+     "ex": "Hay que ___ dos horas antes del vuelo.",
+     "svar": "facturar",
+     "exSv": "Man måste checka in två timmar före flyget."
+    },
+    {
+     "ex": "___ la maleta grande y llevo la pequeña conmigo.",
+     "svar": "Facturo",
+     "exSv": "Jag checkar in den stora väskan och tar den lilla med mig."
+    },
+    {
+     "ex": "Esta aerolínea te cobra por ___.",
+     "svar": "facturar",
+     "exSv": "Det här flygbolaget tar betalt för incheckat bagage."
+    },
+    {
+     "ex": "¿Dónde se ___ para el vuelo a Lima?",
+     "svar": "factura",
+     "exSv": "Var checkar man in till flyget till Lima?"
+    },
+    {
+     "ex": "Ya hemos ___, vamos a tomar un café.",
+     "svar": "facturado",
+     "exSv": "Vi har redan checkat in, vi tar en kaffe."
+    },
+    {
+     "ex": "Si ___ la guitarra, puede romperse.",
+     "svar": "facturas",
+     "exSv": "Om du checkar in gitarren kan den gå sönder."
+    },
+    {
+     "ex": "Mi maleta pesaba demasiado y no la pude ___.",
+     "svar": "facturar",
+     "exSv": "Min väska vägde för mycket och jag kunde inte checka in den."
     }
    ]
   },
@@ -160,6 +195,41 @@
      "ex": "Tenemos una ___ de tres horas en Barcelona.",
      "svar": "escala",
      "exSv": "Vi har en mellanlandning på tre timmar i Barcelona."
+    },
+    {
+     "ex": "El vuelo tiene ___ en Ámsterdam.",
+     "svar": "escala",
+     "exSv": "Flyget mellanlandar i Amsterdam."
+    },
+    {
+     "ex": "Con dos ___ el viaje dura veinte horas.",
+     "svar": "escalas",
+     "exSv": "Med två mellanlandningar tar resan tjugo timmar."
+    },
+    {
+     "ex": "Aprovechamos la ___ para ver Lisboa.",
+     "svar": "escala",
+     "exSv": "Vi passade på att se Lissabon under mellanlandningen."
+    },
+    {
+     "ex": "Es un vuelo directo, sin ___.",
+     "svar": "escalas",
+     "exSv": "Det är ett direktflyg, utan mellanlandningar."
+    },
+    {
+     "ex": "La ___ en Madrid es de solo una hora.",
+     "svar": "escala",
+     "exSv": "Mellanlandningen i Madrid är bara en timme."
+    },
+    {
+     "ex": "Perdimos la conexión porque la ___ era muy corta.",
+     "svar": "escala",
+     "exSv": "Vi missade anslutningen för att mellanlandningen var för kort."
+    },
+    {
+     "ex": "¿Cuántas horas de ___ tienes?",
+     "svar": "escala",
+     "exSv": "Hur många timmars mellanlandning har du?"
     }
    ]
   },
@@ -241,6 +311,41 @@
      "ex": "Si el jueves es fiesta, hacemos ___ el viernes.",
      "svar": "puente",
      "exSv": "Om torsdagen är helgdag tar vi klämdag på fredagen."
+    },
+    {
+     "ex": "Para el ___ de diciembre ya está todo reservado.",
+     "svar": "puente",
+     "exSv": "Till decemberlånghelgen är allt redan bokat."
+    },
+    {
+     "ex": "Este año el ___ de mayo cae en lunes.",
+     "svar": "puente",
+     "exSv": "I år infaller majlånghelgen på en måndag."
+    },
+    {
+     "ex": "¿Qué vais a hacer en el ___?",
+     "svar": "puente",
+     "exSv": "Vad ska ni göra under långhelgen?"
+    },
+    {
+     "ex": "En los ___ hay mucho tráfico en las carreteras.",
+     "svar": "puentes",
+     "exSv": "Under långhelgerna är det mycket trafik på vägarna."
+    },
+    {
+     "ex": "Nos cogimos el ___ para ir a Asturias.",
+     "svar": "puente",
+     "exSv": "Vi tog klämdagen för att åka till Asturien."
+    },
+    {
+     "ex": "Madrid se queda vacía en el ___ de agosto.",
+     "svar": "puente",
+     "exSv": "Madrid blir tomt under långhelgen i augusti."
+    },
+    {
+     "ex": "Si hacemos ___, tenemos cuatro días libres.",
+     "svar": "puente",
+     "exSv": "Om vi tar klämdag har vi fyra lediga dagar."
     }
    ]
   },
@@ -324,6 +429,41 @@
      "ex": "Cogemos el ___ hasta Alcalá.",
      "svar": "cercanías",
      "exSv": "Vi tar pendeln till Alcalá."
+    },
+    {
+     "ex": "El ___ a Guadalajara sale cada media hora.",
+     "svar": "cercanías",
+     "exSv": "Pendeltåget till Guadalajara går varje halvtimme."
+    },
+    {
+     "ex": "Hoy hay huelga de ___.",
+     "svar": "cercanías",
+     "exSv": "Idag är det strejk på pendeltågen."
+    },
+    {
+     "ex": "Vivo en Getafe y voy a trabajar en ___.",
+     "svar": "cercanías",
+     "exSv": "Jag bor i Getafe och åker pendeltåg till jobbet."
+    },
+    {
+     "ex": "Perdí el ___ por un minuto.",
+     "svar": "cercanías",
+     "exSv": "Jag missade pendeltåget med en minut."
+    },
+    {
+     "ex": "El ___ llega a la T4 del aeropuerto.",
+     "svar": "cercanías",
+     "exSv": "Pendeltåget går till terminal 4 på flygplatsen."
+    },
+    {
+     "ex": "El abono transporte vale para metro y ___.",
+     "svar": "cercanías",
+     "exSv": "Månadskortet gäller för tunnelbana och pendeltåg."
+    },
+    {
+     "ex": "Con el ___ tardas veinte minutos al centro.",
+     "svar": "cercanías",
+     "exSv": "Med pendeltåget tar det tjugo minuter till centrum."
     }
    ]
   },
@@ -404,6 +544,41 @@
      "ex": "Este tren es directo, no tienes que ___ transbordo.",
      "svar": "hacer",
      "exSv": "Det här tåget går direkt, du behöver inte byta."
+    },
+    {
+     "ex": "Tienes que hacer ___ en Príncipe Pío.",
+     "svar": "transbordo",
+     "exSv": "Du måste byta på Príncipe Pío."
+    },
+    {
+     "ex": "Odio ___ transbordo con maletas.",
+     "svar": "hacer",
+     "exSv": "Jag hatar att byta med resväskor."
+    },
+    {
+     "ex": "___ transbordo en la línea 6 y llegas en diez minutos.",
+     "svar": "Haz",
+     "exSv": "Byt till linje 6 så är du framme på tio minuter."
+    },
+    {
+     "ex": "Hicimos ___ dos veces para llegar al estadio.",
+     "svar": "transbordo",
+     "exSv": "Vi bytte två gånger för att komma till arenan."
+    },
+    {
+     "ex": "En este viaje no hay que hacer ___.",
+     "svar": "transbordo",
+     "exSv": "På den här resan behöver man inte byta."
+    },
+    {
+     "ex": "Si ___ transbordo en Sol, llegas antes.",
+     "svar": "haces",
+     "exSv": "Om du byter på Sol kommer du fram snabbare."
+    },
+    {
+     "ex": "El ___ en Atocha es muy largo, hay que andar mucho.",
+     "svar": "transbordo",
+     "exSv": "Bytet på Atocha är väldigt långt, man måste gå mycket."
     }
    ]
   },
@@ -485,6 +660,41 @@
      "ex": "Los viernes hay ___ en todas las salidas de Madrid.",
      "svar": "atascos",
      "exSv": "På fredagar är det köer vid alla utfarter från Madrid."
+    },
+    {
+     "ex": "Hay un ___ enorme en la A-6.",
+     "svar": "atasco",
+     "exSv": "Det är en enorm kö på A-6."
+    },
+    {
+     "ex": "Por culpa del ___ llegué una hora tarde.",
+     "svar": "atasco",
+     "exSv": "På grund av trafikstockningen kom jag en timme sent."
+    },
+    {
+     "ex": "A esta hora siempre hay ___ en el centro.",
+     "svar": "atascos",
+     "exSv": "Vid den här tiden är det alltid köer i centrum."
+    },
+    {
+     "ex": "Llevamos una hora en el ___ sin movernos.",
+     "svar": "atasco",
+     "exSv": "Vi har stått en timme i kön utan att röra oss."
+    },
+    {
+     "ex": "Prefiero el metro para evitar ___.",
+     "svar": "atascos",
+     "exSv": "Jag föredrar tunnelbanan för att slippa köer."
+    },
+    {
+     "ex": "Ha habido un accidente y se ha formado un ___.",
+     "svar": "atasco",
+     "exSv": "Det har skett en olycka och det har bildats en kö."
+    },
+    {
+     "ex": "Los ___ de la vuelta de vacaciones son terribles.",
+     "svar": "atascos",
+     "exSv": "Köerna när folk kommer hem från semestern är hemska."
     }
    ]
   },
@@ -566,6 +776,41 @@
      "ex": "He impreso las tarjetas de ___ por si acaso.",
      "svar": "embarque",
      "exSv": "Jag har skrivit ut boardingkorten för säkerhets skull."
+    },
+    {
+     "ex": "Imprime la ___ de embarque antes de ir al aeropuerto.",
+     "svar": "tarjeta",
+     "exSv": "Skriv ut boardingkortet innan du åker till flygplatsen."
+    },
+    {
+     "ex": "No encuentro la tarjeta de ___ en el móvil.",
+     "svar": "embarque",
+     "exSv": "Jag hittar inte boardingkortet i mobilen."
+    },
+    {
+     "ex": "La ___ de embarque indica la puerta y el asiento.",
+     "svar": "tarjeta",
+     "exSv": "Boardingkortet visar gate och plats."
+    },
+    {
+     "ex": "Pasaporte y tarjeta de ___, por favor.",
+     "svar": "embarque",
+     "exSv": "Pass och boardingkort, tack."
+    },
+    {
+     "ex": "Me descargué la ___ de embarque en la app.",
+     "svar": "tarjeta",
+     "exSv": "Jag laddade ner boardingkortet i appen."
+    },
+    {
+     "ex": "Sin ___ de embarque no puedes pasar el control.",
+     "svar": "tarjeta",
+     "exSv": "Utan boardingkort kommer du inte igenom säkerhetskontrollen."
+    },
+    {
+     "ex": "Se me cayó la tarjeta de ___ en el taxi.",
+     "svar": "embarque",
+     "exSv": "Jag tappade boardingkortet i taxin."
     }
    ]
   }

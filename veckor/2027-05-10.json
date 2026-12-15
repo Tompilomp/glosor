@@ -80,6 +80,41 @@
      "ex": "Mi hermana siempre ha sido muy ___.",
      "svar": "empollona",
      "exSv": "Min syster har alltid varit väldigt plugghäst."
+    },
+    {
+     "ex": "Esta semana me toca ___ para las oposiciones.",
+     "svar": "empollar",
+     "exSv": "Den här veckan måste jag plugga till uttagningsproven."
+    },
+    {
+     "ex": "Mi hermano ___ todo el día en la biblioteca.",
+     "svar": "empolla",
+     "exSv": "Min bror pluggar hela dagen på biblioteket."
+    },
+    {
+     "ex": "Si hubiera ___ más, habría aprobado.",
+     "svar": "empollado",
+     "exSv": "Om jag hade pluggat mer hade jag klarat det."
+    },
+    {
+     "ex": "No me gusta ___ la noche antes del examen.",
+     "svar": "empollar",
+     "exSv": "Jag gillar inte att korvplugga kvällen före provet."
+    },
+    {
+     "ex": "Mi compañera de clase era una ___.",
+     "svar": "empollona",
+     "exSv": "Min klasskompis var en plugghäst."
+    },
+    {
+     "ex": "___ vocabulario cada mañana en el metro.",
+     "svar": "Empollo",
+     "exSv": "Jag pluggar glosor varje morgon på tunnelbanan."
+    },
+    {
+     "ex": "Estuvimos ___ hasta las tres de la mañana.",
+     "svar": "empollando",
+     "exSv": "Vi pluggade till tre på natten."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Solo sé ___ el italiano.",
      "svar": "chapurrear",
      "exSv": "Jag kan bara bryta på italienska."
+    },
+    {
+     "ex": "___ un poco de catalán, pero no lo hablo bien.",
+     "svar": "Chapurreo",
+     "exSv": "Jag bryter lite på katalanska, men jag pratar det inte bra."
+    },
+    {
+     "ex": "Los turistas ___ español en el bar.",
+     "svar": "chapurrean",
+     "exSv": "Turisterna pratar knagglig spanska i baren."
+    },
+    {
+     "ex": "Mi abuela ___ francés de cuando vivió en París.",
+     "svar": "chapurrea",
+     "exSv": "Mormor pratar lite knagglig franska från när hon bodde i Paris."
+    },
+    {
+     "ex": "Al principio solo ___ algunas palabras.",
+     "svar": "chapurreaba",
+     "exSv": "I början kunde jag bara stappla fram några ord."
+    },
+    {
+     "ex": "Me da vergüenza ___ delante de nativos.",
+     "svar": "chapurrear",
+     "exSv": "Jag skäms för att prata knaggligt inför infödda."
+    },
+    {
+     "ex": "En Lisboa nos entendimos ___ portugués.",
+     "svar": "chapurreando",
+     "exSv": "I Lissabon förstod vi varandra på knagglig portugisiska."
+    },
+    {
+     "ex": "Mi novio ___ algo de quechua.",
+     "svar": "chapurrea",
+     "exSv": "Min pojkvän pratar lite knagglig quechua."
     }
    ]
   },
@@ -242,6 +312,41 @@
      "ex": "Este año no he ___ ninguna.",
      "svar": "suspendido",
      "exSv": "I år har jag inte blivit underkänd i något ämne."
+    },
+    {
+     "ex": "Si ___ otra vez, no podré seguir.",
+     "svar": "suspendo",
+     "exSv": "Om jag kuggar igen kan jag inte fortsätta."
+    },
+    {
+     "ex": "Mi hermano ha ___ tres asignaturas.",
+     "svar": "suspendido",
+     "exSv": "Min bror har kuggat tre ämnen."
+    },
+    {
+     "ex": "El profesor ___ a media clase.",
+     "svar": "suspendió",
+     "exSv": "Läraren underkände halva klassen."
+    },
+    {
+     "ex": "Tengo miedo de ___ el carnet de conducir.",
+     "svar": "suspender",
+     "exSv": "Jag är rädd att kugga körkortsprovet."
+    },
+    {
+     "ex": "Han ___ el partido por la lluvia.",
+     "svar": "suspendido",
+     "exSv": "De har ställt in matchen på grund av regnet."
+    },
+    {
+     "ex": "No pasa nada por ___, se puede repetir.",
+     "svar": "suspender",
+     "exSv": "Det gör inget om man kuggar, man kan göra om det."
+    },
+    {
+     "ex": "En el cole ___ mates todos los años.",
+     "svar": "suspendía",
+     "exSv": "I skolan kuggade jag matte varje år."
     }
    ]
   },
@@ -323,6 +428,41 @@
      "ex": "Tranquilo, es normal ___ en blanco con los nervios.",
      "svar": "quedarse",
      "exSv": "Lugn, det är normalt att få blackout när man är nervös."
+    },
+    {
+     "ex": "En la presentación me ___ en blanco.",
+     "svar": "quedé",
+     "exSv": "Under presentationen fick jag blackout."
+    },
+    {
+     "ex": "Cuando me pongo nervioso, me ___ en blanco.",
+     "svar": "quedo",
+     "exSv": "När jag blir nervös blir jag helt tom i huvudet."
+    },
+    {
+     "ex": "Se quedó en ___ en la entrevista.",
+     "svar": "blanco",
+     "exSv": "Hon fick blackout under intervjun."
+    },
+    {
+     "ex": "Tranquilo, si te ___ en blanco, respira.",
+     "svar": "quedas",
+     "exSv": "Lugn, om du får blackout, andas."
+    },
+    {
+     "ex": "Me he quedado en ___, ¿qué te iba a decir?",
+     "svar": "blanco",
+     "exSv": "Jag har helt tappat bort mig, vad skulle jag säga?"
+    },
+    {
+     "ex": "El actor se ___ en blanco en el escenario.",
+     "svar": "quedó",
+     "exSv": "Skådespelaren fick blackout på scenen."
+    },
+    {
+     "ex": "No quiero ___ en blanco cuando hable con tus padres.",
+     "svar": "quedarme",
+     "exSv": "Jag vill inte bli helt tom när jag pratar med dina föräldrar."
     }
    ]
   },
@@ -404,6 +544,41 @@
      "ex": "Me pillaron copiando de una ___.",
      "svar": "chuleta",
      "exSv": "De tog mig när jag fuskade från en fusklapp."
+    },
+    {
+     "ex": "Escribió la ___ en el brazo.",
+     "svar": "chuleta",
+     "exSv": "Han skrev fusklappen på armen."
+    },
+    {
+     "ex": "Si te pillan con una ___, suspendes.",
+     "svar": "chuleta",
+     "exSv": "Om de tar dig med en fusklapp blir du underkänd."
+    },
+    {
+     "ex": "Hice ___ pero al final no las usé.",
+     "svar": "chuletas",
+     "exSv": "Jag gjorde fusklappar men använde dem inte till slut."
+    },
+    {
+     "ex": "El profesor encontró la ___ debajo del estuche.",
+     "svar": "chuleta",
+     "exSv": "Läraren hittade fusklappen under pennskrinet."
+    },
+    {
+     "ex": "Me preparé una ___ para el discurso.",
+     "svar": "chuleta",
+     "exSv": "Jag förberedde en lapp med stödord till talet."
+    },
+    {
+     "ex": "Hacer la ___ ya es una forma de estudiar.",
+     "svar": "chuleta",
+     "exSv": "Att göra fusklappen är redan ett sätt att plugga."
+    },
+    {
+     "ex": "Hoy las ___ se esconden en el móvil.",
+     "svar": "chuletas",
+     "exSv": "Nuförtiden göms fusklapparna i mobilen."
     }
    ]
   },
@@ -485,6 +660,41 @@
      "ex": "¡Qué metedura de ___! Le pregunté si estaba embarazada.",
      "svar": "pata",
      "exSv": "Vilken tabbe! Jag frågade om hon var gravid."
+    },
+    {
+     "ex": "He ___ la pata con el regalo, no le ha gustado.",
+     "svar": "metido",
+     "exSv": "Jag har klantat till det med presenten, hon gillade den inte."
+    },
+    {
+     "ex": "Siempre ___ la pata cuando hablo de política.",
+     "svar": "meto",
+     "exSv": "Jag trampar alltid i klaveret när jag pratar politik."
+    },
+    {
+     "ex": "___ la pata y le conté la sorpresa.",
+     "svar": "Metí",
+     "exSv": "Jag gjorde bort mig och berättade om överraskningen."
+    },
+    {
+     "ex": "No ___ la pata delante de mis suegros, por favor.",
+     "svar": "metas",
+     "exSv": "Gör inte bort dig inför mina svärföräldrar, snälla."
+    },
+    {
+     "ex": "Todos metemos la ___ alguna vez.",
+     "svar": "pata",
+     "exSv": "Alla trampar i klaveret någon gång."
+    },
+    {
+     "ex": "Mi amigo ___ la pata y llamó a mi novia por el nombre de mi ex.",
+     "svar": "metió",
+     "exSv": "Min kompis klantade till det och kallade min flickvän vid mitt ex namn."
+    },
+    {
+     "ex": "Lo siento, he metido la ___.",
+     "svar": "pata",
+     "exSv": "Förlåt, jag har gjort bort mig."
     }
    ]
   },
@@ -566,6 +776,41 @@
      "ex": "Tu abuelo ___ por los codos.",
      "svar": "habla",
      "exSv": "Din farfar pratar oavbrutet."
+    },
+    {
+     "ex": "Mi abuela ___ por los codos por teléfono.",
+     "svar": "habla",
+     "exSv": "Mormor pratar oavbrutet i telefon."
+    },
+    {
+     "ex": "En el viaje, el taxista hablaba por los ___.",
+     "svar": "codos",
+     "exSv": "Under resan pratade taxichauffören oavbrutet."
+    },
+    {
+     "ex": "Mi sobrina ___ por los codos desde los dos años.",
+     "svar": "habla",
+     "exSv": "Min brorsdotter har pratat i ett sedan hon var två år."
+    },
+    {
+     "ex": "Cuando bebo, ___ por los codos.",
+     "svar": "hablo",
+     "exSv": "När jag dricker pratar jag hål i huvudet på folk."
+    },
+    {
+     "ex": "Las dos se pasaron la tarde ___ por los codos.",
+     "svar": "hablando",
+     "exSv": "De båda satt och pratade oavbrutet hela eftermiddagen."
+    },
+    {
+     "ex": "No es tímido, al contrario, habla por los ___.",
+     "svar": "codos",
+     "exSv": "Han är inte blyg, tvärtom, han pratar i ett."
+    },
+    {
+     "ex": "Mi compañero de piso ___ por los codos por las mañanas.",
+     "svar": "habla",
+     "exSv": "Min rumskamrat pratar oavbrutet på morgnarna."
     }
    ]
   }

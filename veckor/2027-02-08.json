@@ -81,6 +81,41 @@
      "ex": "¿Estás ___ con la camarera?",
      "svar": "ligando",
      "exSv": "Flörtar du med servitrisen?"
+    },
+    {
+     "ex": "Mi primo siempre intenta ___ en las bodas.",
+     "svar": "ligar",
+     "exSv": "Min kusin försöker alltid ragga på bröllop."
+    },
+    {
+     "ex": "Ayer ___ con un chico muy majo.",
+     "svar": "ligué",
+     "exSv": "I går flörtade jag med en väldigt trevlig kille."
+    },
+    {
+     "ex": "Las apps para ___ no me gustan.",
+     "svar": "ligar",
+     "exSv": "Jag gillar inte dejtingappar."
+    },
+    {
+     "ex": "¿___ mucho cuando estabas soltero?",
+     "svar": "Ligabas",
+     "exSv": "Raggade du mycket när du var singel?"
+    },
+    {
+     "ex": "Mi amiga ___ con todo el mundo.",
+     "svar": "liga",
+     "exSv": "Min väninna flörtar med alla."
+    },
+    {
+     "ex": "Fuimos al garito para ___, pero no había nadie.",
+     "svar": "ligar",
+     "exSv": "Vi gick till baren för att ragga, men det var ingen där."
+    },
+    {
+     "ex": "Se le da fatal ___, se pone muy nervioso.",
+     "svar": "ligar",
+     "exSv": "Han är urdålig på att flörta, han blir så nervös."
     }
    ]
   },
@@ -162,6 +197,41 @@
      "ex": "Le estuve ___ los tejos toda la noche y nada.",
      "svar": "tirando",
      "exSv": "Jag stötte på henne hela kvällen och inget hände."
+    },
+    {
+     "ex": "El camarero te estaba ___ los tejos.",
+     "svar": "tirando",
+     "exSv": "Servitören stötte på dig."
+    },
+    {
+     "ex": "¿Me estás tirando los ___?",
+     "svar": "tejos",
+     "exSv": "Stöter du på mig?"
+    },
+    {
+     "ex": "Le ___ los tejos a mi hermana en la fiesta.",
+     "svar": "tiró",
+     "exSv": "Han stötte på min syster på festen."
+    },
+    {
+     "ex": "No le tires los ___ a mi novia.",
+     "svar": "tejos",
+     "exSv": "Stöt inte på min flickvän."
+    },
+    {
+     "ex": "Me ha ___ los tejos por WhatsApp.",
+     "svar": "tirado",
+     "exSv": "Han har stött på mig via WhatsApp."
+    },
+    {
+     "ex": "Siempre ___ los tejos a las chicas del gimnasio.",
+     "svar": "tira",
+     "exSv": "Han stöter alltid på tjejerna på gymmet."
+    },
+    {
+     "ex": "No sé si me está tirando los ___ o si es simpático.",
+     "svar": "tejos",
+     "exSv": "Jag vet inte om han stöter på mig eller bara är trevlig."
     }
    ]
   },
@@ -243,6 +313,41 @@
      "ex": "Se nota que estás ___ por él.",
      "svar": "colada",
      "exSv": "Man märker att du är förälskad i honom."
+    },
+    {
+     "ex": "Estoy ___ por ti desde que te conocí.",
+     "svar": "colado",
+     "exSv": "Jag har varit kär i dig sedan jag träffade dig."
+    },
+    {
+     "ex": "Mi amiga está ___ por su vecino.",
+     "svar": "colada",
+     "exSv": "Min väninna är kär i sin granne."
+    },
+    {
+     "ex": "Se nota que está ___ por ella.",
+     "svar": "colado",
+     "exSv": "Man märker att han är kär i henne."
+    },
+    {
+     "ex": "En el instituto estaba ___ por mi profesora de inglés.",
+     "svar": "colado",
+     "exSv": "På gymnasiet var jag kär i min engelsklärare."
+    },
+    {
+     "ex": "Las dos están ___ por el mismo chico.",
+     "svar": "coladas",
+     "exSv": "Båda är kära i samma kille."
+    },
+    {
+     "ex": "¿Estás ___ por alguien?",
+     "svar": "colado",
+     "exSv": "Är du kär i någon?"
+    },
+    {
+     "ex": "Estoy completamente ___ por mi novia.",
+     "svar": "colado",
+     "exSv": "Jag är helt kär i min flickvän."
     }
    ]
   },
@@ -324,6 +429,41 @@
      "ex": "¿Crees en la ___ naranja?",
      "svar": "media",
      "exSv": "Tror du på själsfränder?"
+    },
+    {
+     "ex": "Mis padres dicen que son la media ___ el uno del otro.",
+     "svar": "naranja",
+     "exSv": "Mina föräldrar säger att de är varandras andra hälft."
+    },
+    {
+     "ex": "¿Has encontrado ya a tu ___ naranja?",
+     "svar": "media",
+     "exSv": "Har du hittat din andra hälft än?"
+    },
+    {
+     "ex": "Te presento a mi ___ naranja.",
+     "svar": "media",
+     "exSv": "Får jag presentera min bättre hälft."
+    },
+    {
+     "ex": "No creo en la ___ naranja, creo en el amor.",
+     "svar": "media",
+     "exSv": "Jag tror inte på själsfränder, jag tror på kärleken."
+    },
+    {
+     "ex": "Dicen que en algún sitio está tu media ___.",
+     "svar": "naranja",
+     "exSv": "Man säger att din andra hälft finns någonstans."
+    },
+    {
+     "ex": "Eres mi media ___ y mi mejor amiga.",
+     "svar": "naranja",
+     "exSv": "Du är min andra hälft och min bästa vän."
+    },
+    {
+     "ex": "Encontró a su ___ naranja en un viaje a Perú.",
+     "svar": "media",
+     "exSv": "Han hittade sin själsfrände på en resa till Peru."
     }
    ]
   },
@@ -404,6 +544,41 @@
      "ex": "Te quiero, ___.",
      "svar": "cari",
      "exSv": "Jag älskar dig, älskling."
+    },
+    {
+     "ex": "___, ¿has visto mis llaves?",
+     "svar": "Cari",
+     "exSv": "Älskling, har du sett mina nycklar?"
+    },
+    {
+     "ex": "Buenos días, ___.",
+     "svar": "cari",
+     "exSv": "God morgon, älskling."
+    },
+    {
+     "ex": "¿Qué tal el día, ___?",
+     "svar": "cari",
+     "exSv": "Hur var dagen, älskling?"
+    },
+    {
+     "ex": "___, llego en cinco minutos.",
+     "svar": "Cari",
+     "exSv": "Älskling, jag är där om fem minuter."
+    },
+    {
+     "ex": "Gracias, ___, eres un sol.",
+     "svar": "cari",
+     "exSv": "Tack, älskling, du är en ängel."
+    },
+    {
+     "ex": "___, no te enfades, era broma.",
+     "svar": "Cari",
+     "exSv": "Älskling, bli inte arg, det var ett skämt."
+    },
+    {
+     "ex": "¿Pedimos una pizza, ___?",
+     "svar": "cari",
+     "exSv": "Ska vi beställa en pizza, älskling?"
     }
    ]
   },
@@ -485,6 +660,41 @@
      "ex": "No seas ___, solo es un compañero.",
      "svar": "celoso",
      "exSv": "Var inte svartsjuk, det är bara en kollega."
+    },
+    {
+     "ex": "Los ___ destruyen las relaciones.",
+     "svar": "celos",
+     "exSv": "Svartsjuka förstör relationer."
+    },
+    {
+     "ex": "Me dan ___ cuando hablas con tu ex.",
+     "svar": "celos",
+     "exSv": "Jag blir svartsjuk när du pratar med ditt ex."
+    },
+    {
+     "ex": "Está ___ porque su novia sale con amigos.",
+     "svar": "celoso",
+     "exSv": "Han är svartsjuk för att hans flickvän går ut med vänner."
+    },
+    {
+     "ex": "Mi hermano pequeño tiene ___ del bebé.",
+     "svar": "celos",
+     "exSv": "Min lillebror är svartsjuk på bebisen."
+    },
+    {
+     "ex": "No es amor, son ___.",
+     "svar": "celos",
+     "exSv": "Det är inte kärlek, det är svartsjuka."
+    },
+    {
+     "ex": "Mi perro tiene ___ del gato.",
+     "svar": "celos",
+     "exSv": "Min hund är svartsjuk på katten."
+    },
+    {
+     "ex": "Ella es muy ___, revisa mi móvil.",
+     "svar": "celosa",
+     "exSv": "Hon är väldigt svartsjuk, hon går igenom min mobil."
     }
    ]
   },
@@ -566,6 +776,41 @@
      "ex": "¿Me has ___ de menos?",
      "svar": "echado",
      "exSv": "Har du saknat mig?"
+    },
+    {
+     "ex": "Te ___ de menos cada día.",
+     "svar": "echo",
+     "exSv": "Jag saknar dig varje dag."
+    },
+    {
+     "ex": "Echo de ___ la comida de mi madre.",
+     "svar": "menos",
+     "exSv": "Jag saknar mammas mat."
+    },
+    {
+     "ex": "Mi novia ___ de menos a su familia de Perú.",
+     "svar": "echa",
+     "exSv": "Min flickvän saknar sin familj i Peru."
+    },
+    {
+     "ex": "Cuando vivía fuera, ___ de menos el jamón.",
+     "svar": "echaba",
+     "exSv": "När jag bodde utomlands saknade jag skinkan."
+    },
+    {
+     "ex": "¿Me vas a ___ de menos?",
+     "svar": "echar",
+     "exSv": "Kommer du att sakna mig?"
+    },
+    {
+     "ex": "Os ___ mucho de menos en la cena.",
+     "svar": "echamos",
+     "exSv": "Vi saknade er mycket på middagen."
+    },
+    {
+     "ex": "No ___ de menos el frío de Suecia.",
+     "svar": "echo",
+     "exSv": "Jag saknar inte kylan i Sverige."
     }
    ]
   }

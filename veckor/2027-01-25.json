@@ -80,6 +80,41 @@
      "ex": "Ya no tengo edad para salir de ___ hasta las seis.",
      "svar": "marcha",
      "exSv": "Jag är för gammal för att festa till klockan sex."
+    },
+    {
+     "ex": "Los jueves los estudiantes ___ de marcha.",
+     "svar": "salen",
+     "exSv": "På torsdagar går studenterna ut och festar."
+    },
+    {
+     "ex": "Anoche salimos de ___ y volvimos a las siete.",
+     "svar": "marcha",
+     "exSv": "I går kväll gick vi ut och festade och kom hem klockan sju."
+    },
+    {
+     "ex": "¿Te apetece ___ de marcha este finde?",
+     "svar": "salir",
+     "exSv": "Har du lust att gå ut och festa i helgen?"
+    },
+    {
+     "ex": "Desde que tengo hijos no ___ de marcha.",
+     "svar": "salgo",
+     "exSv": "Sedan jag fick barn går jag inte ut och festar."
+    },
+    {
+     "ex": "En Madrid se sale de ___ muy tarde.",
+     "svar": "marcha",
+     "exSv": "I Madrid går man ut och festar väldigt sent."
+    },
+    {
+     "ex": "Mi hermana ___ de marcha todos los sábados.",
+     "svar": "sale",
+     "exSv": "Min syster går ut och festar varje lördag."
+    },
+    {
+     "ex": "Cuando era joven ___ de marcha hasta el amanecer.",
+     "svar": "salía",
+     "exSv": "När jag var ung festade jag till gryningen."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "He ___ con Laura en la puerta del cine.",
      "svar": "quedado",
      "exSv": "Jag har bestämt träff med Laura vid bioingången."
+    },
+    {
+     "ex": "___ a las ocho en la puerta del metro.",
+     "svar": "Quedamos",
+     "exSv": "Vi ses klockan åtta vid tunnelbaneingången."
+    },
+    {
+     "ex": "Hoy no puedo, ya he ___ con mis padres.",
+     "svar": "quedado",
+     "exSv": "Idag kan jag inte, jag har redan bestämt träff med mina föräldrar."
+    },
+    {
+     "ex": "¿Dónde ___ para ir al concierto?",
+     "svar": "quedamos",
+     "exSv": "Var ska vi ses för att gå på konserten?"
+    },
+    {
+     "ex": "Mi hermana ___ con su novio todos los viernes.",
+     "svar": "queda",
+     "exSv": "Min syster träffar sin pojkvän varje fredag."
+    },
+    {
+     "ex": "Vamos a ___ un día para tomar un café.",
+     "svar": "quedar",
+     "exSv": "Vi ska träffas någon dag och ta en kaffe."
+    },
+    {
+     "ex": "Ayer ___ con unos amigos en el Retiro.",
+     "svar": "quedé",
+     "exSv": "I går träffade jag några vänner i Retiro."
+    },
+    {
+     "ex": "¿___ mañana para comer?",
+     "svar": "Quedamos",
+     "exSv": "Ska vi ses i morgon och äta lunch?"
     }
    ]
   },
@@ -242,6 +312,41 @@
      "ex": "Este plan no me ___ nada.",
      "svar": "mola",
      "exSv": "Den här planen gillar jag inte alls."
+    },
+    {
+     "ex": "¡Cómo ___ este sitio!",
+     "svar": "mola",
+     "exSv": "Vad coolt det här stället är!"
+    },
+    {
+     "ex": "Me ___ mucho tu chaqueta nueva.",
+     "svar": "mola",
+     "exSv": "Jag gillar verkligen din nya jacka."
+    },
+    {
+     "ex": "A mi sobrino le ___ los dinosaurios.",
+     "svar": "molan",
+     "exSv": "Min brorson älskar dinosaurier."
+    },
+    {
+     "ex": "El concierto ___ un montón.",
+     "svar": "moló",
+     "exSv": "Konserten var jättecool."
+    },
+    {
+     "ex": "No me ___ nada madrugar.",
+     "svar": "mola",
+     "exSv": "Jag gillar inte alls att gå upp tidigt."
+    },
+    {
+     "ex": "¿Te ___ el plan de ir a la sierra?",
+     "svar": "mola",
+     "exSv": "Gillar du planen att åka till bergen?"
+    },
+    {
+     "ex": "Antes me ___ el reguetón, ahora no tanto.",
+     "svar": "molaba",
+     "exSv": "Förut gillade jag reggaeton, nu inte lika mycket."
     }
    ]
   },
@@ -323,6 +428,41 @@
      "ex": "Vamos a otro ___, aquí no se puede ni hablar.",
      "svar": "garito",
      "exSv": "Vi går till ett annat ställe, här kan man inte ens prata."
+    },
+    {
+     "ex": "Conocí a mi novia en un ___ de Lavapiés.",
+     "svar": "garito",
+     "exSv": "Jag träffade min flickvän på en bar i Lavapiés."
+    },
+    {
+     "ex": "Este ___ tiene las mejores copas de la zona.",
+     "svar": "garito",
+     "exSv": "Det här stället har de bästa drinkarna i området."
+    },
+    {
+     "ex": "Han cerrado mi ___ favorito.",
+     "svar": "garito",
+     "exSv": "De har stängt mitt favoritställe."
+    },
+    {
+     "ex": "Fuimos de garito en ___ toda la noche.",
+     "svar": "garito",
+     "exSv": "Vi gick från ställe till ställe hela natten."
+    },
+    {
+     "ex": "Es un ___ pequeño pero con mucho ambiente.",
+     "svar": "garito",
+     "exSv": "Det är ett litet ställe men med mycket stämning."
+    },
+    {
+     "ex": "En ese ___ ponen música de los ochenta.",
+     "svar": "garito",
+     "exSv": "På det stället spelar de åttiotalsmusik."
+    },
+    {
+     "ex": "Malasaña está lleno de ___.",
+     "svar": "garitos",
+     "exSv": "Malasaña är fullt av barer."
     }
    ]
   },
@@ -404,6 +544,41 @@
      "ex": "Después del vermú ya iba ___.",
      "svar": "piripi",
      "exSv": "Efter vermouthen var jag redan lite berusad."
+    },
+    {
+     "ex": "Con una cerveza ya voy ___.",
+     "svar": "piripi",
+     "exSv": "Med en öl är jag redan lite berusad."
+    },
+    {
+     "ex": "Mi abuela se puso ___ con el cava en Nochevieja.",
+     "svar": "piripi",
+     "exSv": "Mormor blev lite glad av cavan på nyårsafton."
+    },
+    {
+     "ex": "Iba un poco ___ y no paraba de reírse.",
+     "svar": "piripi",
+     "exSv": "Hon var lite på lyset och kunde inte sluta skratta."
+    },
+    {
+     "ex": "No conduzcas, que vas ___.",
+     "svar": "piripi",
+     "exSv": "Kör inte, du är lite berusad."
+    },
+    {
+     "ex": "Después de la cena todos ___ piripi.",
+     "svar": "íbamos",
+     "exSv": "Efter middagen var vi alla lite glada."
+    },
+    {
+     "ex": "Estoy un poco ___, mejor pido agua.",
+     "svar": "piripi",
+     "exSv": "Jag är lite på lyset, bäst att jag beställer vatten."
+    },
+    {
+     "ex": "Mi tío se pone ___ en todas las bodas.",
+     "svar": "piripi",
+     "exSv": "Min farbror blir lite berusad på alla bröllop."
     }
    ]
   },
@@ -486,6 +661,41 @@
      "ex": "No me des ___, que te espero en la puerta.",
      "svar": "plantón",
      "exSv": "Låt mig inte vänta förgäves, jag väntar på dig vid porten."
+    },
+    {
+     "ex": "Mi cita me dio ___ y me quedé solo en el bar.",
+     "svar": "plantón",
+     "exSv": "Min dejt dök inte upp och jag satt ensam kvar i baren."
+    },
+    {
+     "ex": "Me han ___ plantón dos veces esta semana.",
+     "svar": "dado",
+     "exSv": "Jag har blivit ståndad två gånger den här veckan."
+    },
+    {
+     "ex": "Si me ___ plantón otra vez, no quedo más contigo.",
+     "svar": "das",
+     "exSv": "Om du inte dyker upp igen träffar jag dig inte mer."
+    },
+    {
+     "ex": "Le dio ___ a su jefe en la reunión.",
+     "svar": "plantón",
+     "exSv": "Han dök inte upp till mötet med sin chef."
+    },
+    {
+     "ex": "No me gusta ___ plantón a nadie.",
+     "svar": "dar",
+     "exSv": "Jag gillar inte att låta någon vänta förgäves."
+    },
+    {
+     "ex": "Esperé una hora; me ___ plantón.",
+     "svar": "dieron",
+     "exSv": "Jag väntade en timme; de dök aldrig upp."
+    },
+    {
+     "ex": "¿Te ha dado ___ otra vez?",
+     "svar": "plantón",
+     "exSv": "Har han ståndat dig igen?"
     }
    ]
   },
@@ -567,6 +777,41 @@
      "ex": "La cena la ___ a escote, salimos a veinte euros.",
      "svar": "pagamos",
      "exSv": "Vi delade middagen lika, det blev tjugo euro var."
+    },
+    {
+     "ex": "Siempre ___ a escote con mis amigos.",
+     "svar": "pagamos",
+     "exSv": "Jag och mina vänner delar alltid lika på notan."
+    },
+    {
+     "ex": "Si pagamos a ___, son quince euros cada uno.",
+     "svar": "escote",
+     "exSv": "Om vi delar lika blir det femton euro var."
+    },
+    {
+     "ex": "El regalo de la jefa lo ___ a escote.",
+     "svar": "pagamos",
+     "exSv": "Vi delade lika på chefens present."
+    },
+    {
+     "ex": "¿Cómo lo hacemos, ___ a escote?",
+     "svar": "pagamos",
+     "exSv": "Hur gör vi, delar vi lika?"
+    },
+    {
+     "ex": "En España es normal ___ a escote.",
+     "svar": "pagar",
+     "exSv": "I Spanien är det vanligt att dela lika på notan."
+    },
+    {
+     "ex": "El piso de la playa lo alquilamos a ___.",
+     "svar": "escote",
+     "exSv": "Strandlägenheten hyrde vi och delade lika på."
+    },
+    {
+     "ex": "No me parece justo ___ a escote si yo no he bebido.",
+     "svar": "pagar",
+     "exSv": "Jag tycker inte det är rättvist att dela lika om jag inte har druckit."
     }
    ]
   }

@@ -80,6 +80,41 @@
      "ex": "¿Has puesto la ___? No me queda ropa limpia.",
      "svar": "lavadora",
      "exSv": "Har du kört tvätten? Jag har inga rena kläder kvar."
+    },
+    {
+     "ex": "Esta noche ___ una lavadora de ropa blanca.",
+     "svar": "pongo",
+     "exSv": "I kväll kör jag en tvätt med vittvätt."
+    },
+    {
+     "ex": "No pongas la ___ ahora, que es más cara la luz.",
+     "svar": "lavadora",
+     "exSv": "Kör inte tvätten nu, elen är dyrare."
+    },
+    {
+     "ex": "¿Cuántas lavadoras ___ a la semana?",
+     "svar": "pones",
+     "exSv": "Hur många tvättar kör du i veckan?"
+    },
+    {
+     "ex": "He ___ una lavadora y se me ha olvidado tenderla.",
+     "svar": "puesto",
+     "exSv": "Jag har kört en tvätt och glömt att hänga den."
+    },
+    {
+     "ex": "Mi compañero de piso nunca ___ la lavadora.",
+     "svar": "pone",
+     "exSv": "Min rumskamrat kör aldrig tvätten."
+    },
+    {
+     "ex": "¿Me ___ una lavadora con mis vaqueros?",
+     "svar": "pones",
+     "exSv": "Kan du köra en tvätt med mina jeans?"
+    },
+    {
+     "ex": "Voy a poner una ___ con las sábanas.",
+     "svar": "lavadora",
+     "exSv": "Jag ska köra en tvätt med lakanen."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Ya he ___ la ropa, ahora te toca a ti recogerla.",
      "svar": "tendido",
      "exSv": "Jag har redan hängt tvätten, nu är det din tur att ta in den."
+    },
+    {
+     "ex": "En verano la ropa se seca muy rápido al ___.",
+     "svar": "tenderla",
+     "exSv": "På sommaren torkar tvätten jättefort när man hänger den."
+    },
+    {
+     "ex": "Mi vecina ___ la ropa en el patio.",
+     "svar": "tiende",
+     "exSv": "Min granne hänger tvätten på gården."
+    },
+    {
+     "ex": "¿Has ___ la ropa? Va a llover.",
+     "svar": "tendido",
+     "exSv": "Har du hängt tvätten? Det kommer att regna."
+    },
+    {
+     "ex": "No me gusta ___ la ropa en el salón.",
+     "svar": "tender",
+     "exSv": "Jag gillar inte att hänga tvätten i vardagsrummet."
+    },
+    {
+     "ex": "Cuando termine la lavadora, ___ la ropa tú.",
+     "svar": "tiende",
+     "exSv": "När tvättmaskinen är klar får du hänga tvätten."
+    },
+    {
+     "ex": "Ayer ___ la ropa y se me voló una camiseta.",
+     "svar": "tendí",
+     "exSv": "I går hängde jag tvätten och en t-shirt blåste iväg."
+    },
+    {
+     "ex": "En Madrid mucha gente tiende la ___ en la ventana.",
+     "svar": "ropa",
+     "exSv": "I Madrid hänger många tvätten utanför fönstret."
     }
    ]
   },
@@ -241,6 +311,41 @@
      "ex": "Acabo de ___ el suelo, no pises.",
      "svar": "fregar",
      "exSv": "Jag har precis skurat golvet, gå inte där."
+    },
+    {
+     "ex": "Odio ___ las sartenes.",
+     "svar": "fregar",
+     "exSv": "Jag hatar att diska stekpannor."
+    },
+    {
+     "ex": "¿Quién ___ hoy? Yo lo hice ayer.",
+     "svar": "friega",
+     "exSv": "Vem diskar idag? Jag gjorde det i går."
+    },
+    {
+     "ex": "He ___ los platos, pero no los he secado.",
+     "svar": "fregado",
+     "exSv": "Jag har diskat tallrikarna men inte torkat dem."
+    },
+    {
+     "ex": "Mi abuela ___ el suelo todos los días.",
+     "svar": "friega",
+     "exSv": "Mormor skurar golvet varje dag."
+    },
+    {
+     "ex": "Deja los vasos, que ahora los ___ yo.",
+     "svar": "friego",
+     "exSv": "Låt glasen stå, jag diskar dem nu."
+    },
+    {
+     "ex": "Tenemos lavavajillas, así que no hace falta ___.",
+     "svar": "fregar",
+     "exSv": "Vi har diskmaskin, så man behöver inte diska."
+    },
+    {
+     "ex": "Cuando vivía solo, ___ una vez a la semana.",
+     "svar": "fregaba",
+     "exSv": "När jag bodde ensam diskade jag en gång i veckan."
     }
    ]
   },
@@ -322,6 +427,41 @@
      "ex": "El piso viene con plaza de garaje y ___.",
      "svar": "trastero",
      "exSv": "Lägenheten har parkeringsplats och förråd."
+    },
+    {
+     "ex": "Bajo al ___ a por las cajas de la mudanza.",
+     "svar": "trastero",
+     "exSv": "Jag går ner till förrådet och hämtar flyttkartongerna."
+    },
+    {
+     "ex": "El ___ está lleno de cosas que no usamos.",
+     "svar": "trastero",
+     "exSv": "Förrådet är fullt av saker vi inte använder."
+    },
+    {
+     "ex": "Guarda la maleta en el ___.",
+     "svar": "trastero",
+     "exSv": "Lägg resväskan i förrådet."
+    },
+    {
+     "ex": "Alquilamos un ___ porque el piso es muy pequeño.",
+     "svar": "trastero",
+     "exSv": "Vi hyr ett förråd eftersom lägenheten är så liten."
+    },
+    {
+     "ex": "Tengo que ordenar el ___ este fin de semana.",
+     "svar": "trastero",
+     "exSv": "Jag måste städa förrådet i helgen."
+    },
+    {
+     "ex": "Las llaves del ___ están en el cajón.",
+     "svar": "trastero",
+     "exSv": "Nycklarna till förrådet ligger i lådan."
+    },
+    {
+     "ex": "Mi padre pasa horas en el ___ buscando herramientas.",
+     "svar": "trastero",
+     "exSv": "Pappa tillbringar timmar i förrådet och letar efter verktyg."
     }
    ]
   },
@@ -403,6 +543,41 @@
      "ex": "No me hagas una ___, que lo quiero bien hecho.",
      "svar": "chapuza",
      "exSv": "Gör inget slarvjobb, jag vill ha det ordentligt gjort."
+    },
+    {
+     "ex": "¡Vaya ___ de pintura! Se ven las manchas.",
+     "svar": "chapuza",
+     "exSv": "Vilket slarvigt målningsjobb! Fläckarna syns."
+    },
+    {
+     "ex": "El electricista hizo una ___ y ahora no funciona el enchufe.",
+     "svar": "chapuza",
+     "exSv": "Elektrikern gjorde ett fuskjobb och nu fungerar inte uttaget."
+    },
+    {
+     "ex": "Esto es una ___, hay que hacerlo otra vez.",
+     "svar": "chapuza",
+     "exSv": "Det här är slarv, det måste göras om."
+    },
+    {
+     "ex": "Mi cuñado hace ___ los fines de semana para ganar algo.",
+     "svar": "chapuzas",
+     "exSv": "Min svåger gör småjobb på helgerna för att tjäna lite."
+    },
+    {
+     "ex": "No quiero ___ en mi casa nueva.",
+     "svar": "chapuzas",
+     "exSv": "Jag vill inte ha några fuskbyggen i mitt nya hus."
+    },
+    {
+     "ex": "Lo arreglé con cinta adhesiva, una ___, lo sé.",
+     "svar": "chapuza",
+     "exSv": "Jag lagade det med tejp, ett fuskjobb, jag vet."
+    },
+    {
+     "ex": "La reforma del baño fue una ___ total.",
+     "svar": "chapuza",
+     "exSv": "Badrumsrenoveringen var ett totalt fuskjobb."
     }
    ]
   },
@@ -484,6 +659,41 @@
      "ex": "Mi ___ es muy maja, siempre arregla todo rápido.",
      "svar": "casera",
      "exSv": "Min hyresvärd är väldigt trevlig, hon fixar alltid allt snabbt."
+    },
+    {
+     "ex": "El ___ no nos devuelve la fianza.",
+     "svar": "casero",
+     "exSv": "Hyresvärden ger inte tillbaka depositionen."
+    },
+    {
+     "ex": "Mi ___ vive en el piso de abajo.",
+     "svar": "casero",
+     "exSv": "Min hyresvärd bor i lägenheten under."
+    },
+    {
+     "ex": "Tengo que llamar al ___ porque se ha roto la caldera.",
+     "svar": "casero",
+     "exSv": "Jag måste ringa hyresvärden för pannan har gått sönder."
+    },
+    {
+     "ex": "Los ___ de Madrid piden muchos requisitos.",
+     "svar": "caseros",
+     "exSv": "Hyresvärdarna i Madrid ställer många krav."
+    },
+    {
+     "ex": "La ___ nos ha dejado tener perro.",
+     "svar": "casera",
+     "exSv": "Hyresvärden har låtit oss ha hund."
+    },
+    {
+     "ex": "Le pagamos el alquiler al ___ por transferencia.",
+     "svar": "casero",
+     "exSv": "Vi betalar hyran till hyresvärden via överföring."
+    },
+    {
+     "ex": "El ___ quiere vender el piso.",
+     "svar": "casero",
+     "exSv": "Hyresvärden vill sälja lägenheten."
     }
    ]
   },
@@ -566,6 +776,41 @@
      "ex": "¿Te gustaría ___ piso con tu hermano?",
      "svar": "compartir",
      "exSv": "Skulle du vilja dela lägenhet med din bror?"
+    },
+    {
+     "ex": "Comparto ___ con dos estudiantes italianos.",
+     "svar": "piso",
+     "exSv": "Jag delar lägenhet med två italienska studenter."
+    },
+    {
+     "ex": "___ piso es más barato que vivir solo.",
+     "svar": "Compartir",
+     "exSv": "Att dela lägenhet är billigare än att bo ensam."
+    },
+    {
+     "ex": "Mi hermana ___ piso con su mejor amiga.",
+     "svar": "comparte",
+     "exSv": "Min syster delar lägenhet med sin bästa vän."
+    },
+    {
+     "ex": "Cuando ___ piso, siempre había peleas por la limpieza.",
+     "svar": "compartía",
+     "exSv": "När jag delade lägenhet var det alltid bråk om städningen."
+    },
+    {
+     "ex": "No quiero volver a ___ piso nunca más.",
+     "svar": "compartir",
+     "exSv": "Jag vill aldrig dela lägenhet igen."
+    },
+    {
+     "ex": "Busco gente para compartir ___ en Lavapiés.",
+     "svar": "piso",
+     "exSv": "Jag söker folk att dela lägenhet med i Lavapiés."
+    },
+    {
+     "ex": "Hemos ___ piso durante cinco años.",
+     "svar": "compartido",
+     "exSv": "Vi har delat lägenhet i fem år."
     }
    ]
   }

@@ -80,6 +80,41 @@
      "ex": "Siempre voy con el ___ justo a todas partes.",
      "svar": "tiempo",
      "exSv": "Jag är alltid sent ute överallt."
+    },
+    {
+     "ex": "Sal ya, que ___ con el tiempo justo.",
+     "svar": "vas",
+     "exSv": "Gå nu, du har ont om tid."
+    },
+    {
+     "ex": "Siempre llego con el tiempo ___ al aeropuerto.",
+     "svar": "justo",
+     "exSv": "Jag kommer alltid till flygplatsen i sista stund."
+    },
+    {
+     "ex": "No paramos a comer, vamos con el ___ justo.",
+     "svar": "tiempo",
+     "exSv": "Vi stannar inte och äter, vi har ont om tid."
+    },
+    {
+     "ex": "Íbamos con el tiempo ___ y perdimos el tren.",
+     "svar": "justo",
+     "exSv": "Vi hade ont om tid och missade tåget."
+    },
+    {
+     "ex": "Con tanto tráfico vamos con el ___ justo.",
+     "svar": "tiempo",
+     "exSv": "Med så mycket trafik har vi ont om tid."
+    },
+    {
+     "ex": "No me gusta ___ con el tiempo justo.",
+     "svar": "ir",
+     "exSv": "Jag gillar inte att vara sent ute."
+    },
+    {
+     "ex": "Hoy voy con el tiempo ___, te llamo luego.",
+     "svar": "justo",
+     "exSv": "Idag har jag ont om tid, jag ringer dig sen."
     }
    ]
   },
@@ -163,6 +198,41 @@
      "ex": "Lo compré a última ___ y salió carísimo.",
      "svar": "hora",
      "exSv": "Jag köpte det i sista minuten och det blev jättedyrt."
+    },
+    {
+     "ex": "Siempre hace la maleta a última ___.",
+     "svar": "hora",
+     "exSv": "Hon packar alltid väskan i sista minuten."
+    },
+    {
+     "ex": "El vuelo se canceló a ___ hora.",
+     "svar": "última",
+     "exSv": "Flyget ställdes in i sista minuten."
+    },
+    {
+     "ex": "Me avisaron a última ___ de la reunión.",
+     "svar": "hora",
+     "exSv": "De meddelade mig om mötet i sista minuten."
+    },
+    {
+     "ex": "No dejes los regalos para ___ hora.",
+     "svar": "última",
+     "exSv": "Lämna inte presenterna till sista minuten."
+    },
+    {
+     "ex": "A última ___ decidimos quedarnos en casa.",
+     "svar": "hora",
+     "exSv": "I sista minuten bestämde vi oss för att stanna hemma."
+    },
+    {
+     "ex": "Cambió los planes a ___ hora.",
+     "svar": "última",
+     "exSv": "Han ändrade planerna i sista minuten."
+    },
+    {
+     "ex": "Compré los billetes a última ___ y salieron baratos.",
+     "svar": "hora",
+     "exSv": "Jag köpte biljetterna i sista minuten och de blev billiga."
     }
    ]
   },
@@ -244,6 +314,41 @@
      "ex": "El partido se ha ___ por la lluvia.",
      "svar": "aplazado",
      "exSv": "Matchen har skjutits upp på grund av regnet."
+    },
+    {
+     "ex": "Vamos a ___ la boda hasta el verano.",
+     "svar": "aplazar",
+     "exSv": "Vi skjuter upp bröllopet till sommaren."
+    },
+    {
+     "ex": "El examen se ha ___ una semana.",
+     "svar": "aplazado",
+     "exSv": "Provet har skjutits upp en vecka."
+    },
+    {
+     "ex": "No ___ más la visita al médico.",
+     "svar": "aplaces",
+     "exSv": "Skjut inte upp läkarbesöket längre."
+    },
+    {
+     "ex": "Siempre ___ las cosas importantes.",
+     "svar": "aplazo",
+     "exSv": "Jag skjuter alltid upp de viktiga sakerna."
+    },
+    {
+     "ex": "___ la cena porque mi hijo estaba enfermo.",
+     "svar": "Aplazamos",
+     "exSv": "Vi sköt upp middagen för att min son var sjuk."
+    },
+    {
+     "ex": "¿Se puede ___ el pago al mes que viene?",
+     "svar": "aplazar",
+     "exSv": "Kan man skjuta upp betalningen till nästa månad?"
+    },
+    {
+     "ex": "Han ___ el concierto por la lluvia.",
+     "svar": "aplazado",
+     "exSv": "De har skjutit upp konserten på grund av regnet."
     }
    ]
   },
@@ -324,6 +429,41 @@
      "ex": "Mañana ___ para coger el primer tren.",
      "svar": "madrugo",
      "exSv": "I morgon går jag upp tidigt för att hinna med första tåget."
+    },
+    {
+     "ex": "Los lunes tengo que ___ mucho.",
+     "svar": "madrugar",
+     "exSv": "På måndagar måste jag gå upp väldigt tidigt."
+    },
+    {
+     "ex": "Mi padre ___ todos los días a las cinco.",
+     "svar": "madruga",
+     "exSv": "Pappa går upp klockan fem varje dag."
+    },
+    {
+     "ex": "Hoy he ___ para ver el amanecer.",
+     "svar": "madrugado",
+     "exSv": "Idag har jag gått upp tidigt för att se soluppgången."
+    },
+    {
+     "ex": "A quien ___, Dios le ayuda.",
+     "svar": "madruga",
+     "exSv": "Morgonstund har guld i mun."
+    },
+    {
+     "ex": "No me gusta nada ___ en vacaciones.",
+     "svar": "madrugar",
+     "exSv": "Jag gillar inte alls att gå upp tidigt på semestern."
+    },
+    {
+     "ex": "Mañana ___, que salimos de viaje a las seis.",
+     "svar": "madrugamos",
+     "exSv": "I morgon går vi upp tidigt, vi åker klockan sex."
+    },
+    {
+     "ex": "Cuando trabajaba en la panadería, ___ muchísimo.",
+     "svar": "madrugaba",
+     "exSv": "När jag jobbade på bageriet gick jag upp jättetidigt."
     }
    ]
   },
@@ -406,6 +546,41 @@
      "ex": "Pon dos alarmas, que no se te peguen las ___.",
      "svar": "sábanas",
      "exSv": "Ställ två larm så att du inte försover dig."
+    },
+    {
+     "ex": "Hoy se me han ___ las sábanas.",
+     "svar": "pegado",
+     "exSv": "Idag har jag försovit mig."
+    },
+    {
+     "ex": "Si se te ___ las sábanas, llegas tarde al examen.",
+     "svar": "pegan",
+     "exSv": "Om du försover dig kommer du sent till provet."
+    },
+    {
+     "ex": "Al jefe se le ___ las sábanas y no vino a la reunión.",
+     "svar": "pegaron",
+     "exSv": "Chefen försov sig och kom inte till mötet."
+    },
+    {
+     "ex": "Los domingos siempre se me pegan las ___.",
+     "svar": "sábanas",
+     "exSv": "På söndagar försover jag mig alltid."
+    },
+    {
+     "ex": "Perdona, se me pegaron las ___ y no oí el despertador.",
+     "svar": "sábanas",
+     "exSv": "Förlåt, jag försov mig och hörde inte väckarklockan."
+    },
+    {
+     "ex": "A mi hermano se le ___ las sábanas todos los días.",
+     "svar": "pegan",
+     "exSv": "Min bror försover sig varje dag."
+    },
+    {
+     "ex": "Que no se te ___ las sábanas mañana.",
+     "svar": "peguen",
+     "exSv": "Försov dig inte i morgon."
     }
    ]
   },
@@ -486,6 +661,41 @@
      "ex": "¿Cambiar de piso a estas ___? Ni hablar.",
      "svar": "alturas",
      "exSv": "Byta lägenhet i det här läget? Inte en chans."
+    },
+    {
+     "ex": "A estas ___ ya no hay entradas.",
+     "svar": "alturas",
+     "exSv": "Så här sent finns det inga biljetter kvar."
+    },
+    {
+     "ex": "¿Me lo dices ahora, a estas ___?",
+     "svar": "alturas",
+     "exSv": "Säger du det nu, så här sent?"
+    },
+    {
+     "ex": "A estas alturas de la ___, ya deberíamos haberlo terminado.",
+     "svar": "semana",
+     "exSv": "Så här långt in i veckan borde vi redan ha gjort klart det."
+    },
+    {
+     "ex": "A estas ___ no me sorprende nada.",
+     "svar": "alturas",
+     "exSv": "I det här läget förvånar ingenting mig."
+    },
+    {
+     "ex": "A estas ___ de la vida, ya sé lo que quiero.",
+     "svar": "alturas",
+     "exSv": "Så här långt i livet vet jag vad jag vill."
+    },
+    {
+     "ex": "A estas ___ todavía no sé dónde vamos a cenar.",
+     "svar": "alturas",
+     "exSv": "Än så länge vet jag inte var vi ska äta middag."
+    },
+    {
+     "ex": "A estas ___ del año, ya hace frío en Madrid.",
+     "svar": "alturas",
+     "exSv": "Så här års är det redan kallt i Madrid."
     }
    ]
   },
@@ -566,6 +776,41 @@
      "ex": "Espera, que salgo ___ de nada.",
      "svar": "dentro",
      "exSv": "Vänta, jag kommer ut alldeles strax."
+    },
+    {
+     "ex": "___ de nada empiezan las vacaciones.",
+     "svar": "Dentro",
+     "exSv": "Snart börjar semestern."
+    },
+    {
+     "ex": "La película empieza dentro de ___.",
+     "svar": "nada",
+     "exSv": "Filmen börjar alldeles strax."
+    },
+    {
+     "ex": "Dentro de ___ cumples cuarenta años.",
+     "svar": "nada",
+     "exSv": "Snart fyller du fyrtio."
+    },
+    {
+     "ex": "Ya voy, estoy ahí ___ de nada.",
+     "svar": "dentro",
+     "exSv": "Jag kommer, jag är där alldeles strax."
+    },
+    {
+     "ex": "Dentro de ___ nos vemos en Madrid.",
+     "svar": "nada",
+     "exSv": "Snart ses vi i Madrid."
+    },
+    {
+     "ex": "No te preocupes, dentro de ___ se te pasa.",
+     "svar": "nada",
+     "exSv": "Oroa dig inte, snart går det över."
+    },
+    {
+     "ex": "___ de nada es Semana Santa.",
+     "svar": "Dentro",
+     "exSv": "Snart är det påskvecka."
     }
    ]
   }
