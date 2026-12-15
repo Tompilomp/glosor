@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Formellt: trabajar."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Llevo todo el día ___, estoy muerto.",
+     "svar": "currando",
+     "exSv": "Jag har jobbat hela dagen, jag är död."
+    },
+    {
+     "ex": "¿Dónde ___ ahora?",
+     "svar": "curras",
+     "exSv": "Var jobbar du nu?"
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Aplazar (vecka 10)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi novia ___ horas en el hospital sin parar.",
+     "svar": "echa",
+     "exSv": "Min flickvän jobbar massor av timmar på sjukhuset."
+    },
+    {
+     "ex": "Le he echado muchas ___ a este proyecto.",
+     "svar": "horas",
+     "exSv": "Jag har lagt ner många timmar på det här projektet."
     }
    ]
   },
@@ -207,6 +231,18 @@
      "ratt": 0,
      "why": "Bokstavlig betydelse."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Aquí sin ___ no entras.",
+     "svar": "enchufe",
+     "exSv": "Här kommer man inte in utan kontakter."
+    },
+    {
+     "ex": "Dicen que tiene ___ con el director.",
+     "svar": "enchufe",
+     "exSv": "De säger att han har kontakter hos direktören."
+    }
    ]
   },
   {
@@ -275,6 +311,18 @@
      ],
      "ratt": 0,
      "why": "Avgränsad period: estuve."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Desde que cerró la tienda está en ___.",
+     "svar": "paro",
+     "exSv": "Sedan affären stängde är hon arbetslös."
+    },
+    {
+     "ex": "Me he apuntado al ___ mientras busco trabajo.",
+     "svar": "paro",
+     "exSv": "Jag har skrivit in mig som arbetslös medan jag söker jobb."
     }
    ]
   },
@@ -347,6 +395,18 @@
      "ratt": 0,
      "why": "Estar en nómina."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Este mes la ___ ha llegado tarde.",
+     "svar": "nómina",
+     "exSv": "Den här månaden kom lönen sent."
+    },
+    {
+     "ex": "Para alquilar el piso te piden las tres últimas ___.",
+     "svar": "nóminas",
+     "exSv": "För att hyra lägenheten vill de se de tre senaste lönebeskeden."
+    }
    ]
   },
   {
@@ -416,6 +476,18 @@
      "ratt": 0,
      "why": "Es decir = det vill säga."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Con el ___ me ahorro una hora de metro.",
+     "svar": "teletrabajo",
+     "exSv": "Med distansjobbet sparar jag en timme tunnelbana."
+    },
+    {
+     "ex": "Mi empresa permite dos días de ___ a la semana.",
+     "svar": "teletrabajo",
+     "exSv": "Mitt företag tillåter två dagars distansjobb i veckan."
+    }
    ]
   },
   {
@@ -484,6 +556,18 @@
      ],
      "ratt": 0,
      "why": "Por un lado... por otro."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Estoy muy ___ con este trabajo, necesito vacaciones.",
+     "svar": "quemado",
+     "exSv": "Jag är så less på det här jobbet, jag behöver semester."
+    },
+    {
+     "ex": "Los médicos están ___ después de tantas guardias.",
+     "svar": "quemados",
+     "exSv": "Läkarna är utbrända efter så många jourpass."
     }
    ]
   }

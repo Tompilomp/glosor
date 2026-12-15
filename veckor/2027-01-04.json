@@ -68,6 +68,18 @@
      "ratt": 0,
      "why": "Imperativ vosotros: venid."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "En Granada da gusto ___ porque la tapa es gratis.",
+     "svar": "tapear",
+     "exSv": "I Granada är det härligt att gå runt och äta tapas, eftersom tapasen är gratis."
+    },
+    {
+     "ex": "¿Nos vamos a ___ por el centro?",
+     "svar": "tapear",
+     "exSv": "Ska vi gå ut och äta tapas i centrum?"
+    }
    ]
   },
   {
@@ -136,6 +148,18 @@
      "ratt": 0,
      "why": "Roscón (vecka 3); estar de rechupete."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Esta tortilla te ha salido ___.",
+     "svar": "de rechupete",
+     "exSv": "Den här tortillan blev jättegod."
+    },
+    {
+     "ex": "El cocido de mi abuela está de ___.",
+     "svar": "rechupete",
+     "exSv": "Mormors gryta är så god."
+    }
    ]
   },
   {
@@ -203,6 +227,18 @@
      ],
      "ratt": 0,
      "why": "La sal är femininum; esto är neutrum → soso."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "La sopa está un poco ___, pásame la sal.",
+     "svar": "sosa",
+     "exSv": "Soppan är lite smaklös, skicka saltet."
+    },
+    {
+     "ex": "Su novio es majo, pero un poco ___.",
+     "svar": "soso",
+     "exSv": "Hennes kille är trevlig men lite tråkig."
     }
    ]
   },
@@ -275,6 +311,18 @@
      "ratt": 0,
      "why": "Mimar (vecka 1) i tredje person: mima."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Me llevo un ___ con macarrones al curro.",
+     "svar": "táper",
+     "exSv": "Jag tar med en matlåda med makaroner till jobbet."
+    },
+    {
+     "ex": "Devuélveme los ___, que ya no me quedan.",
+     "svar": "táperes",
+     "exSv": "Ge tillbaka matlådorna, jag har inga kvar."
+    }
    ]
   },
   {
@@ -342,6 +390,18 @@
      ],
      "ratt": 0,
      "why": "Mientras que = medan; querer + infinitiv."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi madre siempre ___ los calamares.",
+     "svar": "reboza",
+     "exSv": "Mamma panerar alltid bläckfisken."
+    },
+    {
+     "ex": "Me encantan las berenjenas ___.",
+     "svar": "rebozadas",
+     "exSv": "Jag älskar friterad aubergine."
     }
    ]
   },
@@ -411,6 +471,18 @@
      "ratt": 0,
      "why": "Darle vueltas (vecka 1); pronomenet före eller fäst vid gerundiet."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Deja las lentejas a ___ lento una hora.",
+     "svar": "fuego",
+     "exSv": "Låt linserna puttra på låg värme i en timme."
+    },
+    {
+     "ex": "La salsa se hace a fuego ___, sin prisas.",
+     "svar": "lento",
+     "exSv": "Såsen görs på låg värme, utan stress."
+    }
    ]
   },
   {
@@ -479,6 +551,18 @@
      ],
      "ratt": 0,
      "why": "Irse a + infinitiv."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Para la fiesta pondremos algo de ___.",
+     "svar": "picoteo",
+     "exSv": "Till festen ställer vi fram lite plockmat."
+    },
+    {
+     "ex": "Con tanto ___ ya no tengo hambre para cenar.",
+     "svar": "picoteo",
+     "exSv": "Med allt småätande är jag inte hungrig till middag."
     }
    ]
   }

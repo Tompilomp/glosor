@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Como si + imperfekt subjunktiv."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Mis ___ viven en Toledo.",
+     "svar": "suegros",
+     "exSv": "Mina svärföräldrar bor i Toledo."
+    },
+    {
+     "ex": "Mi ___ cocina mejor que nadie.",
+     "svar": "suegra",
+     "exSv": "Min svärmor lagar mat bättre än någon annan."
+    }
    ]
   },
   {
@@ -140,6 +152,18 @@
      "ratt": 0,
      "why": "Nazareno (vecka 15)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "No te pongas en plan ___, que no sabes de economía.",
+     "svar": "cuñado",
+     "exSv": "Spela inte besserwisser, du kan inget om ekonomi."
+    },
+    {
+     "ex": "Mi ___ está casada con mi hermano.",
+     "svar": "cuñada",
+     "exSv": "Min svägerska är gift med min bror."
+    }
    ]
   },
   {
@@ -209,6 +233,18 @@
      "ratt": 0,
      "why": "Esperar que + subjunktiv."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Te ___ bien con tus suegros?",
+     "svar": "llevas",
+     "exSv": "Kommer du bra överens med dina svärföräldrar?"
+    },
+    {
+     "ex": "Mis hermanos se llevan fatal, pero yo me llevo ___ con los dos.",
+     "svar": "bien",
+     "exSv": "Mina syskon kommer inte alls överens, men jag kommer bra överens med båda."
+    }
    ]
   },
   {
@@ -277,6 +313,18 @@
      ],
      "ratt": 0,
      "why": "Ojalá + subjunktiv."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Te ___ mucho a tu padre.",
+     "svar": "pareces",
+     "exSv": "Du är väldigt lik din pappa."
+    },
+    {
+     "ex": "Las dos hermanas no se ___ en nada.",
+     "svar": "parecen",
+     "exSv": "De två systrarna är inte alls lika."
     }
    ]
   },
@@ -348,6 +396,18 @@
      "ratt": 0,
      "why": "Personligt a till djur man är fäst vid."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Si le das todo lo que pide, lo vas a ___.",
+     "svar": "malcriar",
+     "exSv": "Om du ger honom allt han ber om kommer du att skämma bort honom."
+    },
+    {
+     "ex": "Es un niño muy ___.",
+     "svar": "malcriado",
+     "exSv": "Han är ett väldigt bortskämt barn."
+    }
    ]
   },
   {
@@ -418,6 +478,18 @@
      "ratt": 0,
      "why": "Pluralen saknar accent."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Soy el ___ de cinco hermanos.",
+     "svar": "benjamín",
+     "exSv": "Jag är yngst av fem syskon."
+    },
+    {
+     "ex": "El ___ de la familia siempre se libra de todo.",
+     "svar": "benjamín",
+     "exSv": "Den yngste i familjen kommer alltid undan med allt."
+    }
    ]
   },
   {
@@ -486,6 +558,18 @@
      ],
      "ratt": 0,
      "why": "Al fin y al cabo."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Siempre he sido la oveja ___ de la familia.",
+     "svar": "negra",
+     "exSv": "Jag har alltid varit familjens svarta får."
+    },
+    {
+     "ex": "Todas las familias tienen una ___ negra.",
+     "svar": "oveja",
+     "exSv": "Alla familjer har ett svart får."
     }
    ]
   }

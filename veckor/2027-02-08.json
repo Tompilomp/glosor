@@ -70,6 +70,18 @@
      "ratt": 0,
      "why": "Garito (vecka 7)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Ese chico solo sale para ___.",
+     "svar": "ligar",
+     "exSv": "Den där killen går bara ut för att ragga."
+    },
+    {
+     "ex": "¿Estás ___ con la camarera?",
+     "svar": "ligando",
+     "exSv": "Flörtar du med servitrisen?"
+    }
    ]
   },
   {
@@ -138,6 +150,18 @@
      ],
      "ratt": 0,
      "why": "Dejar de + infinitiv."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi compañera me tira los ___ en cada cena.",
+     "svar": "tejos",
+     "exSv": "Min kollega stöter på mig på varje middag."
+    },
+    {
+     "ex": "Le estuve ___ los tejos toda la noche y nada.",
+     "svar": "tirando",
+     "exSv": "Jag stötte på henne hela kvällen och inget hände."
     }
    ]
   },
@@ -208,6 +232,18 @@
      "ratt": 0,
      "why": "Tiquismiquis (vecka 5) oböjligt."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi hermano está ___ por su profesora de baile.",
+     "svar": "colado",
+     "exSv": "Min bror är helt kär i sin danslärare."
+    },
+    {
+     "ex": "Se nota que estás ___ por él.",
+     "svar": "colada",
+     "exSv": "Man märker att du är förälskad i honom."
+    }
    ]
   },
   {
@@ -277,6 +313,18 @@
      "ratt": 0,
      "why": "Darle vueltas (vecka 1); si + indikativ."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Por fin he encontrado a mi media ___.",
+     "svar": "naranja",
+     "exSv": "Äntligen har jag hittat min andra hälft."
+    },
+    {
+     "ex": "¿Crees en la ___ naranja?",
+     "svar": "media",
+     "exSv": "Tror du på själsfränder?"
+    }
    ]
   },
   {
@@ -344,6 +392,18 @@
      ],
      "ratt": 0,
      "why": "Buenas noches i plural."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "___, ¿qué quieres cenar?",
+     "svar": "Cari",
+     "exSv": "Älskling, vad vill du äta till middag?"
+    },
+    {
+     "ex": "Te quiero, ___.",
+     "svar": "cari",
+     "exSv": "Jag älskar dig, älskling."
     }
    ]
   },
@@ -414,6 +474,18 @@
      "ratt": 0,
      "why": "Plural verb; bronca (vecka 1)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Tiene ___ de su mejor amiga.",
+     "svar": "celos",
+     "exSv": "Hon är svartsjuk på sin bästa vän."
+    },
+    {
+     "ex": "No seas ___, solo es un compañero.",
+     "svar": "celoso",
+     "exSv": "Var inte svartsjuk, det är bara en kollega."
+    }
    ]
   },
   {
@@ -482,6 +554,18 @@
      ],
      "ratt": 0,
      "why": "Cada vez que + indikativ för vana."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Echo de ___ el sol de Madrid.",
+     "svar": "menos",
+     "exSv": "Jag saknar Madrids sol."
+    },
+    {
+     "ex": "¿Me has ___ de menos?",
+     "svar": "echado",
+     "exSv": "Har du saknat mig?"
     }
    ]
   }

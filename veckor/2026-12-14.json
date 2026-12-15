@@ -69,7 +69,19 @@
     }
    ],
    "uttal": "[ˈbɾoŋka] · BRÅNG-ka",
-   "bojning": "Substantiv, femininum: la bronca, las broncas. Echar la bronca: le eché / le has echado la bronca."
+   "bojning": "Substantiv, femininum: la bronca, las broncas. Echar la bronca: le eché / le has echado la bronca.",
+   "exempel": [
+    {
+     "ex": "Mi madre me echó la ___ por llegar a las cinco.",
+     "svar": "bronca",
+     "exSv": "Mamma skällde ut mig för att jag kom hem klockan fem."
+    },
+    {
+     "ex": "Esta noche no quiero ___, ¿vale?",
+     "svar": "bronca",
+     "exSv": "I kväll vill jag inte bråka, okej?"
+    }
+   ]
   },
   {
    "dag": 2,
@@ -138,7 +150,19 @@
     }
    ],
    "uttal": "[malentenˈdiðo] · ma-len-ten-DI-do (mjukt d)",
-   "bojning": "Substantiv, maskulinum: el malentendido, los malentendidos."
+   "bojning": "Substantiv, maskulinum: el malentendido, los malentendidos.",
+   "exempel": [
+    {
+     "ex": "Perdona, ha habido un ___ con la reserva.",
+     "svar": "malentendido",
+     "exSv": "Förlåt, det har blivit ett missförstånd med bokningen."
+    },
+    {
+     "ex": "Para evitar ___, te lo mando por escrito.",
+     "svar": "malentendidos",
+     "exSv": "För att undvika missförstånd skickar jag det skriftligt."
+    }
+   ]
   },
   {
    "dag": 3,
@@ -206,7 +230,19 @@
     }
    ],
    "uttal": "[eˈtʃaɾ en ˈkaɾa] · e-TJAR en KA-ra",
-   "bojning": "Regelbundet -ar-verb: me lo echas en cara, me lo echó en cara, no me lo eches en cara (subj.), echado."
+   "bojning": "Regelbundet -ar-verb: me lo echas en cara, me lo echó en cara, no me lo eches en cara (subj.), echado.",
+   "exempel": [
+    {
+     "ex": "No me ___ en cara lo que hice hace años.",
+     "svar": "eches",
+     "exSv": "Kör inte upp det jag gjorde för flera år sedan i ansiktet på mig."
+    },
+    {
+     "ex": "Me echó en ___ que nunca la llamo.",
+     "svar": "cara",
+     "exSv": "Hon förebrådde mig för att jag aldrig ringer henne."
+    }
+   ]
   },
   {
    "dag": 4,
@@ -274,7 +310,19 @@
     }
    ],
    "uttal": "[moskeˈaɾse] · mås-ke-AR-se",
-   "bojning": "Regelbundet reflexivt -ar-verb: me mosqueo, te mosqueas, os mosqueáis; se mosqueó; se mosqueaba; que se mosquee; mosqueado."
+   "bojning": "Regelbundet reflexivt -ar-verb: me mosqueo, te mosqueas, os mosqueáis; se mosqueó; se mosqueaba; que se mosquee; mosqueado.",
+   "exempel": [
+    {
+     "ex": "No te ___, que era una broma.",
+     "svar": "mosquees",
+     "exSv": "Bli inte sur, det var ett skämt."
+    },
+    {
+     "ex": "Mi jefe está ___ porque llegué tarde.",
+     "svar": "mosqueado",
+     "exSv": "Min chef är irriterad för att jag kom sent."
+    }
+   ]
   },
   {
    "dag": 5,
@@ -344,7 +392,19 @@
     }
    ],
    "uttal": "[ˈdaɾle ˈβweltas a ˈalɣo] · DAR-le BUEL-tas a AL-go",
-   "bojning": "Dar är oregelbundet: le doy vueltas, le das vueltas; le di / le dio vueltas (pret.); que le dé vueltas; dado."
+   "bojning": "Dar är oregelbundet: le doy vueltas, le das vueltas; le di / le dio vueltas (pret.); que le dé vueltas; dado.",
+   "exempel": [
+    {
+     "ex": "Llevo toda la noche dándole ___ a lo que me dijiste.",
+     "svar": "vueltas",
+     "exSv": "Jag har ältat det du sa hela natten."
+    },
+    {
+     "ex": "No le des más vueltas, ya está ___.",
+     "svar": "hecho",
+     "exSv": "Grubbla inte mer på det, det är gjort nu."
+    }
+   ]
   },
   {
    "dag": 6,
@@ -412,7 +472,19 @@
     }
    ],
    "uttal": "[aˈθeɾ las ˈpaθes] · a-THER las PA-thes (läspljud)",
-   "bojning": "Hacer är oregelbundet: hacemos las paces; hicimos las paces (pret.); que hagamos las paces; hecho."
+   "bojning": "Hacer är oregelbundet: hacemos las paces; hicimos las paces (pret.); que hagamos las paces; hecho.",
+   "exempel": [
+    {
+     "ex": "Después de la bronca, ___ las paces con un abrazo.",
+     "svar": "hicimos",
+     "exSv": "Efter grälet blev vi sams med en kram."
+    },
+    {
+     "ex": "¿Por qué no hacéis las ___ de una vez?",
+     "svar": "paces",
+     "exSv": "Varför blir ni inte sams en gång för alla?"
+    }
+   ]
   },
   {
    "dag": 7,
@@ -480,7 +552,19 @@
     }
    ],
    "uttal": "[miˈmaɾ] · mi-MAR",
-   "bojning": "Regelbundet -ar-verb: mimo, mimas, mimáis; mimé, mimó; mimaba; que mime; mimado."
+   "bojning": "Regelbundet -ar-verb: mimo, mimas, mimáis; mimé, mimó; mimaba; que mime; mimado.",
+   "exempel": [
+    {
+     "ex": "Cuando estoy malo, mi novia me ___ mucho.",
+     "svar": "mima",
+     "exSv": "När jag är sjuk skämmer min flickvän bort mig."
+    },
+    {
+     "ex": "Este fin de semana toca ___, nada de trabajo.",
+     "svar": "mimarse",
+     "exSv": "Den här helgen är det dags att skämma bort sig själv, inget jobb."
+    }
+   ]
   }
  ],
  "bind": [

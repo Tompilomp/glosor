@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "El lavavajillas, maskulinum."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Voy a ___ una lavadora con las toallas.",
+     "svar": "poner",
+     "exSv": "Jag ska köra en tvätt med handdukarna."
+    },
+    {
+     "ex": "¿Has puesto la ___? No me queda ropa limpia.",
+     "svar": "lavadora",
+     "exSv": "Har du kört tvätten? Jag har inga rena kläder kvar."
+    }
    ]
   },
   {
@@ -138,6 +150,18 @@
      "ratt": 0,
      "why": "A no ser que + subjunktiv."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Si llueve, no ___ la ropa en la terraza.",
+     "svar": "tiendas",
+     "exSv": "Om det regnar, häng inte tvätten på terrassen."
+    },
+    {
+     "ex": "Ya he ___ la ropa, ahora te toca a ti recogerla.",
+     "svar": "tendido",
+     "exSv": "Jag har redan hängt tvätten, nu är det din tur att ta in den."
+    }
    ]
   },
   {
@@ -205,6 +229,18 @@
      ],
      "ratt": 0,
      "why": "El suelo = golvet, la fregona = moppen."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Yo cocino y tú ___, ¿vale?",
+     "svar": "friegas",
+     "exSv": "Jag lagar mat och du diskar, okej?"
+    },
+    {
+     "ex": "Acabo de ___ el suelo, no pises.",
+     "svar": "fregar",
+     "exSv": "Jag har precis skurat golvet, gå inte där."
     }
    ]
   },
@@ -275,6 +311,18 @@
      "ratt": 0,
      "why": "Bronca (vecka 1); por = på grund av."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Tenemos las bicis en el ___.",
+     "svar": "trastero",
+     "exSv": "Vi har cyklarna i förrådet."
+    },
+    {
+     "ex": "El piso viene con plaza de garaje y ___.",
+     "svar": "trastero",
+     "exSv": "Lägenheten har parkeringsplats och förråd."
+    }
    ]
   },
   {
@@ -343,6 +391,18 @@
      ],
      "ratt": 0,
      "why": "Aunque + subjunktiv; huvudsats i indikativ."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Esa estantería es una ___, se va a caer.",
+     "svar": "chapuza",
+     "exSv": "Den där bokhyllan är ett fuskbygge, den kommer att ramla."
+    },
+    {
+     "ex": "No me hagas una ___, que lo quiero bien hecho.",
+     "svar": "chapuza",
+     "exSv": "Gör inget slarvjobb, jag vill ha det ordentligt gjort."
     }
    ]
   },
@@ -413,6 +473,18 @@
      "ratt": 0,
      "why": "Casera som adjektiv = hemlagad."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "El ___ quiere subirnos el alquiler.",
+     "svar": "casero",
+     "exSv": "Hyresvärden vill höja hyran."
+    },
+    {
+     "ex": "Mi ___ es muy maja, siempre arregla todo rápido.",
+     "svar": "casera",
+     "exSv": "Min hyresvärd är väldigt trevlig, hon fixar alltid allt snabbt."
+    }
    ]
   },
   {
@@ -482,6 +554,18 @@
      ],
      "ratt": 0,
      "why": "Buen rollo (vecka 5)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "En Madrid mucha gente comparte ___ hasta los treinta.",
+     "svar": "piso",
+     "exSv": "I Madrid delar många lägenhet tills de är trettio."
+    },
+    {
+     "ex": "¿Te gustaría ___ piso con tu hermano?",
+     "svar": "compartir",
+     "exSv": "Skulle du vilja dela lägenhet med din bror?"
     }
    ]
   }

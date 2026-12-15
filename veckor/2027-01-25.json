@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "De todas formas = ändå."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Este sábado ___ de marcha con los del curro.",
+     "svar": "salgo",
+     "exSv": "På lördag går jag ut och festar med jobbarkompisarna."
+    },
+    {
+     "ex": "Ya no tengo edad para salir de ___ hasta las seis.",
+     "svar": "marcha",
+     "exSv": "Jag är för gammal för att festa till klockan sex."
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Apetecer som gustar + quedar."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "¿___ para tomar algo esta tarde?",
+     "svar": "Quedamos",
+     "exSv": "Ska vi ses och ta något i eftermiddag?"
+    },
+    {
+     "ex": "He ___ con Laura en la puerta del cine.",
+     "svar": "quedado",
+     "exSv": "Jag har bestämt träff med Laura vid bioingången."
     }
    ]
   },
@@ -207,6 +231,18 @@
      "ratt": 0,
      "why": "Molar är slang; formellt: gustar."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Me ___ tus zapatillas, ¿dónde las compraste?",
+     "svar": "molan",
+     "exSv": "Jag gillar dina skor, var köpte du dem?"
+    },
+    {
+     "ex": "Este plan no me ___ nada.",
+     "svar": "mola",
+     "exSv": "Den här planen gillar jag inte alls."
+    }
    ]
   },
   {
@@ -276,6 +312,18 @@
      "ratt": 0,
      "why": "Molar som gustar."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Ese ___ cierra a las tres.",
+     "svar": "garito",
+     "exSv": "Det där stället stänger klockan tre."
+    },
+    {
+     "ex": "Vamos a otro ___, aquí no se puede ni hablar.",
+     "svar": "garito",
+     "exSv": "Vi går till ett annat ställe, här kan man inte ens prata."
+    }
    ]
   },
   {
@@ -344,6 +392,18 @@
      ],
      "ratt": 0,
      "why": "En plan = typ (slang)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi tía en Nochevieja siempre va un poco ___.",
+     "svar": "piripi",
+     "exSv": "Min faster är alltid lite på lyset på nyårsafton."
+    },
+    {
+     "ex": "Después del vermú ya iba ___.",
+     "svar": "piripi",
+     "exSv": "Efter vermouthen var jag redan lite berusad."
     }
    ]
   },
@@ -415,6 +475,18 @@
      "ratt": 0,
      "why": "O sea = alltså, skrivs i två ord."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Me han dado ___ otra vez.",
+     "svar": "plantón",
+     "exSv": "Jag har blivit ståndad igen."
+    },
+    {
+     "ex": "No me des ___, que te espero en la puerta.",
+     "svar": "plantón",
+     "exSv": "Låt mig inte vänta förgäves, jag väntar på dig vid porten."
+    }
    ]
   },
   {
@@ -483,6 +555,18 @@
      ],
      "ratt": 0,
      "why": "El Gordo (vecka 2)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "¿Pagamos a ___ o invito yo?",
+     "svar": "escote",
+     "exSv": "Ska vi dela lika eller bjuder jag?"
+    },
+    {
+     "ex": "La cena la ___ a escote, salimos a veinte euros.",
+     "svar": "pagamos",
+     "exSv": "Vi delade middagen lika, det blev tjugo euro var."
     }
    ]
   }

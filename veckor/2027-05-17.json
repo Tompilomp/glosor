@@ -69,6 +69,18 @@
      "ratt": 0,
      "why": "Echar en cara (vecka 1)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Me ___ dolido porque no me invitaste.",
+     "svar": "siento",
+     "exSv": "Jag känner mig sårad för att du inte bjöd mig."
+    },
+    {
+     "ex": "Estaba muy ___ con su hermano.",
+     "svar": "dolida",
+     "exSv": "Hon var väldigt sårad av sin bror."
+    }
    ]
   },
   {
@@ -137,6 +149,18 @@
      ],
      "ratt": 0,
      "why": "Cuñado (vecka 18)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Ese ruido me ___ de quicio.",
+     "svar": "saca",
+     "exSv": "Det där ljudet gör mig tokig."
+    },
+    {
+     "ex": "No me saques de ___, que estoy cansado.",
+     "svar": "quicio",
+     "exSv": "Reta mig inte, jag är trött."
     }
    ]
   },
@@ -207,6 +231,18 @@
      "ratt": 0,
      "why": "Pese a."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "No seas tan ___, ya te pidió perdón.",
+     "svar": "rencoroso",
+     "exSv": "Var inte så långsint, han har redan bett om förlåtelse."
+    },
+    {
+     "ex": "Mi abuela era muy ___, no olvidaba nada.",
+     "svar": "rencorosa",
+     "exSv": "Mormor var väldigt långsint, hon glömde ingenting."
+    }
    ]
   },
   {
@@ -275,6 +311,18 @@
      ],
      "ratt": 0,
      "why": "El desahogo."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Necesitaba ___ con alguien.",
+     "svar": "desahogarme",
+     "exSv": "Jag behövde lätta mitt hjärta för någon."
+    },
+    {
+     "ex": "Llora, que te vas a ___.",
+     "svar": "desahogar",
+     "exSv": "Gråt, då lättar det."
     }
    ]
   },
@@ -345,6 +393,18 @@
      "ratt": 0,
      "why": "De no ser por."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Al final di mi ___ a torcer y fuimos a la playa.",
+     "svar": "brazo",
+     "exSv": "Till slut gav jag med mig och vi åkte till stranden."
+    },
+    {
+     "ex": "Ninguno de los dos quiere ___ su brazo a torcer.",
+     "svar": "dar",
+     "exSv": "Ingen av dem vill ge med sig."
+    }
    ]
   },
   {
@@ -412,6 +472,18 @@
      ],
      "ratt": 0,
      "why": "Pachucho (vecka 13)."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi jefa ha sido muy ___ con lo de mi padre.",
+     "svar": "comprensiva",
+     "exSv": "Min chef har varit väldigt förstående med det om min pappa."
+    },
+    {
+     "ex": "Intenta ser más ___ con él.",
+     "svar": "comprensivo",
+     "exSv": "Försök vara mer förstående mot honom."
     }
    ]
   },
@@ -481,6 +553,18 @@
      ],
      "ratt": 0,
      "why": "Conmigo."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Después del partido estoy hecho ___.",
+     "svar": "polvo",
+     "exSv": "Efter matchen är jag helt slut."
+    },
+    {
+     "ex": "La mudanza nos ha dejado ___ polvo.",
+     "svar": "hechos",
+     "exSv": "Flytten har gjort oss helt slutkörda."
     }
    ]
   }

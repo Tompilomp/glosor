@@ -71,6 +71,18 @@
      "ratt": 0,
      "why": "Si + indikativ presens; ir/invitar a tapear (vecka 4)."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Hoy estoy un poco de ___, ¿me llamas?",
+     "svar": "bajón",
+     "exSv": "Idag är jag lite nere, kan du ringa mig?"
+    },
+    {
+     "ex": "Después de las vacaciones siempre me da el ___.",
+     "svar": "bajón",
+     "exSv": "Efter semestern blir jag alltid deppig."
+    }
    ]
   },
   {
@@ -139,6 +151,18 @@
      ],
      "ratt": 0,
      "why": "Formellare: de mal humor."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "¡Qué mala ___ tiene tu vecino!",
+     "svar": "leche",
+     "exSv": "Vad elak din granne är!"
+    },
+    {
+     "ex": "Por las mañanas tengo muy mala ___ hasta que tomo café.",
+     "svar": "leche",
+     "exSv": "På morgnarna har jag dåligt humör tills jag druckit kaffe."
     }
    ]
   },
@@ -209,6 +233,18 @@
      "ratt": 0,
      "why": "Aunque + subjunktiv för medgivande."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Mi cuñado es un ___, siempre habla de fútbol.",
+     "svar": "pesado",
+     "exSv": "Min svåger är så jobbig, han pratar alltid om fotboll."
+    },
+    {
+     "ex": "¡Qué ___ eres! Ya te he contestado.",
+     "svar": "pesada",
+     "exSv": "Vad tjatig du är! Jag har redan svarat dig."
+    }
    ]
   },
   {
@@ -277,6 +313,18 @@
      ],
      "ratt": 0,
      "why": "Darle vueltas (vecka 1); parar de + infinitiv."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Estoy ___ con lo del trabajo.",
+     "svar": "rayado",
+     "exSv": "Jag har fastnat i tankarna om jobbgrejen."
+    },
+    {
+     "ex": "Esa canción me ___ un montón.",
+     "svar": "raya",
+     "exSv": "Den där låten stör mig något enormt."
     }
    ]
   },
@@ -347,6 +395,18 @@
      "ratt": 0,
      "why": "Majo används även som tilltal."
     }
+   ],
+   "exempel": [
+    {
+     "ex": "Tus amigos son muy ___.",
+     "svar": "majos",
+     "exSv": "Dina vänner är väldigt trevliga."
+    },
+    {
+     "ex": "El camarero ha sido muy ___ con nosotros.",
+     "svar": "majo",
+     "exSv": "Servitören var väldigt trevlig mot oss."
+    }
    ]
   },
   {
@@ -414,6 +474,18 @@
      ],
      "ratt": 0,
      "why": "Oböjligt."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Con la comida es muy ___, no come nada verde.",
+     "svar": "tiquismiquis",
+     "exSv": "Han är väldigt petig med maten, han äter inget grönt."
+    },
+    {
+     "ex": "No te pongas ___, que el piso está limpio.",
+     "svar": "tiquismiquis",
+     "exSv": "Var inte så petig, lägenheten är ren."
     }
    ]
   },
@@ -483,6 +555,18 @@
      ],
      "ratt": 0,
      "why": "Cotillón (vecka 3); opersonligt había."
+    }
+   ],
+   "exempel": [
+    {
+     "ex": "Me gusta este bar, hay muy buen ___.",
+     "svar": "rollo",
+     "exSv": "Jag gillar den här baren, det är bra stämning."
+    },
+    {
+     "ex": "Tu hermano me da muy ___ rollo.",
+     "svar": "buen",
+     "exSv": "Din bror ger mig en väldigt bra känsla."
     }
    ]
   }
