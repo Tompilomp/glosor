@@ -79,6 +79,41 @@
      "ex": "Con este piso te ha tocado ___.",
      "svar": "el Gordo",
      "exSv": "Med den här lägenheten har du haft jättetur."
+    },
+    {
+     "ex": "Cada 22 de diciembre España entera espera ___.",
+     "svar": "el Gordo",
+     "exSv": "Varje 22 december väntar hela Spanien på högsta vinsten."
+    },
+    {
+     "ex": "Al bar de mi barrio le tocó ___ hace dos años.",
+     "svar": "el Gordo",
+     "exSv": "Baren i mitt kvarter vann högsta vinsten för två år sedan."
+    },
+    {
+     "ex": "Si me toca ___, me compro una casa en la playa.",
+     "svar": "el Gordo",
+     "exSv": "Om jag vinner högsta vinsten köper jag ett hus vid stranden."
+    },
+    {
+     "ex": "Los niños de San Ildefonso cantan los números del ___.",
+     "svar": "Gordo",
+     "exSv": "Barnen från San Ildefonso sjunger numren för högsta vinsten."
+    },
+    {
+     "ex": "Este año ___ ha caído en Soria.",
+     "svar": "el Gordo",
+     "exSv": "I år har högsta vinsten hamnat i Soria."
+    },
+    {
+     "ex": "Mi tío siempre dice que este año le toca ___.",
+     "svar": "el Gordo",
+     "exSv": "Min farbror säger alltid att det är i år han vinner högsta vinsten."
+    },
+    {
+     "ex": "Nadie de mi familia ha ganado nunca ___.",
+     "svar": "el Gordo",
+     "exSv": "Ingen i min familj har någonsin vunnit högsta vinsten."
     }
    ]
   },
@@ -162,6 +197,41 @@
      "ex": "¿Compartimos un ___ entre los cuatro?",
      "svar": "décimo",
      "exSv": "Ska vi dela på en lott, vi fyra?"
+    },
+    {
+     "ex": "Un ___ de la lotería de Navidad cuesta veinte euros.",
+     "svar": "décimo",
+     "exSv": "En lott i julotteriet kostar tjugo euro."
+    },
+    {
+     "ex": "Compramos un ___ en el pueblo de mis abuelos.",
+     "svar": "décimo",
+     "exSv": "Vi köpte en lott i mina morföräldrars by."
+    },
+    {
+     "ex": "Guarda bien el ___, que si toca hay que cobrarlo.",
+     "svar": "décimo",
+     "exSv": "Ta väl hand om lotten, för om den vinner måste den lösas in."
+    },
+    {
+     "ex": "En la oficina compartimos varios ___ entre todos.",
+     "svar": "décimos",
+     "exSv": "På kontoret delar vi på flera lotter allihop."
+    },
+    {
+     "ex": "He perdido el ___ y estoy nerviosa.",
+     "svar": "décimo",
+     "exSv": "Jag har tappat bort lotten och är nervös."
+    },
+    {
+     "ex": "Mi madre regala ___ a toda la familia.",
+     "svar": "décimos",
+     "exSv": "Mamma ger lotter till hela familjen."
+    },
+    {
+     "ex": "¿Qué número tiene tu ___?",
+     "svar": "décimo",
+     "exSv": "Vilket nummer har din lott?"
     }
    ]
   },
@@ -243,6 +313,41 @@
      "ex": "Ese ___ se me ha pegado y no me lo quito de la cabeza.",
      "svar": "villancico",
      "exSv": "Den där julsången har fastnat och jag får den inte ur huvudet."
+    },
+    {
+     "ex": "Pusieron ___ en el centro comercial desde noviembre.",
+     "svar": "villancicos",
+     "exSv": "De spelade julsånger i köpcentret ända från november."
+    },
+    {
+     "ex": "Mi ___ favorito es «Los peces en el río».",
+     "svar": "villancico",
+     "exSv": "Min favoritjulsång är «Los peces en el río»."
+    },
+    {
+     "ex": "Los niños cantaron un ___ en la función del cole.",
+     "svar": "villancico",
+     "exSv": "Barnen sjöng en julsång på skolavslutningen."
+    },
+    {
+     "ex": "En Nochebuena cantamos ___ con la pandereta.",
+     "svar": "villancicos",
+     "exSv": "På julafton sjunger vi julsånger med tamburinen."
+    },
+    {
+     "ex": "Ya estoy harto de escuchar ___ en todas las tiendas.",
+     "svar": "villancicos",
+     "exSv": "Jag är redan trött på att höra julsånger i alla butiker."
+    },
+    {
+     "ex": "Mi abuelo toca la zambomba cuando cantamos ___.",
+     "svar": "villancicos",
+     "exSv": "Morfar spelar zambomba när vi sjunger julsånger."
+    },
+    {
+     "ex": "Este ___ es muy antiguo, lo cantaba mi bisabuela.",
+     "svar": "villancico",
+     "exSv": "Den här julsången är väldigt gammal, min gammelmormor sjöng den."
     }
    ]
   },
@@ -324,6 +429,41 @@
      "ex": "Mi sobrino ha puesto un dinosaurio en el ___.",
      "svar": "belén",
      "exSv": "Min brorson har ställt en dinosaurie i julkrubban."
+    },
+    {
+     "ex": "El ___ de mi tía tiene río con agua de verdad.",
+     "svar": "belén",
+     "exSv": "Min mosters julkrubba har en flod med riktigt vatten."
+    },
+    {
+     "ex": "Fuimos a ver el ___ del Ayuntamiento.",
+     "svar": "belén",
+     "exSv": "Vi gick och tittade på julkrubban i stadshuset."
+    },
+    {
+     "ex": "Los niños colocan las figuras del ___.",
+     "svar": "belén",
+     "exSv": "Barnen ställer upp figurerna i julkrubban."
+    },
+    {
+     "ex": "En algunos ___ hay un caganer escondido.",
+     "svar": "belenes",
+     "exSv": "I vissa julkrubbor finns en caganer gömd."
+    },
+    {
+     "ex": "Este año no hemos puesto ___, solo el árbol.",
+     "svar": "belén",
+     "exSv": "I år har vi inte ställt fram någon julkrubba, bara granen."
+    },
+    {
+     "ex": "Hay un mercadillo en la Plaza Mayor con figuras para el ___.",
+     "svar": "belén",
+     "exSv": "Det finns en marknad på Plaza Mayor med figurer till julkrubban."
+    },
+    {
+     "ex": "El gato ha tirado al niño Jesús del ___.",
+     "svar": "belén",
+     "exSv": "Katten har vält ner Jesusbarnet från julkrubban."
     }
    ]
   },
@@ -404,6 +544,41 @@
      "ex": "Lo que pasa en la cena de ___ se queda en la cena.",
      "svar": "empresa",
      "exSv": "Det som händer på julfesten stannar på julfesten."
+    },
+    {
+     "ex": "Este año la ___ de empresa es en un restaurante gallego.",
+     "svar": "cena",
+     "exSv": "I år hålls jobbets julmiddag på en galicisk restaurang."
+    },
+    {
+     "ex": "No me apetece nada ir a la cena de ___.",
+     "svar": "empresa",
+     "exSv": "Jag har ingen som helst lust att gå på jobbets julmiddag."
+    },
+    {
+     "ex": "En la ___ siempre hay alguien que bebe demasiado.",
+     "svar": "cena de empresa",
+     "exSv": "På jobbets julfest finns det alltid någon som dricker för mycket."
+    },
+    {
+     "ex": "Mi jefa dio un discurso en la cena de ___.",
+     "svar": "empresa",
+     "exSv": "Min chef höll ett tal på jobbets julmiddag."
+    },
+    {
+     "ex": "Tras la ___ de empresa, nos fuimos de marcha.",
+     "svar": "cena",
+     "exSv": "Efter jobbets julmiddag gick vi ut och festade."
+    },
+    {
+     "ex": "¿Vas a llevar a tu pareja a la ___ de empresa?",
+     "svar": "cena",
+     "exSv": "Ska du ta med din partner till jobbets julmiddag?"
+    },
+    {
+     "ex": "Las cenas de ___ en diciembre llenan todos los restaurantes.",
+     "svar": "empresa",
+     "exSv": "Jobbens julmiddagar i december fyller alla restauranger."
     }
    ]
   },
@@ -484,6 +659,41 @@
      "ex": "¿Qué le regalo a mi ___ invisible por diez euros?",
      "svar": "amigo",
      "exSv": "Vad ska jag ge min hemliga tomte för tio euro?"
+    },
+    {
+     "ex": "¿Quién te ha tocado en el ___ invisible?",
+     "svar": "amigo",
+     "exSv": "Vem fick du i julklappsleken?"
+    },
+    {
+     "ex": "En el amigo ___ me regalaron unos calcetines.",
+     "svar": "invisible",
+     "exSv": "I julklappsleken fick jag ett par strumpor."
+    },
+    {
+     "ex": "Hacemos el ___ invisible el último día antes de vacaciones.",
+     "svar": "amigo",
+     "exSv": "Vi har julklappsleken sista dagen före ledigheten."
+    },
+    {
+     "ex": "El límite del amigo ___ es de veinte euros.",
+     "svar": "invisible",
+     "exSv": "Gränsen för julklappsleken är tjugo euro."
+    },
+    {
+     "ex": "No digas quién es tu ___ invisible, que es secreto.",
+     "svar": "amigo",
+     "exSv": "Säg inte vem som är din hemliga tomte, det är hemligt."
+    },
+    {
+     "ex": "Mi ___ invisible acertó con el regalo.",
+     "svar": "amiga",
+     "exSv": "Min hemliga tomte prickade rätt med presenten."
+    },
+    {
+     "ex": "Organizamos el ___ invisible por WhatsApp con una app.",
+     "svar": "amigo",
+     "exSv": "Vi ordnar julklappsleken via WhatsApp med en app."
     }
    ]
   },
@@ -565,6 +775,41 @@
      "ex": "Hoy hay bufé libre, me voy a poner las ___.",
      "svar": "botas",
      "exSv": "Idag är det buffé, jag ska äta mig proppmätt."
+    },
+    {
+     "ex": "En casa de mi abuela siempre me ___ las botas.",
+     "svar": "pongo",
+     "exSv": "Hos mormor äter jag mig alltid proppmätt."
+    },
+    {
+     "ex": "Nos ___ las botas con las gambas en Nochevieja.",
+     "svar": "pusimos",
+     "exSv": "Vi frossade i räkor på nyårsafton."
+    },
+    {
+     "ex": "¡Cómo te has ___ las botas con el turrón!",
+     "svar": "puesto",
+     "exSv": "Vad du har frossat i turrónen!"
+    },
+    {
+     "ex": "Mañana hay cocido, prepárate para ponerte las ___.",
+     "svar": "botas",
+     "exSv": "I morgon blir det cocido, förbered dig på att äta dig proppmätt."
+    },
+    {
+     "ex": "En el bufé del hotel se ___ las botas.",
+     "svar": "pusieron",
+     "exSv": "På hotellbuffén åt de sig proppmätta."
+    },
+    {
+     "ex": "Con ese negocio se ha ___ las botas.",
+     "svar": "puesto",
+     "exSv": "Med den affären har han tjänat grova pengar."
+    },
+    {
+     "ex": "Vamos a ___ las botas en la boda de tu primo.",
+     "svar": "ponernos",
+     "exSv": "Vi ska äta oss proppmätta på din kusins bröllop."
     }
    ]
   }

@@ -118,14 +118,14 @@ footer{font-size:13px;color:var(--mut);text-align:center;padding:0 16px 30px}
 <p class="note" id="note"></p>
 </header>
 <div class="tabs" id="tabs">
-<button data-t="kort">Ordkort</button>
-<button data-t="ovning">Ejercicio</button>
-<button data-t="prov">Läxförhör</button>
-<button data-t="hist">Historik</button>
+<button data-t="kort">Tarjetas</button>
+<button data-t="ovning">Ejercicios</button>
+<button data-t="prov">Examen</button>
+<button data-t="hist">Historial</button>
 </div>
 <main>
 <div class="stage" id="stage" aria-live="polite"></div>
-<section class="list"><h2>Veckans ord</h2><div id="list"></div></section>
+<section class="list"><h2>Palabras de la semana</h2><div id="list"></div></section>
 <section class="list" id="notis" hidden><h2>Morgonnotis kl 07:30</h2><div id="nbox"></div></section>
 </main>
 <footer id="fot">Dagens ord kommer varje morgon kl 07:30. Läxförhöret för ett ord öppnar samma dag som ordet kommer.</footer>
@@ -237,7 +237,7 @@ const S = { t: 'kort' };
 /* Ordkort */
 const ordRot = w => (w.svar + ' ' + w.es).toLowerCase().split(/[^a-záéíóúñü]+/).filter(t => t.length >= 4 && !['algo','alguien','hacer','estar','tener','poner','echar'].includes(t)).map(t => t.slice(0, Math.max(4, t.length - 2)));
 const flerEx = w => { const a = exs(w).map(e => ({ es: fill(e), sv: e.exSv })); const rot = ordRot(w);
-  (w.prov || []).forEach(p => { const t = p.opts[p.ratt]; if (a.length < 5 && rot.some(r => t.toLowerCase().includes(r)) && !a.some(x => x.es === t)) a.push({ es: t, sv: p.sit }); });
+  (w.prov || []).forEach(p => { const t = p.opts[p.ratt]; if (a.length < 12 && rot.some(r => t.toLowerCase().includes(r)) && !a.some(x => x.es === t)) a.push({ es: t, sv: p.sit }); });
   return a; };
 let front = true;
 const kort = () => {
@@ -254,11 +254,10 @@ const kort = () => {
 };
 /* Ejercicio */
 const GAMES = {
-  quiz: { name: 'Quiz', desc: 'Vad betyder ordet?', q: () => { const w = focus(); return Math.random() < .5 ? { sub: 'Vad betyder', p: w.es, r: w.sv, x: others(w, o => o.sv), e: `${w.es} = ${w.sv}.` } : { sub: 'Hur säger man på spanska', p: w.sv, r: w.es, x: others(w, o => o.es), e: `${w.sv} = ${w.es}.` }; } },
-  lucka: { name: 'Lucktext', desc: 'Välj ordet som passar i meningen', q: () => { const w = focus(), e = pick(exs(w)); return { sub: 'Vilket ord passar i luckan?', p: e.ex, r: e.svar, x: others(w, o => capLike(e.svar, o.svar)), e: `${fill(e)} (${e.exSv})` }; } },
-  oversatt: { name: 'Översätt meningen', desc: 'Välj rätt svensk översättning', q: () => { const w = focus(), e = pick(exs(w)); return { sub: 'Vad betyder meningen?', p: fill(e), r: e.exSv, x: others(w, o => pick(exs(o)).exSv), e: `Ordet var ${w.es} (${w.sv}).` }; } },
-  ton: { name: 'Positivt eller negativt?', desc: 'Vilken underton har ordet?', min: 1, q: () => { const a = veckoOrd.filter(x => x.ton), w = Math.random() < .4 && dagens ? dagens : pick(a), r = tone(w); return { sub: 'Vilken underton har ordet?', p: w.es, r, x: ['Positivt','Negativt','Neutralt'].filter(x => x !== r), e: w.anv || w.reg }; } },
-  par: { name: 'Para ihop', desc: 'Para ihop spanska och svenska' }
+  quiz: { name: '¿Qué significa?', desc: 'Vad betyder ordet?', q: () => { const w = focus(); return Math.random() < .5 ? { sub: 'Vad betyder', p: w.es, r: w.sv, x: others(w, o => o.sv), e: `${w.es} = ${w.sv}.` } : { sub: 'Hur säger man på spanska', p: w.sv, r: w.es, x: others(w, o => o.es), e: `${w.sv} = ${w.es}.` }; } },
+  lucka: { name: 'Rellena el hueco', desc: 'Välj ordet som passar i meningen', q: () => { const w = focus(), e = pick(exs(w)); return { sub: 'Vilket ord passar i luckan?', p: e.ex, r: e.svar, x: others(w, o => capLike(e.svar, o.svar)), e: `${fill(e)} (${e.exSv})` }; } },
+  oversatt: { name: 'Traduce la frase', desc: 'Välj rätt svensk översättning', q: () => { const w = focus(), e = pick(exs(w)); return { sub: 'Vad betyder meningen?', p: fill(e), r: e.exSv, x: others(w, o => pick(exs(o)).exSv), e: `Ordet var ${w.es} (${w.sv}).` }; } },
+  par: { name: 'Empareja', desc: 'Para ihop spanska och svenska' }
 };
 const ROUND = 8, NEED = 6;
 const menu = () => {
@@ -319,7 +318,7 @@ const par = () => {
 const provMenu = () => {
   if (!items.length) return lock('Läxförhören låses upp när första ordet har kommit.');
   const vd = P.vecko[W], vOpen = unlocked === 7;
-  const vt = `<button class="tile vtile" id="vk"><span><b>Söndagsförhör: hela veckan</b><small>10 frågor om veckans ord, 8 rätt för godkänt</small></span><span class="badge${vd ? ' pass' : ''}">${vd ? 'Godkänt den ' + esc(fmtDate(vd)) : vOpen ? 'Ej klarat' : 'Öppnar söndag 07:30'}</span></button>`;
+  const vt = `<button class="tile vtile" id="vk"><span><b>Examen del domingo: toda la semana</b><small>10 frågor om veckans ord, 8 rätt för godkänt</small></span><span class="badge${vd ? ' pass' : ''}">${vd ? 'Godkänt den ' + esc(fmtDate(vd)) : vOpen ? 'Ej klarat' : 'Öppnar söndag 07:30'}</span></button>`;
   st.innerHTML = `<p class="sub">Fem frågor per ord: vad ordet betyder, två exempelmeningar och två vardagssituationer. 4 av 5 rätt ger godkänt. Varje dag har ett eget läxförhör, och en grön bock på dagen högst upp visar att det är klarat. Har du missat en dag kan du klara det i efterhand. På söndag öppnar ett större förhör med alla veckans ord.</p><div class="tiles">${vt}${items.map((w, k) => [w, k]).sort((x, y) => (y[0] === dagens) - (x[0] === dagens)).map(([w, k]) => { const d = P.prov[provKey(w)]; return `<button class="tile${w === dagens ? ' vtile' : ''}" data-k="${k}"><span><b>${esc(w.es)}</b><small>Dag ${w.dag}, ${DN[w.dag - 1]} · ${esc(w.sv)}</small></span><span class="badge${d ? ' pass' : ''}">${d ? '✓ Godkänt ' + esc(fmtDate(d)) : 'Ej klarat'}</span></button>`; }).join('')}</div>`;
   st.querySelectorAll('.tile[data-k]').forEach(b => b.onclick = () => prov(items[b.dataset.k]));
   $('vk').onclick = () => vOpen ? vecko() : lock('Söndagsförhöret öppnar söndag kl 07:30, när veckans sista ord har kommit.');
@@ -338,14 +337,14 @@ const quiz = (qs, need, title, onPass, again) => { let i = 0, right = 0;
   next(); };
 const prov = w => {
   const qs = [...ordQs(w), ...shuf(w.prov || []).slice(0, 2).map(s => scen(s, 1))];
-  quiz(qs, qs.length - 1, 'Läxförhör: ' + w.es, () => { if (!P.prov[provKey(w)]) P.prov[provKey(w)] = today; P.dag[W][w.dag] = P.dag[W][w.dag] || today; save(); days(); }, () => prov(w));
+  quiz(qs, qs.length - 1, 'Examen: ' + w.es, () => { if (!P.prov[provKey(w)]) P.prov[provKey(w)] = today; P.dag[W][w.dag] = P.dag[W][w.dag] || today; save(); days(); }, () => prov(w));
 };
 
 /* Söndagsförhör */
 const vecko = () => {
   const sc = shuf(D.vecko && D.vecko.length ? D.vecko : D.ord.flatMap(w => w.prov || [])).slice(0, 5).map(s => scen(s, 2));
   const oq = shuf(D.ord).slice(0, 5).map((w, k) => ordQs(w)[k % 3]);
-  quiz(shuf([...oq, ...sc]), 8, 'Söndagsförhör', () => { if (!P.vecko[W]) { P.vecko[W] = today; save(); } }, vecko);
+  quiz(shuf([...oq, ...sc]), 8, 'Examen del domingo', () => { if (!P.vecko[W]) { P.vecko[W] = today; save(); } }, vecko);
 };
 
 /* Historik */
@@ -378,7 +377,7 @@ const hist = () => {
   const weeks = Object.keys(Object.assign({}, P.tema, P.dag)).filter(w => w <= today).sort().reverse();
   const list = weeks.map(w => { const p = pct(w) || 0, n = Object.keys(P.dag[w] || {}).length;
     return `<div class="wk"><span><b>Vecka ${esc(fmtDate(w).replace(/ \d{4}$/, ''))}</b><small>${esc(P.tema[w] || '')}${P.vecko[w] ? ' · Söndagsförhör godkänt' : ''}</small></span>${p >= 100 ? ico('wb') : ''}<span class="badge" style="background:${col(p)};color:${ink(p)}">${n} av 7 · ${p} %</span></div>`; }).join('');
-  st.innerHTML = `<div class="seg"><button data-v="man" aria-pressed="${H.v === 'man'}">Månad</button><button data-v="ar" aria-pressed="${H.v === 'ar'}">År</button></div>${view}${legend}<p class="sub">✓ = dagens ord klarat (läxförhöret godkänt).</p><h2 style="font-size:19px;margin:18px 0 4px">Veckor</h2>${list || '<p class="sub">Inga veckor än.</p>'}`;
+  st.innerHTML = `<div class="seg"><button data-v="man" aria-pressed="${H.v === 'man'}">Mes</button><button data-v="ar" aria-pressed="${H.v === 'ar'}">Año</button></div>${view}${legend}<p class="sub">✓ = dagens ord klarat (läxförhöret godkänt).</p><h2 style="font-size:19px;margin:18px 0 4px">Semanas</h2>${list || '<p class="sub">Inga veckor än.</p>'}`;
   st.querySelectorAll('.seg button').forEach(b => b.onclick = () => { H.v = b.dataset.v; hist(); });
   $('hp').onclick = () => { if (H.v === 'ar') H.y--; else if (--H.m < 1) { H.m = 12; H.y--; } hist(); };
   $('hn').onclick = () => { if (H.v === 'ar') H.y++; else if (++H.m > 12) { H.m = 1; H.y++; } hist(); };
