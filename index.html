@@ -37,6 +37,7 @@ h1{font-size:clamp(32px,7vw,48px);line-height:1.05;margin:0 0 6px;font-weight:80
 .day.on{background:var(--yel);color:#2a0c10}
 .day.now{outline:3px solid #fff;outline-offset:2px}
 .days button.day{min-height:0;padding:0;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:13px}
+.days .day{position:relative}.day.klar::after{content:'✓';position:absolute;right:-5px;bottom:-5px;width:15px;height:15px;border-radius:50%;background:#137a3e;color:#fff;font-size:10px;line-height:15px;text-align:center}
 .day.sel{background:#fff;color:#c60b1e;transform:scale(1.15)}
 .note{font-size:14px;margin:10px 0 0;opacity:.95}
 nav{display:flex;gap:8px;overflow-x:auto;padding:14px max(16px,5vw);border-bottom:1px solid var(--line);scrollbar-width:none}
@@ -198,7 +199,7 @@ let dagens = items[items.length - 1];
 const exs = w => [{ ex: w.ex, svar: w.svar, exSv: w.exSv }, ...(w.exempel || [])];
 const fill = e => e.ex.replace('___', e.svar);
 let lastQ = null;
-const focus = () => { let w; for (let k = 0; k < 6; k++) { const r = Math.random(); const a = r < .35 && dagens ? [dagens] : r < .7 && veckoOrd.length ? veckoOrd : pool; w = pick(a); if (w !== lastQ || pool.length < 2) break; } lastQ = w; return w; };
+const focus = () => { let w; for (let k = 0; k < 6; k++) { const r = Math.random(); const a = r < .5 && dagens ? [dagens] : r < .75 && veckoOrd.length ? veckoOrd : pool; w = pick(a); if (w !== lastQ || pool.length < 2) break; } lastQ = w; return w; };
 const others = (w, f) => { const bk = B.filter(b => b.es !== w.es && !pool.some(p => p.es === b.es)); return [...shuf(pool.filter(o => o.es !== w.es)).slice(0, 4), ...shuf(bk).slice(0, 4)].map(f).filter(Boolean); };
 const capLike = (ref, t) => /^[A-ZÁÉÍÓÚÑ¿¡]/.test(ref) ? t.charAt(0).toUpperCase() + t.slice(1) : t.charAt(0).toLowerCase() + t.slice(1);
 const W = D.vecka_start;
@@ -206,8 +207,9 @@ const W = D.vecka_start;
 let P = { games: {}, prov: {}, dag: {}, vecko: {}, tema: {} };
 try { P = Object.assign(P, JSON.parse(localStorage.getItem('glosor-progress') || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem('glosor-progress', JSON.stringify(P)); } catch (e) {} };
-const passes = g => (P.games[W] || {})[g] || 0;
-const addPass = g => { (P.games[W] = P.games[W] || {})[g] = passes(g) + 1; save(); };
+const gKey = () => W + '|' + (dagens ? dagens.dag : 0);
+const passes = g => (P.games[gKey()] || {})[g] || 0;
+const addPass = g => { (P.games[gKey()] = P.games[gKey()] || {})[g] = passes(g) + 1; save(); };
 const provKey = w => W + '|' + w.es;
 P.dag[W] = P.dag[W] || {};
 D.ord.forEach(w => { const d = P.prov[provKey(w)]; if (d && !P.dag[W][w.dag]) P.dag[W][w.dag] = d; });
@@ -216,7 +218,7 @@ P.tema[W] = D.tema; save();
 $('tema').textContent = 'Tema: ' + D.tema;
 const DN = ['måndag','tisdag','onsdag','torsdag','fredag','lördag','söndag'];
 const days = () => { $('days').innerHTML = ['M','T','O','T','F','L','S'].map((n, i) => i < unlocked
-  ? `<button class="day on${i + 1 === dayNum ? ' now' : ''}${dagens && dagens.dag === i + 1 ? ' sel' : ''}" data-d="${i + 1}" aria-pressed="${!!(dagens && dagens.dag === i + 1)}" aria-label="Dag ${i + 1}, ${DN[i]}">${n}</button>`
+  ? `<button class="day on${P.dag[W][i + 1] ? ' klar' : ''}${i + 1 === dayNum ? ' now' : ''}${dagens && dagens.dag === i + 1 ? ' sel' : ''}" data-d="${i + 1}" aria-pressed="${!!(dagens && dagens.dag === i + 1)}" aria-label="Dag ${i + 1}, ${DN[i]}${P.dag[W][i + 1] ? ', läxförhör godkänt' : ''}">${n}</button>`
   : `<div class="day${i + 1 === dayNum ? ' now' : ''}" title="Dag ${i + 1}, låst">${n}</div>`).join('');
   $('days').querySelectorAll('button').forEach(b => b.onclick = () => { dagens = D.ord[b.dataset.d - 1]; lastQ = null; front = true; days(); go(S.t === 'hist' ? 'kort' : S.t); }); };
 const nextFmt = s => new Date(utc(s)).toLocaleDateString('sv-SE', {timeZone:'UTC', weekday:'long', day:'numeric', month:'long'});
@@ -261,7 +263,7 @@ const GAMES = {
 const ROUND = 8, NEED = 6;
 const menu = () => {
   if (!items.length) return lock('Övningarna låses upp när första ordet har kommit.');
-  st.innerHTML = `<p class="sub">Klara en omgång för att få godkänt. Quizen har ${ROUND} frågor och kräver ${NEED} rätt.</p><div class="tiles">${Object.entries(GAMES).map(([k, g]) => { const n = passes(k); return `<button class="tile" data-g="${k}"><span><b>${esc(g.name)}</b><small>${esc(g.desc)}</small></span><span class="badge${n ? ' pass' : ''}">${n ? 'Godkänt ' + n + 'x' : 'Ej klarad'}</span></button>`; }).join('')}</div>`;
+  st.innerHTML = `<div class="score"><span><b>Dag ${dagens.dag}, ${DN[dagens.dag - 1]}: ${esc(dagens.es)}</b></span><span></span></div><p class="sub">Övningarna för den här dagen tränar mest på dagens ord, blandat med tidigare ord. Godkänt räknas för varje dag för sig. Välj en annan dag högst upp för att öva på den dagens ord. Varje omgång har ${ROUND} frågor och kräver ${NEED} rätt.</p><div class="tiles">${Object.entries(GAMES).map(([k, g]) => { const n = passes(k); return `<button class="tile" data-g="${k}"><span><b>${esc(g.name)}</b><small>${esc(g.desc)}</small></span><span class="badge${n ? ' pass' : ''}">${n ? 'Godkänt ' + n + 'x' : 'Ej klarad'}</span></button>`; }).join('')}</div>`;
   st.querySelectorAll('.tile').forEach(b => b.onclick = () => start(b.dataset.g));
 };
 const ask = (q, head, done) => {
@@ -318,7 +320,7 @@ const provMenu = () => {
   if (!items.length) return lock('Läxförhören låses upp när första ordet har kommit.');
   const vd = P.vecko[W], vOpen = unlocked === 7;
   const vt = `<button class="tile vtile" id="vk"><span><b>Söndagsförhör: hela veckan</b><small>10 frågor om veckans ord, 8 rätt för godkänt</small></span><span class="badge${vd ? ' pass' : ''}">${vd ? 'Godkänt den ' + esc(fmtDate(vd)) : vOpen ? 'Ej klarat' : 'Öppnar söndag 07:30'}</span></button>`;
-  st.innerHTML = `<p class="sub">Fem frågor per ord: vad ordet betyder, två exempelmeningar och två vardagssituationer. 4 av 5 rätt ger godkänt. Har du missat en dag kan du klara den dagens ord här i efterhand. På söndag öppnar ett större förhör med alla veckans ord.</p><div class="tiles">${vt}${items.map((w, k) => [w, k]).sort((x, y) => (y[0] === dagens) - (x[0] === dagens)).map(([w, k]) => { const d = P.prov[provKey(w)]; return `<button class="tile${w === dagens ? ' vtile' : ''}" data-k="${k}"><span><b>${esc(w.es)}</b><small>Dag ${w.dag}, ${DN[w.dag - 1]} · ${esc(w.sv)}</small></span><span class="badge${d ? ' pass' : ''}">${d ? 'Godkänt den ' + esc(fmtDate(d)) : (w.prov ? 'Ej godkänt' : 'Saknas')}</span></button>`; }).join('')}</div>`;
+  st.innerHTML = `<p class="sub">Fem frågor per ord: vad ordet betyder, två exempelmeningar och två vardagssituationer. 4 av 5 rätt ger godkänt. Varje dag har ett eget läxförhör, och en grön bock på dagen högst upp visar att det är klarat. Har du missat en dag kan du klara det i efterhand. På söndag öppnar ett större förhör med alla veckans ord.</p><div class="tiles">${vt}${items.map((w, k) => [w, k]).sort((x, y) => (y[0] === dagens) - (x[0] === dagens)).map(([w, k]) => { const d = P.prov[provKey(w)]; return `<button class="tile${w === dagens ? ' vtile' : ''}" data-k="${k}"><span><b>${esc(w.es)}</b><small>Dag ${w.dag}, ${DN[w.dag - 1]} · ${esc(w.sv)}</small></span><span class="badge${d ? ' pass' : ''}">${d ? '✓ Godkänt ' + esc(fmtDate(d)) : 'Ej klarat'}</span></button>`; }).join('')}</div>`;
   st.querySelectorAll('.tile[data-k]').forEach(b => b.onclick = () => prov(items[b.dataset.k]));
   $('vk').onclick = () => vOpen ? vecko() : lock('Söndagsförhöret öppnar söndag kl 07:30, när veckans sista ord har kommit.');
 };
@@ -336,7 +338,7 @@ const quiz = (qs, need, title, onPass, again) => { let i = 0, right = 0;
   next(); };
 const prov = w => {
   const qs = [...ordQs(w), ...shuf(w.prov || []).slice(0, 2).map(s => scen(s, 1))];
-  quiz(qs, qs.length - 1, 'Läxförhör: ' + w.es, () => { if (!P.prov[provKey(w)]) P.prov[provKey(w)] = today; P.dag[W][w.dag] = P.dag[W][w.dag] || today; save(); }, () => prov(w));
+  quiz(qs, qs.length - 1, 'Läxförhör: ' + w.es, () => { if (!P.prov[provKey(w)]) P.prov[provKey(w)] = today; P.dag[W][w.dag] = P.dag[W][w.dag] || today; save(); days(); }, () => prov(w));
 };
 
 /* Söndagsförhör */
