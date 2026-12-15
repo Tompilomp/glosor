@@ -80,6 +80,41 @@
      "ex": "Me atraganté al ___ las uvas.",
      "svar": "tomarme",
      "exSv": "Jag satte i halsen när jag åt druvorna."
+    },
+    {
+     "ex": "En mi casa nos tomamos las ___ con cava.",
+     "svar": "uvas",
+     "exSv": "Hemma hos oss äter vi druvorna med cava."
+    },
+    {
+     "ex": "¿Dónde vais a ___ las uvas este año?",
+     "svar": "tomar",
+     "exSv": "Var ska ni äta druvorna i år?"
+    },
+    {
+     "ex": "Mis padres se ___ las uvas viendo la tele.",
+     "svar": "toman",
+     "exSv": "Mina föräldrar äter druvorna framför tv:n."
+    },
+    {
+     "ex": "Nunca consigo ___ las uvas a tiempo.",
+     "svar": "tomarme",
+     "exSv": "Jag hinner aldrig äta druvorna i tid."
+    },
+    {
+     "ex": "El año pasado nos ___ las uvas en la playa.",
+     "svar": "tomamos",
+     "exSv": "Förra året åt vi druvorna på stranden."
+    },
+    {
+     "ex": "A medianoche hay que ___ las uvas, una por campanada.",
+     "svar": "tomarse",
+     "exSv": "Vid midnatt ska man äta druvorna, en för varje klockslag."
+    },
+    {
+     "ex": "Dicen que trae suerte tomarse las ___ con ropa interior roja.",
+     "svar": "uvas",
+     "exSv": "Man säger att det ger tur att äta druvorna i röda underkläder."
     }
    ]
   },
@@ -160,6 +195,41 @@
      "ex": "Con cada una de las ___ te comes una uva.",
      "svar": "campanadas",
      "exSv": "För varje klockslag äter man en druva."
+    },
+    {
+     "ex": "Este año veo ___ en la tele con mis suegros.",
+     "svar": "las campanadas",
+     "exSv": "I år ser jag tolvslagen på tv med mina svärföräldrar."
+    },
+    {
+     "ex": "Durante ___ no se puede hablar.",
+     "svar": "las campanadas",
+     "exSv": "Under tolvslagen får man inte prata."
+    },
+    {
+     "ex": "¿Quién presenta las ___ este año?",
+     "svar": "campanadas",
+     "exSv": "Vem leder tolvslagssändningen i år?"
+    },
+    {
+     "ex": "Me atraganté en la última de las ___.",
+     "svar": "campanadas",
+     "exSv": "Jag satte i halsen vid det sista klockslaget."
+    },
+    {
+     "ex": "Después de ___, todos nos abrazamos.",
+     "svar": "las campanadas",
+     "exSv": "Efter tolvslagen kramade vi alla om varandra."
+    },
+    {
+     "ex": "Miles de personas escuchan las ___ en la Puerta del Sol.",
+     "svar": "campanadas",
+     "exSv": "Tusentals människor lyssnar på tolvslagen på Puerta del Sol."
+    },
+    {
+     "ex": "Quedan cinco minutos para ___, ¡preparad las uvas!",
+     "svar": "las campanadas",
+     "exSv": "Det är fem minuter kvar till tolvslaget, gör i ordning druvorna!"
     }
    ]
   },
@@ -243,6 +313,41 @@
      "ex": "La entrada del ___ incluye barra libre.",
      "svar": "cotillón",
      "exSv": "Inträdet till nyårsfesten inkluderar fri bar."
+    },
+    {
+     "ex": "Las entradas para el ___ de Nochevieja están agotadas.",
+     "svar": "cotillón",
+     "exSv": "Biljetterna till nyårsfesten är slutsålda."
+    },
+    {
+     "ex": "Trajimos confeti y serpentinas de ___.",
+     "svar": "cotillón",
+     "exSv": "Vi tog med konfetti och serpentiner till festen."
+    },
+    {
+     "ex": "El ___ del hotel incluye cena y baile.",
+     "svar": "cotillón",
+     "exSv": "Hotellets nyårsfest inkluderar middag och dans."
+    },
+    {
+     "ex": "Después del ___ fuimos a desayunar churros.",
+     "svar": "cotillón",
+     "exSv": "Efter nyårsfesten gick vi och åt churros till frukost."
+    },
+    {
+     "ex": "En la bolsa de ___ había un gorrito y un matasuegras.",
+     "svar": "cotillón",
+     "exSv": "I festpåsen fanns en hatt och en tuta."
+    },
+    {
+     "ex": "Este año no vamos a ningún ___, nos quedamos en casa.",
+     "svar": "cotillón",
+     "exSv": "I år går vi inte på någon nyårsfest, vi stannar hemma."
+    },
+    {
+     "ex": "Los ___ de Madrid son carísimos.",
+     "svar": "cotillones",
+     "exSv": "Nyårsfesterna i Madrid är jättedyra."
     }
    ]
   },
@@ -326,6 +431,41 @@
      "ex": "Me ha tocado la sorpresa del ___ de Reyes.",
      "svar": "roscón",
      "exSv": "Jag fick överraskningen i trettondagskakan."
+    },
+    {
+     "ex": "Mi suegra hace el ___ de Reyes casero.",
+     "svar": "roscón",
+     "exSv": "Min svärmor bakar trettondagskakan själv."
+    },
+    {
+     "ex": "¿Quieres el roscón con nata o sin ___?",
+     "svar": "nata",
+     "exSv": "Vill du ha trettondagskakan med eller utan grädde?"
+    },
+    {
+     "ex": "Al que le toca el haba del ___ paga el año siguiente.",
+     "svar": "roscón",
+     "exSv": "Den som får bönan i trettondagskakan betalar året därpå."
+    },
+    {
+     "ex": "En enero las pastelerías venden miles de ___.",
+     "svar": "roscones",
+     "exSv": "I januari säljer konditorierna tusentals trettondagskakor."
+    },
+    {
+     "ex": "Me comí tres trozos de ___ y ahora no puedo más.",
+     "svar": "roscón",
+     "exSv": "Jag åt tre bitar trettondagskaka och nu orkar jag inte mer."
+    },
+    {
+     "ex": "Encargamos el ___ de Reyes en la pastelería del barrio.",
+     "svar": "roscón",
+     "exSv": "Vi beställde trettondagskakan på kvarterets konditori."
+    },
+    {
+     "ex": "El ___ lleva fruta escarchada por encima.",
+     "svar": "roscón",
+     "exSv": "Trettondagskakan har kanderad frukt ovanpå."
     }
    ]
   },
@@ -406,6 +546,41 @@
      "ex": "Hay que ir pronto para ver bien la ___.",
      "svar": "cabalgata",
      "exSv": "Man måste gå tidigt för att se paraden ordentligt."
+    },
+    {
+     "ex": "La ___ empieza a las seis de la tarde.",
+     "svar": "cabalgata",
+     "exSv": "Trettondagsparaden börjar klockan sex på kvällen."
+    },
+    {
+     "ex": "Mi sobrina saludó a Baltasar en la ___.",
+     "svar": "cabalgata",
+     "exSv": "Min brorsdotter vinkade till Baltasar i paraden."
+    },
+    {
+     "ex": "Llevamos un paraguas al revés para coger caramelos en la ___.",
+     "svar": "cabalgata",
+     "exSv": "Vi tar med ett uppochnedvänt paraply för att fånga godis i paraden."
+    },
+    {
+     "ex": "Han cortado la Castellana por la ___.",
+     "svar": "cabalgata",
+     "exSv": "De har stängt av Castellana för paraden."
+    },
+    {
+     "ex": "Cada barrio tiene su propia ___.",
+     "svar": "cabalgata",
+     "exSv": "Varje stadsdel har sin egen trettondagsparad."
+    },
+    {
+     "ex": "Este año la ___ tuvo carrozas espectaculares.",
+     "svar": "cabalgata",
+     "exSv": "I år hade paraden spektakulära vagnar."
+    },
+    {
+     "ex": "Después de la ___ los niños se van a dormir pronto.",
+     "svar": "cabalgata",
+     "exSv": "Efter paraden går barnen och lägger sig tidigt."
     }
    ]
   },
@@ -489,6 +664,41 @@
      "ex": "En febrero ya nadie se acuerda de sus ___.",
      "svar": "propósitos",
      "exSv": "I februari minns ingen längre sina nyårslöften."
+    },
+    {
+     "ex": "Mi ___ es aprender a cocinar.",
+     "svar": "propósito",
+     "exSv": "Mitt nyårslöfte är att lära mig laga mat."
+    },
+    {
+     "ex": "¿Cuál es tu propósito de Año ___?",
+     "svar": "Nuevo",
+     "exSv": "Vad är ditt nyårslöfte?"
+    },
+    {
+     "ex": "Este año no hago ___, nunca los cumplo.",
+     "svar": "propósitos",
+     "exSv": "I år ger jag inga nyårslöften, jag håller dem aldrig."
+    },
+    {
+     "ex": "Uno de mis propósitos de Año Nuevo es ___ más.",
+     "svar": "ahorrar",
+     "exSv": "Ett av mina nyårslöften är att spara mer."
+    },
+    {
+     "ex": "El ___ de dejar de fumar me duró una semana.",
+     "svar": "propósito",
+     "exSv": "Nyårslöftet att sluta röka höll i en vecka."
+    },
+    {
+     "ex": "Escribimos nuestros propósitos de Año ___ en un papel.",
+     "svar": "Nuevo",
+     "exSv": "Vi skrev våra nyårslöften på en lapp."
+    },
+    {
+     "ex": "Mi ___ es hablar español sin miedo.",
+     "svar": "propósito",
+     "exSv": "Mitt nyårslöfte är att prata spanska utan rädsla."
     }
    ]
   },
@@ -570,6 +780,41 @@
      "ex": "Para la ___, un buen caldo.",
      "svar": "resaca",
      "exSv": "Mot baksmälla hjälper en god buljong."
+    },
+    {
+     "ex": "Con esta ___ no puedo ni abrir los ojos.",
+     "svar": "resaca",
+     "exSv": "Med den här baksmällan kan jag inte ens öppna ögonen."
+    },
+    {
+     "ex": "El domingo me lo pasé en el sofá con ___.",
+     "svar": "resaca",
+     "exSv": "Söndagen tillbringade jag i soffan med baksmälla."
+    },
+    {
+     "ex": "Mezclar bebidas da una ___ horrible.",
+     "svar": "resaca",
+     "exSv": "Att blanda drycker ger en hemsk baksmälla."
+    },
+    {
+     "ex": "Mi amigo tiene la mejor receta contra la ___.",
+     "svar": "resaca",
+     "exSv": "Min kompis har det bästa receptet mot baksmälla."
+    },
+    {
+     "ex": "¿Tienes ___? Te traigo un ibuprofeno.",
+     "svar": "resaca",
+     "exSv": "Är du bakis? Jag hämtar en ipren."
+    },
+    {
+     "ex": "Después de la boda tuve una ___ de dos días.",
+     "svar": "resaca",
+     "exSv": "Efter bröllopet var jag bakis i två dagar."
+    },
+    {
+     "ex": "Con los años las ___ son peores.",
+     "svar": "resacas",
+     "exSv": "Med åren blir baksmällorna värre."
     }
    ]
   }

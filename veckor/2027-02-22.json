@@ -80,6 +80,41 @@
      "ex": "¿Adónde vas tan hecho un ___?",
      "svar": "pincel",
      "exSv": "Vart ska du så uppklädd?"
+    },
+    {
+     "ex": "Mi abuelo va siempre hecho un ___, con corbata y todo.",
+     "svar": "pincel",
+     "exSv": "Morfar är alltid snyggt klädd, med slips och allt."
+    },
+    {
+     "ex": "Para la entrevista fui ___ un pincel.",
+     "svar": "hecho",
+     "exSv": "Till intervjun var jag snyggt uppklädd."
+    },
+    {
+     "ex": "¡Mira qué guapo! Va hecho un ___.",
+     "svar": "pincel",
+     "exSv": "Titta vad snygg han är! Han är jättefin i kläderna."
+    },
+    {
+     "ex": "Los niños ___ hechos unos pinceles en la comunión.",
+     "svar": "iban",
+     "exSv": "Barnen var jättefina i kläderna på kommunionen."
+    },
+    {
+     "ex": "Siempre que sale con su novia ___ hecho un pincel.",
+     "svar": "va",
+     "exSv": "Varje gång han går ut med sin flickvän är han snyggt klädd."
+    },
+    {
+     "ex": "Mi hermana iba hecha un ___ a la boda.",
+     "svar": "pincel",
+     "exSv": "Min syster var jättefin på bröllopet."
+    },
+    {
+     "ex": "No hace falta ir hecho un ___, es una cena informal.",
+     "svar": "pincel",
+     "exSv": "Man behöver inte vara uppklädd, det är en informell middag."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Busco unos pendientes que hagan ___ con el vestido.",
      "svar": "juego",
      "exSv": "Jag letar efter örhängen som passar till klänningen."
+    },
+    {
+     "ex": "Los cojines ___ juego con las cortinas.",
+     "svar": "hacen",
+     "exSv": "Kuddarna matchar gardinerna."
+    },
+    {
+     "ex": "Me compré un bolso que hace ___ con mis botas.",
+     "svar": "juego",
+     "exSv": "Jag köpte en väska som matchar mina stövlar."
+    },
+    {
+     "ex": "Esos calcetines no hacen ___ con nada.",
+     "svar": "juego",
+     "exSv": "De där strumporna passar inte till någonting."
+    },
+    {
+     "ex": "Busco una camisa que ___ juego con este traje.",
+     "svar": "haga",
+     "exSv": "Jag letar efter en skjorta som passar till den här kostymen."
+    },
+    {
+     "ex": "El sofá ___ juego con la alfombra.",
+     "svar": "hace",
+     "exSv": "Soffan matchar mattan."
+    },
+    {
+     "ex": "Las servilletas hacen ___ con el mantel.",
+     "svar": "juego",
+     "exSv": "Servetterna matchar duken."
+    },
+    {
+     "ex": "No me gusta que todo ___ juego, es aburrido.",
+     "svar": "haga",
+     "exSv": "Jag gillar inte när allt matchar, det är tråkigt."
     }
    ]
   },
@@ -242,6 +312,41 @@
      "ex": "El rojo no me ___ nada bien.",
      "svar": "queda",
      "exSv": "Rött klär mig inte alls."
+    },
+    {
+     "ex": "Ese corte de pelo te ___ muy bien.",
+     "svar": "queda",
+     "exSv": "Den frisyren klär dig jättebra."
+    },
+    {
+     "ex": "Las gafas nuevas le quedan ___.",
+     "svar": "bien",
+     "exSv": "De nya glasögonen klär honom."
+    },
+    {
+     "ex": "¿Me ___ bien este abrigo o es muy grande?",
+     "svar": "queda",
+     "exSv": "Sitter den här kappan bra på mig eller är den för stor?"
+    },
+    {
+     "ex": "Los pantalones cortos no me ___ bien.",
+     "svar": "quedan",
+     "exSv": "Shorts klär inte mig."
+    },
+    {
+     "ex": "A tu madre le ___ genial el azul.",
+     "svar": "queda",
+     "exSv": "Blått klär din mamma jättebra."
+    },
+    {
+     "ex": "Ese vestido te ___ como un guante.",
+     "svar": "queda",
+     "exSv": "Den klänningen sitter som en smäck på dig."
+    },
+    {
+     "ex": "El traje del año pasado ya no me queda ___.",
+     "svar": "bien",
+     "exSv": "Fjolårets kostym sitter inte längre bra på mig."
     }
    ]
   },
@@ -323,6 +428,41 @@
      "ex": "Este corrector tapa bien las ___.",
      "svar": "ojeras",
      "exSv": "Det här concealern döljer ringarna under ögonen bra."
+    },
+    {
+     "ex": "Desde que nació el bebé tengo ___.",
+     "svar": "ojeras",
+     "exSv": "Sedan bebisen föddes har jag ringar under ögonen."
+    },
+    {
+     "ex": "Duerme más, que tienes unas ___ tremendas.",
+     "svar": "ojeras",
+     "exSv": "Sov mer, du har jättemörka ringar under ögonen."
+    },
+    {
+     "ex": "Las ___ me salen cuando estoy estresado.",
+     "svar": "ojeras",
+     "exSv": "Jag får ringar under ögonen när jag är stressad."
+    },
+    {
+     "ex": "Con el maquillaje no se te notan las ___.",
+     "svar": "ojeras",
+     "exSv": "Med sminket syns inte dina ringar under ögonen."
+    },
+    {
+     "ex": "Después del vuelo nocturno tenía ___ hasta el suelo.",
+     "svar": "ojeras",
+     "exSv": "Efter nattflyget hade jag enorma ringar under ögonen."
+    },
+    {
+     "ex": "Las ___ son hereditarias en mi familia.",
+     "svar": "ojeras",
+     "exSv": "Ringar under ögonen är ärftligt i min familj."
+    },
+    {
+     "ex": "¿Por qué tienes esas ___? ¿No has dormido?",
+     "svar": "ojeras",
+     "exSv": "Varför har du sådana ringar under ögonen? Har du inte sovit?"
     }
    ]
   },
@@ -404,6 +544,41 @@
      "ex": "Quiero ponerme ___ para el verano.",
      "svar": "cachas",
      "exSv": "Jag vill bli muskulös till sommaren."
+    },
+    {
+     "ex": "El monitor del gimnasio está muy ___.",
+     "svar": "cachas",
+     "exSv": "Gyminstruktören är väldigt muskulös."
+    },
+    {
+     "ex": "Quiero ___ cachas como tú.",
+     "svar": "estar",
+     "exSv": "Jag vill vara lika vältränad som du."
+    },
+    {
+     "ex": "Mi novio se ha puesto ___ este año.",
+     "svar": "cachas",
+     "exSv": "Min pojkvän har blivit muskulös i år."
+    },
+    {
+     "ex": "No hace falta estar ___ para ser feliz.",
+     "svar": "cachas",
+     "exSv": "Man behöver inte vara biffig för att vara lycklig."
+    },
+    {
+     "ex": "Ese actor está ___ para la película.",
+     "svar": "cachas",
+     "exSv": "Den skådespelaren är biffig inför filmen."
+    },
+    {
+     "ex": "Mi hermana hace crossfit y ___ cachas.",
+     "svar": "está",
+     "exSv": "Min syster kör crossfit och är vältränad."
+    },
+    {
+     "ex": "De joven ___ cachas, ahora tengo barriga.",
+     "svar": "estaba",
+     "exSv": "När jag var ung var jag vältränad, nu har jag mage."
     }
    ]
   },
@@ -485,6 +660,41 @@
      "ex": "Solo puedes llevar seis prendas al ___.",
      "svar": "probador",
      "exSv": "Man får bara ta med sex plagg in i provhytten."
+    },
+    {
+     "ex": "Me lo voy a probar en el ___.",
+     "svar": "probador",
+     "exSv": "Jag ska prova det i provhytten."
+    },
+    {
+     "ex": "Los ___ estaban cerrados por inventario.",
+     "svar": "probadores",
+     "exSv": "Provhytterna var stängda för inventering."
+    },
+    {
+     "ex": "En el ___ me di cuenta de que era pequeño.",
+     "svar": "probador",
+     "exSv": "I provhytten märkte jag att den var för liten."
+    },
+    {
+     "ex": "El espejo del ___ engaña mucho.",
+     "svar": "probador",
+     "exSv": "Spegeln i provhytten lurar en rejält."
+    },
+    {
+     "ex": "Mi novia tardó media hora en el ___.",
+     "svar": "probador",
+     "exSv": "Min flickvän tog en halvtimme i provhytten."
+    },
+    {
+     "ex": "¿Hay ___ libres?",
+     "svar": "probadores",
+     "exSv": "Finns det lediga provhytter?"
+    },
+    {
+     "ex": "Me dejé la chaqueta en el ___.",
+     "svar": "probador",
+     "exSv": "Jag glömde jackan i provhytten."
     }
    ]
   },
@@ -566,6 +776,41 @@
      "ex": "Estos zapatos estaban de ___, a mitad de precio.",
      "svar": "rebajas",
      "exSv": "De här skorna var på rea, till halva priset."
+    },
+    {
+     "ex": "Las ___ de verano empiezan el 1 de julio.",
+     "svar": "rebajas",
+     "exSv": "Sommarrean börjar den 1 juli."
+    },
+    {
+     "ex": "En ___ las tiendas están llenas de gente.",
+     "svar": "rebajas",
+     "exSv": "Under rean är butikerna fulla av folk."
+    },
+    {
+     "ex": "Espera a las ___ para comprar el sofá.",
+     "svar": "rebajas",
+     "exSv": "Vänta till rean med att köpa soffan."
+    },
+    {
+     "ex": "Me he gastado un pastón en las ___.",
+     "svar": "rebajas",
+     "exSv": "Jag har gjort av med massor av pengar på rean."
+    },
+    {
+     "ex": "Las segundas ___ tienen descuentos del setenta por ciento.",
+     "svar": "rebajas",
+     "exSv": "Andra rean har rabatter på sjuttio procent."
+    },
+    {
+     "ex": "Odio ir de ___, hay demasiada gente.",
+     "svar": "rebajas",
+     "exSv": "Jag hatar att gå på rea, det är för mycket folk."
+    },
+    {
+     "ex": "Este abrigo lo compré en ___ por la mitad.",
+     "svar": "rebajas",
+     "exSv": "Den här kappan köpte jag på rea för halva priset."
     }
    ]
   }

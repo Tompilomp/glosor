@@ -80,6 +80,41 @@
      "ex": "Me quedé sin ___ después del viaje.",
      "svar": "blanca",
      "exSv": "Jag blev pank efter resan."
+    },
+    {
+     "ex": "No puedo ir al concierto, estoy sin ___.",
+     "svar": "blanca",
+     "exSv": "Jag kan inte gå på konserten, jag är pank."
+    },
+    {
+     "ex": "Después de Navidad todos ___ sin blanca.",
+     "svar": "estamos",
+     "exSv": "Efter jul är vi alla panka."
+    },
+    {
+     "ex": "Me invitó porque sabía que yo estaba sin ___.",
+     "svar": "blanca",
+     "exSv": "Han bjöd mig för att han visste att jag var pank."
+    },
+    {
+     "ex": "A final de mes siempre ___ sin blanca.",
+     "svar": "estoy",
+     "exSv": "I slutet av månaden är jag alltid pank."
+    },
+    {
+     "ex": "Se quedó sin ___ después de comprar el coche.",
+     "svar": "blanca",
+     "exSv": "Han blev pank efter att ha köpt bilen."
+    },
+    {
+     "ex": "Cuando era estudiante ___ siempre sin blanca.",
+     "svar": "estaba",
+     "exSv": "När jag var student var jag alltid pank."
+    },
+    {
+     "ex": "No me pidas dinero, que estoy sin ___.",
+     "svar": "blanca",
+     "exSv": "Be mig inte om pengar, jag är pank."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Ganar ___ no lo es todo.",
      "svar": "pasta",
      "exSv": "Att tjäna pengar är inte allt."
+    },
+    {
+     "ex": "Ese coche cuesta una ___.",
+     "svar": "pasta",
+     "exSv": "Den bilen kostar en massa stålar."
+    },
+    {
+     "ex": "Mi cuñado gana mucha ___ en el banco.",
+     "svar": "pasta",
+     "exSv": "Min svåger tjänar mycket stålar på banken."
+    },
+    {
+     "ex": "No tengo ___ para irme de vacaciones.",
+     "svar": "pasta",
+     "exSv": "Jag har inga pengar att åka på semester för."
+    },
+    {
+     "ex": "¿Me prestas algo de ___ hasta el lunes?",
+     "svar": "pasta",
+     "exSv": "Kan du låna mig lite stålar till måndag?"
+    },
+    {
+     "ex": "Se gastó toda la ___ en ropa.",
+     "svar": "pasta",
+     "exSv": "Hon gjorde av med alla pengarna på kläder."
+    },
+    {
+     "ex": "Con esa ___ nos podemos ir a Perú.",
+     "svar": "pasta",
+     "exSv": "Med de pengarna kan vi åka till Peru."
+    },
+    {
+     "ex": "Ganar ___ fácil siempre es sospechoso.",
+     "svar": "pasta",
+     "exSv": "Lättförtjänta pengar är alltid misstänkta."
     }
    ]
   },
@@ -244,6 +314,41 @@
      "ex": "Se gasta un ___ en ropa.",
      "svar": "pastón",
      "exSv": "Hon lägger massor av pengar på kläder."
+    },
+    {
+     "ex": "Arreglar el coche me costó un ___.",
+     "svar": "pastón",
+     "exSv": "Att laga bilen kostade mig en förmögenhet."
+    },
+    {
+     "ex": "Las entradas para el concierto valen un ___.",
+     "svar": "pastón",
+     "exSv": "Biljetterna till konserten kostar skjortan."
+    },
+    {
+     "ex": "Ese futbolista cobra un ___.",
+     "svar": "pastón",
+     "exSv": "Den fotbollsspelaren tjänar massor av pengar."
+    },
+    {
+     "ex": "Nos gastamos un ___ en la boda.",
+     "svar": "pastón",
+     "exSv": "Vi lade en förmögenhet på bröllopet."
+    },
+    {
+     "ex": "Un piso en el centro cuesta un ___.",
+     "svar": "pastón",
+     "exSv": "En lägenhet i centrum kostar en förmögenhet."
+    },
+    {
+     "ex": "Ganó un ___ con la venta de la empresa.",
+     "svar": "pastón",
+     "exSv": "Han tjänade en förmögenhet på försäljningen av företaget."
+    },
+    {
+     "ex": "¡Qué ___ por un café!",
+     "svar": "pastón",
+     "exSv": "Så mycket pengar för en kaffe!"
     }
    ]
   },
@@ -325,6 +430,41 @@
      "ex": "Muchas familias no ___ a fin de mes.",
      "svar": "llegan",
      "exSv": "Många familjer får inte pengarna att räcka månaden ut."
+    },
+    {
+     "ex": "Con dos sueldos ___ a fin de mes sin problema.",
+     "svar": "llegamos",
+     "exSv": "Med två löner klarar vi oss månaden ut utan problem."
+    },
+    {
+     "ex": "Muchos jóvenes no llegan a fin de ___.",
+     "svar": "mes",
+     "exSv": "Många unga får inte pengarna att räcka månaden ut."
+    },
+    {
+     "ex": "Este mes no sé si voy a ___ a fin de mes.",
+     "svar": "llegar",
+     "exSv": "Den här månaden vet jag inte om pengarna kommer att räcka."
+    },
+    {
+     "ex": "Mi abuela, con su pensión, apenas ___ a fin de mes.",
+     "svar": "llega",
+     "exSv": "Mormor klarar sig knappt månaden ut med sin pension."
+    },
+    {
+     "ex": "Para llegar a fin de ___ hago horas extra.",
+     "svar": "mes",
+     "exSv": "För att pengarna ska räcka jobbar jag övertid."
+    },
+    {
+     "ex": "Antes no ___ a fin de mes, ahora ahorro algo.",
+     "svar": "llegaba",
+     "exSv": "Förut räckte inte pengarna, nu sparar jag lite."
+    },
+    {
+     "ex": "Es difícil ___ a fin de mes en Madrid.",
+     "svar": "llegar",
+     "exSv": "Det är svårt att få pengarna att räcka i Madrid."
     }
    ]
   },
@@ -406,6 +546,41 @@
      "ex": "Hemos ___ para la entrada del piso.",
      "svar": "ahorrado",
      "exSv": "Vi har sparat till kontantinsatsen för lägenheten."
+    },
+    {
+     "ex": "Este año quiero ___ para un coche.",
+     "svar": "ahorrar",
+     "exSv": "I år vill jag spara till en bil."
+    },
+    {
+     "ex": "Mi novia y yo ___ para la boda.",
+     "svar": "ahorramos",
+     "exSv": "Min flickvän och jag sparar till bröllopet."
+    },
+    {
+     "ex": "Si vas en bici, ___ en transporte.",
+     "svar": "ahorras",
+     "exSv": "Om du cyklar sparar du på transporter."
+    },
+    {
+     "ex": "Mi abuelo ___ toda su vida.",
+     "svar": "ahorró",
+     "exSv": "Morfar sparade hela sitt liv."
+    },
+    {
+     "ex": "Con esta app ___ un poco cada mes.",
+     "svar": "ahorro",
+     "exSv": "Med den här appen sparar jag lite varje månad."
+    },
+    {
+     "ex": "___ tiempo yendo en metro.",
+     "svar": "Ahorro",
+     "exSv": "Jag sparar tid genom att åka tunnelbana."
+    },
+    {
+     "ex": "¿Cuánto has ___ este año?",
+     "svar": "ahorrado",
+     "exSv": "Hur mycket har du sparat i år?"
     }
    ]
   },
@@ -487,6 +662,41 @@
      "ex": "Cuidado con ese mensaje, es un ___ para robar datos.",
      "svar": "timo",
      "exSv": "Akta dig för det meddelandet, det är en bluff för att stjäla uppgifter."
+    },
+    {
+     "ex": "¡Esto es un ___! El hotel no se parece a las fotos.",
+     "svar": "timo",
+     "exSv": "Det här är en bluff! Hotellet ser inte ut som på bilderna."
+    },
+    {
+     "ex": "Ese restaurante para turistas es un ___.",
+     "svar": "timo",
+     "exSv": "Den där turistrestaurangen är rena ockret."
+    },
+    {
+     "ex": "Casi caigo en el ___ del falso banco.",
+     "svar": "timo",
+     "exSv": "Jag gick nästan på bluffen från den falska banken."
+    },
+    {
+     "ex": "Los ___ por teléfono son cada vez más comunes.",
+     "svar": "timos",
+     "exSv": "Telefonbedrägerier blir allt vanligare."
+    },
+    {
+     "ex": "Pagar treinta euros por eso es un ___.",
+     "svar": "timo",
+     "exSv": "Att betala trettio euro för det är ocker."
+    },
+    {
+     "ex": "Me di cuenta del ___ demasiado tarde.",
+     "svar": "timo",
+     "exSv": "Jag förstod att det var en bluff för sent."
+    },
+    {
+     "ex": "Ese curso de inglés fue un ___ total.",
+     "svar": "timo",
+     "exSv": "Den engelskakursen var en total bluff."
     }
    ]
   },
@@ -568,6 +778,41 @@
      "ex": "Su trabajo es un ___, apenas hace nada.",
      "svar": "chollo",
      "exSv": "Hans jobb är en latmanssyssla, han gör knappt något."
+    },
+    {
+     "ex": "Este piso es un ___, y tiene terraza.",
+     "svar": "chollo",
+     "exSv": "Den här lägenheten är ett riktigt fynd, och den har terrass."
+    },
+    {
+     "ex": "En las rebajas encontré varios ___.",
+     "svar": "chollos",
+     "exSv": "På rean hittade jag flera fynd."
+    },
+    {
+     "ex": "¡Qué ___ de trabajo! Solo cuatro horas al día.",
+     "svar": "chollo",
+     "exSv": "Vilket drömjobb! Bara fyra timmar om dagen."
+    },
+    {
+     "ex": "Busco ___ de vuelos para ir a Lima.",
+     "svar": "chollos",
+     "exSv": "Jag letar efter billiga flyg till Lima."
+    },
+    {
+     "ex": "El menú del día aquí es un ___.",
+     "svar": "chollo",
+     "exSv": "Dagens lunch här är ett riktigt kap."
+    },
+    {
+     "ex": "Se acabó el ___: ahora tengo que madrugar.",
+     "svar": "chollo",
+     "exSv": "Det sköna livet är slut: nu måste jag gå upp tidigt."
+    },
+    {
+     "ex": "Ese coche de segunda mano es un ___.",
+     "svar": "chollo",
+     "exSv": "Den där begagnade bilen är ett fynd."
     }
    ]
   }

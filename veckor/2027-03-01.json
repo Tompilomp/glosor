@@ -80,6 +80,41 @@
      "ex": "¿Dónde ___ ahora?",
      "svar": "curras",
      "exSv": "Var jobbar du nu?"
+    },
+    {
+     "ex": "Mañana ___ temprano, así que me voy a dormir.",
+     "svar": "curro",
+     "exSv": "I morgon jobbar jag tidigt, så jag går och lägger mig."
+    },
+    {
+     "ex": "Mi hermano ___ en un bar de copas.",
+     "svar": "curra",
+     "exSv": "Min bror jobbar på en cocktailbar."
+    },
+    {
+     "ex": "Este finde me toca ___.",
+     "svar": "currar",
+     "exSv": "Den här helgen måste jag jobba."
+    },
+    {
+     "ex": "He ___ diez horas seguidas.",
+     "svar": "currado",
+     "exSv": "Jag har jobbat tio timmar i sträck."
+    },
+    {
+     "ex": "Hay que ___ mucho para pagar el alquiler.",
+     "svar": "currar",
+     "exSv": "Man måste jobba mycket för att betala hyran."
+    },
+    {
+     "ex": "¿Dónde ___ tu novia?",
+     "svar": "curra",
+     "exSv": "Var jobbar din flickvän?"
+    },
+    {
+     "ex": "Cuando era estudiante ___ de camarero en verano.",
+     "svar": "curraba",
+     "exSv": "När jag var student jobbade jag som servitör på sommaren."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Le he echado muchas ___ a este proyecto.",
      "svar": "horas",
      "exSv": "Jag har lagt ner många timmar på det här projektet."
+    },
+    {
+     "ex": "En mi empresa todo el mundo ___ horas sin cobrarlas.",
+     "svar": "echa",
+     "exSv": "På mitt företag jobbar alla övertid utan att få betalt."
+    },
+    {
+     "ex": "Le ___ horas al gimnasio para el verano.",
+     "svar": "echo",
+     "exSv": "Jag lägger ner timmar på gymmet inför sommaren."
+    },
+    {
+     "ex": "No quiero ___ horas los fines de semana.",
+     "svar": "echar",
+     "exSv": "Jag vill inte jobba massor på helgerna."
+    },
+    {
+     "ex": "Mi padre ___ muchas horas en la fábrica.",
+     "svar": "echaba",
+     "exSv": "Pappa jobbade många timmar på fabriken."
+    },
+    {
+     "ex": "Hemos echado muchas ___ a esta reforma.",
+     "svar": "horas",
+     "exSv": "Vi har lagt ner många timmar på den här renoveringen."
+    },
+    {
+     "ex": "Si ___ más horas, terminamos el viernes.",
+     "svar": "echamos",
+     "exSv": "Om vi lägger ner fler timmar blir vi klara på fredag."
+    },
+    {
+     "ex": "Para aprender español hay que ___ horas.",
+     "svar": "echarle",
+     "exSv": "För att lära sig spanska måste man lägga ner tid."
     }
    ]
   },
@@ -242,6 +312,41 @@
      "ex": "Dicen que tiene ___ con el director.",
      "svar": "enchufe",
      "exSv": "De säger att han har kontakter hos direktören."
+    },
+    {
+     "ex": "Entró en la empresa por ___.",
+     "svar": "enchufe",
+     "exSv": "Han kom in på företaget via kontakter."
+    },
+    {
+     "ex": "En este país sin ___ es difícil encontrar curro.",
+     "svar": "enchufe",
+     "exSv": "I det här landet är det svårt att hitta jobb utan kontakter."
+    },
+    {
+     "ex": "Tiene un buen ___ en el ayuntamiento.",
+     "svar": "enchufe",
+     "exSv": "Han har bra kontakter på kommunen."
+    },
+    {
+     "ex": "No me gusta usar ___, quiero conseguirlo solo.",
+     "svar": "enchufes",
+     "exSv": "Jag gillar inte att använda kontakter, jag vill klara det själv."
+    },
+    {
+     "ex": "Ese puesto es de ___, no lo dudes.",
+     "svar": "enchufe",
+     "exSv": "Den tjänsten har gått via kontakter, tvivla inte på det."
+    },
+    {
+     "ex": "Gracias a un ___ conseguimos entradas para la final.",
+     "svar": "enchufe",
+     "exSv": "Tack vare kontakter fick vi biljetter till finalen."
+    },
+    {
+     "ex": "¿Tienes algún ___ para entrar en esa discoteca?",
+     "svar": "enchufe",
+     "exSv": "Har du någon kontakt för att komma in på det där diskot?"
     }
    ]
   },
@@ -323,6 +428,41 @@
      "ex": "Me he apuntado al ___ mientras busco trabajo.",
      "svar": "paro",
      "exSv": "Jag har skrivit in mig som arbetslös medan jag söker jobb."
+    },
+    {
+     "ex": "Lleva seis meses en ___.",
+     "svar": "paro",
+     "exSv": "Han har varit arbetslös i sex månader."
+    },
+    {
+     "ex": "Mucha gente joven está en ___ en España.",
+     "svar": "paro",
+     "exSv": "Många unga är arbetslösa i Spanien."
+    },
+    {
+     "ex": "Cuando ___ en paro aproveché para estudiar inglés.",
+     "svar": "estaba",
+     "exSv": "När jag var arbetslös passade jag på att plugga engelska."
+    },
+    {
+     "ex": "Cobra el ___ mientras busca trabajo.",
+     "svar": "paro",
+     "exSv": "Han får a-kassa medan han söker jobb."
+    },
+    {
+     "ex": "Me quedé en ___ cuando cerró la empresa.",
+     "svar": "paro",
+     "exSv": "Jag blev arbetslös när företaget stängde."
+    },
+    {
+     "ex": "Mi padre ___ en paro desde enero.",
+     "svar": "está",
+     "exSv": "Pappa är arbetslös sedan januari."
+    },
+    {
+     "ex": "Las cifras del ___ han bajado este mes.",
+     "svar": "paro",
+     "exSv": "Arbetslöshetssiffrorna har sjunkit den här månaden."
     }
    ]
   },
@@ -406,6 +546,41 @@
      "ex": "Para alquilar el piso te piden las tres últimas ___.",
      "svar": "nóminas",
      "exSv": "För att hyra lägenheten vill de se de tre senaste lönebeskeden."
+    },
+    {
+     "ex": "Me han subido la ___ un poco.",
+     "svar": "nómina",
+     "exSv": "De har höjt min lön lite."
+    },
+    {
+     "ex": "La ___ entra el día 28 de cada mes.",
+     "svar": "nómina",
+     "exSv": "Lönen kommer in den 28:e varje månad."
+    },
+    {
+     "ex": "Domicilia la ___ en el banco y no pagas comisiones.",
+     "svar": "nómina",
+     "exSv": "Sätt in lönen på banken så slipper du avgifter."
+    },
+    {
+     "ex": "Revisa la ___, creo que falta la paga extra.",
+     "svar": "nómina",
+     "exSv": "Kolla lönebeskedet, jag tror att extralönen saknas."
+    },
+    {
+     "ex": "Con esta ___ no llego a fin de mes.",
+     "svar": "nómina",
+     "exSv": "Med den här lönen klarar jag mig inte månaden ut."
+    },
+    {
+     "ex": "Para el préstamo me piden las últimas ___.",
+     "svar": "nóminas",
+     "exSv": "För lånet vill de se de senaste lönebeskeden."
+    },
+    {
+     "ex": "Este mes la ___ ha llegado con retraso.",
+     "svar": "nómina",
+     "exSv": "Den här månaden kom lönen sent."
     }
    ]
   },
@@ -487,6 +662,41 @@
      "ex": "Mi empresa permite dos días de ___ a la semana.",
      "svar": "teletrabajo",
      "exSv": "Mitt företag tillåter två dagars distansjobb i veckan."
+    },
+    {
+     "ex": "El ___ me permite vivir fuera de Madrid.",
+     "svar": "teletrabajo",
+     "exSv": "Distansjobbet gör att jag kan bo utanför Madrid."
+    },
+    {
+     "ex": "Con el ___ echo de menos a mis compañeros.",
+     "svar": "teletrabajo",
+     "exSv": "Med distansarbetet saknar jag mina kollegor."
+    },
+    {
+     "ex": "Mi empresa ha quitado el ___.",
+     "svar": "teletrabajo",
+     "exSv": "Mitt företag har tagit bort distansarbetet."
+    },
+    {
+     "ex": "Hago ___ tres días a la semana.",
+     "svar": "teletrabajo",
+     "exSv": "Jag jobbar hemifrån tre dagar i veckan."
+    },
+    {
+     "ex": "El ___ tiene ventajas e inconvenientes.",
+     "svar": "teletrabajo",
+     "exSv": "Distansarbete har för- och nackdelar."
+    },
+    {
+     "ex": "Durante el ___ trabajo en pijama.",
+     "svar": "teletrabajo",
+     "exSv": "När jag jobbar hemifrån jobbar jag i pyjamas."
+    },
+    {
+     "ex": "Busco un trabajo que permita el ___.",
+     "svar": "teletrabajo",
+     "exSv": "Jag söker ett jobb där man får jobba på distans."
     }
    ]
   },
@@ -568,6 +778,41 @@
      "ex": "Los médicos están ___ después de tantas guardias.",
      "svar": "quemados",
      "exSv": "Läkarna är utbrända efter så många jourpass."
+    },
+    {
+     "ex": "Mi hermana está ___ con su jefe.",
+     "svar": "quemada",
+     "exSv": "Min syster är less på sin chef."
+    },
+    {
+     "ex": "Después de diez años en el mismo puesto, estoy ___.",
+     "svar": "quemado",
+     "exSv": "Efter tio år på samma tjänst är jag utbränd."
+    },
+    {
+     "ex": "Los profesores están ___ al final del curso.",
+     "svar": "quemados",
+     "exSv": "Lärarna är slutkörda i slutet av läsåret."
+    },
+    {
+     "ex": "Estoy ___ de tanto estudiar.",
+     "svar": "quemado",
+     "exSv": "Jag är helt slut av allt pluggande."
+    },
+    {
+     "ex": "Si sigues así, vas a acabar ___.",
+     "svar": "quemado",
+     "exSv": "Om du fortsätter så kommer du att bli utbränd."
+    },
+    {
+     "ex": "___ tan quemada que pidió una excedencia.",
+     "svar": "Estaba",
+     "exSv": "Hon var så utbränd att hon tog tjänstledigt."
+    },
+    {
+     "ex": "Mucha gente está ___ con la política.",
+     "svar": "quemada",
+     "exSv": "Många är less på politiken."
     }
    ]
   }

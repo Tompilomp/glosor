@@ -80,6 +80,41 @@
      "ex": "Esta semana hay tres ___ en el cine.",
      "svar": "estrenos",
      "exSv": "Den här veckan har tre filmer premiär på bio."
+    },
+    {
+     "ex": "El ___ de la serie es el próximo viernes.",
+     "svar": "estreno",
+     "exSv": "Seriens premiär är nästa fredag."
+    },
+    {
+     "ex": "Fuimos al ___ y vimos a los actores.",
+     "svar": "estreno",
+     "exSv": "Vi gick på premiären och såg skådespelarna."
+    },
+    {
+     "ex": "Esta semana hay muchos ___ en el cine.",
+     "svar": "estrenos",
+     "exSv": "Den här veckan har många filmer premiär."
+    },
+    {
+     "ex": "La película se ___ en marzo.",
+     "svar": "estrena",
+     "exSv": "Filmen har premiär i mars."
+    },
+    {
+     "ex": "¿Vamos al cine? Hay ___ de Almodóvar.",
+     "svar": "estreno",
+     "exSv": "Ska vi gå på bio? Almodóvar har premiär."
+    },
+    {
+     "ex": "Me he comprado zapatos y hoy los ___.",
+     "svar": "estreno",
+     "exSv": "Jag har köpt skor och idag använder jag dem för första gången."
+    },
+    {
+     "ex": "El ___ fue un éxito total.",
+     "svar": "estreno",
+     "exSv": "Premiären var en total succé."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Sin ___ nada, el final es increíble.",
      "svar": "destripar",
      "exSv": "Utan att spoila något, slutet är otroligt."
+    },
+    {
+     "ex": "No me ___ la serie, que voy por el capítulo dos.",
+     "svar": "destripes",
+     "exSv": "Spoila inte serien för mig, jag är på avsnitt två."
+    },
+    {
+     "ex": "En internet te ___ todas las películas.",
+     "svar": "destripan",
+     "exSv": "På internet spoilar de alla filmer för en."
+    },
+    {
+     "ex": "Mi amigo me ___ el final del libro.",
+     "svar": "destripó",
+     "exSv": "Min kompis spoilade slutet på boken för mig."
+    },
+    {
+     "ex": "Odio que me ___ las sorpresas.",
+     "svar": "destripen",
+     "exSv": "Jag hatar när de förstör överraskningarna för mig."
+    },
+    {
+     "ex": "Cuidado, que este artículo ___ la trama.",
+     "svar": "destripa",
+     "exSv": "Se upp, den här artikeln avslöjar handlingen."
+    },
+    {
+     "ex": "No voy a ___ nada, solo diré que es buenísima.",
+     "svar": "destripar",
+     "exSv": "Jag tänker inte spoila något, jag säger bara att den är jättebra."
+    },
+    {
+     "ex": "Ya me han ___ quién es el asesino.",
+     "svar": "destripado",
+     "exSv": "Någon har redan spoilat vem mördaren är för mig."
     }
    ]
   },
@@ -242,6 +312,41 @@
      "ex": "Los ___ de verano suelen ser de superhéroes.",
      "svar": "taquillazos",
      "exSv": "Sommarens kassasuccéer brukar handla om superhjältar."
+    },
+    {
+     "ex": "Ha sido el ___ del verano.",
+     "svar": "taquillazo",
+     "exSv": "Den har blivit sommarens kassasuccé."
+    },
+    {
+     "ex": "Nadie esperaba que fuera un ___.",
+     "svar": "taquillazo",
+     "exSv": "Ingen väntade sig att den skulle bli en kassasuccé."
+    },
+    {
+     "ex": "Las comedias españolas a veces son ___.",
+     "svar": "taquillazos",
+     "exSv": "Spanska komedier blir ibland kassasuccéer."
+    },
+    {
+     "ex": "Ese ___ recaudó millones el primer fin de semana.",
+     "svar": "taquillazo",
+     "exSv": "Den kassasuccén drog in miljoner första helgen."
+    },
+    {
+     "ex": "Ocho apellidos vascos fue un ___ enorme.",
+     "svar": "taquillazo",
+     "exSv": "Ocho apellidos vascos blev en enorm kassasuccé."
+    },
+    {
+     "ex": "Los ___ no siempre son buenas películas.",
+     "svar": "taquillazos",
+     "exSv": "Kassasuccéer är inte alltid bra filmer."
+    },
+    {
+     "ex": "Este musical es el ___ de la temporada.",
+     "svar": "taquillazo",
+     "exSv": "Den här musikalen är säsongens publikmagnet."
     }
    ]
   },
@@ -323,6 +428,41 @@
      "ex": "¡Qué ___! Otra vez reunión.",
      "svar": "rollo",
      "exSv": "Vad segt! Möte igen."
+    },
+    {
+     "ex": "Esa película fue un ___, me dormí.",
+     "svar": "rollo",
+     "exSv": "Den filmen var jättetråkig, jag somnade."
+    },
+    {
+     "ex": "Rellenar estos papeles ___ un rollo.",
+     "svar": "es",
+     "exSv": "Att fylla i de här papperen är så segt."
+    },
+    {
+     "ex": "¡Qué ___ de reunión!",
+     "svar": "rollo",
+     "exSv": "Vilket segt möte!"
+    },
+    {
+     "ex": "La conferencia ___ un rollo, nadie prestaba atención.",
+     "svar": "fue",
+     "exSv": "Föreläsningen var tråkig, ingen lyssnade."
+    },
+    {
+     "ex": "Madrugar el sábado es un ___.",
+     "svar": "rollo",
+     "exSv": "Att gå upp tidigt på lördagen är tråkigt."
+    },
+    {
+     "ex": "Las clases de historia ___ un rollo.",
+     "svar": "eran",
+     "exSv": "Historielektionerna var tråkiga."
+    },
+    {
+     "ex": "No seas ___, ven con nosotros.",
+     "svar": "rollo",
+     "exSv": "Var inte tråkig, kom med oss."
     }
    ]
   },
@@ -405,6 +545,41 @@
      "ex": "Mi madre ___ con el regalo.",
      "svar": "flipó",
      "exSv": "Mamma blev helt till sig av presenten."
+    },
+    {
+     "ex": "¡Estoy ___ con tu nuevo piso!",
+     "svar": "flipando",
+     "exSv": "Jag är helt paff över din nya lägenhet!"
+    },
+    {
+     "ex": "Los niños ___ con los fuegos artificiales.",
+     "svar": "fliparon",
+     "exSv": "Barnen blev helt till sig av fyrverkerierna."
+    },
+    {
+     "ex": "Vas a ___ cuando veas el regalo.",
+     "svar": "flipar",
+     "exSv": "Du kommer att bli helt paff när du ser presenten."
+    },
+    {
+     "ex": "¡Tú ___! ¿Cómo vas a dejar el trabajo?",
+     "svar": "flipas",
+     "exSv": "Du är inte klok! Hur kan du sluta jobbet?"
+    },
+    {
+     "ex": "Me ___ la comida peruana.",
+     "svar": "flipa",
+     "exSv": "Jag älskar peruansk mat."
+    },
+    {
+     "ex": "Mi madre ___ con el precio de los pisos.",
+     "svar": "flipó",
+     "exSv": "Mamma blev chockad av lägenhetspriserna."
+    },
+    {
+     "ex": "No ___, que no es para tanto.",
+     "svar": "flipes",
+     "exSv": "Överdriv inte, det är inte så farligt."
     }
    ]
   },
@@ -487,6 +662,41 @@
      "ex": "¿La vemos en ___ original con subtítulos?",
      "svar": "versión",
      "exSv": "Ska vi se den på originalspråk med undertexter?"
+    },
+    {
+     "ex": "Veo las series en versión ___ para aprender.",
+     "svar": "original",
+     "exSv": "Jag ser serierna på originalspråk för att lära mig."
+    },
+    {
+     "ex": "En Madrid hay cines de ___ original.",
+     "svar": "versión",
+     "exSv": "I Madrid finns det biografer som visar filmer på originalspråk."
+    },
+    {
+     "ex": "La versión ___ es mucho mejor que la doblada.",
+     "svar": "original",
+     "exSv": "Originalversionen är mycket bättre än den dubbade."
+    },
+    {
+     "ex": "¿La ponen en versión ___ o doblada?",
+     "svar": "original",
+     "exSv": "Visar de den på originalspråk eller dubbad?"
+    },
+    {
+     "ex": "En España casi todo se dobla, poca gente ve la ___ original.",
+     "svar": "versión",
+     "exSv": "I Spanien dubbas nästan allt, få ser originalversionen."
+    },
+    {
+     "ex": "Me gusta la versión ___ con subtítulos en español.",
+     "svar": "original",
+     "exSv": "Jag gillar originalversionen med spanska undertexter."
+    },
+    {
+     "ex": "En versión ___ se oyen las voces reales.",
+     "svar": "original",
+     "exSv": "I originalversionen hör man de riktiga rösterna."
     }
    ]
   },
@@ -568,6 +778,41 @@
      "ex": "Compra ya, que se van a ___ las entradas.",
      "svar": "agotar",
      "exSv": "Köp nu, annars tar biljetterna slut."
+    },
+    {
+     "ex": "Las entradas del partido se ___ en minutos.",
+     "svar": "agotaron",
+     "exSv": "Biljetterna till matchen tog slut på några minuter."
+    },
+    {
+     "ex": "El concierto tiene las entradas ___.",
+     "svar": "agotadas",
+     "exSv": "Konserten är slutsåld."
+    },
+    {
+     "ex": "Compra ya, antes de que se ___ las entradas.",
+     "svar": "agoten",
+     "exSv": "Köp nu, innan biljetterna tar slut."
+    },
+    {
+     "ex": "Han ___ las entradas para las tres funciones.",
+     "svar": "agotado",
+     "exSv": "De har sålt slut på biljetterna till alla tre föreställningarna."
+    },
+    {
+     "ex": "Se agotaron las ___ el primer día.",
+     "svar": "entradas",
+     "exSv": "Biljetterna tog slut första dagen."
+    },
+    {
+     "ex": "Siempre que quiero ir a algo, las entradas están ___.",
+     "svar": "agotadas",
+     "exSv": "Varje gång jag vill gå på något är biljetterna slutsålda."
+    },
+    {
+     "ex": "El grupo ___ las entradas en todas las ciudades.",
+     "svar": "agotó",
+     "exSv": "Bandet sålde slut i alla städer."
     }
    ]
   }

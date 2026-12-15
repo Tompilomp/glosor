@@ -80,6 +80,41 @@
      "ex": "¿Te apetece ___ un partido de tenis?",
      "svar": "echar",
      "exSv": "Har du lust att spela en tennismatch?"
+    },
+    {
+     "ex": "Esta tarde ___ un partido de baloncesto.",
+     "svar": "echamos",
+     "exSv": "I eftermiddag spelar vi en basketmatch."
+    },
+    {
+     "ex": "¿Te apuntas a ___ un partido de pádel?",
+     "svar": "echar",
+     "exSv": "Hänger du på en padelmatch?"
+    },
+    {
+     "ex": "Echamos un ___ en la playa con unos alemanes.",
+     "svar": "partido",
+     "exSv": "Vi spelade en match på stranden med några tyskar."
+    },
+    {
+     "ex": "Cuando éramos pequeños ___ partidos en la calle.",
+     "svar": "echábamos",
+     "exSv": "När vi var små spelade vi matcher på gatan."
+    },
+    {
+     "ex": "Después del curro vamos a ___ un partido.",
+     "svar": "echar",
+     "exSv": "Efter jobbet ska vi spela en match."
+    },
+    {
+     "ex": "Mi padre y yo ___ un partido de tenis cada domingo.",
+     "svar": "echamos",
+     "exSv": "Pappa och jag spelar en tennismatch varje söndag."
+    },
+    {
+     "ex": "¿Echamos un ___ al mus?",
+     "svar": "partido",
+     "exSv": "Ska vi spela ett parti mus?"
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Para subir la montaña hay que ___ en forma.",
      "svar": "estar",
      "exSv": "För att ta sig upp på berget måste man vara i form."
+    },
+    {
+     "ex": "Para su edad, mi abuela ___ muy en forma.",
+     "svar": "está",
+     "exSv": "För sin ålder är mormor i väldigt bra form."
+    },
+    {
+     "ex": "Después del invierno no estoy en ___.",
+     "svar": "forma",
+     "exSv": "Efter vintern är jag inte i form."
+    },
+    {
+     "ex": "Corro tres días a la semana para ___ en forma.",
+     "svar": "estar",
+     "exSv": "Jag springer tre dagar i veckan för att hålla mig i form."
+    },
+    {
+     "ex": "El equipo está en ___ para la final.",
+     "svar": "forma",
+     "exSv": "Laget är i form inför finalen."
+    },
+    {
+     "ex": "Me apunté al gimnasio para ponerme en ___.",
+     "svar": "forma",
+     "exSv": "Jag skrev in mig på gymmet för att komma i form."
+    },
+    {
+     "ex": "Mi novio ___ en forma porque juega al fútbol.",
+     "svar": "está",
+     "exSv": "Min pojkvän är i form eftersom han spelar fotboll."
+    },
+    {
+     "ex": "No hace falta ser atleta para ___ en forma.",
+     "svar": "estar",
+     "exSv": "Man behöver inte vara idrottare för att vara i form."
     }
    ]
   },
@@ -242,6 +312,41 @@
      "ex": "Tengo un ___ sano con mi hermano jugando al pádel.",
      "svar": "pique",
      "exSv": "Jag har en sund tävlingsanda med min bror när vi spelar padel."
+    },
+    {
+     "ex": "Hay mucho ___ entre Madrid y Barcelona.",
+     "svar": "pique",
+     "exSv": "Det är mycket rivalitet mellan Madrid och Barcelona."
+    },
+    {
+     "ex": "Mi hermano y yo tenemos ___ con el Mario Kart.",
+     "svar": "pique",
+     "exSv": "Min bror och jag tävlar hårt i Mario Kart."
+    },
+    {
+     "ex": "El ___ entre los dos jugadores es famoso.",
+     "svar": "pique",
+     "exSv": "Rivaliteten mellan de två spelarna är känd."
+    },
+    {
+     "ex": "Un poco de ___ sano motiva.",
+     "svar": "pique",
+     "exSv": "Lite sund tävlingsanda motiverar."
+    },
+    {
+     "ex": "Se ___ por cualquier tontería.",
+     "svar": "pican",
+     "exSv": "De tävlar om minsta struntsak."
+    },
+    {
+     "ex": "El ___ entre vecinos por el jardín más bonito es divertido.",
+     "svar": "pique",
+     "exSv": "Rivaliteten mellan grannarna om den finaste trädgården är rolig."
+    },
+    {
+     "ex": "Entre los dos cuñados hay un ___ constante.",
+     "svar": "pique",
+     "exSv": "Mellan de två svågrarna finns en ständig rivalitet."
     }
    ]
   },
@@ -324,6 +429,41 @@
      "ex": "¡Deja de ___, que no podemos movernos!",
      "svar": "pitar",
      "exSv": "Sluta tuta, vi kan inte röra oss!"
+    },
+    {
+     "ex": "El árbitro ___ el final del partido.",
+     "svar": "pitó",
+     "exSv": "Domaren blåste av matchen."
+    },
+    {
+     "ex": "Los coches no paraban de ___ en el atasco.",
+     "svar": "pitar",
+     "exSv": "Bilarna slutade inte tuta i kön."
+    },
+    {
+     "ex": "¡Ha ___ fuera de juego!",
+     "svar": "pitado",
+     "exSv": "Han har blåst för offside!"
+    },
+    {
+     "ex": "El público ___ al jugador por su falta.",
+     "svar": "pitó",
+     "exSv": "Publiken buade åt spelaren för hans foul."
+    },
+    {
+     "ex": "Me ___ los oídos después del concierto.",
+     "svar": "pitan",
+     "exSv": "Det tjuter i öronen efter konserten."
+    },
+    {
+     "ex": "No ___, que es un hospital.",
+     "svar": "pites",
+     "exSv": "Tuta inte, det är ett sjukhus."
+    },
+    {
+     "ex": "El taxista me ___ para que me apartara.",
+     "svar": "pitó",
+     "exSv": "Taxichauffören tutade åt mig för att jag skulle flytta mig."
     }
    ]
   },
@@ -405,6 +545,41 @@
      "ex": "Mi tío rellena la ___ cada jueves.",
      "svar": "quiniela",
      "exSv": "Min farbror fyller i tipset varje torsdag."
+    },
+    {
+     "ex": "Mi abuelo nunca ha acertado la ___.",
+     "svar": "quiniela",
+     "exSv": "Morfar har aldrig fått rätt på tipset."
+    },
+    {
+     "ex": "Hacemos una ___ entre los compañeros de trabajo.",
+     "svar": "quiniela",
+     "exSv": "Vi har ett tips bland jobbarkompisarna."
+    },
+    {
+     "ex": "¿Has echado la ___ esta semana?",
+     "svar": "quiniela",
+     "exSv": "Har du lämnat in tipset den här veckan?"
+    },
+    {
+     "ex": "Con la ___ ganó cien euros.",
+     "svar": "quiniela",
+     "exSv": "Han vann hundra euro på tipset."
+    },
+    {
+     "ex": "La ___ se rellena con unos, equis y doses.",
+     "svar": "quiniela",
+     "exSv": "Tipset fylls i med ettor, kryss och tvåor."
+    },
+    {
+     "ex": "Mi padre echa la ___ en el bar de abajo.",
+     "svar": "quiniela",
+     "exSv": "Pappa lämnar in tipset i baren på nedervåningen."
+    },
+    {
+     "ex": "Esta semana la ___ tiene un bote enorme.",
+     "svar": "quiniela",
+     "exSv": "Den här veckan har tipset en enorm jackpot."
     }
    ]
   },
@@ -486,6 +661,41 @@
      "ex": "¿Vamos a ___ senderismo el sábado?",
      "svar": "hacer",
      "exSv": "Ska vi gå och vandra på lördag?"
+    },
+    {
+     "ex": "En vacaciones ___ senderismo en los Picos de Europa.",
+     "svar": "hicimos",
+     "exSv": "På semestern vandrade vi i Picos de Europa."
+    },
+    {
+     "ex": "Me gusta hacer ___ con mis amigos.",
+     "svar": "senderismo",
+     "exSv": "Jag gillar att vandra med mina vänner."
+    },
+    {
+     "ex": "Mi padre ___ senderismo todos los fines de semana.",
+     "svar": "hace",
+     "exSv": "Pappa vandrar varje helg."
+    },
+    {
+     "ex": "Para hacer ___ necesitas buenas botas.",
+     "svar": "senderismo",
+     "exSv": "För att vandra behöver du bra kängor."
+    },
+    {
+     "ex": "¿Has hecho ___ alguna vez en Perú?",
+     "svar": "senderismo",
+     "exSv": "Har du någonsin vandrat i Peru?"
+    },
+    {
+     "ex": "Este club organiza rutas de ___.",
+     "svar": "senderismo",
+     "exSv": "Den här klubben ordnar vandringsturer."
+    },
+    {
+     "ex": "Si hace buen tiempo, vamos a ___ senderismo.",
+     "svar": "hacer",
+     "exSv": "Om det är fint väder ska vi ut och vandra."
     }
    ]
   },
@@ -567,6 +777,41 @@
      "ex": "Me he ___ a clases de baile.",
      "svar": "apuntado",
      "exSv": "Jag har anmält mig till danslektioner."
+    },
+    {
+     "ex": "Me ___ a clases de flamenco.",
+     "svar": "apunté",
+     "exSv": "Jag anmälde mig till flamencolektioner."
+    },
+    {
+     "ex": "¿Quién se ___ a la excursión del domingo?",
+     "svar": "apunta",
+     "exSv": "Vem hänger på utflykten på söndag?"
+    },
+    {
+     "ex": "Yo me ___ a todo lo que sea gratis.",
+     "svar": "apunto",
+     "exSv": "Jag hänger på allt som är gratis."
+    },
+    {
+     "ex": "Mi hija se ha ___ al equipo de baloncesto.",
+     "svar": "apuntado",
+     "exSv": "Min dotter har gått med i basketlaget."
+    },
+    {
+     "ex": "¿Te ___ a cenar con nosotros?",
+     "svar": "apuntas",
+     "exSv": "Hänger du med och äter middag med oss?"
+    },
+    {
+     "ex": "Me voy a ___ a un curso de cocina.",
+     "svar": "apuntar",
+     "exSv": "Jag ska anmäla mig till en matlagningskurs."
+    },
+    {
+     "ex": "Si vais al cine, me ___.",
+     "svar": "apunto",
+     "exSv": "Om ni går på bio hänger jag på."
     }
    ]
   }

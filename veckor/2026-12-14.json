@@ -80,6 +80,41 @@
      "ex": "Esta noche no quiero ___, ¿vale?",
      "svar": "bronca",
      "exSv": "I kväll vill jag inte bråka, okej?"
+    },
+    {
+     "ex": "Mis vecinos tienen ___ todas las noches.",
+     "svar": "bronca",
+     "exSv": "Mina grannar grälar varje kväll."
+    },
+    {
+     "ex": "El profe nos echó una ___ por hablar en clase.",
+     "svar": "bronca",
+     "exSv": "Läraren skällde ut oss för att vi pratade på lektionen."
+    },
+    {
+     "ex": "No quiero más ___, vamos a hablarlo con calma.",
+     "svar": "broncas",
+     "exSv": "Jag vill inte ha fler gräl, låt oss prata lugnt om det."
+    },
+    {
+     "ex": "Si llegas tarde otra vez, te va a caer una buena ___.",
+     "svar": "bronca",
+     "exSv": "Om du kommer sent igen kommer du att få en ordentlig utskällning."
+    },
+    {
+     "ex": "Hubo ___ en el bar porque dos chicos se pelearon.",
+     "svar": "bronca",
+     "exSv": "Det blev bråk i baren eftersom två killar slogs."
+    },
+    {
+     "ex": "Después de la ___, no nos hablamos en dos días.",
+     "svar": "bronca",
+     "exSv": "Efter grälet pratade vi inte med varandra på två dagar."
+    },
+    {
+     "ex": "Mi padre me echaba la ___ por todo cuando era pequeño.",
+     "svar": "bronca",
+     "exSv": "Pappa skällde ut mig för allt när jag var liten."
     }
    ]
   },
@@ -161,6 +196,41 @@
      "ex": "Para evitar ___, te lo mando por escrito.",
      "svar": "malentendidos",
      "exSv": "För att undvika missförstånd skickar jag det skriftligt."
+    },
+    {
+     "ex": "Todo fue un ___, no quería ofenderte.",
+     "svar": "malentendido",
+     "exSv": "Allt var ett missförstånd, jag ville inte såra dig."
+    },
+    {
+     "ex": "Por un ___, llegamos al restaurante equivocado.",
+     "svar": "malentendido",
+     "exSv": "På grund av ett missförstånd kom vi till fel restaurang."
+    },
+    {
+     "ex": "Vamos a aclarar este ___ cuanto antes.",
+     "svar": "malentendido",
+     "exSv": "Låt oss reda ut det här missförståndet så snart som möjligt."
+    },
+    {
+     "ex": "Los mensajes de texto crean muchos ___.",
+     "svar": "malentendidos",
+     "exSv": "Sms skapar många missförstånd."
+    },
+    {
+     "ex": "No te enfades, ha sido un simple ___.",
+     "svar": "malentendido",
+     "exSv": "Bli inte arg, det var bara ett missförstånd."
+    },
+    {
+     "ex": "Hubo un ___ con la hora de la reunión.",
+     "svar": "malentendido",
+     "exSv": "Det blev ett missförstånd om tiden för mötet."
+    },
+    {
+     "ex": "Con mi suegra siempre hay algún ___ por el idioma.",
+     "svar": "malentendido",
+     "exSv": "Med min svärmor blir det alltid något missförstånd på grund av språket."
     }
    ]
   },
@@ -241,6 +311,41 @@
      "ex": "Me echó en ___ que nunca la llamo.",
      "svar": "cara",
      "exSv": "Hon förebrådde mig för att jag aldrig ringer henne."
+    },
+    {
+     "ex": "Siempre me ___ en cara que olvidé su cumpleaños.",
+     "svar": "echa",
+     "exSv": "Hon kör alltid upp i ansiktet på mig att jag glömde hennes födelsedag."
+    },
+    {
+     "ex": "No es justo que me lo eches en ___ delante de todos.",
+     "svar": "cara",
+     "exSv": "Det är inte rättvist att du förebrår mig inför alla."
+    },
+    {
+     "ex": "Mi hermano me ___ en cara que nunca le ayudo.",
+     "svar": "echó",
+     "exSv": "Min bror förebrådde mig för att jag aldrig hjälper honom."
+    },
+    {
+     "ex": "Te ayudé, pero no te lo voy a ___ en cara.",
+     "svar": "echar",
+     "exSv": "Jag hjälpte dig, men jag tänker inte köra upp det i ansiktet på dig."
+    },
+    {
+     "ex": "Deja de ___ en cara mis errores del pasado.",
+     "svar": "echarme",
+     "exSv": "Sluta köra upp mina gamla misstag i ansiktet på mig."
+    },
+    {
+     "ex": "Cuando discutimos, siempre me ___ en cara lo de la boda.",
+     "svar": "echa",
+     "exSv": "När vi grälar förebrår hon mig alltid för det där med bröllopet."
+    },
+    {
+     "ex": "Nunca le he ___ en cara que pago yo el alquiler.",
+     "svar": "echado",
+     "exSv": "Jag har aldrig kört upp i ansiktet på henne att det är jag som betalar hyran."
     }
    ]
   },
@@ -321,6 +426,41 @@
      "ex": "Mi jefe está ___ porque llegué tarde.",
      "svar": "mosqueado",
      "exSv": "Min chef är irriterad för att jag kom sent."
+    },
+    {
+     "ex": "Mi novia se ___ si no la llamo antes de dormir.",
+     "svar": "mosquea",
+     "exSv": "Min flickvän blir sur om jag inte ringer henne innan jag somnar."
+    },
+    {
+     "ex": "¿Te has ___ por lo que dije?",
+     "svar": "mosqueado",
+     "exSv": "Blev du sur för det jag sa?"
+    },
+    {
+     "ex": "Me ___ mucho cuando la gente llega tarde.",
+     "svar": "mosqueo",
+     "exSv": "Jag blir väldigt irriterad när folk kommer sent."
+    },
+    {
+     "ex": "No te ___ conmigo, que no fue culpa mía.",
+     "svar": "mosquees",
+     "exSv": "Bli inte sur på mig, det var inte mitt fel."
+    },
+    {
+     "ex": "Mi padre se ___ porque perdió el Madrid.",
+     "svar": "mosqueó",
+     "exSv": "Pappa blev sur för att Madrid förlorade."
+    },
+    {
+     "ex": "Está un poco ___ desde la reunión de esta mañana.",
+     "svar": "mosqueada",
+     "exSv": "Hon är lite sur sedan mötet i morse."
+    },
+    {
+     "ex": "Si le dices eso, se va a ___.",
+     "svar": "mosquear",
+     "exSv": "Om du säger det till honom kommer han att bli sur."
     }
    ]
   },
@@ -403,6 +543,41 @@
      "ex": "No le des más vueltas, ya está ___.",
      "svar": "hecho",
      "exSv": "Grubbla inte mer på det, det är gjort nu."
+    },
+    {
+     "ex": "No paro de darle ___ al examen.",
+     "svar": "vueltas",
+     "exSv": "Jag kan inte sluta grubbla på provet."
+    },
+    {
+     "ex": "Le he dado muchas ___ y creo que voy a aceptar el trabajo.",
+     "svar": "vueltas",
+     "exSv": "Jag har tänkt mycket på det och tror att jag tar jobbet."
+    },
+    {
+     "ex": "¿Para qué le das tantas ___? Ya está decidido.",
+     "svar": "vueltas",
+     "exSv": "Varför ältar du det så mycket? Det är redan bestämt."
+    },
+    {
+     "ex": "Por la noche le ___ vueltas a todo y no duermo.",
+     "svar": "doy",
+     "exSv": "På natten grubblar jag på allt och sover inte."
+    },
+    {
+     "ex": "Mi madre le está ___ vueltas a lo de la mudanza.",
+     "svar": "dando",
+     "exSv": "Mamma funderar och funderar på det där med flytten."
+    },
+    {
+     "ex": "No le des ___ a lo que dijo tu jefe.",
+     "svar": "vueltas",
+     "exSv": "Grubbla inte på det din chef sa."
+    },
+    {
+     "ex": "Estuve toda la tarde ___ vueltas a la conversación.",
+     "svar": "dándole",
+     "exSv": "Jag ältade samtalet hela eftermiddagen."
     }
    ]
   },
@@ -483,6 +658,41 @@
      "ex": "¿Por qué no hacéis las ___ de una vez?",
      "svar": "paces",
      "exSv": "Varför blir ni inte sams en gång för alla?"
+    },
+    {
+     "ex": "Han discutido, pero seguro que hacen las ___ pronto.",
+     "svar": "paces",
+     "exSv": "De har grälat, men de blir säkert sams snart."
+    },
+    {
+     "ex": "Llamé a mi hermana para ___ las paces.",
+     "svar": "hacer",
+     "exSv": "Jag ringde min syster för att bli sams."
+    },
+    {
+     "ex": "¿Ya ___ las paces con tu novio?",
+     "svar": "hiciste",
+     "exSv": "Har du blivit sams med din pojkvän än?"
+    },
+    {
+     "ex": "Los dos países han ___ las paces.",
+     "svar": "hecho",
+     "exSv": "De två länderna har slutit fred."
+    },
+    {
+     "ex": "Venga, ___ las paces y vamos a cenar.",
+     "svar": "haced",
+     "exSv": "Kom igen, bli sams så går vi och äter middag."
+    },
+    {
+     "ex": "Después de años sin hablarse, hicieron las ___.",
+     "svar": "paces",
+     "exSv": "Efter flera år utan att prata med varandra blev de sams."
+    },
+    {
+     "ex": "Quiero que ___ las paces antes de Navidad.",
+     "svar": "hagamos",
+     "exSv": "Jag vill att vi blir sams före jul."
     }
    ]
   },
@@ -563,6 +773,41 @@
      "ex": "Este fin de semana toca ___, nada de trabajo.",
      "svar": "mimarse",
      "exSv": "Den här helgen är det dags att skämma bort sig själv, inget jobb."
+    },
+    {
+     "ex": "Mi abuela me ___ con croquetas cada vez que voy.",
+     "svar": "mima",
+     "exSv": "Mormor skämmer bort mig med kroketter varje gång jag kommer."
+    },
+    {
+     "ex": "A los perros pequeños los ___ demasiado.",
+     "svar": "miman",
+     "exSv": "De små hundarna skäms bort alldeles för mycket."
+    },
+    {
+     "ex": "Esta noche te voy a ___: cena y masaje.",
+     "svar": "mimar",
+     "exSv": "I kväll ska jag skämma bort dig: middag och massage."
+    },
+    {
+     "ex": "Es un niño muy ___, todos le dan caprichos.",
+     "svar": "mimado",
+     "exSv": "Han är ett väldigt bortskämt barn, alla ger honom det han vill ha."
+    },
+    {
+     "ex": "Cuando estaba enferma, mi novio me ___ un montón.",
+     "svar": "mimó",
+     "exSv": "När jag var sjuk skämde min pojkvän bort mig massor."
+    },
+    {
+     "ex": "¡Qué ___ está tu gato hoy!",
+     "svar": "mimoso",
+     "exSv": "Vad kelig din katt är idag!"
+    },
+    {
+     "ex": "Me encanta que me ___ los domingos por la mañana.",
+     "svar": "mimes",
+     "exSv": "Jag älskar när du gosar med mig på söndagsmorgnarna."
     }
    ]
   }
