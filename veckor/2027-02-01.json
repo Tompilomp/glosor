@@ -1,963 +1,1235 @@
 {
  "vecka_start": "2027-02-01",
- "tema": "Resor, flyg och transport",
+ "tema": "Ses och planera",
  "ord": [
   {
    "dag": 1,
-   "es": "facturar",
-   "sv": "checka in (bagage)",
-   "ton": "Neutral",
-   "reg": "'Facturar la maleta' = checka in väskan; 'equipaje de mano' = handbagage.",
-   "anv": "Att lämna in bagage på flygplatsen: 'facturar la maleta'. Det betyder också fakturera i affärssammanhang. Handbagage heter 'equipaje de mano'.",
-   "uttal": "[faktuˈɾaɾ] · fak-tu-RAR",
-   "bojning": "Regelbundet -ar-verb: facturo, facturas, facturáis; facturé; facturaba; que facture; facturado.",
-   "ex": "Si llevas más de diez kilos, tienes que ___ la maleta.",
-   "svar": "facturar",
-   "exSv": "Om du har mer än tio kilo måste du checka in väskan.",
+   "es": "quedar",
+   "sv": "bestämma träff, ses",
+   "ton": "Neutral, vardaglig",
+   "reg": "",
+   "anv": "Quedar con alguien = bestämma att ses. ¿Quedamos? = ska vi ses? Kan också betyda finnas kvar: quedan dos.",
+   "uttal": "[keˈðaɾ] · que-DAR",
+   "bojning": "Presens: quedo, quedas, queda, quedamos, quedáis, quedan. Preteritum: quedé, quedaste, quedó, quedamos, quedasteis, quedaron. Particip: quedado. Konjunktiv: que quede.",
+   "ex": "¿___ mañana a las ocho?",
+   "svar": "Quedamos",
+   "exSv": "Ska vi ses i morgon klockan åtta?",
+   "x": [
+    "Fregamos",
+    "Ahorramos"
+   ],
    "acc": [
-    "facturar"
+    "quedamos"
    ],
    "prov": [
     {
-     "sit": "Du ska checka in väskan.",
+     "sit": "Säg på spanska: ”I dag kan jag inte ses.”",
      "opts": [
-      "Voy a facturar la maleta.",
-      "Voy a chequear la maleta.",
-      "Voy a facturar el maleto."
+      "Hoy no puedo quedar.",
+      "Hoy no puedo queda.",
+      "Hoy no puedo brindar."
      ],
      "ratt": 0,
-     "why": "Facturar la maleta."
+     "why": "quedar = bestämma träff, ses. Rätt form är «quedar» (infinitiv)."
     },
     {
-     "sit": "Du reser bara med handbagage.",
+     "sit": "Säg på spanska: ”Jag stämmer alltid träff med henne på Puerta del Sol.”",
      "opts": [
-      "Solo llevo equipaje de mano, no facturo.",
-      "Solo llevo equipaje de mano, no facturé mañana.",
-      "Solo llevo equipajes de manos, no facturo."
+      "Siempre quedo con ella en la Puerta del Sol.",
+      "Siempre quedáis con ella en la Puerta del Sol.",
+      "Siempre brindo con ella en la Puerta del Sol."
      ],
      "ratt": 0,
-     "why": "Equipaje de mano, singular."
+     "why": "quedar = bestämma träff, ses. Rätt form är «quedo» (presens, yo)."
     },
     {
-     "sit": "Du checkade in två väskor.",
+     "sit": "Säg på spanska: ”Ska vi ses i morgon klockan åtta?”",
      "opts": [
-      "Facturé dos maletas.",
-      "Facturí dos maletas.",
-      "Facturaba dos maletas ayer una vez."
+      "¿Quedamos mañana a las ocho?",
+      "¿Quedas mañana a las ocho?",
+      "¿Fregamos mañana a las ocho?"
      ],
      "ratt": 0,
-     "why": "Preteritum: facturé."
+     "why": "quedar = bestämma träff, ses. Rätt form är «quedamos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Du frågar om hon checkar in.",
+     "sit": "Säg på spanska: ”Förr sågs vi varje vecka.”",
      "opts": [
-      "¿Vas a facturar o llevas solo mochila?",
-      "¿Vas facturar o llevas solo mochila?",
-      "¿Vas a facturas o llevas solo mochila?"
+      "Antes quedábamos cada semana.",
+      "Antes quedaba cada semana.",
+      "Antes fregábamos cada semana."
      ],
      "ratt": 0,
-     "why": "Ir a + infinitiv."
+     "why": "quedar = bestämma träff, ses. Rätt form är «quedábamos» (imperfekt, nosotros)."
     },
     {
-     "sit": "Vad gäller väskan är det bättre att inte checka in.",
+     "sit": "Säg på spanska: ”Om ni ses på lördag, säg till mig.”",
      "opts": [
-      "En cuanto a la maleta, mejor no facturarla.",
-      "En cuanto a la maleta, mejor no facturarlo.",
-      "En cuanto la maleta, mejor no facturarla."
+      "Si quedáis el sábado, avisadme.",
+      "Si quedamos el sábado, avisadme.",
+      "Si recogéis el sábado, avisadme."
      ],
      "ratt": 0,
-     "why": "En cuanto a; la maleta → facturarla."
+     "why": "quedar = bestämma träff, ses. Rätt form är «quedáis» (presens, vosotros)."
     }
    ],
    "exempel": [
     {
-     "ex": "Solo llevo mochila, no tengo que ___.",
-     "svar": "facturar",
-     "exSv": "Jag har bara ryggsäck, jag behöver inte checka in något."
+     "ex": "He ___ con Laura.",
+     "svar": "quedado",
+     "exSv": "Jag ska träffa Laura.",
+     "x": [
+      "recogido",
+      "brindado"
+     ]
     },
     {
-     "ex": "¿Has ___ ya la maleta?",
-     "svar": "facturado",
-     "exSv": "Har du checkat in resväskan än?"
+     "ex": "Hoy no puedo ___.",
+     "svar": "quedar",
+     "exSv": "I dag kan jag inte ses.",
+     "x": [
+      "brindar",
+      "picar"
+     ]
     },
     {
-     "ex": "Hay que ___ dos horas antes del vuelo.",
-     "svar": "facturar",
-     "exSv": "Man måste checka in två timmar före flyget."
+     "ex": "¿Con quién ___ esta tarde?",
+     "svar": "quedas",
+     "exSv": "Vem ska du träffa i eftermiddag?",
+     "x": [
+      "devuelves",
+      "friegas"
+     ]
     },
     {
-     "ex": "___ la maleta grande y llevo la pequeña conmigo.",
-     "svar": "Facturo",
-     "exSv": "Jag checkar in den stora väskan och tar den lilla med mig."
+     "ex": "Ayer ___ con unos amigos.",
+     "svar": "quedé",
+     "exSv": "I går träffade jag några vänner.",
+     "x": [
+      "brindé",
+      "removí"
+     ]
     },
     {
-     "ex": "Esta aerolínea te cobra por ___.",
-     "svar": "facturar",
-     "exSv": "Det här flygbolaget tar betalt för incheckat bagage."
+     "ex": "Siempre ___ con ella en la Puerta del Sol.",
+     "svar": "quedo",
+     "exSv": "Jag stämmer alltid träff med henne på Puerta del Sol.",
+     "x": [
+      "brindo",
+      "recojo"
+     ]
     },
     {
-     "ex": "¿Dónde se ___ para el vuelo a Lima?",
-     "svar": "factura",
-     "exSv": "Var checkar man in till flyget till Lima?"
+     "ex": "Mis padres ___ con los vecinos los viernes.",
+     "svar": "quedan",
+     "exSv": "Mina föräldrar träffar grannarna på fredagar.",
+     "x": [
+      "recogen",
+      "envuelven"
+     ]
     },
     {
-     "ex": "Ya hemos ___, vamos a tomar un café.",
-     "svar": "facturado",
-     "exSv": "Vi har redan checkat in, vi tar en kaffe."
+     "ex": "___ dos cervezas en la nevera.",
+     "svar": "Quedan",
+     "exSv": "Det finns två öl kvar i kylen.",
+     "x": [
+      "Cobran",
+      "Devuelven"
+     ]
     },
     {
-     "ex": "Si ___ la guitarra, puede romperse.",
-     "svar": "facturas",
-     "exSv": "Om du checkar in gitarren kan den gå sönder."
+     "ex": "Antes ___ cada semana.",
+     "svar": "quedábamos",
+     "exSv": "Förr sågs vi varje vecka.",
+     "x": [
+      "fregábamos",
+      "aplazábamos"
+     ]
     },
     {
-     "ex": "Mi maleta pesaba demasiado y no la pude ___.",
-     "svar": "facturar",
-     "exSv": "Min väska vägde för mycket och jag kunde inte checka in den."
+     "ex": "Si ___ el sábado, avisadme.",
+     "svar": "quedáis",
+     "exSv": "Om ni ses på lördag, säg till mig.",
+     "x": [
+      "recogéis",
+      "devolvéis"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "la escala",
-   "sv": "mellanlandning",
+   "es": "la cita",
+   "sv": "dejt; avtalad tid",
    "ton": "Neutral",
-   "reg": "'Vuelo directo' vs 'vuelo con escala'.",
-   "anv": "En mellanlandning: 'un vuelo con escala en París'. 'Hacer escala' = mellanlanda. Motsats: 'vuelo directo'.",
-   "uttal": "[esˈkala] · es-KA-la",
-   "bojning": "Substantiv, femininum: la escala, las escalas.",
-   "ex": "El vuelo a Estocolmo hace ___ en Fráncfort.",
-   "svar": "escala",
-   "exSv": "Flyget till Stockholm mellanlandar i Frankfurt.",
+   "reg": "",
+   "anv": "Både en dejt och en bokad tid: tener una cita con el médico. Una cita a ciegas = en blinddejt.",
+   "uttal": "[la ˈθita] · la CI-ta (z och mjukt c som engelskt th)",
+   "bojning": "Substantiv, femininum: la cita, las citas.",
+   "ex": "Tengo una ___ con el médico.",
+   "svar": "cita",
+   "exSv": "Jag har en läkartid.",
+   "x": [
+    "sartén",
+    "ganga"
+   ],
    "acc": [
-    "escala",
-    "la escala"
+    "cita"
    ],
    "prov": [
     {
-     "sit": "Flyget mellanlandar i Paris.",
+     "sit": "Säg på spanska: ”Man måste boka tid på nätet.”",
      "opts": [
-      "El vuelo hace escala en París.",
-      "El vuelo hace una escala a París.",
-      "El vuelo tiene escalo en París."
+      "Hay que pedir cita por internet.",
+      "Hay que pedir citas por internet.",
+      "Hay que pedir escoba por internet."
      ],
      "ratt": 0,
-     "why": "Hacer escala en."
+     "why": "la cita = dejt; avtalad tid. Rätt form är «cita» (singular)."
     },
     {
-     "sit": "Du hittade ett direktflyg.",
+     "sit": "Säg på spanska: ”Jag har en läkartid.”",
      "opts": [
-      "He encontrado un vuelo directo, sin escalas.",
-      "He encontrado un vuelo directo, sin escales.",
-      "He encontrado un vuelo directo, con sin escalas."
+      "Tengo una cita con el médico.",
+      "Tengo una citas con el médico.",
+      "Tengo una sartén con el médico."
      ],
      "ratt": 0,
-     "why": "Sin escalas."
+     "why": "la cita = dejt; avtalad tid. Rätt form är «cita» (singular)."
     },
     {
-     "sit": "Mellanlandningen var lång.",
+     "sit": "Säg på spanska: ”Hur gick dejten?”",
      "opts": [
-      "La escala fue de seis horas.",
-      "El escala fue de seis horas.",
-      "La escala era de seis horas ayer una vez."
+      "¿Qué tal fue la cita?",
+      "¿Qué tal fue la citas?",
+      "¿Qué tal fue la escoba?"
      ],
      "ratt": 0,
-     "why": "Femininum."
+     "why": "la cita = dejt; avtalad tid. Rätt form är «cita» (singular)."
     },
     {
-     "sit": "Du ältade under mellanlandningen.",
+     "sit": "Säg på spanska: ”Det var en blinddejt.”",
      "opts": [
-      "Durante la escala le di vueltas a todo.",
-      "Durante la escala di vueltas todo.",
-      "Durante el escala le di vueltas a todo."
+      "Fue una cita a ciegas.",
+      "Fue una citas a ciegas.",
+      "Fue una ganga a ciegas."
      ],
      "ratt": 0,
-     "why": "Darle vueltas (vecka 1)."
+     "why": "la cita = dejt; avtalad tid. Rätt form är «cita» (singular)."
     },
     {
-     "sit": "Du föredrar mellanlandning om det är billigare.",
+     "sit": "Säg på spanska: ”Jag glömde tandläkartiden.”",
      "opts": [
-      "Prefiero escala si es más barato.",
-      "Prefiero escala si sea más barato.",
-      "Prefiero escala si es más barata el vuelo."
+      "Se me olvidó la cita del dentista.",
+      "Se me olvidó la citas del dentista.",
+      "Se me olvidó la olla del dentista."
      ],
      "ratt": 0,
-     "why": "Si + indikativ."
+     "why": "la cita = dejt; avtalad tid. Rätt form är «cita» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Prefiero un vuelo sin ___, aunque sea más caro.",
-     "svar": "escalas",
-     "exSv": "Jag föredrar ett direktflyg, även om det är dyrare."
+     "ex": "¿Qué tal fue la ___?",
+     "svar": "cita",
+     "exSv": "Hur gick dejten?",
+     "x": [
+      "escoba",
+      "sartén"
+     ]
     },
     {
-     "ex": "Tenemos una ___ de tres horas en Barcelona.",
-     "svar": "escala",
-     "exSv": "Vi har en mellanlandning på tre timmar i Barcelona."
+     "ex": "Nuestra primera ___ fue en un bar.",
+     "svar": "cita",
+     "exSv": "Vår första dejt var på en bar.",
+     "x": [
+      "ganga",
+      "escoba"
+     ]
     },
     {
-     "ex": "El vuelo tiene ___ en Ámsterdam.",
-     "svar": "escala",
-     "exSv": "Flyget mellanlandar i Amsterdam."
+     "ex": "He cambiado la ___ al jueves.",
+     "svar": "cita",
+     "exSv": "Jag har flyttat tiden till torsdag.",
+     "x": [
+      "escoba",
+      "ganga"
+     ]
     },
     {
-     "ex": "Con dos ___ el viaje dura veinte horas.",
-     "svar": "escalas",
-     "exSv": "Med två mellanlandningar tar resan tjugo timmar."
+     "ex": "Llego tarde a la ___.",
+     "svar": "cita",
+     "exSv": "Jag är sen till dejten.",
+     "x": [
+      "sartén",
+      "ganga"
+     ]
     },
     {
-     "ex": "Aprovechamos la ___ para ver Lisboa.",
-     "svar": "escala",
-     "exSv": "Vi passade på att se Lissabon under mellanlandningen."
+     "ex": "Hoy tengo dos ___ en el centro.",
+     "svar": "citas",
+     "exSv": "I dag har jag två bokade tider i centrum.",
+     "x": [
+      "sartenes",
+      "escobas"
+     ]
     },
     {
-     "ex": "Es un vuelo directo, sin ___.",
-     "svar": "escalas",
-     "exSv": "Det är ett direktflyg, utan mellanlandningar."
+     "ex": "Hay que pedir ___ por internet.",
+     "svar": "cita",
+     "exSv": "Man måste boka tid på nätet.",
+     "x": [
+      "escoba",
+      "sartén"
+     ]
     },
     {
-     "ex": "La ___ en Madrid es de solo una hora.",
-     "svar": "escala",
-     "exSv": "Mellanlandningen i Madrid är bara en timme."
+     "ex": "Se me olvidó la ___ del dentista.",
+     "svar": "cita",
+     "exSv": "Jag glömde tandläkartiden.",
+     "x": [
+      "olla",
+      "ganga"
+     ]
     },
     {
-     "ex": "Perdimos la conexión porque la ___ era muy corta.",
-     "svar": "escala",
-     "exSv": "Vi missade anslutningen för att mellanlandningen var för kort."
+     "ex": "Las primeras ___ me ponen nervioso.",
+     "svar": "citas",
+     "exSv": "Första dejter gör mig nervös.",
+     "x": [
+      "ollas",
+      "sartenes"
+     ]
     },
     {
-     "ex": "¿Cuántas horas de ___ tienes?",
-     "svar": "escala",
-     "exSv": "Hur många timmars mellanlandning har du?"
+     "ex": "Fue una ___ a ciegas.",
+     "svar": "cita",
+     "exSv": "Det var en blinddejt.",
+     "x": [
+      "ganga",
+      "olla"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "el puente",
-   "sv": "långhelg (klämdag)",
-   "ton": "Positiv",
-   "reg": "När en helgdag ligger på tisdag/torsdag tar man ledigt däremellan.",
-   "anv": "En långhelg som uppstår när en helgdag ligger nära helgen och man tar ledigt dagen emellan: 'el puente de diciembre'. 'Hacer puente' = ta klämdagen ledig. Bokstavligt = bro.",
-   "uttal": "[ˈpwente] · PUEN-te",
-   "bojning": "Substantiv, maskulinum: el puente, los puentes.",
-   "ex": "En el ___ de mayo nos vamos a la playa.",
-   "svar": "puente",
-   "exSv": "Under långhelgen i maj åker vi till stranden.",
+   "es": "avisar",
+   "sv": "säga till, meddela",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att säga till i förväg. Mycket vanligt i chatt: ya te aviso = jag hör av mig.",
+   "uttal": "[aβiˈsaɾ] · a-vi-SAR",
+   "bojning": "Presens: aviso, avisas, avisa, avisamos, avisáis, avisan. Preteritum: avisé, avisaste, avisó, avisamos, avisasteis, avisaron. Particip: avisado. Konjunktiv: que avise.",
+   "ex": "Te ___ cuando llegue.",
+   "svar": "aviso",
+   "exSv": "Jag säger till när jag kommer fram.",
+   "x": [
+    "frío",
+    "cobro"
+   ],
    "acc": [
-    "puente",
-    "el puente"
+    "aviso"
    ],
    "prov": [
     {
-     "sit": "Ni åker bort på långhelgen.",
+     "sit": "Säg på spanska: ”De kom utan att säga till.”",
      "opts": [
-      "Este puente nos vamos a Asturias.",
-      "Esta puente nos vamos a Asturias.",
-      "Este puente vamos nos a Asturias."
+      "Vinieron sin avisar.",
+      "Vinieron sin avisa.",
+      "Vinieron sin aplazar."
      ],
      "ratt": 0,
-     "why": "El puente, maskulinum."
+     "why": "avisar = säga till, meddela. Rätt form är «avisar» (infinitiv)."
     },
     {
-     "sit": "Du tar klämdagen ledig.",
+     "sit": "Säg på spanska: ”Ingen har sagt till mig.”",
      "opts": [
-      "El viernes hago puente.",
-      "El viernes hago un puente de vacaciones de viernes.",
-      "El viernes hago la puente."
+      "Nadie me ha avisado.",
+      "Nadie me ha avisando.",
+      "Nadie me ha probado."
      ],
      "ratt": 0,
-     "why": "Hacer puente."
+     "why": "avisar = säga till, meddela. Rätt form är «avisado» (particip)."
     },
     {
-     "sit": "Biljetterna måste köpas i god tid.",
+     "sit": "Säg på spanska: ”Säger du till om det blir ändringar?”",
      "opts": [
-      "Para el puente hay que reservar con antelación.",
-      "Para el puente hay que reservar en antelación.",
-      "Para la puente hay que reservar con antelación."
+      "¿Me avisas si hay cambios?",
+      "¿Me avisáis si hay cambios?",
+      "¿Me quedas si hay cambios?"
      ],
      "ratt": 0,
-     "why": "Con antelación."
+     "why": "avisar = säga till, meddela. Rätt form är «avisas» (presens, tú)."
     },
     {
-     "sit": "Det var mycket trafik på långhelgen.",
+     "sit": "Säg på spanska: ”I morgon ska vi meddela alla.”",
      "opts": [
-      "En el puente había atascos por todas partes.",
-      "En el puente habían atascos por todas partes.",
-      "En el puente había atascos por toda parte."
+      "Mañana avisaremos a todos.",
+      "Mañana avisará a todos.",
+      "Mañana recogeremos a todos."
      ],
      "ratt": 0,
-     "why": "Opersonligt había."
+     "why": "avisar = säga till, meddela. Rätt form är «avisaremos» (futurum, nosotros)."
     },
     {
-     "sit": "Ni festade under långhelgen.",
+     "sit": "Säg på spanska: ”Mina chefer säger alltid till sent.”",
      "opts": [
-      "En el puente salimos de marcha todas las noches.",
-      "En el puente salimos a marcha todas las noches.",
-      "En el puente salemos de marcha todas las noches."
+      "Mis jefes avisan siempre tarde.",
+      "Mis jefes avisa siempre tarde.",
+      "Mis jefes friegan siempre tarde."
      ],
      "ratt": 0,
-     "why": "Salir de marcha (vecka 7)."
+     "why": "avisar = säga till, meddela. Rätt form är «avisan» (presens, ellos/ellas)."
     }
    ],
    "exempel": [
     {
-     "ex": "Este ___ nos vamos a ver a tus padres.",
-     "svar": "puente",
-     "exSv": "Den här långhelgen åker vi och hälsar på dina föräldrar."
+     "ex": "¿Me ___ si hay cambios?",
+     "svar": "avisas",
+     "exSv": "Säger du till om det blir ändringar?",
+     "x": [
+      "quedas",
+      "devuelves"
+     ]
     },
     {
-     "ex": "Si el jueves es fiesta, hacemos ___ el viernes.",
-     "svar": "puente",
-     "exSv": "Om torsdagen är helgdag tar vi klämdag på fredagen."
+     "ex": "Tenías que ___ antes.",
+     "svar": "avisar",
+     "exSv": "Du borde ha sagt till tidigare.",
+     "x": [
+      "devolver",
+      "quedar"
+     ]
     },
     {
-     "ex": "Para el ___ de diciembre ya está todo reservado.",
-     "svar": "puente",
-     "exSv": "Till decemberlånghelgen är allt redan bokat."
+     "ex": "Nadie me ha ___.",
+     "svar": "avisado",
+     "exSv": "Ingen har sagt till mig.",
+     "x": [
+      "probado",
+      "estrenado"
+     ]
     },
     {
-     "ex": "Este año el ___ de mayo cae en lunes.",
-     "svar": "puente",
-     "exSv": "I år infaller majlånghelgen på en måndag."
+     "ex": "Ayer ___ al casero de la avería.",
+     "svar": "avisé",
+     "exSv": "I går meddelade jag hyresvärden om felet.",
+     "x": [
+      "removí",
+      "madrugué"
+     ]
     },
     {
-     "ex": "¿Qué vais a hacer en el ___?",
-     "svar": "puente",
-     "exSv": "Vad ska ni göra under långhelgen?"
+     "ex": "Vinieron sin ___.",
+     "svar": "avisar",
+     "exSv": "De kom utan att säga till.",
+     "x": [
+      "aplazar",
+      "picar"
+     ]
     },
     {
-     "ex": "En los ___ hay mucho tráfico en las carreteras.",
-     "svar": "puentes",
-     "exSv": "Under långhelgerna är det mycket trafik på vägarna."
+     "ex": "El médico me ___ del riesgo.",
+     "svar": "avisó",
+     "exSv": "Läkaren varnade mig för risken.",
+     "x": [
+      "trasnochó",
+      "barrió"
+     ]
     },
     {
-     "ex": "Nos cogimos el ___ para ir a Asturias.",
-     "svar": "puente",
-     "exSv": "Vi tog klämdagen för att åka till Asturien."
+     "ex": "___ a tu madre, por favor.",
+     "svar": "Avisa",
+     "exSv": "Säg till din mamma, är du snäll.",
+     "x": [
+      "Queda",
+      "Prueba"
+     ]
     },
     {
-     "ex": "Madrid se queda vacía en el ___ de agosto.",
-     "svar": "puente",
-     "exSv": "Madrid blir tomt under långhelgen i augusti."
+     "ex": "Mis jefes ___ siempre tarde.",
+     "svar": "avisan",
+     "exSv": "Mina chefer säger alltid till sent.",
+     "x": [
+      "friegan",
+      "recogen"
+     ]
     },
     {
-     "ex": "Si hacemos ___, tenemos cuatro días libres.",
-     "svar": "puente",
-     "exSv": "Om vi tar klämdag har vi fyra lediga dagar."
+     "ex": "Mañana ___ a todos.",
+     "svar": "avisaremos",
+     "exSv": "I morgon ska vi meddela alla.",
+     "x": [
+      "recogeremos",
+      "cobraremos"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "el cercanías",
-   "sv": "pendeltåg",
-   "ton": "Neutral",
-   "reg": "Renfe Cercanías i Madrid; vardagligt 'coger el cercanías'.",
-   "anv": "Pendeltåget som går mellan staden och förorterna (Renfe Cercanías). I Spanien säger man 'coger el cercanías' (ta pendeln). Långdistans-snabbtåget heter AVE.",
-   "uttal": "[θeɾˈkaniaz] · ther-KA-ni-as",
-   "bojning": "Substantiv, maskulinum som syftar på tåget: el cercanías, los cercanías (samma form).",
-   "ex": "Para ir al aeropuerto cojo el ___.",
-   "svar": "cercanías",
-   "exSv": "För att åka till flygplatsen tar jag pendeltåget.",
+   "es": "puntual",
+   "sv": "punktlig",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Om någon som kommer i tid. Samma form för han och hon: puntual, plural puntuales.",
+   "uttal": "[punˈtwal] · pun-TUAL",
+   "bojning": "Adjektiv: puntual, puntuales.",
+   "ex": "Mi novia es muy ___.",
+   "svar": "puntual",
+   "exSv": "Min flickvän är väldigt punktlig.",
+   "x": [
+    "ilusionado",
+    "pegajoso"
+   ],
    "acc": [
-    "cercanías",
-    "cercanias",
-    "el cercanías",
-    "el cercanias"
+    "puntual"
    ],
    "prov": [
     {
-     "sit": "Du tar pendeln till jobbet.",
+     "sit": "Säg på spanska: ”Mina vänner är inte alls punktliga.”",
      "opts": [
-      "Cojo el cercanías para ir al curro.",
-      "Tomo la cercanías para ir al curro.",
-      "Cojo el cercanía para ir al curro."
+      "Mis amigos no son nada puntuales.",
+      "Mis amigos no son nada puntual.",
+      "Mis amigos no son nada despeinados."
      ],
      "ratt": 0,
-     "why": "El cercanías, alltid med -s."
+     "why": "puntual = punktlig. Rätt form är «puntuales» (plural)."
     },
     {
-     "sit": "Pendeln var försenad.",
+     "sit": "Säg på spanska: ”Pappa har alltid varit punktlig.”",
      "opts": [
-      "El cercanías venía con retraso.",
-      "La cercanías venía con retraso.",
-      "El cercanías venía en retraso."
+      "Mi padre siempre ha sido puntual.",
+      "Mi padre siempre ha sido puntuales.",
+      "Mi padre siempre ha sido agotado."
      ],
      "ratt": 0,
-     "why": "Con retraso."
+     "why": "puntual = punktlig. Rätt form är «puntual» (singular)."
     },
     {
-     "sit": "Det finns pendel till flygplatsen.",
+     "sit": "Säg på spanska: ”Svenskar är punktliga.”",
      "opts": [
-      "Hay cercanías hasta el aeropuerto.",
-      "Está cercanías hasta el aeropuerto.",
-      "Hay cercanía hasta el aeropuerto."
+      "Los suecos son puntuales.",
+      "Los suecos son puntual.",
+      "Los suecos son ilusionados."
      ],
      "ratt": 0,
-     "why": "Hay + substantiv."
+     "why": "puntual = punktlig. Rätt form är «puntuales» (plural)."
     },
     {
-     "sit": "Du missade pendeln och väntar på nästa.",
+     "sit": "Säg på spanska: ”Min flickvän är väldigt punktlig.”",
      "opts": [
-      "He perdido el cercanías, espero al siguiente.",
-      "He perdido la cercanías, espero a la siguiente.",
-      "He perdido el cercanías, espero el siguiente a."
+      "Mi novia es muy puntual.",
+      "Mi novia es muy puntuales.",
+      "Mi novia es muy ilusionado."
      ],
      "ratt": 0,
-     "why": "El cercanías är maskulint; esperar a."
+     "why": "puntual = punktlig. Rätt form är «puntual» (singular)."
     },
     {
-     "sit": "Han dök inte upp vid pendeln.",
+     "sit": "Säg på spanska: ”Det är en seriös och punktlig person.”",
      "opts": [
-      "Me dio plantón en la estación de cercanías.",
-      "Me dio plantón a la estación de cercanías.",
-      "Me dio plantón en la estación del cercanía."
+      "Es una persona seria y puntual.",
+      "Es una persona seria y puntuales.",
+      "Es una persona seria y pegajoso."
      ],
      "ratt": 0,
-     "why": "Dar plantón (vecka 7)."
+     "why": "puntual = punktlig. Rätt form är «puntual» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "El ___ va lleno a las ocho de la mañana.",
-     "svar": "cercanías",
-     "exSv": "Pendeltåget är fullt klockan åtta på morgonen."
+     "ex": "Los suecos son ___.",
+     "svar": "puntuales",
+     "exSv": "Svenskar är punktliga.",
+     "x": [
+      "ilusionados",
+      "agotados"
+     ]
     },
     {
-     "ex": "Cogemos el ___ hasta Alcalá.",
-     "svar": "cercanías",
-     "exSv": "Vi tar pendeln till Alcalá."
+     "ex": "Sé ___, por favor.",
+     "svar": "puntual",
+     "exSv": "Var punktlig, är du snäll.",
+     "x": [
+      "pegajoso",
+      "ilusionado"
+     ]
     },
     {
-     "ex": "El ___ a Guadalajara sale cada media hora.",
-     "svar": "cercanías",
-     "exSv": "Pendeltåget till Guadalajara går varje halvtimme."
+     "ex": "El tren ha sido ___.",
+     "svar": "puntual",
+     "exSv": "Tåget har varit punktligt.",
+     "x": [
+      "despeinado",
+      "pegajoso"
+     ]
     },
     {
-     "ex": "Hoy hay huelga de ___.",
-     "svar": "cercanías",
-     "exSv": "Idag är det strejk på pendeltågen."
+     "ex": "Mis amigos no son nada ___.",
+     "svar": "puntuales",
+     "exSv": "Mina vänner är inte alls punktliga.",
+     "x": [
+      "despeinados",
+      "agotados"
+     ]
     },
     {
-     "ex": "Vivo en Getafe y voy a trabajar en ___.",
-     "svar": "cercanías",
-     "exSv": "Jag bor i Getafe och åker pendeltåg till jobbet."
+     "ex": "El jefe quiere empleados ___.",
+     "svar": "puntuales",
+     "exSv": "Chefen vill ha punktliga anställda.",
+     "x": [
+      "crudos",
+      "ilusionados"
+     ]
     },
     {
-     "ex": "Perdí el ___ por un minuto.",
-     "svar": "cercanías",
-     "exSv": "Jag missade pendeltåget med en minut."
+     "ex": "Hoy el autobús ha llegado ___.",
+     "svar": "puntual",
+     "exSv": "I dag kom bussen i tid.",
+     "x": [
+      "pegajoso",
+      "ilusionado"
+     ]
     },
     {
-     "ex": "El ___ llega a la T4 del aeropuerto.",
-     "svar": "cercanías",
-     "exSv": "Pendeltåget går till terminal 4 på flygplatsen."
+     "ex": "Mi padre siempre ha sido ___.",
+     "svar": "puntual",
+     "exSv": "Pappa har alltid varit punktlig.",
+     "x": [
+      "agotado",
+      "crudo"
+     ]
     },
     {
-     "ex": "El abono transporte vale para metro y ___.",
-     "svar": "cercanías",
-     "exSv": "Månadskortet gäller för tunnelbana och pendeltåg."
+     "ex": "Los trenes de alta velocidad son ___.",
+     "svar": "puntuales",
+     "exSv": "Höghastighetstågen är punktliga.",
+     "x": [
+      "ilusionados",
+      "despeinados"
+     ]
     },
     {
-     "ex": "Con el ___ tardas veinte minutos al centro.",
-     "svar": "cercanías",
-     "exSv": "Med pendeltåget tar det tjugo minuter till centrum."
+     "ex": "Es una persona seria y ___.",
+     "svar": "puntual",
+     "exSv": "Det är en seriös och punktlig person.",
+     "x": [
+      "pegajoso",
+      "ilusionado"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "hacer transbordo",
-   "sv": "byta (tåg/linje)",
+   "es": "aplazar",
+   "sv": "skjuta upp",
    "ton": "Neutral",
-   "reg": "Om metro, tåg och flyg.",
-   "anv": "Att byta från ett tåg, en metrolinje eller ett flyg till ett annat: 'hay que hacer transbordo en Sol'. Formellt men används i vardagen.",
-   "uttal": "[aˈθeɾ tɾanzˈβoɾðo] · a-THER trans-BOR-do",
-   "bojning": "Hacer är oregelbundet: hago, haces, hacéis; hice, hizo; hacía; que haga; hecho.",
-   "ex": "Para llegar a Atocha tienes que ___ en Sol.",
-   "svar": "hacer transbordo",
-   "exSv": "För att komma till Atocha måste du byta i Sol.",
+   "reg": "",
+   "anv": "Att flytta något till senare. Cancelar är att ställa in helt.",
+   "uttal": "[aplaˈθaɾ] · a-pla-ZAR (z och mjukt c som engelskt th)",
+   "bojning": "Presens: aplazo, aplazas, aplaza, aplazamos, aplazáis, aplazan. Preteritum: aplacé, aplazaste, aplazó, aplazamos, aplazasteis, aplazaron. Particip: aplazado. Konjunktiv: que aplace.",
+   "ex": "Hay que ___ la reunión.",
+   "svar": "aplazar",
+   "exSv": "Vi måste skjuta upp mötet.",
+   "x": [
+    "freír",
+    "picar"
+   ],
    "acc": [
-    "hacer transbordo"
+    "aplazar"
    ],
    "prov": [
     {
-     "sit": "Du förklarar att man måste byta.",
+     "sit": "Säg på spanska: ”Skjut inte upp det där samtalet mer.”",
      "opts": [
-      "Hay que hacer transbordo en Sol.",
-      "Hay que hacer un transbordo a Sol.",
-      "Hay que hacer transbordos en Sol a la línea."
+      "No aplaces más esa llamada.",
+      "No aplacemos más esa llamada.",
+      "No avises más esa llamada."
      ],
      "ratt": 0,
-     "why": "Hacer transbordo en + plats."
+     "why": "aplazar = skjuta upp. Rätt form är «aplaces» (konjunktiv, tú)."
     },
     {
-     "sit": "Ni bytte i Madrid.",
+     "sit": "Säg på spanska: ”Du skjuter alltid upp det svåra.”",
      "opts": [
-      "Hicimos transbordo en Madrid.",
-      "Hacimos transbordo en Madrid.",
-      "Hizimos transbordo en Madrid."
+      "Siempre aplazas lo difícil.",
+      "Siempre aplazamos lo difícil.",
+      "Siempre madrugas lo difícil."
      ],
      "ratt": 0,
-     "why": "Preteritum: hicimos."
+     "why": "aplazar = skjuta upp. Rätt form är «aplazas» (presens, tú)."
     },
     {
-     "sit": "Det är en direktlinje utan byte.",
+     "sit": "Säg på spanska: ”Om jag skjuter upp resan förlorar jag pengarna.”",
      "opts": [
-      "Es directo, sin transbordo.",
-      "Es directo, con sin transbordo.",
-      "Es directo, sin transbordos de."
+      "Si aplazo el viaje, pierdo el dinero.",
+      "Si aplazan el viaje, pierdo el dinero.",
+      "Si recojo el viaje, pierdo el dinero."
      ],
      "ratt": 0,
-     "why": "Sin transbordo."
+     "why": "aplazar = skjuta upp. Rätt form är «aplazo» (presens, yo)."
     },
     {
-     "sit": "Du frågar om man måste byta.",
+     "sit": "Säg på spanska: ”Min chef skjuter upp alla beslut.”",
      "opts": [
-      "¿Hay que hacer transbordo?",
-      "¿Hay que hace transbordo?",
-      "¿Hay hacer transbordo?"
+      "Mi jefe aplaza todas las decisiones.",
+      "Mi jefe aplazamos todas las decisiones.",
+      "Mi jefe trasnocha todas las decisiones."
      ],
      "ratt": 0,
-     "why": "Hay que + infinitiv."
+     "why": "aplazar = skjuta upp. Rätt form är «aplaza» (presens, él/ella)."
     },
     {
-     "sit": "Byte och mellanlandning.",
+     "sit": "Säg på spanska: ”Vi skjuter upp festen till maj.”",
      "opts": [
-      "Con la escala y el transbordo llegamos tardísimo.",
-      "Con el escala y el transbordo llegamos tardísimo.",
-      "Con la escala y la transbordo llegamos tardísimo."
+      "Aplazaremos la fiesta hasta mayo.",
+      "Aplazará la fiesta hasta mayo.",
+      "Removeremos la fiesta hasta mayo."
      ],
      "ratt": 0,
-     "why": "La escala, el transbordo."
+     "why": "aplazar = skjuta upp. Rätt form är «aplazaremos» (futurum, nosotros)."
     }
    ],
    "exempel": [
     {
-     "ex": "En Nuevos Ministerios hay que hacer ___.",
-     "svar": "transbordo",
-     "exSv": "På Nuevos Ministerios måste man byta."
+     "ex": "Han ___ el partido por la lluvia.",
+     "svar": "aplazado",
+     "exSv": "De har skjutit upp matchen på grund av regnet.",
+     "x": [
+      "avisado",
+      "probado"
+     ]
     },
     {
-     "ex": "Este tren es directo, no tienes que ___ transbordo.",
-     "svar": "hacer",
-     "exSv": "Det här tåget går direkt, du behöver inte byta."
+     "ex": "¿Por qué no ___ la cena?",
+     "svar": "aplazamos",
+     "exSv": "Varför skjuter vi inte upp middagen?",
+     "x": [
+      "cobramos",
+      "tendemos"
+     ]
     },
     {
-     "ex": "Tienes que hacer ___ en Príncipe Pío.",
-     "svar": "transbordo",
-     "exSv": "Du måste byta på Príncipe Pío."
+     "ex": "___ la cita con el dentista.",
+     "svar": "Aplacé",
+     "exSv": "Jag sköt upp tandläkartiden.",
+     "x": [
+      "Brindé",
+      "Avisé"
+     ]
     },
     {
-     "ex": "Odio ___ transbordo con maletas.",
-     "svar": "hacer",
-     "exSv": "Jag hatar att byta med resväskor."
+     "ex": "Siempre ___ lo difícil.",
+     "svar": "aplazas",
+     "exSv": "Du skjuter alltid upp det svåra.",
+     "x": [
+      "madrugas",
+      "ahorras"
+     ]
     },
     {
-     "ex": "___ transbordo en la línea 6 y llegas en diez minutos.",
-     "svar": "Haz",
-     "exSv": "Byt till linje 6 så är du framme på tio minuter."
+     "ex": "Los novios ___ la boda.",
+     "svar": "aplazaron",
+     "exSv": "Brudparet sköt upp bröllopet.",
+     "x": [
+      "avisaron",
+      "removieron"
+     ]
     },
     {
-     "ex": "Hicimos ___ dos veces para llegar al estadio.",
-     "svar": "transbordo",
-     "exSv": "Vi bytte två gånger för att komma till arenan."
+     "ex": "No ___ más esa llamada.",
+     "svar": "aplaces",
+     "exSv": "Skjut inte upp det där samtalet mer.",
+     "x": [
+      "avises",
+      "brindes"
+     ]
     },
     {
-     "ex": "En este viaje no hay que hacer ___.",
-     "svar": "transbordo",
-     "exSv": "På den här resan behöver man inte byta."
+     "ex": "Mi jefe ___ todas las decisiones.",
+     "svar": "aplaza",
+     "exSv": "Min chef skjuter upp alla beslut.",
+     "x": [
+      "trasnocha",
+      "envuelve"
+     ]
     },
     {
-     "ex": "Si ___ transbordo en Sol, llegas antes.",
-     "svar": "haces",
-     "exSv": "Om du byter på Sol kommer du fram snabbare."
+     "ex": "Si ___ el viaje, pierdo el dinero.",
+     "svar": "aplazo",
+     "exSv": "Om jag skjuter upp resan förlorar jag pengarna.",
+     "x": [
+      "recojo",
+      "brindo"
+     ]
     },
     {
-     "ex": "El ___ en Atocha es muy largo, hay que andar mucho.",
-     "svar": "transbordo",
-     "exSv": "Bytet på Atocha är väldigt långt, man måste gå mycket."
+     "ex": "___ la fiesta hasta mayo.",
+     "svar": "Aplazaremos",
+     "exSv": "Vi skjuter upp festen till maj.",
+     "x": [
+      "Removeremos",
+      "Cobraremos"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "el atasco",
-   "sv": "trafikstockning, kö",
+   "es": "el retraso",
+   "sv": "försening",
    "ton": "Negativ",
-   "reg": "Även 'caravana' om bilkö på motorväg i Spanien.",
-   "anv": "Trafikstockning: 'estoy en un atasco'. På motorvägar under långhelger säger man också 'hay caravana'. Bildligt om något som har kört fast.",
-   "uttal": "[aˈtasko] · a-TAS-ko",
-   "bojning": "Substantiv, maskulinum: el atasco, los atascos. Verb: atascarse = fastna.",
-   "ex": "Llego tarde, estoy en un ___ en la M-30.",
-   "svar": "atasco",
-   "exSv": "Jag blir sen, jag står i kö på M-30.",
+   "reg": "",
+   "anv": "Llevar retraso = vara försenad. Con una hora de retraso = en timme försenad.",
+   "uttal": "[el reˈtɾaso] · el re-TRA-so",
+   "bojning": "Substantiv, maskulinum: el retraso, los retrasos.",
+   "ex": "El tren lleva ___.",
+   "svar": "retraso",
+   "exSv": "Tåget är försenat.",
+   "x": [
+    "deseo",
+    "cepillo"
+   ],
    "acc": [
-    "atasco",
-    "el atasco"
+    "retraso"
    ],
    "prov": [
     {
-     "sit": "Du står i kö.",
+     "sit": "Säg på spanska: ”Bygget är flera månader försenat.”",
      "opts": [
-      "Estoy en un atasco.",
-      "Estoy en una atasca.",
-      "Soy en un atasco."
+      "La obra lleva meses de retraso.",
+      "La obra lleva meses de retrasos.",
+      "La obra lleva meses de despertador."
      ],
      "ratt": 0,
-     "why": "Estar en un atasco."
+     "why": "el retraso = försening. Rätt form är «retraso» (singular)."
     },
     {
-     "sit": "Det var kö på motorvägen.",
+     "sit": "Säg på spanska: ”Förseningen berodde på snön.”",
      "opts": [
-      "Había caravana en la autovía.",
-      "Habían caravanas en la autovía.",
-      "Había caravano en la autovía."
+      "El retraso fue por la nieve.",
+      "El retrasos fue por la nieve.",
+      "El deseo fue por la nieve."
      ],
      "ratt": 0,
-     "why": "Opersonligt había."
+     "why": "el retraso = försening. Rätt form är «retraso» (singular)."
     },
     {
-     "sit": "Kön gjorde dig sur.",
+     "sit": "Säg på spanska: ”Tåget är försenat.”",
      "opts": [
-      "El atasco me puso de mala leche.",
-      "El atasco me puso de mal leche.",
-      "El atasco me pusó de mala leche."
+      "El tren lleva retraso.",
+      "El tren lleva retrasos.",
+      "El tren lleva deseo."
      ],
      "ratt": 0,
-     "why": "Mala leche (vecka 5); puso."
+     "why": "el retraso = försening. Rätt form är «retraso» (singular)."
     },
     {
-     "sit": "Diskhon har fastnat.",
+     "sit": "Säg på spanska: ”Hur försenat är flyget?”",
      "opts": [
-      "El fregadero se ha atascado.",
-      "El fregadero ha atascado.",
-      "El fregadero se ha atascada."
+      "¿Cuánto retraso tiene el vuelo?",
+      "¿Cuánto retrasos tiene el vuelo?",
+      "¿Cuánto deseo tiene el vuelo?"
      ],
      "ratt": 0,
-     "why": "Atascarse, reflexivt."
+     "why": "el retraso = försening. Rätt form är «retraso» (singular)."
     },
     {
-     "sit": "Du kom sent på grund av kö.",
+     "sit": "Säg på spanska: ”Förlåt förseningen.”",
      "opts": [
-      "Llegué tarde por un atasco.",
-      "Llegué tarde para un atasco.",
-      "Llegué tarde por una atasco."
+      "Perdona el retraso.",
+      "Perdona el retrasos.",
+      "Perdona el cepillo."
      ],
      "ratt": 0,
-     "why": "Por = på grund av."
+     "why": "el retraso = försening. Rätt form är «retraso» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Salimos a las seis para evitar el ___.",
-     "svar": "atasco",
-     "exSv": "Vi åker klockan sex för att undvika köerna."
+     "ex": "Perdona el ___.",
+     "svar": "retraso",
+     "exSv": "Förlåt förseningen.",
+     "x": [
+      "cepillo",
+      "deseo"
+     ]
     },
     {
-     "ex": "Los viernes hay ___ en todas las salidas de Madrid.",
-     "svar": "atascos",
-     "exSv": "På fredagar är det köer vid alla utfarter från Madrid."
+     "ex": "Llegamos con una hora de ___.",
+     "svar": "retraso",
+     "exSv": "Vi kom fram en timme försenade.",
+     "x": [
+      "polvo",
+      "cepillo"
+     ]
     },
     {
-     "ex": "Hay un ___ enorme en la A-6.",
-     "svar": "atasco",
-     "exSv": "Det är en enorm kö på A-6."
+     "ex": "Los ___ son normales en agosto.",
+     "svar": "retrasos",
+     "exSv": "Förseningar är normala i augusti.",
+     "x": [
+      "despertadores",
+      "recibos"
+     ]
     },
     {
-     "ex": "Por culpa del ___ llegué una hora tarde.",
-     "svar": "atasco",
-     "exSv": "På grund av trafikstockningen kom jag en timme sent."
+     "ex": "¿Cuánto ___ tiene el vuelo?",
+     "svar": "retraso",
+     "exSv": "Hur försenat är flyget?",
+     "x": [
+      "deseo",
+      "polvo"
+     ]
     },
     {
-     "ex": "A esta hora siempre hay ___ en el centro.",
-     "svar": "atascos",
-     "exSv": "Vid den här tiden är det alltid köer i centrum."
+     "ex": "Me pagaron cien euros por el ___.",
+     "svar": "retraso",
+     "exSv": "Jag fick hundra euro för förseningen.",
+     "x": [
+      "deseo",
+      "cepillo"
+     ]
     },
     {
-     "ex": "Llevamos una hora en el ___ sin movernos.",
-     "svar": "atasco",
-     "exSv": "Vi har stått en timme i kön utan att röra oss."
+     "ex": "Hay ___ en la línea seis.",
+     "svar": "retrasos",
+     "exSv": "Det är förseningar på linje sex.",
+     "x": [
+      "cepillos",
+      "deseos"
+     ]
     },
     {
-     "ex": "Prefiero el metro para evitar ___.",
-     "svar": "atascos",
-     "exSv": "Jag föredrar tunnelbanan för att slippa köer."
+     "ex": "El ___ fue por la nieve.",
+     "svar": "retraso",
+     "exSv": "Förseningen berodde på snön.",
+     "x": [
+      "deseo",
+      "recibo"
+     ]
     },
     {
-     "ex": "Ha habido un accidente y se ha formado un ___.",
-     "svar": "atasco",
-     "exSv": "Det har skett en olycka och det har bildats en kö."
+     "ex": "La obra lleva meses de ___.",
+     "svar": "retraso",
+     "exSv": "Bygget är flera månader försenat.",
+     "x": [
+      "despertador",
+      "polvo"
+     ]
     },
     {
-     "ex": "Los ___ de la vuelta de vacaciones son terribles.",
-     "svar": "atascos",
-     "exSv": "Köerna när folk kommer hem från semestern är hemska."
+     "ex": "Un pequeño ___ no importa.",
+     "svar": "retraso",
+     "exSv": "En liten försening gör inget.",
+     "x": [
+      "polvo",
+      "recibo"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "la tarjeta de embarque",
-   "sv": "boardingkort",
-   "ton": "Neutral",
-   "reg": "Ofta i mobilen; 'puerta de embarque' = gate.",
-   "anv": "Boardingkortet man visar vid gaten (la puerta de embarque). Ofta i mobilen. 'Embarcar' = gå ombord.",
-   "uttal": "[taɾˈxeta ðe emˈbaɾke] · tar-CHE-ta de em-BAR-ke",
-   "bojning": "Substantiv, femininum: la tarjeta de embarque, las tarjetas de embarque.",
-   "ex": "Lleva la ___ en el móvil.",
-   "svar": "tarjeta de embarque",
-   "exSv": "Hon har boardingkortet i mobilen.",
+   "es": "apuntarse",
+   "sv": "hänga på, anmäla sig",
+   "ton": "Positiv, vardaglig",
+   "reg": "",
+   "anv": "¡Me apunto! = jag hänger på! Apuntarse a un curso = anmäla sig till en kurs.",
+   "uttal": "[apunˈtaɾse] · a-pun-TAR-se",
+   "bojning": "Presens: me apunto, te apuntas, se apunta, nos apuntamos, os apuntáis, se apuntan. Preteritum: me apunté, te apuntaste, se apuntó, nos apuntamos, os apuntasteis, se apuntaron. Particip: apuntado. Konjunktiv: que me apunte.",
+   "ex": "¿Vais al cine? ¡___!",
+   "svar": "Me apunto",
+   "exSv": "Ska ni på bio? Jag hänger på!",
+   "x": [
+    "Me abrigo",
+    "Me arreglo"
+   ],
    "acc": [
-    "tarjeta de embarque",
-    "la tarjeta de embarque"
+    "me apunto"
    ],
    "prov": [
     {
-     "sit": "Du hittar inte boardingkortet.",
+     "sit": "Säg på spanska: ”Jag har skrivit in mig på gymmet.”",
      "opts": [
-      "No encuentro la tarjeta de embarque.",
-      "No encuentro el tarjeto de embarque.",
-      "No encuentro la tarjeta del embarco."
+      "Me he apuntado al gimnasio.",
+      "Me he apuntando al gimnasio.",
+      "Me he cobrado al gimnasio."
      ],
      "ratt": 0,
-     "why": "Fast uttryck."
+     "why": "apuntarse = hänga på, anmäla sig. Rätt form är «apuntado» (particip)."
     },
     {
-     "sit": "Ni går till gaten.",
+     "sit": "Säg på spanska: ”Ska ni på bio? Jag hänger på!”",
      "opts": [
-      "Vamos a la puerta de embarque.",
-      "Vamos a la puerta del embarque de.",
-      "Vamos a la portal de embarque."
+      "¿Vais al cine? ¡Me apunto!",
+      "¿Vais al cine? ¡Nos apuntamos!",
+      "¿Vais al cine? ¡Me abrigo!"
      ],
      "ratt": 0,
-     "why": "La puerta de embarque."
+     "why": "apuntarse = hänga på, anmäla sig. Rätt form är «me apunto» (presens, yo)."
     },
     {
-     "sit": "Du har kortet i mobilen.",
+     "sit": "Säg på spanska: ”Man måste anmäla sig före måndag.”",
      "opts": [
-      "La tengo en el móvil.",
-      "Lo tengo en el móvil (kortet).",
-      "La tengo en la móvil."
+      "Hay que apuntarse antes del lunes.",
+      "Hay que me apunto antes del lunes.",
+      "Hay que abrigarse antes del lunes."
      ],
      "ratt": 0,
-     "why": "La syftar på tarjeta; el móvil."
+     "why": "apuntarse = hänga på, anmäla sig. Rätt form är «apuntarse» (infinitiv)."
     },
     {
-     "sit": "Ombordstigningen har börjat.",
+     "sit": "Säg på spanska: ”Mina kusiner hänger med på resan.”",
      "opts": [
-      "Ya están embarcando.",
-      "Ya están embarcado.",
-      "Ya están embarcar."
+      "Mis primos se apuntan al viaje.",
+      "Mis primos nos apuntamos al viaje.",
+      "Mis primos se arreglan al viaje."
      ],
      "ratt": 0,
-     "why": "Estar + gerundium."
+     "why": "apuntarse = hänga på, anmäla sig. Rätt form är «se apuntan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du skriver ut korten i god tid.",
+     "sit": "Säg på spanska: ”Min syster hänger alltid med på allt.”",
      "opts": [
-      "Imprimo las tarjetas de embarque con antelación.",
-      "Imprimo las tarjetas de embarques con antelación.",
-      "Imprimo los tarjetas de embarque con antelación."
+      "Mi hermana siempre se apunta a todo.",
+      "Mi hermana siempre te apuntas a todo.",
+      "Mi hermana siempre se arregla a todo."
      ],
      "ratt": 0,
-     "why": "Plural: tarjetas de embarque."
+     "why": "apuntarse = hänga på, anmäla sig. Rätt form är «se apunta» (presens, él/ella)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Me enseña la ___ de embarque, por favor?",
-     "svar": "tarjeta",
-     "exSv": "Kan jag få se ditt boardingkort, tack?"
+     "ex": "¿___ a cenar?",
+     "svar": "Te apuntas",
+     "exSv": "Hänger du med på middag?",
+     "x": [
+      "Te espabilas",
+      "Te abrigas"
+     ]
     },
     {
-     "ex": "He impreso las tarjetas de ___ por si acaso.",
-     "svar": "embarque",
-     "exSv": "Jag har skrivit ut boardingkorten för säkerhets skull."
+     "ex": "Quiero ___ a un curso de cocina.",
+     "svar": "apuntarme",
+     "exSv": "Jag vill anmäla mig till en matlagningskurs.",
+     "x": [
+      "espabilarme",
+      "abrigarme"
+     ]
     },
     {
-     "ex": "Imprime la ___ de embarque antes de ir al aeropuerto.",
-     "svar": "tarjeta",
-     "exSv": "Skriv ut boardingkortet innan du åker till flygplatsen."
+     "ex": "Mi hermana siempre ___ a todo.",
+     "svar": "se apunta",
+     "exSv": "Min syster hänger alltid med på allt.",
+     "x": [
+      "se arregla",
+      "se espabila"
+     ]
     },
     {
-     "ex": "No encuentro la tarjeta de ___ en el móvil.",
-     "svar": "embarque",
-     "exSv": "Jag hittar inte boardingkortet i mobilen."
+     "ex": "Me he ___ al gimnasio.",
+     "svar": "apuntado",
+     "exSv": "Jag har skrivit in mig på gymmet.",
+     "x": [
+      "cobrado",
+      "espabilado"
+     ]
     },
     {
-     "ex": "La ___ de embarque indica la puerta y el asiento.",
-     "svar": "tarjeta",
-     "exSv": "Boardingkortet visar gate och plats."
+     "ex": "Ayer ___ a clases de baile.",
+     "svar": "nos apuntamos",
+     "exSv": "I går anmälde vi oss till danslektioner.",
+     "x": [
+      "nos abrigamos",
+      "nos espabilamos"
+     ]
     },
     {
-     "ex": "Pasaporte y tarjeta de ___, por favor.",
-     "svar": "embarque",
-     "exSv": "Pass och boardingkort, tack."
+     "ex": "Mis primos ___ al viaje.",
+     "svar": "se apuntan",
+     "exSv": "Mina kusiner hänger med på resan.",
+     "x": [
+      "se arreglan",
+      "se abrigan"
+     ]
     },
     {
-     "ex": "Me descargué la ___ de embarque en la app.",
-     "svar": "tarjeta",
-     "exSv": "Jag laddade ner boardingkortet i appen."
+     "ex": "___ a la carrera sin entrenar.",
+     "svar": "Me apunté",
+     "exSv": "Jag anmälde mig till loppet utan att träna.",
+     "x": [
+      "Me arreglé",
+      "Me espabilé"
+     ]
     },
     {
-     "ex": "Sin ___ de embarque no puedes pasar el control.",
-     "svar": "tarjeta",
-     "exSv": "Utan boardingkort kommer du inte igenom säkerhetskontrollen."
+     "ex": "Hay que ___ antes del lunes.",
+     "svar": "apuntarse",
+     "exSv": "Man måste anmäla sig före måndag.",
+     "x": [
+      "abrigarse",
+      "arreglarse"
+     ]
     },
     {
-     "ex": "Se me cayó la tarjeta de ___ en el taxi.",
-     "svar": "embarque",
-     "exSv": "Jag tappade boardingkortet i taxin."
+     "ex": "Cuantos más ___, mejor.",
+     "svar": "se apunten",
+     "exSv": "Ju fler som hänger på, desto bättre.",
+     "x": [
+      "se abriguen",
+      "se espabilen"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "con antelación",
-   "sv": "i god tid, i förväg",
-   "ex": "Hay que comprar los billetes del puente ___.",
-   "svar": "con antelación",
-   "exSv": "Man måste köpa biljetterna till långhelgen i god tid.",
+   "es": "sobre",
+   "sv": "om, angående",
+   "ex": "Hablamos ___ el viaje.",
+   "svar": "sobre",
+   "exSv": "Vi pratar om resan.",
    "acc": [
-    "con antelación",
-    "con antelacion"
+    "sobre"
    ]
   },
   {
-   "es": "en cuanto a",
-   "sv": "vad gäller",
-   "ex": "___ la maleta, mejor no facturar.",
-   "svar": "En cuanto a",
-   "exSv": "Vad gäller resväskan är det bättre att inte checka in den.",
+   "es": "durante",
+   "sv": "under (en tid)",
+   "ex": "No hables ___ la película.",
+   "svar": "durante",
+   "exSv": "Prata inte under filmen.",
    "acc": [
-    "en cuanto a"
+    "durante"
    ]
   },
   {
-   "es": "de camino",
-   "sv": "på vägen",
-   "ex": "Te recojo ___ al aeropuerto.",
-   "svar": "de camino",
-   "exSv": "Jag hämtar dig på vägen till flygplatsen.",
+   "es": "hasta",
+   "sv": "tills, ända till",
+   "ex": "Me quedo ___ el domingo.",
+   "svar": "hasta",
+   "exSv": "Jag stannar till söndag.",
    "acc": [
-    "de camino"
+    "hasta"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Du lämnar in väskan vid disken.",
+   "sit": "Säg på spanska: ”I dag har jag två bokade tider i centrum.”",
    "opts": [
-    "Facturo la maleta.",
-    "Hago escala la maleta.",
-    "Hago transbordo la maleta.",
-    "Atasco la maleta."
+    "Hoy tengo dos citas en el centro.",
+    "Hoy tengo dos cita en el centro.",
+    "Hoy tengo dos sartenes en el centro.",
+    "Hoy tengo dos escobas en el centro."
    ],
    "ratt": 0,
-   "why": "Checka in = facturar."
+   "why": "la cita = dejt; avtalad tid. Rätt form är «citas» (plural)."
   },
   {
-   "sit": "Flyget stannar i Frankfurt på vägen.",
+   "sit": "Säg på spanska: ”Vem ska du träffa i eftermiddag?”",
    "opts": [
-    "Hace escala en Fráncfort.",
-    "Hace puente en Fráncfort.",
-    "Hace atasco en Fráncfort.",
-    "Hace cercanías en Fráncfort."
+    "¿Con quién quedas esta tarde?",
+    "¿Con quién queda esta tarde?",
+    "¿Con quién devuelves esta tarde?",
+    "¿Con quién quedáis esta tarde?"
    ],
    "ratt": 0,
-   "why": "Mellanlandning = escala."
+   "why": "quedar = bestämma träff, ses. Rätt form är «quedas» (presens, tú)."
   },
   {
-   "sit": "Torsdag är helgdag och du tar fredagen ledig.",
+   "sit": "Säg på spanska: ”Ju fler som hänger på, desto bättre.”",
    "opts": [
-    "Hago puente.",
-    "Hago escala.",
-    "Hago atasco.",
-    "Hago tarjeta de embarque."
+    "Cuantos más se apunten, mejor.",
+    "Cuantos más nos apuntemos, mejor.",
+    "Cuantos más se abriguen, mejor.",
+    "Cuantos más os apuntéis, mejor."
    ],
    "ratt": 0,
-   "why": "Långhelg = puente."
+   "why": "apuntarse = hänga på, anmäla sig. Rätt form är «se apunten» (konjunktiv, ellos/ellas)."
   },
   {
-   "sit": "Du tar pendeltåget till Alcalá.",
+   "sit": "Säg på spanska: ”Jag vill anmäla mig till en matlagningskurs.”",
    "opts": [
-    "Cojo el cercanías.",
-    "Cojo el puente.",
-    "Cojo la escala.",
-    "Cojo el atasco."
+    "Quiero apuntarme a un curso de cocina.",
+    "Quiero se apunta a un curso de cocina.",
+    "Quiero espabilarme a un curso de cocina.",
+    "Quiero me apunto a un curso de cocina."
    ],
    "ratt": 0,
-   "why": "Pendeltåg = cercanías."
+   "why": "apuntarse = hänga på, anmäla sig. Rätt form är «apuntarme» (infinitiv)."
   },
   {
-   "sit": "Du måste byta linje i Sol.",
+   "sit": "Säg på spanska: ”De har skjutit upp matchen på grund av regnet.”",
    "opts": [
-    "Hago transbordo en Sol.",
-    "Hago puente en Sol.",
-    "Hago facturar en Sol.",
-    "Hago atasco en Sol."
+    "Han aplazado el partido por la lluvia.",
+    "Han aplazando el partido por la lluvia.",
+    "Han avisado el partido por la lluvia.",
+    "Han aplazar el partido por la lluvia."
    ],
    "ratt": 0,
-   "why": "Byta = hacer transbordo."
+   "why": "aplazar = skjuta upp. Rätt form är «aplazado» (particip)."
   },
   {
-   "sit": "Du står still på motorvägen.",
+   "sit": "Säg på spanska: ”Jag ska träffa Laura.”",
    "opts": [
-    "Estoy en un atasco.",
-    "Estoy en una escala.",
-    "Estoy en un puente de embarque.",
-    "Estoy en un cercanías de coches."
+    "He quedado con Laura.",
+    "He quedar con Laura.",
+    "He recogido con Laura.",
+    "He quedando con Laura."
    ],
    "ratt": 0,
-   "why": "Kö = atasco."
+   "why": "quedar = bestämma träff, ses. Rätt form är «quedado» (particip)."
   },
   {
-   "sit": "Du visar kortet vid gaten.",
+   "sit": "Säg på spanska: ”Det är förseningar på linje sex.”",
    "opts": [
-    "Enseño la tarjeta de embarque.",
-    "Enseño el puente.",
-    "Enseño el atasco.",
-    "Enseño la escala de embarque."
+    "Hay retrasos en la línea seis.",
+    "Hay retraso en la línea seis.",
+    "Hay cepillos en la línea seis.",
+    "Hay deseos en la línea seis."
    ],
    "ratt": 0,
-   "why": "Boardingkort = tarjeta de embarque."
+   "why": "el retraso = försening. Rätt form är «retrasos» (plural)."
   },
   {
-   "sit": "Köp biljetterna till långhelgen i god tid.",
+   "sit": "Säg på spanska: ”Vår första dejt var på en bar.”",
    "opts": [
-    "Compra los billetes del puente con antelación.",
-    "Compra los billetes del atasco con antelación.",
-    "Compra los billetes de la escala con antelación del puente.",
-    "Compra los billetes del transbordo con antelación."
+    "Nuestra primera cita fue en un bar.",
+    "Nuestra primera citas fue en un bar.",
+    "Nuestra primera ganga fue en un bar.",
+    "Nuestra primera escoba fue en un bar."
    ],
    "ratt": 0,
-   "why": "Con antelación + el puente."
+   "why": "la cita = dejt; avtalad tid. Rätt form är «cita» (singular)."
   },
   {
-   "sit": "Vad gäller väskan, checka inte in den.",
+   "sit": "Säg på spanska: ”Chefen vill ha punktliga anställda.”",
    "opts": [
-    "En cuanto a la maleta, no la factures.",
-    "En cuanto a la maleta, no la hagas escala.",
-    "En cuanto a la maleta, no la atasques.",
-    "En cuanto a la maleta, no la hagas puente."
+    "El jefe quiere empleados puntuales.",
+    "El jefe quiere empleados puntual.",
+    "El jefe quiere empleados crudos.",
+    "El jefe quiere empleados ilusionados."
    ],
    "ratt": 0,
-   "why": "En cuanto a + facturar (subjunktiv i negativ imperativ)."
+   "why": "puntual = punktlig. Rätt form är «puntuales» (plural)."
   },
   {
-   "sit": "Du hämtar henne på vägen till pendeln.",
+   "sit": "Säg på spanska: ”Höghastighetstågen är punktliga.”",
    "opts": [
-    "Te recojo de camino al cercanías.",
-    "Te recojo de camino al atasco de embarque.",
-    "Te recojo de camino a la escala.",
-    "Te recojo de camino al puente aéreo de facturar."
+    "Los trenes de alta velocidad son puntuales.",
+    "Los trenes de alta velocidad son puntual.",
+    "Los trenes de alta velocidad son ilusionados.",
+    "Los trenes de alta velocidad son despeinados."
    ],
    "ratt": 0,
-   "why": "De camino = på vägen."
+   "why": "puntual = punktlig. Rätt form är «puntuales» (plural)."
   }
  ]
 }

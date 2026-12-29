@@ -1,963 +1,1235 @@
 {
  "vecka_start": "2027-01-11",
- "tema": "Humör, personlighet och karaktärsdrag",
+ "tema": "Städa och ordna hemma",
  "ord": [
   {
    "dag": 1,
-   "es": "estar de bajón",
-   "sv": "vara nere, deppig",
-   "ton": "Negativ, vardaglig",
-   "reg": "Tillfälligt nedstämd; 'me ha dado el bajón' = jag blev plötsligt trött/nere.",
-   "anv": "Vardagligt för att vara nedstämd en period: 'estoy de bajón'. 'Darle a alguien el bajón' används när energin eller humöret plötsligt sjunker, t.ex. efter maten eller en fest.",
-   "uttal": "[esˈtaɾ ðe βaˈxon] · es-TAR de ba-CHON (j som tyskt ch)",
-   "bojning": "Estar är oregelbundet: estoy, estás, estáis; estuve, estuvo; estaba; que esté. Bajón: el bajón, los bajones.",
-   "ex": "Desde que perdió el curro está ___.",
-   "svar": "de bajón",
-   "exSv": "Sedan han förlorade jobbet är han deppig.",
+   "es": "recoger",
+   "sv": "plocka undan, hämta",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Två vanliga betydelser: plocka undan hemma, och hämta någon eller något.",
+   "uttal": "[rekoˈxeɾ] · re-co-GER (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Presens: recojo, recoges, recoge, recogemos, recogéis, recogen. Preteritum: recogí, recogiste, recogió, recogimos, recogisteis, recogieron. Particip: recogido. Konjunktiv: que recoja.",
+   "ex": "Voy a ___ la cocina.",
+   "svar": "recoger",
+   "exSv": "Jag ska plocka undan i köket.",
+   "x": [
+    "madrugar",
+    "fregar"
+   ],
    "acc": [
-    "de bajón",
-    "de bajon",
-    "estar de bajón",
-    "estar de bajon"
+    "recoger"
    ],
    "prov": [
     {
-     "sit": "Du säger att du är lite deppig.",
+     "sit": "Säg på spanska: ”I går hämtade jag ett paket på posten.”",
      "opts": [
-      "Estoy un poco de bajón.",
-      "Soy un poco de bajón.",
-      "Estoy un poco en bajón."
+      "Ayer recogí un paquete en Correos.",
+      "Ayer recogiste un paquete en Correos.",
+      "Ayer tendí un paquete en Correos."
      ],
      "ratt": 0,
-     "why": "Estar de bajón, med de."
+     "why": "recoger = plocka undan, hämta. Rätt form är «recogí» (preteritum, yo)."
     },
     {
-     "sit": "Efter lunchen blev du plötsligt trött.",
+     "sit": "Säg på spanska: ”Plocka undan dina kläder, är du snäll.”",
      "opts": [
-      "Después de comer me ha dado el bajón.",
-      "Después de comer he dado el bajón.",
-      "Después de comer me ha dado la bajona."
+      "Recoge tu ropa, por favor.",
+      "Recogéis tu ropa, por favor.",
+      "Brinda tu ropa, por favor."
      ],
      "ratt": 0,
-     "why": "Darle el bajón a alguien."
+     "why": "recoger = plocka undan, hämta. Rätt form är «recoge» (presens, él/ella)."
     },
     {
-     "sit": "Din flickvän frågar varför du är nere.",
+     "sit": "Säg på spanska: ”Hämtar du mig på stationen?”",
      "opts": [
-      "¿Por qué estás de bajón?",
-      "¿Por qué eres de bajón?",
-      "¿Por qué estás de bajones?"
+      "¿Me recoges en la estación?",
+      "¿Me recogen en la estación?",
+      "¿Me estrenas en la estación?"
      ],
      "ratt": 0,
-     "why": "Singular, estar."
+     "why": "recoger = plocka undan, hämta. Rätt form är «recoges» (presens, tú)."
     },
     {
-     "sit": "Du förklarar att baksmällan gjorde dig nere.",
+     "sit": "Säg på spanska: ”Pappa hämtade oss från skolan.”",
      "opts": [
-      "Con la resaca estuve de bajón todo el día.",
-      "Con la resaca fui de bajón todo el día.",
-      "Con la resaca estuve de bajón todo el día entera."
+      "Mi padre nos recogía del colegio.",
+      "Mi padre nos recogíais del colegio.",
+      "Mi padre nos brindaba del colegio."
      ],
      "ratt": 0,
-     "why": "Resaca (vecka 3); estar de bajón."
+     "why": "recoger = plocka undan, hämta. Rätt form är «recogía» (imperfekt (yo) eller imperfekt (él/ella))."
     },
     {
-     "sit": "Du tröstar en vän.",
+     "sit": "Säg på spanska: ”Mina svärföräldrar hämtar oss klockan åtta.”",
      "opts": [
-      "Si estás de bajón, te invito a tapear.",
-      "Si estés de bajón, te invito a tapear.",
-      "Si estás de bajón, te invito de tapear."
+      "Mis suegros nos recogen a las ocho.",
+      "Mis suegros nos recojo a las ocho.",
+      "Mis suegros nos madrugan a las ocho."
      ],
      "ratt": 0,
-     "why": "Si + indikativ presens; ir/invitar a tapear (vecka 4)."
+     "why": "recoger = plocka undan, hämta. Rätt form är «recogen» (presens, ellos/ellas)."
     }
    ],
    "exempel": [
     {
-     "ex": "Hoy estoy un poco de ___, ¿me llamas?",
-     "svar": "bajón",
-     "exSv": "Idag är jag lite nere, kan du ringa mig?"
+     "ex": "¿Me ___ en la estación?",
+     "svar": "recoges",
+     "exSv": "Hämtar du mig på stationen?",
+     "x": [
+      "estrenas",
+      "trasnochas"
+     ]
     },
     {
-     "ex": "Después de las vacaciones siempre me da el ___.",
-     "svar": "bajón",
-     "exSv": "Efter semestern blir jag alltid deppig."
+     "ex": "Siempre ___ la mesa después de cenar.",
+     "svar": "recojo",
+     "exSv": "Jag dukar alltid av efter middagen.",
+     "x": [
+      "tiendo",
+      "friego"
+     ]
     },
     {
-     "ex": "Desde que se fue mi novia estoy de ___.",
-     "svar": "bajón",
-     "exSv": "Sedan min flickvän åkte är jag nere."
+     "ex": "Ayer ___ un paquete en Correos.",
+     "svar": "recogí",
+     "exSv": "I går hämtade jag ett paket på posten.",
+     "x": [
+      "tendí",
+      "trasnoché"
+     ]
     },
     {
-     "ex": "Los domingos por la tarde siempre estoy de ___.",
-     "svar": "bajón",
-     "exSv": "På söndagseftermiddagar är jag alltid deppig."
+     "ex": "Los niños no han ___ sus juguetes.",
+     "svar": "recogido",
+     "exSv": "Barnen har inte plockat undan sina leksaker.",
+     "x": [
+      "fregado",
+      "espabilado"
+     ]
     },
     {
-     "ex": "Mi amiga está de ___, vamos a animarla.",
-     "svar": "bajón",
-     "exSv": "Min väninna är nere, vi ska pigga upp henne."
+     "ex": "Mi padre nos ___ del colegio.",
+     "svar": "recogía",
+     "exSv": "Pappa hämtade oss från skolan.",
+     "x": [
+      "brindaba",
+      "tendía"
+     ]
     },
     {
-     "ex": "Cuando estoy de ___ me como una tableta de chocolate.",
-     "svar": "bajón",
-     "exSv": "När jag är deppig äter jag en hel chokladkaka."
+     "ex": "Estamos ___ el salón.",
+     "svar": "recogiendo",
+     "exSv": "Vi håller på att plocka undan i vardagsrummet.",
+     "x": [
+      "estrenando",
+      "barriendo"
+     ]
     },
     {
-     "ex": "¿Qué te pasa? Te veo un poco de ___.",
-     "svar": "bajón",
-     "exSv": "Vad är det? Du verkar lite nere."
+     "ex": "___ tu ropa, por favor.",
+     "svar": "Recoge",
+     "exSv": "Plocka undan dina kläder, är du snäll.",
+     "x": [
+      "Brinda",
+      "Tiende"
+     ]
     },
     {
-     "ex": "En invierno, con tan poca luz, ___ de bajón.",
-     "svar": "estoy",
-     "exSv": "På vintern, med så lite ljus, är jag deppig."
+     "ex": "Mis suegros nos ___ a las ocho.",
+     "svar": "recogen",
+     "exSv": "Mina svärföräldrar hämtar oss klockan åtta.",
+     "x": [
+      "madrugan",
+      "barren"
+     ]
     },
     {
-     "ex": "Ha tenido un ___ después de las fiestas.",
-     "svar": "bajón",
-     "exSv": "Hon har haft en dipp efter helgerna."
+     "ex": "Quiero que ___ tu cuarto.",
+     "svar": "recojas",
+     "exSv": "Jag vill att du plockar undan i ditt rum.",
+     "x": [
+      "barras",
+      "friegues"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "tener mala leche",
-   "sv": "ha dåligt humör, vara elak",
-   "ton": "Negativ, vardaglig",
-   "reg": "Lite grovt men mycket vanligt i Spanien. 'Estar de mala leche' = vara på dåligt humör just nu.",
-   "anv": "'Tener mala leche' = ha ett elakt eller lättretligt sätt; 'estar de mala leche' = vara på dåligt humör just nu; 'con mala leche' = med elak avsikt. Vardagligt, undvik i formella sammanhang.",
-   "uttal": "[teˈneɾ ˈmala ˈletʃe] · te-NER MA-la LE-tje",
-   "bojning": "Tener är oregelbundet: tengo, tienes, tenéis; tuve, tuvo; tenía; que tenga.",
-   "ex": "Hoy el jefe está de ___, mejor no le hables.",
-   "svar": "mala leche",
-   "exSv": "I dag är chefen på dåligt humör, prata hellre inte med honom.",
+   "es": "la escoba",
+   "sv": "kvast",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Används till att barrer, sopa. Sopskyffeln heter el recogedor och moppen la fregona.",
+   "uttal": "[la esˈkoβa] · la es-CO-ba",
+   "bojning": "Substantiv, femininum: la escoba, las escobas.",
+   "ex": "¿Dónde está la ___?",
+   "svar": "escoba",
+   "exSv": "Var är kvasten?",
+   "x": [
+    "calle",
+    "puerta"
+   ],
    "acc": [
-    "mala leche",
-    "tener mala leche"
+    "escoba"
    ],
    "prov": [
     {
-     "sit": "Chefen är på dåligt humör i dag.",
+     "sit": "Säg på spanska: ”Häxor flyger på kvast.”",
      "opts": [
-      "Hoy el jefe está de mala leche.",
-      "Hoy el jefe es de mala leche.",
-      "Hoy el jefe tiene de mala leche."
+      "Las brujas vuelan en escoba.",
+      "Las brujas vuelan en escobas.",
+      "Las brujas vuelan en calle."
      ],
      "ratt": 0,
-     "why": "Tillfälligt: estar de mala leche."
+     "why": "la escoba = kvast. Rätt form är «escoba» (singular)."
     },
     {
-     "sit": "Din kollega är elak av naturen.",
+     "sit": "Säg på spanska: ”Billiga kvastar håller inte alls.”",
      "opts": [
-      "Ese tío tiene muy mala leche.",
-      "Ese tío está muy mala leche.",
-      "Ese tío tiene muy malo leche."
+      "Las escobas baratas no duran nada.",
+      "Las escoba baratas no duran nada.",
+      "Las puertas baratas no duran nada."
      ],
      "ratt": 0,
-     "why": "Personlighet: tener mala leche; leche är femininum."
+     "why": "la escoba = kvast. Rätt form är «escobas» (plural)."
     },
     {
-     "sit": "Han sa det med avsikt att såra.",
+     "sit": "Säg på spanska: ”I skåpet finns det två kvastar.”",
      "opts": [
-      "Lo dijo con mala leche.",
-      "Lo dijo de mala leche con.",
-      "Lo dijo con malas leches."
+      "En el armario hay dos escobas.",
+      "En el armario hay dos escoba.",
+      "En el armario hay dos calles."
      ],
      "ratt": 0,
-     "why": "Con mala leche = med elak avsikt."
+     "why": "la escoba = kvast. Rätt form är «escobas» (plural)."
     },
     {
-     "sit": "Du vaknade på dåligt humör.",
+     "sit": "Säg på spanska: ”Räck mig kvasten, är du snäll.”",
      "opts": [
-      "Me he levantado de mala leche.",
-      "Me he levantado con la mala leche mía.",
-      "He levantado de mala leche."
+      "Pásame la escoba, por favor.",
+      "Pásame la escobas, por favor.",
+      "Pásame la calle, por favor."
      ],
      "ratt": 0,
-     "why": "Levantarse de mala leche, reflexivt."
+     "why": "la escoba = kvast. Rätt form är «escoba» (singular)."
     },
     {
-     "sit": "Du vill vara artig på jobbet.",
+     "sit": "Säg på spanska: ”Jag sopar terrassen med den gamla kvasten.”",
      "opts": [
-      "Hoy está de mal humor.",
-      "Hoy está de mala leche, señor director.",
-      "Hoy es de mal humor."
+      "Barro la terraza con la escoba vieja.",
+      "Barro la terraza con la escobas vieja.",
+      "Barro la terraza con la puerta vieja."
      ],
      "ratt": 0,
-     "why": "Formellare: de mal humor."
+     "why": "la escoba = kvast. Rätt form är «escoba» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "¡Qué mala ___ tiene tu vecino!",
-     "svar": "leche",
-     "exSv": "Vad elak din granne är!"
+     "ex": "Pásame la ___, por favor.",
+     "svar": "escoba",
+     "exSv": "Räck mig kvasten, är du snäll.",
+     "x": [
+      "calle",
+      "puerta"
+     ]
     },
     {
-     "ex": "Por las mañanas tengo muy mala ___ hasta que tomo café.",
-     "svar": "leche",
-     "exSv": "På morgnarna har jag dåligt humör tills jag druckit kaffe."
+     "ex": "La ___ está detrás de la puerta.",
+     "svar": "escoba",
+     "exSv": "Kvasten står bakom dörren.",
+     "x": [
+      "mesa",
+      "calle"
+     ]
     },
     {
-     "ex": "Ese conductor tiene muy mala ___.",
-     "svar": "leche",
-     "exSv": "Den där föraren är riktigt elak."
+     "ex": "Hay que comprar una ___ nueva.",
+     "svar": "escoba",
+     "exSv": "Vi måste köpa en ny kvast.",
+     "x": [
+      "mesa",
+      "puerta"
+     ]
     },
     {
-     "ex": "No le hables ahora, que está de mala ___.",
-     "svar": "leche",
-     "exSv": "Prata inte med honom nu, han är på dåligt humör."
+     "ex": "Barro la terraza con la ___ vieja.",
+     "svar": "escoba",
+     "exSv": "Jag sopar terrassen med den gamla kvasten.",
+     "x": [
+      "puerta",
+      "mesa"
+     ]
     },
     {
-     "ex": "¡Qué mala leche ___! Me ha cerrado la puerta en la cara.",
-     "svar": "tiene",
-     "exSv": "Vad elak han är! Han smällde igen dörren mitt framför mig."
+     "ex": "En el armario hay dos ___.",
+     "svar": "escobas",
+     "exSv": "I skåpet finns det två kvastar.",
+     "x": [
+      "calles",
+      "mesas"
+     ]
     },
     {
-     "ex": "Lo dijo con muy mala ___.",
-     "svar": "leche",
-     "exSv": "Han sa det med ont uppsåt."
+     "ex": "El gato juega con la ___.",
+     "svar": "escoba",
+     "exSv": "Katten leker med kvasten.",
+     "x": [
+      "mesa",
+      "calle"
+     ]
     },
     {
-     "ex": "Cuando tengo hambre tengo muy mala ___.",
-     "svar": "leche",
-     "exSv": "När jag är hungrig har jag väldigt dåligt humör."
+     "ex": "Las brujas vuelan en ___.",
+     "svar": "escoba",
+     "exSv": "Häxor flyger på kvast.",
+     "x": [
+      "calle",
+      "puerta"
+     ]
     },
     {
-     "ex": "Mi gato tiene mala ___, araña a todo el mundo.",
-     "svar": "leche",
-     "exSv": "Min katt är elak, han klöser alla."
+     "ex": "Se me ha roto la ___.",
+     "svar": "escoba",
+     "exSv": "Min kvast har gått sönder.",
+     "x": [
+      "mesa",
+      "calle"
+     ]
     },
     {
-     "ex": "Me ha puesto de mala ___ el tráfico.",
-     "svar": "leche",
-     "exSv": "Trafiken har gjort mig på dåligt humör."
+     "ex": "Las ___ baratas no duran nada.",
+     "svar": "escobas",
+     "exSv": "Billiga kvastar håller inte alls.",
+     "x": [
+      "puertas",
+      "mesas"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "ser un pesado",
-   "sv": "vara jobbig, tjatig",
-   "ton": "Negativ, vardaglig",
-   "reg": "'¡Qué pesado eres!' är mycket vanligt, även skämtsamt mellan partner.",
-   "anv": "Om en person som tjatar eller är påfrestande: 'es un pesado', 'no seas pesada'. Även om saker: 'qué pesado' = vad tråkigt/jobbigt. Ofta kärleksfullt retsamt.",
-   "uttal": "[peˈsaðo] · pe-SA-do (mjukt d)",
-   "bojning": "Adjektiv/substantiv: pesado, pesada, pesados, pesadas. Ponerse pesado = börja tjata.",
-   "ex": "No seas ___, ya te he dicho que no.",
-   "svar": "pesado",
-   "exSv": "Var inte så tjatig, jag har ju redan sagt nej.",
+   "es": "barrer",
+   "sv": "sopa",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att sopa golvet med kvast, una escoba.",
+   "uttal": "[baˈreɾ] · ba-RRER",
+   "bojning": "Presens: barro, barres, barre, barremos, barréis, barren. Preteritum: barrí, barriste, barrió, barrimos, barristeis, barrieron. Particip: barrido. Konjunktiv: que barra.",
+   "ex": "Hay que ___ el suelo.",
+   "svar": "barrer",
+   "exSv": "Man måste sopa golvet.",
+   "x": [
+    "tender",
+    "estrenar"
+   ],
    "acc": [
-    "pesado",
-    "ser un pesado"
+    "barrer"
    ],
    "prov": [
     {
-     "sit": "Din flickvän tjatar skämtsamt.",
+     "sit": "Säg på spanska: ”I går sopade jag hela huset.”",
      "opts": [
-      "¡Qué pesada eres!",
-      "¡Qué pesada estás siendo eres!",
-      "¡Qué pesado eres! (till henne)"
+      "Ayer barrí toda la casa.",
+      "Ayer barrió toda la casa.",
+      "Ayer estrené toda la casa."
      ],
      "ratt": 0,
-     "why": "Kongruens: pesada om en kvinna."
+     "why": "barrer = sopa. Rätt form är «barrí» (preteritum, yo)."
     },
     {
-     "sit": "Du ber honom sluta tjata.",
+     "sit": "Säg på spanska: ”Har du sopat terrassen?”",
      "opts": [
-      "No seas pesado.",
-      "No eres pesado.",
-      "No estés pesado."
+      "¿Has barrido la terraza?",
+      "¿Has barrer la terraza?",
+      "¿Has espabilado la terraza?"
      ],
      "ratt": 0,
-     "why": "Negativ imperativ: no seas."
+     "why": "barrer = sopa. Rätt form är «barrido» (particip)."
     },
     {
-     "sit": "Han började tjata.",
+     "sit": "Säg på spanska: ”Man måste sopa golvet.”",
      "opts": [
-      "Se puso pesadísimo con el tema.",
-      "Se puso pesadísima con el tema (om honom).",
-      "Puso pesadísimo con el tema."
+      "Hay que barrer el suelo.",
+      "Hay que barre el suelo.",
+      "Hay que tender el suelo."
      ],
      "ratt": 0,
-     "why": "Ponerse pesado; kongruens."
+     "why": "barrer = sopa. Rätt form är «barrer» (infinitiv)."
     },
     {
-     "sit": "Du säger att din kollega är jobbig.",
+     "sit": "Säg på spanska: ”Mormor sopar utanför dörren varje morgon.”",
      "opts": [
-      "Mi compañero es un pesado.",
-      "Mi compañero está un pesado.",
-      "Mi compañero es una pesada."
+      "Mi abuela barre la puerta cada mañana.",
+      "Mi abuela barréis la puerta cada mañana.",
+      "Mi abuela trasnocha la puerta cada mañana."
      ],
      "ratt": 0,
-     "why": "Ser un pesado."
+     "why": "barrer = sopa. Rätt form är «barre» (presens, él/ella)."
     },
     {
-     "sit": "Även om han är jobbig älskar du honom.",
+     "sit": "Säg på spanska: ”Om du sopar köket så lagar jag middagen.”",
      "opts": [
-      "Aunque sea un pesado, le quiero mucho.",
-      "Aunque es un pesado, le quiero mucho mañana.",
-      "Aunque sea una pesado, le quiero mucho."
+      "Si barres la cocina, yo hago la cena.",
+      "Si barréis la cocina, yo hago la cena.",
+      "Si recoges la cocina, yo hago la cena."
      ],
      "ratt": 0,
-     "why": "Aunque + subjunktiv för medgivande."
+     "why": "barrer = sopa. Rätt form är «barres» (presens, tú)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi cuñado es un ___, siempre habla de fútbol.",
-     "svar": "pesado",
-     "exSv": "Min svåger är så jobbig, han pratar alltid om fotboll."
+     "ex": "Yo ___ y tú friegas.",
+     "svar": "barro",
+     "exSv": "Jag sopar och du torkar golvet.",
+     "x": [
+      "madrugo",
+      "tiendo"
+     ]
     },
     {
-     "ex": "¡Qué ___ eres! Ya te he contestado.",
-     "svar": "pesada",
-     "exSv": "Vad tjatig du är! Jag har redan svarat dig."
+     "ex": "¿Has ___ la terraza?",
+     "svar": "barrido",
+     "exSv": "Har du sopat terrassen?",
+     "x": [
+      "espabilado",
+      "recogido"
+     ]
     },
     {
-     "ex": "Mi vecino es un ___, siempre se queja del ruido.",
-     "svar": "pesado",
-     "exSv": "Min granne är så jobbig, han klagar alltid på ljudet."
+     "ex": "Ayer ___ toda la casa.",
+     "svar": "barrí",
+     "exSv": "I går sopade jag hela huset.",
+     "x": [
+      "estrené",
+      "trasnoché"
+     ]
     },
     {
-     "ex": "No seas ___ y déjame dormir.",
-     "svar": "pesado",
-     "exSv": "Var inte så tjatig, låt mig sova."
+     "ex": "Mi abuela ___ la puerta cada mañana.",
+     "svar": "barre",
+     "exSv": "Mormor sopar utanför dörren varje morgon.",
+     "x": [
+      "trasnocha",
+      "recoge"
+     ]
     },
     {
-     "ex": "Mi hermana pequeña es una ___ con los videojuegos.",
-     "svar": "pesada",
-     "exSv": "Min lillasyster är så tjatig med tv-spelen."
+     "ex": "Estoy ___ los cristales rotos.",
+     "svar": "barriendo",
+     "exSv": "Jag sopar upp glasskärvorna.",
+     "x": [
+      "madrugando",
+      "brindando"
+     ]
     },
     {
-     "ex": "¡Qué ___ con el fútbol! Cambia de tema.",
-     "svar": "pesado",
-     "exSv": "Vad du tjatar om fotboll! Byt ämne."
+     "ex": "Los vecinos nunca ___ la escalera.",
+     "svar": "barren",
+     "exSv": "Grannarna sopar aldrig trappan.",
+     "x": [
+      "brindan",
+      "recogen"
+     ]
     },
     {
-     "ex": "Ese vendedor fue muy ___, no me dejaba en paz.",
-     "svar": "pesado",
-     "exSv": "Den där försäljaren var väldigt påträngande, han lämnade mig inte i fred."
+     "ex": "___ debajo de la mesa, por favor.",
+     "svar": "Barre",
+     "exSv": "Sopa under bordet, är du snäll.",
+     "x": [
+      "Estrena",
+      "Madruga"
+     ]
     },
     {
-     "ex": "Perdona que sea tan ___, pero ¿me contestas?",
-     "svar": "pesada",
-     "exSv": "Förlåt att jag tjatar, men kan du svara mig?"
+     "ex": "Antes ___ todos los días.",
+     "svar": "barríamos",
+     "exSv": "Förr sopade vi varje dag.",
+     "x": [
+      "madrugábamos",
+      "tendíamos"
+     ]
     },
     {
-     "ex": "Mis primos son unos ___, siempre piden dinero.",
-     "svar": "pesados",
-     "exSv": "Mina kusiner är så jobbiga, de ber alltid om pengar."
+     "ex": "Si ___ la cocina, yo hago la cena.",
+     "svar": "barres",
+     "exSv": "Om du sopar köket så lagar jag middagen.",
+     "x": [
+      "recoges",
+      "tiendes"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "estar rayado",
-   "sv": "vara orolig, ha fastnat i tankar; vara irriterad",
-   "ton": "Negativ, vardaglig (slang)",
-   "reg": "Typiskt spanskt ungdomsspråk; 'rayarse' = börja älta, 'me raya' = det stör mig.",
-   "anv": "Slang i Spanien: 'estoy rayado' = jag har fastnat i tankarna och mår dåligt av det. 'No te rayes' = oroa dig inte, älta inte. 'Me raya' = det irriterar mig.",
-   "uttal": "[raˈʝaðo] · ra-JA-do",
-   "bojning": "Rayarse är regelbundet: me rayo, te rayas, os rayáis; me rayé; que no te rayes; rayado/rayada.",
-   "ex": "No te ___, seguro que no es nada.",
-   "svar": "rayes",
-   "exSv": "Älta inte, det är säkert ingenting.",
+   "es": "pegajoso",
+   "sv": "kladdig, klibbig",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Om ytor, fingrar eller väder som känns klibbigt. Om en person: klängig.",
+   "uttal": "[peɣaˈxoso] · pe-ga-JO-so (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Adjektiv: pegajoso, pegajosa, pegajosos, pegajosas.",
+   "ex": "El suelo está ___.",
+   "svar": "pegajoso",
+   "exSv": "Golvet är klibbigt.",
+   "x": [
+    "despeinado",
+    "ilusionado"
+   ],
    "acc": [
-    "rayes",
-    "estar rayado"
+    "pegajoso"
    ],
    "prov": [
     {
-     "sit": "Du säger att du ältar det som hände.",
+     "sit": "Säg på spanska: ”Du har kladdiga händer.”",
      "opts": [
-      "Estoy rayado con lo que pasó.",
-      "Soy rayado con lo que pasó.",
-      "Estoy rayando con lo que pasó."
+      "Tienes las manos pegajosas.",
+      "Tienes las manos pegajosa.",
+      "Tienes las manos despeinadas."
      ],
      "ratt": 0,
-     "why": "Tillstånd: estar rayado."
+     "why": "pegajoso = kladdig, klibbig. Rätt form är «pegajosas» (plural)."
     },
     {
-     "sit": "Du lugnar din flickvän.",
+     "sit": "Säg på spanska: ”Honung är klibbig.”",
      "opts": [
-      "No te rayes, cariño.",
-      "No te rayas, cariño.",
-      "No rayes, cariño."
+      "La miel es pegajosa.",
+      "La miel es pegajosos.",
+      "La miel es despeinada."
      ],
      "ratt": 0,
-     "why": "Negativ imperativ: no te rayes (subjunktiv)."
+     "why": "pegajoso = kladdig, klibbig. Rätt form är «pegajosa» (singular)."
     },
     {
-     "sit": "Det irriterar dig när folk kommer sent.",
+     "sit": "Säg på spanska: ”Det är en klibbig värme.”",
      "opts": [
-      "Me raya que la gente llegue tarde.",
-      "Me raya que la gente llega tarde siempre.",
-      "Me rayo que la gente llegue tarde."
+      "Hace un calor pegajoso.",
+      "Hace un calor pegajosas.",
+      "Hace un calor despeinado."
      ],
      "ratt": 0,
-     "why": "Me raya + que + subjunktiv, som gustar."
+     "why": "pegajoso = kladdig, klibbig. Rätt form är «pegajoso» (singular)."
     },
     {
-     "sit": "Hon har fastnat i tankar.",
+     "sit": "Säg på spanska: ”Barnet har kladdiga fingrar.”",
      "opts": [
-      "Está rayada.",
-      "Está rayado (om henne).",
-      "Es rayada."
+      "El niño tiene los dedos pegajosos.",
+      "El niño tiene los dedos pegajoso.",
+      "El niño tiene los dedos ilusionados."
      ],
      "ratt": 0,
-     "why": "Kongruens: rayada."
+     "why": "pegajoso = kladdig, klibbig. Rätt form är «pegajosos» (plural)."
     },
     {
-     "sit": "Du ältar och vänder på saken.",
+     "sit": "Säg på spanska: ”Glasen är kladdiga.”",
      "opts": [
-      "Estoy rayado, no paro de darle vueltas.",
-      "Estoy rayado, no paro de dar vueltas lo.",
-      "Estoy rayado, no paro darle vueltas."
+      "Los vasos están pegajosos.",
+      "Los vasos están pegajosa.",
+      "Los vasos están ilusionados."
      ],
      "ratt": 0,
-     "why": "Darle vueltas (vecka 1); parar de + infinitiv."
+     "why": "pegajoso = kladdig, klibbig. Rätt form är «pegajosos» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Estoy ___ con lo del trabajo.",
-     "svar": "rayado",
-     "exSv": "Jag har fastnat i tankarna om jobbgrejen."
+     "ex": "Tienes las manos ___.",
+     "svar": "pegajosas",
+     "exSv": "Du har kladdiga händer.",
+     "x": [
+      "despeinadas",
+      "ilusionadas"
+     ]
     },
     {
-     "ex": "Esa canción me ___ un montón.",
-     "svar": "raya",
-     "exSv": "Den där låten stör mig något enormt."
+     "ex": "La mesa del bar estaba ___.",
+     "svar": "pegajosa",
+     "exSv": "Bordet på baren var kladdigt.",
+     "x": [
+      "despeinada",
+      "ilusionada"
+     ]
     },
     {
-     "ex": "Mi hermano está ___ con los exámenes.",
-     "svar": "rayado",
-     "exSv": "Min bror är stressad och ältar proven."
+     "ex": "Los vasos están ___.",
+     "svar": "pegajosos",
+     "exSv": "Glasen är kladdiga.",
+     "x": [
+      "ilusionados",
+      "despeinados"
+     ]
     },
     {
-     "ex": "No me ___ más con ese tema.",
-     "svar": "rayes",
-     "exSv": "Tjata inte mer på mig om det där."
+     "ex": "El caramelo es muy ___.",
+     "svar": "pegajoso",
+     "exSv": "Karamellen är väldigt klibbig.",
+     "x": [
+      "despeinado",
+      "ilusionado"
+     ]
     },
     {
-     "ex": "Me rayé porque no me contestaba y ___ dormido.",
-     "svar": "estaba",
-     "exSv": "Jag blev orolig för att hon inte svarade, men hon sov."
+     "ex": "Hace un calor ___.",
+     "svar": "pegajoso",
+     "exSv": "Det är en klibbig värme.",
+     "x": [
+      "despeinado",
+      "ilusionado"
+     ]
     },
     {
-     "ex": "Estoy un poco ___ porque mañana tengo entrevista.",
-     "svar": "rayada",
-     "exSv": "Jag är lite nervös för jag har intervju i morgon."
+     "ex": "La miel es ___.",
+     "svar": "pegajosa",
+     "exSv": "Honung är klibbig.",
+     "x": [
+      "despeinada",
+      "ilusionada"
+     ]
     },
     {
-     "ex": "Esa idea me ___ toda la noche.",
-     "svar": "rayó",
-     "exSv": "Den tanken plågade mig hela natten."
+     "ex": "El niño tiene los dedos ___.",
+     "svar": "pegajosos",
+     "exSv": "Barnet har kladdiga fingrar.",
+     "x": [
+      "ilusionados",
+      "despeinados"
+     ]
     },
     {
-     "ex": "Tranqui, no te ___ por eso.",
-     "svar": "rayes",
-     "exSv": "Lugn, oroa dig inte för det."
+     "ex": "Este arroz está demasiado ___.",
+     "svar": "pegajoso",
+     "exSv": "Det här riset är för klibbigt.",
+     "x": [
+      "despeinado",
+      "ilusionado"
+     ]
     },
     {
-     "ex": "Mi novio se ___ con cualquier cosa.",
-     "svar": "raya",
-     "exSv": "Min pojkvän fastnar i oro för minsta lilla sak."
+     "ex": "Las sillas de la terraza están ___.",
+     "svar": "pegajosas",
+     "exSv": "Stolarna på uteserveringen är kladdiga.",
+     "x": [
+      "despeinadas",
+      "ilusionadas"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "majo",
-   "sv": "trevlig, gullig, sympatisk",
-   "ton": "Positiv, vardaglig",
-   "reg": "Mycket typiskt för Spanien (särskilt Madrid).",
-   "anv": "Vardagligt och mycket spanskt för en trevlig, sympatisk person: 'es muy majo'. Kan även betyda söt/fin om saker: 'qué piso más majo'. Typiskt i Madrid.",
-   "uttal": "[ˈmaxo] · MA-cho (ch som tyskt ch)",
-   "bojning": "Adjektiv: majo, maja, majos, majas.",
-   "ex": "Tu hermana es muy ___.",
-   "svar": "maja",
-   "exSv": "Din syster är jättetrevlig.",
+   "es": "fregar",
+   "sv": "diska, våttorka golvet",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Fregar los platos = diska, fregar el suelo = våttorka golvet. Moppen heter la fregona.",
+   "uttal": "[fɾeˈɣaɾ] · fre-GAR",
+   "bojning": "Presens: friego, friegas, friega, fregamos, fregáis, friegan. Preteritum: fregué, fregaste, fregó, fregamos, fregasteis, fregaron. Particip: fregado. Konjunktiv: que friegue.",
+   "ex": "Hoy te toca ___ los platos.",
+   "svar": "fregar",
+   "exSv": "I dag är det din tur att diska.",
+   "x": [
+    "recoger",
+    "madrugar"
+   ],
    "acc": [
-    "maja",
-    "majo"
+    "fregar"
    ],
    "prov": [
     {
-     "sit": "Din svärmor är trevlig.",
+     "sit": "Säg på spanska: ”Mina bröder diskar aldrig.”",
      "opts": [
-      "Tu madre es majísima.",
-      "Tu madre está majísima.",
-      "Tu madre es majísimo."
+      "Mis hermanos nunca friegan.",
+      "Mis hermanos nunca fregamos.",
+      "Mis hermanos nunca recogen."
      ],
      "ratt": 0,
-     "why": "Personlighet: ser; femininum."
+     "why": "fregar = diska, våttorka golvet. Rätt form är «friegan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du tycker att hennes vänner är trevliga.",
+     "sit": "Säg på spanska: ”Om du lagar mat så diskar jag.”",
      "opts": [
-      "Tus amigos son muy majos.",
-      "Tus amigos son muy majas.",
-      "Tus amigos están muy majo."
+      "Si cocinas tú, friego yo.",
+      "Si cocinas tú, fregamos yo.",
+      "Si cocinas tú, madrugo yo."
      ],
      "ratt": 0,
-     "why": "Kongruens maskulinum plural."
+     "why": "fregar = diska, våttorka golvet. Rätt form är «friego» (presens, yo)."
     },
     {
-     "sit": "Lägenheten är fin.",
+     "sit": "Säg på spanska: ”I dag är det din tur att diska.”",
      "opts": [
-      "¡Qué piso más majo!",
-      "¡Qué piso más maja!",
-      "¡Qué piso tan maja es!"
+      "Hoy te toca fregar los platos.",
+      "Hoy te toca friega los platos.",
+      "Hoy te toca recoger los platos."
      ],
      "ratt": 0,
-     "why": "Kongruens med piso."
+     "why": "fregar = diska, våttorka golvet. Rätt form är «fregar» (infinitiv)."
     },
     {
-     "sit": "Han verkar otrevlig men är trevlig innerst inne.",
+     "sit": "Säg på spanska: ”Vem diskar hemma hos dig?”",
      "opts": [
-      "Parece borde, pero en el fondo es majo.",
-      "Parece borde, pero en el fondo está majo.",
-      "Parece borde, pero al fondo es majo."
+      "¿Quién friega en tu casa?",
+      "¿Quién fregamos en tu casa?",
+      "¿Quién recoge en tu casa?"
      ],
      "ratt": 0,
-     "why": "En el fondo = innerst inne."
+     "why": "fregar = diska, våttorka golvet. Rätt form är «friega» (presens, él/ella)."
     },
     {
-     "sit": "Du tackar en trevlig servitör.",
+     "sit": "Säg på spanska: ”Vi har diskmaskin, vi diskar inte för hand längre.”",
      "opts": [
-      "Gracias, majo.",
-      "Gracias, maja (till honom).",
-      "Gracias, majos (till honom)."
+      "Tenemos lavavajillas, ya no fregamos a mano.",
+      "Tenemos lavavajillas, ya no friegan a mano.",
+      "Tenemos lavavajillas, ya no trasnochamos a mano."
      ],
      "ratt": 0,
-     "why": "Majo används även som tilltal."
+     "why": "fregar = diska, våttorka golvet. Rätt form är «fregamos» (presens (nosotros) eller preteritum (nosotros))."
     }
    ],
    "exempel": [
     {
-     "ex": "Tus amigos son muy ___.",
-     "svar": "majos",
-     "exSv": "Dina vänner är väldigt trevliga."
+     "ex": "___ el suelo los sábados.",
+     "svar": "Friego",
+     "exSv": "Jag våttorkar golvet på lördagar.",
+     "x": [
+      "Recojo",
+      "Brindo"
+     ]
     },
     {
-     "ex": "El camarero ha sido muy ___ con nosotros.",
-     "svar": "majo",
-     "exSv": "Servitören var väldigt trevlig mot oss."
+     "ex": "¿Quién ___ en tu casa?",
+     "svar": "friega",
+     "exSv": "Vem diskar hemma hos dig?",
+     "x": [
+      "recoge",
+      "tiende"
+     ]
     },
     {
-     "ex": "Tu novio es muy ___, me cae genial.",
-     "svar": "majo",
-     "exSv": "Din pojkvän är väldigt trevlig, jag gillar honom."
+     "ex": "Ayer ___ todas las sartenes.",
+     "svar": "fregué",
+     "exSv": "I går diskade jag alla stekpannor.",
+     "x": [
+      "madrugué",
+      "recogí"
+     ]
     },
     {
-     "ex": "La dueña del piso es muy ___.",
-     "svar": "maja",
-     "exSv": "Lägenhetens ägare är väldigt trevlig."
+     "ex": "Ya he ___ la cocina, no pises.",
+     "svar": "fregado",
+     "exSv": "Jag har redan torkat köksgolvet, trampa inte där.",
+     "x": [
+      "recogido",
+      "abrigado"
+     ]
     },
     {
-     "ex": "¡Qué ___ eres! Gracias por la ayuda.",
-     "svar": "majo",
-     "exSv": "Vad snäll du är! Tack för hjälpen."
+     "ex": "Mis hermanos nunca ___.",
+     "svar": "friegan",
+     "exSv": "Mina bröder diskar aldrig.",
+     "x": [
+      "recogen",
+      "estrenan"
+     ]
     },
     {
-     "ex": "Los vecinos nuevos parecen muy ___.",
-     "svar": "majos",
-     "exSv": "De nya grannarna verkar väldigt trevliga."
+     "ex": "Estaba ___ cuando llamaste.",
+     "svar": "fregando",
+     "exSv": "Jag höll på att diska när du ringde.",
+     "x": [
+      "recogiendo",
+      "trasnochando"
+     ]
     },
     {
-     "ex": "Tus amigas son majísimas, muy ___.",
-     "svar": "majas",
-     "exSv": "Dina väninnor är jättetrevliga, väldigt trevliga."
+     "ex": "Si cocinas tú, ___ yo.",
+     "svar": "friego",
+     "exSv": "Om du lagar mat så diskar jag.",
+     "x": [
+      "madrugo",
+      "estreno"
+     ]
     },
     {
-     "ex": "Ese bebé es muy ___, no llora nunca.",
-     "svar": "majo",
-     "exSv": "Den där bebisen är väldigt gullig, den gråter aldrig."
+     "ex": "Tenemos lavavajillas, ya no ___ a mano.",
+     "svar": "fregamos",
+     "exSv": "Vi har diskmaskin, vi diskar inte för hand längre.",
+     "x": [
+      "trasnochamos",
+      "recogemos"
+     ]
     },
     {
-     "ex": "Sé ___ con tu abuela y llámala.",
-     "svar": "maja",
-     "exSv": "Var snäll mot din mormor och ring henne."
+     "ex": "Quiero que ___ el baño.",
+     "svar": "friegues",
+     "exSv": "Jag vill att du våttorkar badrummet.",
+     "x": [
+      "madrugues",
+      "recojas"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "tiquismiquis",
-   "sv": "petig, kinkig",
-   "ton": "Negativ, skämtsam",
-   "reg": "Oböjligt i genus och numerus.",
-   "anv": "Om någon som är överdrivet noga eller kinkig, särskilt med mat: 'eres un tiquismiquis con la comida'. Oböjligt: samma form för han, hon och plural.",
-   "uttal": "[tikisˈmikis] · ti-kis-MI-kis",
-   "bojning": "Oböjligt: un/una tiquismiquis, unos tiquismiquis.",
-   "ex": "No seas ___, la sopa no está tan sosa.",
-   "svar": "tiquismiquis",
-   "exSv": "Var inte så kinkig, soppan är inte så smaklös.",
+   "es": "el polvo",
+   "sv": "damm",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Quitar el polvo eller limpiar el polvo = damma. Estar hecho polvo = vara helt slut.",
+   "uttal": "[el ˈpolβo] · el POL-vo",
+   "bojning": "Substantiv, maskulinum: el polvo, los polvos.",
+   "ex": "Hay mucho ___ en la estantería.",
+   "svar": "polvo",
+   "exSv": "Det är mycket damm på bokhyllan.",
+   "x": [
+    "deseo",
+    "despertador"
+   ],
    "acc": [
-    "tiquismiquis"
+    "polvo"
    ],
    "prov": [
     {
-     "sit": "Hon är kinkig med maten.",
+     "sit": "Säg på spanska: ”I dag är det min tur att damma.”",
      "opts": [
-      "Es muy tiquismiquis con la comida.",
-      "Es muy tiquismiquisa con la comida.",
-      "Está muy tiquismiquis con la comida siempre."
+      "Hoy me toca quitar el polvo.",
+      "Hoy me toca quitar el polvos.",
+      "Hoy me toca quitar el deseo."
      ],
      "ratt": 0,
-     "why": "Oböjligt; personlighet: ser."
+     "why": "el polvo = damm. Rätt form är «polvo» (singular)."
     },
     {
-     "sit": "Du ber honom sluta vara petig.",
+     "sit": "Säg på spanska: ”Jag dammar en gång i veckan.”",
      "opts": [
-      "No seas tiquismiquis.",
-      "No seas tiquismiqui.",
-      "No estés tiquismiquis."
+      "Limpio el polvo una vez por semana.",
+      "Limpio el polvos una vez por semana.",
+      "Limpio el deseo una vez por semana."
      ],
      "ratt": 0,
-     "why": "Oböjligt, ser."
+     "why": "el polvo = damm. Rätt form är «polvo» (singular)."
     },
     {
-     "sit": "Barnen är kinkiga.",
+     "sit": "Säg på spanska: ”Dammet får mig att nysa.”",
      "opts": [
-      "Los niños son unos tiquismiquis.",
-      "Los niños son unos tiquismiquises.",
-      "Los niños son tiquismiquises."
+      "El polvo me hace estornudar.",
+      "El polvos me hace estornudar.",
+      "El despertador me hace estornudar."
      ],
      "ratt": 0,
-     "why": "Samma form i plural."
+     "why": "el polvo = damm. Rätt form är «polvo» (singular)."
     },
     {
-     "sit": "Han klagar på att maten är smaklös.",
+     "sit": "Säg på spanska: ”Under sängen finns det damm.”",
      "opts": [
-      "Es un tiquismiquis: todo le parece soso.",
-      "Es un tiquismiquis: todo le parece sosa.",
-      "Es un tiquismiquis: todo le parecen soso."
+      "Debajo de la cama hay polvo.",
+      "Debajo de la cama hay polvos.",
+      "Debajo de la cama hay deseo."
      ],
      "ratt": 0,
-     "why": "Soso (vecka 4) kongruerar med todo."
+     "why": "el polvo = damm. Rätt form är «polvo» (singular)."
     },
     {
-     "sit": "Du säger att du är petig med städning.",
+     "sit": "Säg på spanska: ”På grund av bygget är allt dammigt.”",
      "opts": [
-      "Con la limpieza soy un poco tiquismiquis.",
-      "Con la limpieza estoy un poco tiquismiqui.",
-      "Con la limpieza soy un poco tiquismiquisos."
+      "Con la obra, todo tiene polvo.",
+      "Con la obra, todo tiene polvos.",
+      "Con la obra, todo tiene cepillo."
      ],
      "ratt": 0,
-     "why": "Oböjligt."
+     "why": "el polvo = damm. Rätt form är «polvo» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Con la comida es muy ___, no come nada verde.",
-     "svar": "tiquismiquis",
-     "exSv": "Han är väldigt petig med maten, han äter inget grönt."
+     "ex": "Hoy me toca quitar el ___.",
+     "svar": "polvo",
+     "exSv": "I dag är det min tur att damma.",
+     "x": [
+      "deseo",
+      "cepillo"
+     ]
     },
     {
-     "ex": "No te pongas ___, que el piso está limpio.",
-     "svar": "tiquismiquis",
-     "exSv": "Var inte så petig, lägenheten är ren."
+     "ex": "Soy alérgico al ___.",
+     "svar": "polvo",
+     "exSv": "Jag är allergisk mot damm.",
+     "x": [
+      "deseo",
+      "despertador"
+     ]
     },
     {
-     "ex": "Mi jefe es un ___ con los informes.",
-     "svar": "tiquismiquis",
-     "exSv": "Min chef är en pedant när det gäller rapporterna."
+     "ex": "El ___ me hace estornudar.",
+     "svar": "polvo",
+     "exSv": "Dammet får mig att nysa.",
+     "x": [
+      "despertador",
+      "cepillo"
+     ]
     },
     {
-     "ex": "No seas tan ___ con la ropa.",
-     "svar": "tiquismiquis",
-     "exSv": "Var inte så kinkig med kläderna."
+     "ex": "Debajo de la cama hay ___.",
+     "svar": "polvo",
+     "exSv": "Under sängen finns det damm.",
+     "x": [
+      "deseo",
+      "cepillo"
+     ]
     },
     {
-     "ex": "Mi suegra es muy ___ con la limpieza.",
-     "svar": "tiquismiquis",
-     "exSv": "Min svärmor är väldigt petig med städningen."
+     "ex": "Limpio el ___ una vez por semana.",
+     "svar": "polvo",
+     "exSv": "Jag dammar en gång i veckan.",
+     "x": [
+      "deseo",
+      "despertador"
+     ]
     },
     {
-     "ex": "Los niños son muy ___ para comer.",
-     "svar": "tiquismiquis",
-     "exSv": "Barn är väldigt kinkiga med maten."
+     "ex": "Los libros están llenos de ___.",
+     "svar": "polvo",
+     "exSv": "Böckerna är fulla av damm.",
+     "x": [
+      "despertador",
+      "cepillo"
+     ]
     },
     {
-     "ex": "¡Qué ___ eres! Solo es una manchita.",
-     "svar": "tiquismiquis",
-     "exSv": "Vad petig du är! Det är bara en liten fläck."
+     "ex": "Con la obra, todo tiene ___.",
+     "svar": "polvo",
+     "exSv": "På grund av bygget är allt dammigt.",
+     "x": [
+      "cepillo",
+      "deseo"
+     ]
     },
     {
-     "ex": "Para los hoteles soy un poco ___.",
-     "svar": "tiquismiquis",
-     "exSv": "När det gäller hotell är jag lite kinkig."
+     "ex": "Hay ___ hasta en las lámparas.",
+     "svar": "polvo",
+     "exSv": "Det finns damm till och med på lamporna.",
+     "x": [
+      "cepillo",
+      "deseo"
+     ]
     },
     {
-     "ex": "Déjate de ___ y cómete la verdura.",
-     "svar": "tiquismiquis",
-     "exSv": "Sluta tjafsa och ät upp grönsakerna."
+     "ex": "El coche está cubierto de ___.",
+     "svar": "polvo",
+     "exSv": "Bilen är täckt av damm.",
+     "x": [
+      "cepillo",
+      "despertador"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "el buen rollo",
-   "sv": "bra stämning, god vibb",
-   "ton": "Positiv, vardaglig",
-   "reg": "Mycket spanskt; motsats 'mal rollo'.",
-   "anv": "Vardagligt för bra stämning eller avslappnad, vänlig attityd: 'hay buen rollo', 'es de buen rollo'. 'Qué mal rollo' = vad obehagligt/tråkigt.",
-   "uttal": "[bwen ˈroʎo] · buen RRO-jo (rullat r)",
-   "bojning": "Substantiv, maskulinum: el buen rollo, el mal rollo.",
-   "ex": "En mi nuevo curro hay muy ___.",
-   "svar": "buen rollo",
-   "exSv": "På mitt nya jobb är det jättebra stämning.",
+   "es": "tender",
+   "sv": "hänga tvätt",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Vanligast i tender la ropa, hänga upp tvätten. Torkställningen heter el tendedero.",
+   "uttal": "[tenˈdeɾ] · ten-DER",
+   "bojning": "Presens: tiendo, tiendes, tiende, tendemos, tendéis, tienden. Preteritum: tendí, tendiste, tendió, tendimos, tendisteis, tendieron. Particip: tendido. Konjunktiv: que tienda.",
+   "ex": "Voy a ___ la ropa.",
+   "svar": "tender",
+   "exSv": "Jag ska hänga tvätten.",
+   "x": [
+    "madrugar",
+    "barrer"
+   ],
    "acc": [
-    "buen rollo",
-    "el buen rollo"
+    "tender"
    ],
    "prov": [
     {
-     "sit": "Det är bra stämning på jobbet.",
+     "sit": "Säg på spanska: ”I går hängde jag tvätten och så regnade det.”",
      "opts": [
-      "En el curro hay muy buen rollo.",
-      "En el curro está muy buen rollo.",
-      "En el curro hay muy buena rolla."
+      "Ayer tendí la ropa y llovió.",
+      "Ayer tendiste la ropa y llovió.",
+      "Ayer estrené la ropa y llovió."
      ],
      "ratt": 0,
-     "why": "Haber buen rollo."
+     "why": "tender = hänga tvätt. Rätt form är «tendí» (preteritum, yo)."
     },
     {
-     "sit": "Han är en avslappnad, positiv typ.",
+     "sit": "Säg på spanska: ”Jag hänger skjortorna på terrassen.”",
      "opts": [
-      "Es un tío de buen rollo.",
-      "Es un tío con buen rollos.",
-      "Es un tío de bueno rollo."
+      "Tiendo las camisas en la terraza.",
+      "Tendéis las camisas en la terraza.",
+      "Trasnocho las camisas en la terraza."
      ],
      "ratt": 0,
-     "why": "De buen rollo, buen före substantivet."
+     "why": "tender = hänga tvätt. Rätt form är «tiendo» (presens, yo)."
     },
     {
-     "sit": "Något obehagligt hände.",
+     "sit": "Säg på spanska: ”Jag ska hänga tvätten.”",
      "opts": [
-      "¡Qué mal rollo!",
-      "¡Qué malo rollo!",
-      "¡Qué mala rollo!"
+      "Voy a tender la ropa.",
+      "Voy a tiende la ropa.",
+      "Voy a madrugar la ropa."
      ],
      "ratt": 0,
-     "why": "Mal före maskulint substantiv."
+     "why": "tender = hänga tvätt. Rätt form är «tender» (infinitiv)."
     },
     {
-     "sit": "Efter bråket kom den goda stämningen tillbaka.",
+     "sit": "Säg på spanska: ”Hjälper du mig att hänga lakanen?”",
      "opts": [
-      "Después de hacer las paces volvió el buen rollo.",
-      "Después de hacer la paz volvió el buen rollo.",
-      "Después de hacer las paces volvió la buena rolla."
+      "¿Me ayudas a tender las sábanas?",
+      "¿Me ayudas a tendiendo las sábanas?",
+      "¿Me ayudas a brindar las sábanas?"
      ],
      "ratt": 0,
-     "why": "Hacer las paces (vecka 1)."
+     "why": "tender = hänga tvätt. Rätt form är «tender» (infinitiv)."
     },
     {
-     "sit": "Det var god stämning på nyårsfesten.",
+     "sit": "Säg på spanska: ”Mormor hängde tvätten på gården.”",
      "opts": [
-      "En el cotillón había un buen rollo increíble.",
-      "En el cotillón había una buen rollo increíble.",
-      "En el cotillón habían un buen rollo increíble."
+      "Mi abuela tendía en el patio.",
+      "Mi abuela tendíais en el patio.",
+      "Mi abuela fregaba en el patio."
      ],
      "ratt": 0,
-     "why": "Cotillón (vecka 3); opersonligt había."
+     "why": "tender = hänga tvätt. Rätt form är «tendía» (imperfekt (yo) eller imperfekt (él/ella))."
     }
    ],
    "exempel": [
     {
-     "ex": "Me gusta este bar, hay muy buen ___.",
-     "svar": "rollo",
-     "exSv": "Jag gillar den här baren, det är bra stämning."
+     "ex": "___ las camisas en la terraza.",
+     "svar": "Tiendo",
+     "exSv": "Jag hänger skjortorna på terrassen.",
+     "x": [
+      "Trasnocho",
+      "Recojo"
+     ]
     },
     {
-     "ex": "Tu hermano me da muy ___ rollo.",
-     "svar": "buen",
-     "exSv": "Din bror ger mig en väldigt bra känsla."
+     "ex": "¿Me ayudas a ___ las sábanas?",
+     "svar": "tender",
+     "exSv": "Hjälper du mig att hänga lakanen?",
+     "x": [
+      "brindar",
+      "recoger"
+     ]
     },
     {
-     "ex": "Entre los compañeros hay muy buen ___.",
-     "svar": "rollo",
-     "exSv": "Det är väldigt bra stämning mellan kollegorna."
+     "ex": "Ayer ___ la ropa y llovió.",
+     "svar": "tendí",
+     "exSv": "I går hängde jag tvätten och så regnade det.",
+     "x": [
+      "estrené",
+      "brindé"
+     ]
     },
     {
-     "ex": "Me gusta la gente que transmite buen ___.",
-     "svar": "rollo",
-     "exSv": "Jag gillar folk som sprider positiv energi."
+     "ex": "En España mucha gente ___ en la ventana.",
+     "svar": "tiende",
+     "exSv": "I Spanien hänger många tvätten i fönstret.",
+     "x": [
+      "madruga",
+      "barre"
+     ]
     },
     {
-     "ex": "La fiesta tuvo muy ___ rollo.",
-     "svar": "buen",
-     "exSv": "Festen hade väldigt bra stämning."
+     "ex": "Ya he ___ la lavadora.",
+     "svar": "tendido",
+     "exSv": "Jag har redan hängt tvätten från maskinen.",
+     "x": [
+      "trasnochado",
+      "abrigado"
+     ]
     },
     {
-     "ex": "Ese bar tiene ___ rollo y buena música.",
-     "svar": "buen",
-     "exSv": "Den baren har bra vibbar och bra musik."
+     "ex": "Está ___ las toallas.",
+     "svar": "tendiendo",
+     "exSv": "Hon håller på att hänga handdukarna.",
+     "x": [
+      "recogiendo",
+      "barriendo"
+     ]
     },
     {
-     "ex": "Venga, ___ rollo, que estamos de vacaciones.",
-     "svar": "buen",
-     "exSv": "Kom igen, bra stämning nu, vi har semester."
+     "ex": "No ___ fuera, va a llover.",
+     "svar": "tiendas",
+     "exSv": "Häng inte tvätten ute, det kommer att regna.",
+     "x": [
+      "barras",
+      "friegues"
+     ]
     },
     {
-     "ex": "Se nota el buen ___ entre vosotros dos.",
-     "svar": "rollo",
-     "exSv": "Man märker den goda kemin mellan er två."
+     "ex": "Mi abuela ___ en el patio.",
+     "svar": "tendía",
+     "exSv": "Mormor hängde tvätten på gården.",
+     "x": [
+      "fregaba",
+      "brindaba"
+     ]
     },
     {
-     "ex": "Mi equipo de pádel tiene muy buen ___.",
-     "svar": "rollo",
-     "exSv": "Mitt padellag har väldigt bra stämning."
+     "ex": "Si ___ ahora, mañana está seco.",
+     "svar": "tiendes",
+     "exSv": "Om du hänger tvätten nu är den torr i morgon.",
+     "x": [
+      "friegas",
+      "brindas"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "en el fondo",
-   "sv": "innerst inne, egentligen",
-   "ex": "Parece borde, pero ___ es muy majo.",
-   "svar": "en el fondo",
-   "exSv": "Han verkar otrevlig, men innerst inne är han jättetrevlig.",
+   "es": "tampoco",
+   "sv": "inte heller",
+   "ex": "Yo ___ lo sé.",
+   "svar": "tampoco",
+   "exSv": "Jag vet det inte heller.",
    "acc": [
-    "en el fondo"
+    "tampoco"
    ]
   },
   {
-   "es": "como",
-   "sv": "eftersom (i början av meningen)",
-   "ex": "___ estaba de bajón, me quedé en casa.",
-   "svar": "Como",
-   "exSv": "Eftersom jag var deppig stannade jag hemma.",
+   "es": "luego",
+   "sv": "sedan, senare",
+   "ex": "Primero comemos y ___ paseamos.",
+   "svar": "luego",
+   "exSv": "Först äter vi och sedan promenerar vi.",
    "acc": [
-    "como"
+    "luego"
    ]
   },
   {
-   "es": "aunque",
-   "sv": "även om (+ subjunktiv)",
-   "ex": "___ sea un pesado, le quiero.",
-   "svar": "Aunque",
-   "exSv": "Även om han är jobbig älskar jag honom.",
+   "es": "según",
+   "sv": "enligt, beroende på",
+   "ex": "___ mi madre, va a llover.",
+   "svar": "Según",
+   "exSv": "Enligt min mamma kommer det att regna.",
    "acc": [
-    "aunque"
+    "según"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Du har varit deppig hela veckan.",
+   "sit": "Säg på spanska: ”Jag våttorkar golvet på lördagar.”",
    "opts": [
-    "Llevo toda la semana de bajón.",
-    "Llevo toda la semana de buen rollo.",
-    "Llevo toda la semana tiquismiquis.",
-    "Llevo toda la semana maja."
+    "Friego el suelo los sábados.",
+    "Fregáis el suelo los sábados.",
+    "Recojo el suelo los sábados.",
+    "Friegas el suelo los sábados."
    ],
    "ratt": 0,
-   "why": "Deppig = de bajón."
+   "why": "fregar = diska, våttorka golvet. Rätt form är «friego» (presens, yo)."
   },
   {
-   "sit": "Chefen är på dåligt humör.",
+   "sit": "Säg på spanska: ”Jag sopar och du torkar golvet.”",
    "opts": [
-    "Está de mala leche.",
-    "Está de buen rollo.",
-    "Está majo.",
-    "Está de picoteo."
+    "Yo barro y tú friegas.",
+    "Yo barremos y tú friegas.",
+    "Yo madrugo y tú friegas.",
+    "Yo barréis y tú friegas."
    ],
    "ratt": 0,
-   "why": "Dåligt humör = de mala leche."
+   "why": "barrer = sopa. Rätt form är «barro» (presens, yo)."
   },
   {
-   "sit": "Din kompis tjatar och tjatar.",
+   "sit": "Säg på spanska: ”Katten leker med kvasten.”",
    "opts": [
-    "¡Qué pesado eres!",
-    "¡Qué majo eres!",
-    "¡Qué de buen rollo eres!",
-    "¡Qué de bajón eres!"
+    "El gato juega con la escoba.",
+    "El gato juega con la escobas.",
+    "El gato juega con la mesa.",
+    "El gato juega con la calle."
    ],
    "ratt": 0,
-   "why": "Tjatig = pesado."
+   "why": "la escoba = kvast. Rätt form är «escoba» (singular)."
   },
   {
-   "sit": "Du ältar något och mår dåligt av det.",
+   "sit": "Säg på spanska: ”Vi håller på att plocka undan i vardagsrummet.”",
    "opts": [
-    "Estoy rayado.",
-    "Estoy majo.",
-    "Estoy de buen rollo.",
-    "Estoy tiquismiquis de bajones."
+    "Estamos recogiendo el salón.",
+    "Estamos recogido el salón.",
+    "Estamos estrenando el salón.",
+    "Estamos recoger el salón."
    ],
    "ratt": 0,
-   "why": "Fastnat i tankar = rayado."
+   "why": "recoger = plocka undan, hämta. Rätt form är «recogiendo» (gerundium)."
   },
   {
-   "sit": "Hennes bror är jättetrevlig.",
+   "sit": "Säg på spanska: ”Det här riset är för klibbigt.”",
    "opts": [
-    "Su hermano es muy majo.",
-    "Su hermano es muy pesado y majo de mala leche.",
-    "Su hermano está de bajón muy majo.",
-    "Su hermano es muy rayado."
+    "Este arroz está demasiado pegajoso.",
+    "Este arroz está demasiado pegajosos.",
+    "Este arroz está demasiado despeinado.",
+    "Este arroz está demasiado pegajosas."
    ],
    "ratt": 0,
-   "why": "Trevlig = majo."
+   "why": "pegajoso = kladdig, klibbig. Rätt form är «pegajoso» (singular)."
   },
   {
-   "sit": "Barnet vägrar äta något grönt.",
+   "sit": "Säg på spanska: ”Böckerna är fulla av damm.”",
    "opts": [
-    "Es un tiquismiquis con la comida.",
-    "Es un majo con la comida.",
-    "Es de buen rollo con la comida.",
-    "Es de mala leche con la comida."
+    "Los libros están llenos de polvo.",
+    "Los libros están llenos de polvos.",
+    "Los libros están llenos de despertador.",
+    "Los libros están llenos de cepillo."
    ],
    "ratt": 0,
-   "why": "Kinkig = tiquismiquis."
+   "why": "el polvo = damm. Rätt form är «polvo» (singular)."
   },
   {
-   "sit": "Det är god stämning bland kollegorna.",
+   "sit": "Säg på spanska: ”Golvet är klibbigt.”",
    "opts": [
-    "Hay buen rollo entre los compañeros.",
-    "Hay mala leche entre los compañeros de buen humor.",
-    "Hay bajón entre los compañeros.",
-    "Hay tiquismiquis entre los compañeros."
+    "El suelo está pegajoso.",
+    "El suelo está pegajosos.",
+    "El suelo está despeinado.",
+    "El suelo está pegajosas."
    ],
    "ratt": 0,
-   "why": "Bra stämning = buen rollo."
+   "why": "pegajoso = kladdig, klibbig. Rätt form är «pegajoso» (singular)."
   },
   {
-   "sit": "Eftersom du var deppig stannade du hemma.",
+   "sit": "Säg på spanska: ”Vi måste köpa en ny kvast.”",
    "opts": [
-    "Como estaba de bajón, me quedé en casa.",
-    "Como estaba majo, me quedé en casa.",
-    "Como estaba de buen rollo, me quedé en casa deprimido.",
-    "Como estaba tiquismiquis, me quedé en casa."
+    "Hay que comprar una escoba nueva.",
+    "Hay que comprar una escobas nueva.",
+    "Hay que comprar una mesa nueva.",
+    "Hay que comprar una puerta nueva."
    ],
    "ratt": 0,
-   "why": "Como i början = eftersom."
+   "why": "la escoba = kvast. Rätt form är «escoba» (singular)."
   },
   {
-   "sit": "Han verkar sur men är trevlig innerst inne.",
+   "sit": "Säg på spanska: ”I går diskade jag alla stekpannor.”",
    "opts": [
-    "En el fondo es majo.",
-    "En el fondo es de mala leche y majo.",
-    "En el fondo está de bajón majo.",
-    "En el fondo es rayado."
+    "Ayer fregué todas las sartenes.",
+    "Ayer fregasteis todas las sartenes.",
+    "Ayer madrugué todas las sartenes.",
+    "Ayer fregaron todas las sartenes."
    ],
    "ratt": 0,
-   "why": "En el fondo = innerst inne."
+   "why": "fregar = diska, våttorka golvet. Rätt form är «fregué» (preteritum, yo)."
   },
   {
-   "sit": "Även om hon är kinkig älskar du henne.",
+   "sit": "Säg på spanska: ”Förr sopade vi varje dag.”",
    "opts": [
-    "Aunque sea tiquismiquis, la quiero.",
-    "Aunque es tiquismiquis, la quiero mañana.",
-    "Aunque sea de buen rollo, la quiero.",
-    "Aunque esté maja, la quiero."
+    "Antes barríamos todos los días.",
+    "Antes barríais todos los días.",
+    "Antes madrugábamos todos los días.",
+    "Antes barrían todos los días."
    ],
    "ratt": 0,
-   "why": "Aunque + subjunktiv; kinkig = tiquismiquis."
+   "why": "barrer = sopa. Rätt form är «barríamos» (imperfekt, nosotros)."
   }
  ]
 }

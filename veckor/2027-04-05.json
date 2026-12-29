@@ -1,965 +1,1235 @@
 {
  "vecka_start": "2027-04-05",
- "tema": "Väder, natur och landskap",
+ "tema": "Väder och utomhus",
  "ord": [
   {
    "dag": 1,
-   "es": "hacer un frío que pela",
-   "sv": "vara bitande kallt",
-   "ton": "Negativ, vardaglig",
-   "reg": "Mycket vanligt i Madrid på vintern.",
-   "anv": "Vardagligt för att det är riktigt kallt: 'hace un frío que pela'. Bokstavligen en kyla som skalar (huden). Madrids vintrar är torra och kalla på morgonen.",
-   "uttal": "[un ˈfɾi.o ke ˈpela] · un FRI-o ke PE-la",
-   "bojning": "Hacer (opersonligt): hace, hizo, hacía, hará. Fast uttryck.",
-   "ex": "Abrígate, que hace un frío que ___.",
-   "svar": "pela",
-   "exSv": "Klä dig varmt, det är bitande kallt.",
+   "es": "nevar",
+   "sv": "snöa",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Används nästan bara i tredje person: nieva, nevó. Snö heter la nieve.",
+   "uttal": "[neˈβaɾ] · ne-VAR",
+   "bojning": "Bara i tredje person. Presens: nieva. Preteritum: nevó. Imperfekt: nevaba. Particip: nevado. Konjunktiv: que nieve.",
+   "ex": "Mañana va a ___.",
+   "svar": "nevar",
+   "exSv": "I morgon kommer det att snöa.",
+   "x": [
+    "toser",
+    "entregar"
+   ],
    "acc": [
-    "pela",
-    "hacer un frío que pela",
-    "hacer un frio que pela"
+    "nevar"
    ],
    "prov": [
     {
-     "sit": "Det är bitande kallt.",
+     "sit": "Säg på spanska: ”I år har det inte snöat alls.”",
      "opts": [
-      "Hace un frío que pela.",
-      "Está un frío que pela.",
-      "Hace un frío que pelas."
+      "Este año no ha nevado nada.",
+      "Este año no ha nevar nada.",
+      "Este año no ha borrado nada."
      ],
      "ratt": 0,
-     "why": "Hacer frío; fast uttryck."
+     "why": "nevar = snöa. Rätt form är «nevado» (particip)."
     },
     {
-     "sit": "Det var iskallt i går.",
+     "sit": "Säg på spanska: ”Hoppas att det snöar till jul.”",
      "opts": [
-      "Ayer hacía un frío que pelaba.",
-      "Ayer hizo un frío que pela siempre.",
-      "Ayer hacía una fría que pelaba."
+      "Ojalá nieve en Navidad.",
+      "Ojalá nevemos en Navidad.",
+      "Ojalá curre en Navidad."
      ],
      "ratt": 0,
-     "why": "Imperfekt i båda leden."
+     "why": "nevar = snöa. Rätt form är «nieve» (konjunktiv (yo) eller konjunktiv (él/ella))."
     },
     {
-     "sit": "Du ber henne klä sig varmt.",
+     "sit": "Säg på spanska: ”När jag var liten snöade det mer.”",
      "opts": [
-      "Abrígate, que hace un frío que pela.",
-      "Abrígate, que hace un frío que pele.",
-      "Abrigate, que hace un frío que pela."
+      "De pequeño nevaba más.",
+      "De pequeño nevabais más.",
+      "De pequeño contrataba más."
      ],
      "ratt": 0,
-     "why": "Accent: abrígate."
+     "why": "nevar = snöa. Rätt form är «nevaba» (imperfekt (yo) eller imperfekt (él/ella))."
     },
     {
-     "sit": "Det var kallt men ni gick ut ändå.",
+     "sit": "Säg på spanska: ”I morgon kommer det att snöa.”",
      "opts": [
-      "Hacía un frío que pelaba; aun así, salimos de marcha.",
-      "Hacía un frío que pelaba; aun así, salemos de marcha.",
-      "Hacía un frío que pelaba; aún así, salimos a marcha."
+      "Mañana va a nevar.",
+      "Mañana va a nieva.",
+      "Mañana va a toser."
      ],
      "ratt": 0,
-     "why": "Aun así; salir de marcha (vecka 7)."
+     "why": "nevar = snöa. Rätt form är «nevar» (infinitiv)."
     },
     {
-     "sit": "Formellt: mycket kallt.",
+     "sit": "Säg på spanska: ”Det snöar, titta!”",
      "opts": [
-      "Hace mucho frío.",
-      "Es mucho frío.",
-      "Hace muy frío."
+      "Está nevando, ¡mira!",
+      "Está nevar, ¡mira!",
+      "Está contratando, ¡mira!"
      ],
      "ratt": 0,
-     "why": "Hace mucho frío."
+     "why": "nevar = snöa. Rätt form är «nevando» (gerundium)."
     }
    ],
    "exempel": [
     {
-     "ex": "En Burgos hace un frío que ___.",
-     "svar": "pela",
-     "exSv": "I Burgos är det bitande kallt."
+     "ex": "En Suecia ___ mucho.",
+     "svar": "nieva",
+     "exSv": "I Sverige snöar det mycket.",
+     "x": [
+      "cuelga",
+      "duele"
+     ]
     },
     {
-     "ex": "Hoy hace un ___ que pela, no salgas sin bufanda.",
-     "svar": "frío",
-     "exSv": "Idag är det bitande kallt, gå inte ut utan halsduk."
+     "ex": "Ayer ___ en la sierra.",
+     "svar": "nevó",
+     "exSv": "I går snöade det i bergen.",
+     "x": [
+      "enchufó",
+      "aterrizó"
+     ]
     },
     {
-     "ex": "En la sierra ___ un frío que pela.",
-     "svar": "hace",
-     "exSv": "I bergen är det bitande kallt."
+     "ex": "Está ___, ¡mira!",
+     "svar": "nevando",
+     "exSv": "Det snöar, titta!",
+     "x": [
+      "contratando",
+      "enchufando"
+     ]
     },
     {
-     "ex": "Hacía un frío que ___ en el estadio.",
-     "svar": "pelaba",
-     "exSv": "Det var bitande kallt på arenan."
+     "ex": "Este año no ha ___ nada.",
+     "svar": "nevado",
+     "exSv": "I år har det inte snöat alls.",
+     "x": [
+      "borrado",
+      "facturado"
+     ]
     },
     {
-     "ex": "Ponte el gorro, que hace un ___ que pela.",
-     "svar": "frío",
-     "exSv": "Ta på dig mössan, det är bitande kallt."
+     "ex": "De pequeño ___ más.",
+     "svar": "nevaba",
+     "exSv": "När jag var liten snöade det mer.",
+     "x": [
+      "contrataba",
+      "conducía"
+     ]
     },
     {
-     "ex": "En Estocolmo en enero hace un frío que ___.",
-     "svar": "pela",
-     "exSv": "I Stockholm i januari är det bitande kallt."
+     "ex": "Si ___, hacemos un muñeco.",
+     "svar": "nieva",
+     "exSv": "Om det snöar gör vi en snögubbe.",
+     "x": [
+      "frena",
+      "cuelga"
+     ]
     },
     {
-     "ex": "Esta mañana ___ un frío que pelaba.",
-     "svar": "hacía",
-     "exSv": "I morse var det bitande kallt."
+     "ex": "Ojalá ___ en Navidad.",
+     "svar": "nieve",
+     "exSv": "Hoppas att det snöar till jul.",
+     "x": [
+      "curre",
+      "tosa"
+     ]
     },
     {
-     "ex": "¡Qué frío! Hace un frío que ___.",
-     "svar": "pela",
-     "exSv": "Vad kallt! Det är bitande kallt."
+     "ex": "En Madrid casi nunca ___.",
+     "svar": "nieva",
+     "exSv": "I Madrid snöar det nästan aldrig.",
+     "x": [
+      "aterriza",
+      "conduce"
+     ]
     },
     {
-     "ex": "Por la noche en el desierto hace un ___ que pela.",
-     "svar": "frío",
-     "exSv": "På natten i öknen är det bitande kallt."
+     "ex": "El lunes ___ otra vez.",
+     "svar": "nevará",
+     "exSv": "På måndag kommer det att snöa igen.",
+     "x": [
+      "refrescará",
+      "conducirá"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "el chaparrón",
-   "sv": "skyfall, kraftig regnskur",
-   "ton": "Negativ",
-   "reg": "Kort och häftigt; 'caer un chaparrón'.",
-   "anv": "En kort men kraftig regnskur: 'nos pilló un chaparrón'. Bildligt: en utskällning ('aguantar el chaparrón').",
-   "uttal": "[tʃapaˈron] · tja-pa-RRON",
-   "bojning": "Substantiv, maskulinum: el chaparrón, los chaparrones.",
-   "ex": "Nos pilló un ___ volviendo a casa.",
-   "svar": "chaparrón",
-   "exSv": "Vi överraskades av ett skyfall på väg hem.",
+   "es": "la niebla",
+   "sv": "dimma",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Hay niebla = det är dimma. Tät dimma heter niebla espesa.",
+   "uttal": "[la ˈnjeβla] · la NIE-bla",
+   "bojning": "Substantiv, femininum: la niebla, las nieblas.",
+   "ex": "Hoy hay mucha ___.",
+   "svar": "niebla",
+   "exSv": "I dag är det mycket dimma.",
+   "x": [
+    "pena",
+    "pantalla"
+   ],
    "acc": [
-    "chaparrón",
-    "chaparron",
-    "el chaparrón",
-    "el chaparron"
+    "niebla"
    ],
    "prov": [
     {
-     "sit": "Ni överraskades av en skur.",
+     "sit": "Säg på spanska: ”Tornet syntes inte i dimman.”",
      "opts": [
-      "Nos pilló un chaparrón.",
-      "Nos pillamos un chaparrón.",
-      "Nos pilló una chaparrona."
+      "La torre no se veía entre la niebla.",
+      "La torre no se veía entre la nieblas.",
+      "La torre no se veía entre la pastilla."
      ],
      "ratt": 0,
-     "why": "Pillarle a alguien."
+     "why": "la niebla = dimma. Rätt form är «niebla» (singular)."
     },
     {
-     "sit": "Det föll ett skyfall.",
+     "sit": "Säg på spanska: ”Dimman försvann mitt på dagen.”",
      "opts": [
-      "Cayó un chaparrón tremendo.",
-      "Cayó una chaparrón tremenda.",
-      "Cayeron un chaparrón tremendo."
+      "La niebla desapareció a mediodía.",
+      "La nieblas desapareció a mediodía.",
+      "La pena desapareció a mediodía."
      ],
      "ratt": 0,
-     "why": "Singular, maskulinum."
+     "why": "la niebla = dimma. Rätt form är «niebla» (singular)."
     },
     {
-     "sit": "Du fick ta emot en utskällning.",
+     "sit": "Säg på spanska: ”Dimman täcker floden.”",
      "opts": [
-      "Tuve que aguantar el chaparrón del jefe.",
-      "Tuve que aguantar la chaparrona del jefe.",
-      "Tuve que aguantando el chaparrón del jefe."
+      "La niebla cubre el río.",
+      "La nieblas cubre el río.",
+      "La pena cubre el río."
      ],
      "ratt": 0,
-     "why": "Bildligt."
+     "why": "la niebla = dimma. Rätt form är «niebla» (singular)."
     },
     {
-     "sit": "Du blev förkyld av skuren.",
+     "sit": "Säg på spanska: ”Flyget har ställts in på grund av dimman.”",
      "opts": [
-      "Con el chaparrón pillé un catarro.",
-      "Con la chaparrón pillé un catarro.",
-      "Con el chaparrón pillé una catarra."
+      "El vuelo se ha cancelado por la niebla.",
+      "El vuelo se ha cancelado por la nieblas.",
+      "El vuelo se ha cancelado por la pastilla."
      ],
      "ratt": 0,
-     "why": "Pillar un catarro (vecka 13)."
+     "why": "la niebla = dimma. Rätt form är «niebla» (singular)."
     },
     {
-     "sit": "Ni väntade under ett tak.",
+     "sit": "Säg på spanska: ”I dag är det mycket dimma.”",
      "opts": [
-      "Esperamos bajo un toldo a que pasara el chaparrón.",
-      "Esperamos bajo un toldo a que pasa el chaparrón.",
-      "Esperamos bajo un toldo que pasara el chaparrón."
+      "Hoy hay mucha niebla.",
+      "Hoy hay mucha nieblas.",
+      "Hoy hay mucha pena."
      ],
      "ratt": 0,
-     "why": "Esperar a que + subjunktiv."
+     "why": "la niebla = dimma. Rätt form är «niebla» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Espera a que pase el ___.",
-     "svar": "chaparrón",
-     "exSv": "Vänta tills skyfallet går över."
+     "ex": "No se ve nada con la ___.",
+     "svar": "niebla",
+     "exSv": "Man ser ingenting i dimman.",
+     "x": [
+      "pantalla",
+      "pena"
+     ]
     },
     {
-     "ex": "¡Menudo ___ ha caído!",
-     "svar": "chaparrón",
-     "exSv": "Vilket skyfall det blev!"
+     "ex": "El vuelo se ha cancelado por la ___.",
+     "svar": "niebla",
+     "exSv": "Flyget har ställts in på grund av dimman.",
+     "x": [
+      "pastilla",
+      "acera"
+     ]
     },
     {
-     "ex": "Nos refugiamos en un portal del ___.",
-     "svar": "chaparrón",
-     "exSv": "Vi sökte skydd i en port undan skyfallet."
+     "ex": "Conduce despacio, hay ___.",
+     "svar": "niebla",
+     "exSv": "Kör långsamt, det är dimma.",
+     "x": [
+      "pena",
+      "acera"
+     ]
     },
     {
-     "ex": "Cayó un ___ y nos empapamos.",
-     "svar": "chaparrón",
-     "exSv": "Det kom ett skyfall och vi blev genomblöta."
+     "ex": "La ___ cubre el río.",
+     "svar": "niebla",
+     "exSv": "Dimman täcker floden.",
+     "x": [
+      "pena",
+      "pantalla"
+     ]
     },
     {
-     "ex": "Después del ___ salió el sol.",
-     "svar": "chaparrón",
-     "exSv": "Efter skyfallet kom solen fram."
+     "ex": "Por la mañana había ___.",
+     "svar": "niebla",
+     "exSv": "På morgonen var det dimma.",
+     "x": [
+      "pena",
+      "pastilla"
+     ]
     },
     {
-     "ex": "En abril hay muchos ___.",
-     "svar": "chaparrones",
-     "exSv": "I april är det många skurar."
+     "ex": "La ___ desapareció a mediodía.",
+     "svar": "niebla",
+     "exSv": "Dimman försvann mitt på dagen.",
+     "x": [
+      "pena",
+      "herida"
+     ]
     },
     {
-     "ex": "Se suspendió el partido por un ___.",
-     "svar": "chaparrón",
-     "exSv": "Matchen avbröts på grund av ett skyfall."
+     "ex": "Me encanta el bosque con ___.",
+     "svar": "niebla",
+     "exSv": "Jag älskar skogen i dimma.",
+     "x": [
+      "pantalla",
+      "pena"
+     ]
     },
     {
-     "ex": "El ___ duró solo diez minutos.",
-     "svar": "chaparrón",
-     "exSv": "Skyfallet varade bara tio minuter."
+     "ex": "En Londres hay ___ a menudo.",
+     "svar": "niebla",
+     "exSv": "I London är det ofta dimma.",
+     "x": [
+      "herida",
+      "pena"
+     ]
     },
     {
-     "ex": "Mi jefe me echó un buen ___ por el error.",
-     "svar": "chaparrón",
-     "exSv": "Min chef gav mig en rejäl utskällning för misstaget."
+     "ex": "La torre no se veía entre la ___.",
+     "svar": "niebla",
+     "exSv": "Tornet syntes inte i dimman.",
+     "x": [
+      "pastilla",
+      "herida"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "el bochorno",
-   "sv": "kvav värme; skam",
-   "ton": "Negativ",
-   "reg": "Både väder och 'qué bochorno' = vad pinsamt.",
-   "anv": "Tryckande, kvav värme: 'hace bochorno'. Betyder också skam eller pinsamhet: '¡qué bochorno!'. Adjektiv: bochornoso.",
-   "uttal": "[boˈtʃoɾno] · bo-TJOR-no",
-   "bojning": "Substantiv, maskulinum: el bochorno. Adjektiv: bochornoso/bochornosa.",
-   "ex": "Hoy hace un ___ insoportable.",
-   "svar": "bochorno",
-   "exSv": "I dag är det olidligt kvavt.",
+   "es": "nublarse",
+   "sv": "mulna på",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Om himlen som blir molnig. Está nublado = det är mulet. Moln heter nube.",
+   "uttal": "[nuˈβlaɾse] · nu-BLAR-se",
+   "bojning": "Bara i tredje person. Presens: se nubla. Preteritum: se nubló. Imperfekt: se nublaba. Particip: nublado. Konjunktiv: que se nuble.",
+   "ex": "El cielo ___.",
+   "svar": "se nubla",
+   "exSv": "Himlen mulnar.",
+   "x": [
+    "se desahoga",
+    "se pierde"
+   ],
    "acc": [
-    "bochorno",
-    "el bochorno"
+    "se nubla"
    ],
    "prov": [
     {
-     "sit": "Det är kvavt.",
+     "sit": "Säg på spanska: ”I går mulnade det på mitt på dagen.”",
      "opts": [
-      "Hace bochorno.",
-      "Está bochorno.",
-      "Hace bochorna."
+      "Ayer se nubló a mediodía.",
+      "Ayer se nublaron a mediodía.",
+      "Ayer se desahogó a mediodía."
      ],
      "ratt": 0,
-     "why": "Hacer bochorno."
+     "why": "nublarse = mulna på. Rätt form är «se nubló» (preteritum, él/ella)."
     },
     {
-     "sit": "Vad pinsamt!",
+     "sit": "Säg på spanska: ”Om det mulnar går vi in.”",
      "opts": [
-      "¡Qué bochorno!",
-      "¡Qué bochorna!",
-      "¡Qué un bochorno!"
+      "Si se nubla, entramos en casa.",
+      "Si me nublo, entramos en casa.",
+      "Si se moja, entramos en casa."
      ],
      "ratt": 0,
-     "why": "Qué + substantiv."
+     "why": "nublarse = mulna på. Rätt form är «se nubla» (presens, él/ella)."
     },
     {
-     "sit": "Det var en pinsam situation.",
+     "sit": "Säg på spanska: ”I morgon mulnar det i norr.”",
      "opts": [
-      "Fue una situación bochornosa.",
-      "Fue una situación bochornoso.",
-      "Fue un situación bochornosa."
+      "Mañana se nublará por el norte.",
+      "Mañana te nublarás por el norte.",
+      "Mañana se mojará por el norte."
      ],
      "ratt": 0,
-     "why": "Kongruens."
+     "why": "nublarse = mulna på. Rätt form är «se nublará» (futurum, él/ella)."
     },
     {
-     "sit": "Det är kvavt, därför sover du inte.",
+     "sit": "Säg på spanska: ”Varje eftermiddag mulnade det lite.”",
      "opts": [
-      "Hace bochorno, por eso no duermo.",
-      "Hace bochorno, por eso no dormo.",
-      "Hace bochorno, para eso no duermo."
+      "Cada tarde se nublaba un poco.",
+      "Cada tarde me nublaba un poco.",
+      "Cada tarde se desahogaba un poco."
      ],
      "ratt": 0,
-     "why": "Por eso; duermo."
+     "why": "nublarse = mulna på. Rätt form är «se nublaba» (imperfekt, él/ella)."
     },
     {
-     "sit": "Chefen sjöng på julmiddagen.",
+     "sit": "Säg på spanska: ”Det håller på att mulna, nu går vi.”",
      "opts": [
-      "Qué bochorno, el jefe cantando en la cena de empresa.",
-      "Qué bochorno, el jefe cantado en la cena de empresa.",
-      "Qué bochorna, el jefe cantando en la cena de empresa."
+      "Se está nublando, vámonos.",
+      "Se está nublado, vámonos.",
+      "Se está mojando, vámonos."
      ],
      "ratt": 0,
-     "why": "Cena de empresa (vecka 2)."
+     "why": "nublarse = mulna på. Rätt form är «nublando» (gerundium)."
     }
    ],
    "exempel": [
     {
-     "ex": "Abre la ventana, que hay un ___ horrible.",
-     "svar": "bochorno",
-     "exSv": "Öppna fönstret, det är hemskt kvavt."
+     "ex": "Por la tarde va a ___.",
+     "svar": "nublarse",
+     "exSv": "I eftermiddag kommer det att mulna på.",
+     "x": [
+      "mojarse",
+      "encargarse"
+     ]
     },
     {
-     "ex": "¡Qué ___! Me caí delante de todos.",
-     "svar": "bochorno",
-     "exSv": "Så pinsamt! Jag ramlade inför alla."
+     "ex": "Se ha ___ de repente.",
+     "svar": "nublado",
+     "exSv": "Det har plötsligt mulnat på.",
+     "x": [
+      "conducido",
+      "mojado"
+     ]
     },
     {
-     "ex": "En agosto en Madrid hace un ___ terrible.",
-     "svar": "bochorno",
-     "exSv": "I augusti i Madrid är det fruktansvärt kvavt."
+     "ex": "Ayer ___ a mediodía.",
+     "svar": "se nubló",
+     "exSv": "I går mulnade det på mitt på dagen.",
+     "x": [
+      "se desahogó",
+      "se mojó"
+     ]
     },
     {
-     "ex": "Con este ___ no se puede dormir.",
-     "svar": "bochorno",
-     "exSv": "Med den här kvavheten kan man inte sova."
+     "ex": "Se está ___, vámonos.",
+     "svar": "nublando",
+     "exSv": "Det håller på att mulna, nu går vi.",
+     "x": [
+      "mojando",
+      "desahogando"
+     ]
     },
     {
-     "ex": "Antes de la tormenta había mucho ___.",
-     "svar": "bochorno",
-     "exSv": "Före åskvädret var det väldigt kvavt."
+     "ex": "Siempre ___ cuando voy a la playa.",
+     "svar": "se nubla",
+     "exSv": "Det mulnar alltid när jag åker till stranden.",
+     "x": [
+      "se moja",
+      "se encarga"
+     ]
     },
     {
-     "ex": "Qué ___, se me olvidó su nombre delante de todos.",
-     "svar": "bochorno",
-     "exSv": "Så pinsamt, jag glömde hans namn inför alla."
+     "ex": "Si ___, entramos en casa.",
+     "svar": "se nubla",
+     "exSv": "Om det mulnar går vi in.",
+     "x": [
+      "se moja",
+      "se marea"
+     ]
     },
     {
-     "ex": "Pasé un ___ horrible cuando sonó mi móvil en el teatro.",
-     "svar": "bochorno",
-     "exSv": "Jag skämdes hemskt när min mobil ringde på teatern."
+     "ex": "Mañana ___ por el norte.",
+     "svar": "se nublará",
+     "exSv": "I morgon mulnar det i norr.",
+     "x": [
+      "se mojará",
+      "se perderá"
+     ]
     },
     {
-     "ex": "El ___ de la tarde me deja sin energía.",
-     "svar": "bochorno",
-     "exSv": "Eftermiddagens kvav värme tar all min energi."
+     "ex": "Cada tarde ___ un poco.",
+     "svar": "se nublaba",
+     "exSv": "Varje eftermiddag mulnade det lite.",
+     "x": [
+      "se desahogaba",
+      "se perdía"
+     ]
     },
     {
-     "ex": "Abrimos las ventanas para quitar el ___.",
-     "svar": "bochorno",
-     "exSv": "Vi öppnade fönstren för att få bort kvavheten."
+     "ex": "Espero que no ___.",
+     "svar": "se nuble",
+     "exSv": "Jag hoppas att det inte mulnar.",
+     "x": [
+      "se moje",
+      "se desahogue"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "la ola de calor",
-   "sv": "värmebölja",
-   "ton": "Negativ",
-   "reg": "Vanligt i Spanien varje sommar.",
-   "anv": "En period med extrem värme. Varje sommar i Spanien: 'estamos en plena ola de calor'.",
-   "uttal": "[ˈola ðe kaˈloɾ] · O-la de ka-LOR",
-   "bojning": "Substantiv, femininum: la ola de calor, las olas de calor.",
-   "ex": "Con esta ___ no se puede salir a mediodía.",
-   "svar": "ola de calor",
-   "exSv": "Med den här värmeböljan kan man inte gå ut mitt på dagen.",
+   "es": "soleado",
+   "sv": "solig",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Om dagar, väder och lägenheter. Hace sol = det är soligt.",
+   "uttal": "[soleˈaðo] · so-le-A-do",
+   "bojning": "Adjektiv: soleado, soleada, soleados, soleadas.",
+   "ex": "Hoy es un día ___.",
+   "svar": "soleado",
+   "exSv": "I dag är det en solig dag.",
+   "x": [
+    "inalámbrico",
+    "estrecho"
+   ],
    "acc": [
-    "ola de calor",
-    "la ola de calor"
+    "soleado"
    ],
    "prov": [
     {
-     "sit": "Det är värmebölja.",
+     "sit": "Säg på spanska: ”I Madrid är det många soliga dagar.”",
      "opts": [
-      "Estamos en plena ola de calor.",
-      "Estamos en pleno ola de calor.",
-      "Somos en plena ola de calor."
+      "En Madrid hay muchos días soleados.",
+      "En Madrid hay muchos días soleada.",
+      "En Madrid hay muchos días exigentes."
      ],
      "ratt": 0,
-     "why": "Estar en plena."
+     "why": "soleado = solig. Rätt form är «soleados» (plural)."
     },
     {
-     "sit": "Det kommer en värmebölja.",
+     "sit": "Säg på spanska: ”Det var en solig morgon.”",
      "opts": [
-      "Viene una ola de calor.",
-      "Viene un ola de calor.",
-      "Vienen una ola de calor."
+      "Fue una mañana soleada.",
+      "Fue una mañana soleadas.",
+      "Fue una mañana resfriada."
      ],
      "ratt": 0,
-     "why": "Femininum, singular."
+     "why": "soleado = solig. Rätt form är «soleada» (singular)."
     },
     {
-     "sit": "Förra sommaren var det tre.",
+     "sit": "Säg på spanska: ”I morgon blir det soligt.”",
      "opts": [
-      "El verano pasado hubo tres olas de calor.",
-      "El verano pasado hubieron tres olas de calor.",
-      "El verano pasado hubo tres olas de calores."
+      "Mañana estará soleado.",
+      "Mañana estará soleadas.",
+      "Mañana estará exigente."
      ],
      "ratt": 0,
-     "why": "Opersonligt hubo."
+     "why": "soleado = solig. Rätt form är «soleado» (singular)."
     },
     {
-     "sit": "Du ber henne dricka vatten.",
+     "sit": "Säg på spanska: ”Vi satte oss på en solig bänk.”",
      "opts": [
-      "Con la ola de calor, bebe mucha agua.",
-      "Con la ola de calor, bebe mucho agua.",
-      "Con el ola de calor, bebe mucha agua."
+      "Nos sentamos en un banco soleado.",
+      "Nos sentamos en un banco soleadas.",
+      "Nos sentamos en un banco estrecho."
      ],
      "ratt": 0,
-     "why": "Agua är femininum: mucha."
+     "why": "soleado = solig. Rätt form är «soleado» (singular)."
     },
     {
-     "sit": "Ni jobbar hemifrån på grund av värmen.",
+     "sit": "Säg på spanska: ”Köket är litet men soligt.”",
      "opts": [
-      "Por la ola de calor hacemos teletrabajo.",
-      "Para la ola de calor hacemos teletrabajo.",
-      "Por la ola de calor hacemos la teletrabajo."
+      "La cocina es pequeña pero soleada.",
+      "La cocina es pequeña pero soleados.",
+      "La cocina es pequeña pero exigente."
      ],
      "ratt": 0,
-     "why": "Teletrabajo (vecka 12)."
+     "why": "soleado = solig. Rätt form är «soleada» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "La ___ de calor durará hasta el domingo.",
-     "svar": "ola",
-     "exSv": "Värmeböljan håller i sig till söndag."
+     "ex": "Buscamos un piso ___.",
+     "svar": "soleado",
+     "exSv": "Vi letar efter en solig lägenhet.",
+     "x": [
+      "resfriado",
+      "exigente"
+     ]
     },
     {
-     "ex": "En agosto hubo dos olas de ___.",
-     "svar": "calor",
-     "exSv": "I augusti var det två värmeböljor."
+     "ex": "La terraza es muy ___.",
+     "svar": "soleada",
+     "exSv": "Terrassen är väldigt solig.",
+     "x": [
+      "inalámbrica",
+      "acogedora"
+     ]
     },
     {
-     "ex": "Durante la ___ de calor cierran los parques.",
-     "svar": "ola",
-     "exSv": "Under värmeböljan stänger de parkerna."
+     "ex": "Mañana estará ___.",
+     "svar": "soleado",
+     "exSv": "I morgon blir det soligt.",
+     "x": [
+      "exigente",
+      "resfriado"
+     ]
     },
     {
-     "ex": "Esta ola de ___ es la peor en años.",
-     "svar": "calor",
-     "exSv": "Den här värmeböljan är den värsta på flera år."
+     "ex": "Los domingos ___ vamos al parque.",
+     "svar": "soleados",
+     "exSv": "Soliga söndagar går vi till parken.",
+     "x": [
+      "inalámbricos",
+      "resfriados"
+     ]
     },
     {
-     "ex": "Nos fuimos a la playa para huir de la ___ de calor.",
-     "svar": "ola",
-     "exSv": "Vi åkte till stranden för att fly värmeböljan."
+     "ex": "La cocina es pequeña pero ___.",
+     "svar": "soleada",
+     "exSv": "Köket är litet men soligt.",
+     "x": [
+      "exigente",
+      "resfriada"
+     ]
     },
     {
-     "ex": "La ___ de calor llega el lunes.",
-     "svar": "ola",
-     "exSv": "Värmeböljan kommer på måndag."
+     "ex": "Fue una mañana ___.",
+     "svar": "soleada",
+     "exSv": "Det var en solig morgon.",
+     "x": [
+      "resfriada",
+      "inalámbrica"
+     ]
     },
     {
-     "ex": "Cada verano hay más ___ de calor.",
-     "svar": "olas",
-     "exSv": "Varje sommar blir det fler värmeböljor."
+     "ex": "En Madrid hay muchos días ___.",
+     "svar": "soleados",
+     "exSv": "I Madrid är det många soliga dagar.",
+     "x": [
+      "exigentes",
+      "inalámbricos"
+     ]
     },
     {
-     "ex": "En plena ola de ___ se rompió el aire acondicionado.",
-     "svar": "calor",
-     "exSv": "Mitt i värmeböljan gick luftkonditioneringen sönder."
+     "ex": "Las habitaciones ___ son más caras.",
+     "svar": "soleadas",
+     "exSv": "Soliga rum är dyrare.",
+     "x": [
+      "inalámbricas",
+      "resfriadas"
+     ]
     },
     {
-     "ex": "Las personas mayores sufren mucho con la ___ de calor.",
-     "svar": "ola",
-     "exSv": "Äldre lider mycket under värmeböljan."
+     "ex": "Nos sentamos en un banco ___.",
+     "svar": "soleado",
+     "exSv": "Vi satte oss på en solig bänk.",
+     "x": [
+      "estrecho",
+      "inalámbrico"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "despejado",
-   "sv": "klart (om himlen)",
+   "es": "refrescar",
+   "sv": "bli svalare, svalka",
    "ton": "Positiv",
-   "reg": "'El cielo está despejado'; 'despejarse' = klarna; även 'rensa huvudet'.",
-   "anv": "Om himlen när det är klart och molnfritt: 'cielo despejado'. 'Despejarse' = klarna upp, men också att rensa tankarna: 'salgo a despejarme'.",
-   "uttal": "[despeˈxaðo] · des-pe-CHA-do",
-   "bojning": "Adjektiv: despejado, despejada. Despejarse: se despeja, se despejó.",
-   "ex": "Mañana estará ___ en toda la sierra.",
-   "svar": "despejado",
-   "exSv": "I morgon blir det klart i hela bergsområdet.",
+   "reg": "",
+   "anv": "Por la noche refresca = på kvällen blir det svalare. En läsk är un refresco.",
+   "uttal": "[refɾesˈkaɾ] · re-fres-CAR",
+   "bojning": "Presens: refresco, refrescas, refresca, refrescamos, refrescáis, refrescan. Preteritum: refresqué, refrescaste, refrescó, refrescamos, refrescasteis, refrescaron. Particip: refrescado. Konjunktiv: que refresque.",
+   "ex": "Por la noche ___.",
+   "svar": "refresca",
+   "exSv": "På kvällen blir det svalare.",
+   "x": [
+    "reserva",
+    "nieva"
+   ],
    "acc": [
-    "despejado"
+    "refresca"
    ],
    "prov": [
     {
-     "sit": "Himlen är klar.",
+     "sit": "Säg på spanska: ”Det börjar bli svalt, vi går in.”",
      "opts": [
-      "El cielo está despejado.",
-      "El cielo es despejado.",
-      "El cielo está despejada."
+      "Está refrescando, entremos.",
+      "Está refrescado, entremos.",
+      "Está entregando, entremos."
      ],
      "ratt": 0,
-     "why": "Estar; kongruens."
+     "why": "refrescar = bli svalare, svalka. Rätt form är «refrescando» (gerundium)."
     },
     {
-     "sit": "Det har klarnat upp.",
+     "sit": "Säg på spanska: ”Regnet kommer att svalka luften.”",
      "opts": [
-      "Se ha despejado.",
-      "Ha despejado se.",
-      "Se ha despejada."
+      "La lluvia va a refrescar el ambiente.",
+      "La lluvia va a refrescando el ambiente.",
+      "La lluvia va a currar el ambiente."
      ],
      "ratt": 0,
-     "why": "Reflexivt."
+     "why": "refrescar = bli svalare, svalka. Rätt form är «refrescar» (infinitiv)."
     },
     {
-     "sit": "Du går ut för att rensa tankarna.",
+     "sit": "Säg på spanska: ”Den här juicen svalkar skönt.”",
      "opts": [
-      "Salgo a despejarme un poco.",
-      "Salgo despejarme un poco.",
-      "Salgo a despejar me un poco."
+      "Este zumo refresca mucho.",
+      "Este zumo refresco mucho.",
+      "Este zumo cruza mucho."
      ],
      "ratt": 0,
-     "why": "Salir a + infinitiv."
+     "why": "refrescar = bli svalare, svalka. Rätt form är «refresca» (presens, él/ella)."
     },
     {
-     "sit": "Du var rayado och behövde klarna.",
+     "sit": "Säg på spanska: ”På kvällen blir det svalare.”",
      "opts": [
-      "Estaba rayado y salí a despejarme.",
-      "Estaba rayado y salí despejándome.",
-      "Era rayado y salí a despejarme."
+      "Por la noche refresca.",
+      "Por la noche refresco.",
+      "Por la noche reserva."
      ],
      "ratt": 0,
-     "why": "Rayado (vecka 5)."
+     "why": "refrescar = bli svalare, svalka. Rätt form är «refresca» (presens, él/ella)."
     },
     {
-     "sit": "Prognosen säger klart väder.",
+     "sit": "Säg på spanska: ”När det blir svalare går vi ut och går.”",
      "opts": [
-      "Según la previsión, estará despejado.",
-      "Según la previsión, esté despejado.",
-      "Según el previsión, estará despejado."
+      "Cuando refresque, saldremos a pasear.",
+      "Cuando refresquemos, saldremos a pasear.",
+      "Cuando frene, saldremos a pasear."
      ],
      "ratt": 0,
-     "why": "Según (vecka 15)."
+     "why": "refrescar = bli svalare, svalka. Rätt form är «refresque» (konjunktiv (yo) eller konjunktiv (él/ella))."
     }
    ],
    "exempel": [
     {
-     "ex": "El cielo está ___, vamos a la playa.",
-     "svar": "despejado",
-     "exSv": "Himlen är klar, vi går till stranden."
+     "ex": "Este zumo ___ mucho.",
+     "svar": "refresca",
+     "exSv": "Den här juicen svalkar skönt.",
+     "x": [
+      "cruza",
+      "descansa"
+     ]
     },
     {
-     "ex": "Por la tarde se ___ y salió el sol.",
-     "svar": "despejó",
-     "exSv": "På eftermiddagen klarnade det upp och solen kom fram."
+     "ex": "Ha ___, coge una chaqueta.",
+     "svar": "refrescado",
+     "exSv": "Det har blivit svalare, ta en jacka.",
+     "x": [
+      "frenado",
+      "entregado"
+     ]
     },
     {
-     "ex": "Hoy el cielo está completamente ___.",
-     "svar": "despejado",
-     "exSv": "Idag är himlen helt klar."
+     "ex": "La lluvia va a ___ el ambiente.",
+     "svar": "refrescar",
+     "exSv": "Regnet kommer att svalka luften.",
+     "x": [
+      "currar",
+      "frenar"
+     ]
     },
     {
-     "ex": "Con el cielo ___ se ven las estrellas.",
-     "svar": "despejado",
-     "exSv": "När himlen är klar syns stjärnorna."
+     "ex": "Ayer ___ por fin.",
+     "svar": "refrescó",
+     "exSv": "I går blev det äntligen svalare.",
+     "x": [
+      "entregó",
+      "facturó"
+     ]
     },
     {
-     "ex": "Mañana amanecerá ___ en el norte.",
-     "svar": "despejado",
-     "exSv": "I morgon blir det klart väder i norr på morgonen."
+     "ex": "Está ___, entremos.",
+     "svar": "refrescando",
+     "exSv": "Det börjar bli svalt, vi går in.",
+     "x": [
+      "entregando",
+      "borrando"
+     ]
     },
     {
-     "ex": "Después de la lluvia se ha ___.",
-     "svar": "despejado",
-     "exSv": "Efter regnet har det klarnat upp."
+     "ex": "En agosto no ___ nunca.",
+     "svar": "refresca",
+     "exSv": "I augusti blir det aldrig svalare.",
+     "x": [
+      "reserva",
+      "aterriza"
+     ]
     },
     {
-     "ex": "Me tomé un café para ___ la cabeza.",
-     "svar": "despejar",
-     "exSv": "Jag tog en kaffe för att klarna i huvudet."
+     "ex": "Las duchas frías ___.",
+     "svar": "refrescan",
+     "exSv": "Kalla duschar svalkar.",
+     "x": [
+      "aparcan",
+      "curran"
+     ]
     },
     {
-     "ex": "El fin de semana estará ___ y hará calor.",
-     "svar": "despejado",
-     "exSv": "I helgen blir det klart och varmt."
+     "ex": "Cuando ___, saldremos a pasear.",
+     "svar": "refresque",
+     "exSv": "När det blir svalare går vi ut och går.",
+     "x": [
+      "frene",
+      "tosa"
+     ]
     },
     {
-     "ex": "Un cielo ___ es perfecto para volar.",
-     "svar": "despejado",
-     "exSv": "En klar himmel är perfekt för att flyga."
+     "ex": "Antes ___ más en verano.",
+     "svar": "refrescaba",
+     "exSv": "Förr blev det svalare på sommarkvällarna.",
+     "x": [
+      "tosía",
+      "colgaba"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "chispear",
-   "sv": "dugga, småregna",
-   "ton": "Neutral",
-   "reg": "'Está chispeando' = det duggar lite.",
-   "anv": "När det regnar lite, några droppar: 'está chispeando'. Mildare än 'llover' och mycket vanligt i Spanien.",
-   "uttal": "[tʃispeˈaɾ] · tjis-pe-AR",
-   "bojning": "Opersonligt: chispea, está chispeando; chispeó; chispeaba.",
-   "ex": "No hace falta paraguas, solo está ___.",
-   "svar": "chispeando",
-   "exSv": "Det behövs inget paraply, det duggar bara.",
+   "es": "la tormenta",
+   "sv": "oväder, åskväder",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Åskväder eller storm. Una tormenta de nieve = en snöstorm. Åska: el trueno, blixt: el relámpago.",
+   "uttal": "[la toɾˈmenta] · la tor-MEN-ta",
+   "bojning": "Substantiv, femininum: la tormenta, las tormentas.",
+   "ex": "Viene una ___.",
+   "svar": "tormenta",
+   "exSv": "Det kommer ett oväder.",
+   "x": [
+    "herida",
+    "pantalla"
+   ],
    "acc": [
-    "chispeando",
-    "chispear"
+    "tormenta"
    ],
    "prov": [
     {
-     "sit": "Det duggar bara.",
+     "sit": "Säg på spanska: ”Efter ovädret kom solen fram.”",
      "opts": [
-      "Solo está chispeando.",
-      "Solo es chispeando.",
-      "Solo está chispeado."
+      "Después de la tormenta salió el sol.",
+      "Después de la tormentas salió el sol.",
+      "Después de la herida salió el sol."
      ],
      "ratt": 0,
-     "why": "Estar + gerundium."
+     "why": "la tormenta = oväder, åskväder. Rätt form är «tormenta» (singular)."
     },
     {
-     "sit": "Det började dugga.",
+     "sit": "Säg på spanska: ”Ovädret överraskade oss på stranden.”",
      "opts": [
-      "Se puso a chispear.",
-      "Puso a chispear.",
-      "Se puso chispear."
+      "Nos pilló la tormenta en la playa.",
+      "Nos pilló la tormentas en la playa.",
+      "Nos pilló la contraseña en la playa."
      ],
      "ratt": 0,
-     "why": "Ponerse a + infinitiv."
+     "why": "la tormenta = oväder, åskväder. Rätt form är «tormenta» (singular)."
     },
     {
-     "sit": "Varje gång ni åker till bergen duggar det.",
+     "sit": "Säg på spanska: ”Hunden är rädd för åskväder.”",
      "opts": [
-      "Siempre que vamos a la sierra, chispea.",
-      "Siempre que vamos a la sierra, chispee.",
-      "Siempre que vayamos a la sierra, chispeaba."
+      "El perro tiene miedo de las tormentas.",
+      "El perro tiene miedo de las tormenta.",
+      "El perro tiene miedo de las pastillas."
      ],
      "ratt": 0,
-     "why": "Vana: indikativ."
+     "why": "la tormenta = oväder, åskväder. Rätt form är «tormentas» (plural)."
     },
     {
-     "sit": "Det duggade hela morgonen.",
+     "sit": "Säg på spanska: ”Ovädret har dragit förbi.”",
      "opts": [
-      "Estuvo chispeando toda la mañana.",
-      "Estaba chispeando toda la mañana una vez.",
-      "Estuvo chispeado toda la mañana."
+      "La tormenta ha pasado.",
+      "La tormentas ha pasado.",
+      "La acera ha pasado."
      ],
      "ratt": 0,
-     "why": "Avgränsad period."
+     "why": "la tormenta = oväder, åskväder. Rätt form är «tormenta» (singular)."
     },
     {
-     "sit": "Det duggar, så du tar inte tvätten ute.",
+     "sit": "Säg på spanska: ”På sommaren är det åskväder på eftermiddagarna.”",
      "opts": [
-      "Está chispeando, así que no tiendo la ropa.",
-      "Está chispeando, así que no tendo la ropa.",
-      "Está chispeando, así que no tiendo a la ropa."
+      "En verano hay tormentas por la tarde.",
+      "En verano hay tormenta por la tarde.",
+      "En verano hay pastillas por la tarde."
      ],
      "ratt": 0,
-     "why": "Tender (vecka 6)."
+     "why": "la tormenta = oväder, åskväder. Rätt form är «tormentas» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Empieza a ___, coge la chaqueta.",
-     "svar": "chispear",
-     "exSv": "Det börjar dugga, ta jackan."
+     "ex": "El perro tiene miedo de las ___.",
+     "svar": "tormentas",
+     "exSv": "Hunden är rädd för åskväder.",
+     "x": [
+      "pastillas",
+      "aceras"
+     ]
     },
     {
-     "ex": "Solo ___, no te vas a mojar.",
-     "svar": "chispea",
-     "exSv": "Det duggar bara, du blir inte blöt."
+     "ex": "Anoche hubo una ___ muy fuerte.",
+     "svar": "tormenta",
+     "exSv": "I går kväll var det ett kraftigt oväder.",
+     "x": [
+      "contraseña",
+      "pastilla"
+     ]
     },
     {
-     "ex": "Está ___, pero no hace falta paraguas.",
-     "svar": "chispeando",
-     "exSv": "Det duggar, men man behöver inget paraply."
+     "ex": "La ___ nos dejó sin luz.",
+     "svar": "tormenta",
+     "exSv": "Ovädret gjorde oss strömlösa.",
+     "x": [
+      "herida",
+      "contraseña"
+     ]
     },
     {
-     "ex": "Empezó a ___ cuando salimos del cine.",
-     "svar": "chispear",
-     "exSv": "Det började dugga när vi kom ut från bion."
+     "ex": "Nos pilló la ___ en la playa.",
+     "svar": "tormenta",
+     "exSv": "Ovädret överraskade oss på stranden.",
+     "x": [
+      "contraseña",
+      "pastilla"
+     ]
     },
     {
-     "ex": "Solo ___ un poco, vamos andando.",
-     "svar": "chispea",
-     "exSv": "Det duggar bara lite, vi går."
+     "ex": "Después de la ___ salió el sol.",
+     "svar": "tormenta",
+     "exSv": "Efter ovädret kom solen fram.",
+     "x": [
+      "herida",
+      "pantalla"
+     ]
     },
     {
-     "ex": "Ayer ___ toda la tarde.",
-     "svar": "chispeó",
-     "exSv": "I går duggade det hela eftermiddagen."
+     "ex": "En verano hay ___ por la tarde.",
+     "svar": "tormentas",
+     "exSv": "På sommaren är det åskväder på eftermiddagarna.",
+     "x": [
+      "pastillas",
+      "contraseñas"
+     ]
     },
     {
-     "ex": "Si ___, nos sentamos dentro.",
-     "svar": "chispea",
-     "exSv": "Om det duggar sätter vi oss inne."
+     "ex": "La ___ ha pasado.",
+     "svar": "tormenta",
+     "exSv": "Ovädret har dragit förbi.",
+     "x": [
+      "acera",
+      "pastilla"
+     ]
     },
     {
-     "ex": "Parece que va a ___.",
-     "svar": "chispear",
-     "exSv": "Det ser ut som att det kommer att dugga."
+     "ex": "Es una ___ de nieve.",
+     "svar": "tormenta",
+     "exSv": "Det är en snöstorm.",
+     "x": [
+      "pantalla",
+      "acera"
+     ]
     },
     {
-     "ex": "Estaba ___ y la terraza estaba vacía.",
-     "svar": "chispeando",
-     "exSv": "Det duggade och uteserveringen var tom."
+     "ex": "Las ___ de agosto son cortas.",
+     "svar": "tormentas",
+     "exSv": "Augustiovädren är korta.",
+     "x": [
+      "contraseñas",
+      "pastillas"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "la sierra",
-   "sv": "bergen (nära Madrid); bergskedja",
-   "ton": "Positiv",
-   "reg": "I Madrid betyder 'ir a la sierra' Sierra de Guadarrama.",
-   "anv": "Bergskedja. I Madrid betyder 'ir a la sierra' att åka upp i Sierra de Guadarrama för att vandra eller svalka sig. Också såg (verktyg).",
-   "uttal": "[ˈsjera] · SJE-rra",
-   "bojning": "Substantiv, femininum: la sierra, las sierras.",
-   "ex": "Este finde nos vamos a la ___ a hacer senderismo.",
-   "svar": "sierra",
-   "exSv": "Den här helgen åker vi till bergen och vandrar.",
+   "es": "mojarse",
+   "sv": "bli blöt",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att bli blöt. I bildlig mening: ta ställning. Blöt heter mojado.",
+   "uttal": "[moˈxaɾse] · mo-JAR-se (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Presens: me mojo, te mojas, se moja, nos mojamos, os mojáis, se mojan. Preteritum: me mojé, te mojaste, se mojó, nos mojamos, os mojasteis, se mojaron. Particip: mojado. Konjunktiv: que me moje.",
+   "ex": "No quiero ___.",
+   "svar": "mojarme",
+   "exSv": "Jag vill inte bli blöt.",
+   "x": [
+    "nublarme",
+    "perderme"
+   ],
    "acc": [
-    "sierra",
-    "la sierra"
+    "mojarme"
    ],
    "prov": [
     {
-     "sit": "Ni åker till bergen.",
+     "sit": "Säg på spanska: ”Kläderna blev blöta i regnet.”",
      "opts": [
-      "Nos vamos a la sierra.",
-      "Nos vamos al sierra.",
-      "Nos vamos en la sierra."
+      "La ropa se mojó con la lluvia.",
+      "La ropa os mojasteis con la lluvia.",
+      "La ropa se encargó con la lluvia."
      ],
      "ratt": 0,
-     "why": "Ir a la sierra."
+     "why": "mojarse = bli blöt. Rätt form är «se mojó» (preteritum, él/ella)."
     },
     {
-     "sit": "Där är det svalare.",
+     "sit": "Säg på spanska: ”Jag har blött ner skorna.”",
      "opts": [
-      "En la sierra hace más fresco.",
-      "En la sierra está más fresco hace.",
-      "En la sierra hace más fresca."
+      "Me he mojado los zapatos.",
+      "Me he mojando los zapatos.",
+      "Me he facturado los zapatos."
      ],
      "ratt": 0,
-     "why": "Hacer fresco."
+     "why": "mojarse = bli blöt. Rätt form är «mojado» (particip)."
     },
     {
-     "sit": "Ni vandrade i bergen.",
+     "sit": "Säg på spanska: ”Jag blev genomblöt.”",
      "opts": [
-      "Hicimos senderismo en la sierra.",
-      "Hacimos senderismo en la sierra.",
-      "Hicimos senderismo a la sierra."
+      "Me mojé hasta los huesos.",
+      "Se mojó hasta los huesos.",
+      "Me mareé hasta los huesos."
      ],
      "ratt": 0,
-     "why": "Hicimos; en."
+     "why": "mojarse = bli blöt. Rätt form är «me mojé» (preteritum, yo)."
     },
     {
-     "sit": "Det öste ner men ni åkte ändå.",
+     "sit": "Säg på spanska: ”Politikern tar aldrig ställning.”",
      "opts": [
-      "Llovía; aun así, fuimos a la sierra.",
-      "Llovía; aun así, fuimos al sierra.",
-      "Llovió; aún así, iremos a la sierra ayer."
+      "El político nunca se moja.",
+      "El político nunca te mojas.",
+      "El político nunca se marea."
      ],
      "ratt": 0,
-     "why": "Aun así."
+     "why": "mojarse = bli blöt. Rätt form är «se moja» (presens, él/ella)."
     },
     {
-     "sit": "Det var bitande kallt i bergen.",
+     "sit": "Säg på spanska: ”Ta paraplyet, annars blir du blöt.”",
      "opts": [
-      "En la sierra hacía un frío que pelaba.",
-      "En la sierra hacía un frío que pelase.",
-      "En la sierra estaba un frío que pelaba."
+      "Coge el paraguas o te mojas.",
+      "Coge el paraguas o os mojáis.",
+      "Coge el paraguas o te encargas."
      ],
      "ratt": 0,
-     "why": "Frío que pela (samma vecka)."
+     "why": "mojarse = bli blöt. Rätt form är «te mojas» (presens, tú)."
     }
    ],
    "exempel": [
     {
-     "ex": "En invierno vamos a esquiar a la ___.",
-     "svar": "sierra",
-     "exSv": "På vintern åker vi skidor i bergen."
+     "ex": "Me he ___ los zapatos.",
+     "svar": "mojado",
+     "exSv": "Jag har blött ner skorna.",
+     "x": [
+      "facturado",
+      "frenado"
+     ]
     },
     {
-     "ex": "La ___ de Guadarrama está a una hora de Madrid.",
-     "svar": "sierra",
-     "exSv": "Guadarramabergen ligger en timme från Madrid."
+     "ex": "Coge el paraguas o ___.",
+     "svar": "te mojas",
+     "exSv": "Ta paraplyet, annars blir du blöt.",
+     "x": [
+      "te encargas",
+      "te pierdes"
+     ]
     },
     {
-     "ex": "En verano la ___ es más fresca que Madrid.",
-     "svar": "sierra",
-     "exSv": "På sommaren är det svalare i bergen än i Madrid."
+     "ex": "Ayer ___ volviendo a casa.",
+     "svar": "nos mojamos",
+     "exSv": "I går blev vi blöta på vägen hem.",
+     "x": [
+      "nos encargamos",
+      "nos perdemos"
+     ]
     },
     {
-     "ex": "Mis padres tienen una casa en la ___.",
-     "svar": "sierra",
-     "exSv": "Mina föräldrar har ett hus i bergen."
+     "ex": "El gato odia ___.",
+     "svar": "mojarse",
+     "exSv": "Katten avskyr att bli blöt.",
+     "x": [
+      "nublarse",
+      "marearse"
+     ]
     },
     {
-     "ex": "La ___ Nevada está cerca de Granada.",
-     "svar": "Sierra",
-     "exSv": "Sierra Nevada ligger nära Granada."
+     "ex": "Los niños ___ en la fuente.",
+     "svar": "se mojan",
+     "exSv": "Barnen blöter ner sig i fontänen.",
+     "x": [
+      "se encargan",
+      "se pierden"
+     ]
     },
     {
-     "ex": "Subimos a la ___ para ver la nieve.",
-     "svar": "sierra",
-     "exSv": "Vi åkte upp till bergen för att se snön."
+     "ex": "___ hasta los huesos.",
+     "svar": "Me mojé",
+     "exSv": "Jag blev genomblöt.",
+     "x": [
+      "Me mareé",
+      "Me perdí"
+     ]
     },
     {
-     "ex": "Los domingos la ___ se llena de ciclistas.",
-     "svar": "sierra",
-     "exSv": "På söndagar fylls bergen av cyklister."
+     "ex": "La ropa ___ con la lluvia.",
+     "svar": "se mojó",
+     "exSv": "Kläderna blev blöta i regnet.",
+     "x": [
+      "se encargó",
+      "se nubló"
+     ]
     },
     {
-     "ex": "Desde aquí se ve la ___ nevada.",
-     "svar": "sierra",
-     "exSv": "Härifrån ser man de snötäckta bergen."
+     "ex": "Siempre ___ al fregar.",
+     "svar": "me mojo",
+     "exSv": "Jag blir alltid blöt när jag diskar.",
+     "x": [
+      "me nublo",
+      "me mareo"
+     ]
     },
     {
-     "ex": "El tren de Cercedilla sube a la ___.",
-     "svar": "sierra",
-     "exSv": "Tåget från Cercedilla går upp i bergen."
+     "ex": "El político nunca ___.",
+     "svar": "se moja",
+     "exSv": "Politikern tar aldrig ställning.",
+     "x": [
+      "se marea",
+      "se pierde"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "aun así",
-   "sv": "ändå",
-   "ex": "Llovía a cántaros; ___, salimos a la sierra.",
-   "svar": "aun así",
-   "exSv": "Det öste ner; ändå åkte vi till bergen.",
+   "es": "desde",
+   "sv": "sedan, från",
+   "ex": "Vivo aquí ___ enero.",
+   "svar": "desde",
+   "exSv": "Jag bor här sedan januari.",
    "acc": [
-    "aun así",
-    "aun asi"
+    "desde"
    ]
   },
   {
-   "es": "por eso",
-   "sv": "därför",
-   "ex": "Hace bochorno, ___ no duermo.",
-   "svar": "por eso",
-   "exSv": "Det är kvavt, därför sover jag inte.",
+   "es": "salvo",
+   "sv": "utom, förutom",
+   "ex": "Vinieron todos, ___ Pablo.",
+   "svar": "salvo",
+   "exSv": "Alla kom utom Pablo.",
    "acc": [
-    "por eso"
+    "salvo"
    ]
   },
   {
-   "es": "siempre que",
-   "sv": "varje gång; förutsatt att (+ subj.)",
-   "ex": "___ vamos a la sierra, se pone a chispear.",
-   "svar": "Siempre que",
-   "exSv": "Varje gång vi åker till bergen börjar det dugga.",
+   "es": "así",
+   "sv": "så, på det sättet",
+   "ex": "Si lo haces ___, es más fácil.",
+   "svar": "así",
+   "exSv": "Om du gör det så är det lättare.",
    "acc": [
-    "siempre que"
+    "así"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Det är iskallt ute.",
+   "sit": "Säg på spanska: ”I eftermiddag kommer det att mulna på.”",
    "opts": [
-    "Hace un frío que pela.",
-    "Hace un bochorno que pela.",
-    "Hace una sierra que pela.",
-    "Hace un chaparrón que pela despejado."
+    "Por la tarde va a nublarse.",
+    "Por la tarde va a me nublo.",
+    "Por la tarde va a mojarse.",
+    "Por la tarde va a se nubla."
    ],
    "ratt": 0,
-   "why": "Bitande kallt = un frío que pela."
+   "why": "nublarse = mulna på. Rätt form är «nublarse» (infinitiv)."
   },
   {
-   "sit": "Plötsligt öste regnet ner.",
+   "sit": "Säg på spanska: ”I augusti blir det aldrig svalare.”",
    "opts": [
-    "Cayó un chaparrón.",
-    "Cayó un bochorno.",
-    "Cayó una sierra.",
-    "Cayó un despejado."
+    "En agosto no refresca nunca.",
+    "En agosto no refrescan nunca.",
+    "En agosto no reserva nunca.",
+    "En agosto no refresco nunca."
    ],
    "ratt": 0,
-   "why": "Skyfall = chaparrón."
+   "why": "refrescar = bli svalare, svalka. Rätt form är «refresca» (presens, él/ella)."
   },
   {
-   "sit": "Luften är tung och kvav.",
+   "sit": "Säg på spanska: ”Katten avskyr att bli blöt.”",
    "opts": [
-    "Hace bochorno.",
-    "Hace chaparrón.",
-    "Hace despejado.",
-    "Hace sierra."
+    "El gato odia mojarse.",
+    "El gato odia se moja.",
+    "El gato odia nublarse.",
+    "El gato odia me mojo."
    ],
    "ratt": 0,
-   "why": "Kvavt = bochorno."
+   "why": "mojarse = bli blöt. Rätt form är «mojarse» (infinitiv)."
   },
   {
-   "sit": "Flera veckor med 40 grader.",
+   "sit": "Säg på spanska: ”I Sverige snöar det mycket.”",
    "opts": [
-    "Hay una ola de calor.",
-    "Hay un frío que pela.",
-    "Hay un chispeo de sierra.",
-    "Hay un cielo despejado de calor."
+    "En Suecia nieva mucho.",
+    "En Suecia nievan mucho.",
+    "En Suecia cuelga mucho.",
+    "En Suecia nievo mucho."
    ],
    "ratt": 0,
-   "why": "Värmebölja = ola de calor."
+   "why": "nevar = snöa. Rätt form är «nieva» (presens, él/ella)."
   },
   {
-   "sit": "Inga moln alls.",
+   "sit": "Säg på spanska: ”Man ser ingenting i dimman.”",
    "opts": [
-    "El cielo está despejado.",
-    "El cielo está chispeando de nubes.",
-    "El cielo está de bochorno.",
-    "El cielo está de chaparrón."
+    "No se ve nada con la niebla.",
+    "No se ve nada con la nieblas.",
+    "No se ve nada con la pantalla.",
+    "No se ve nada con la pena."
    ],
    "ratt": 0,
-   "why": "Klart = despejado."
+   "why": "la niebla = dimma. Rätt form är «niebla» (singular)."
   },
   {
-   "sit": "Bara några droppar.",
+   "sit": "Säg på spanska: ”Terrassen är väldigt solig.”",
    "opts": [
-    "Está chispeando.",
-    "Está despejando el chaparrón.",
-    "Está haciendo frío que pela de agua.",
-    "Está bochornando."
+    "La terraza es muy soleada.",
+    "La terraza es muy soleadas.",
+    "La terraza es muy inalámbrica.",
+    "La terraza es muy soleados."
    ],
    "ratt": 0,
-   "why": "Dugga = chispear."
+   "why": "soleado = solig. Rätt form är «soleada» (singular)."
   },
   {
-   "sit": "Ni åker upp i bergen nära Madrid.",
+   "sit": "Säg på spanska: ”På morgonen var det dimma.”",
    "opts": [
-    "Vamos a la sierra.",
-    "Vamos al chaparrón.",
-    "Vamos al bochorno.",
-    "Vamos a la ola."
+    "Por la mañana había niebla.",
+    "Por la mañana había nieblas.",
+    "Por la mañana había pena.",
+    "Por la mañana había pastilla."
    ],
    "ratt": 0,
-   "why": "Bergen = la sierra."
+   "why": "la niebla = dimma. Rätt form är «niebla» (singular)."
   },
   {
-   "sit": "Det öste, ändå gick ni ut.",
+   "sit": "Säg på spanska: ”Det är en snöstorm.”",
    "opts": [
-    "Llovía; aun así, salimos.",
-    "Llovía; por eso, salimos con chaparrón despejado.",
-    "Llovía; siempre que salimos.",
-    "Llovía; aun así, salimos al bochorno."
+    "Es una tormenta de nieve.",
+    "Es una tormentas de nieve.",
+    "Es una pantalla de nieve.",
+    "Es una acera de nieve."
    ],
    "ratt": 0,
-   "why": "Aun así = ändå."
+   "why": "la tormenta = oväder, åskväder. Rätt form är «tormenta» (singular)."
   },
   {
-   "sit": "Det är kvavt, därför sover du dåligt.",
+   "sit": "Säg på spanska: ”Det mulnar alltid när jag åker till stranden.”",
    "opts": [
-    "Hace bochorno, por eso duermo mal.",
-    "Hace bochorno, aun así duermo mal.",
-    "Hace chaparrón, por eso duermo mal de calor.",
-    "Hace sierra, por eso duermo mal."
+    "Siempre se nubla cuando voy a la playa.",
+    "Siempre te nublas cuando voy a la playa.",
+    "Siempre se moja cuando voy a la playa.",
+    "Siempre nos nublamos cuando voy a la playa."
    ],
    "ratt": 0,
-   "why": "Por eso = därför."
+   "why": "nublarse = mulna på. Rätt form är «se nubla» (presens, él/ella)."
   },
   {
-   "sit": "Varje gång ni åker dit duggar det.",
+   "sit": "Säg på spanska: ”Vi letar efter en solig lägenhet.”",
    "opts": [
-    "Siempre que vamos, chispea.",
-    "Siempre que vamos, despeja chispeando.",
-    "Siempre que vamos, hace sierra.",
-    "Siempre que vamos, hay ola de frío."
+    "Buscamos un piso soleado.",
+    "Buscamos un piso soleados.",
+    "Buscamos un piso resfriado.",
+    "Buscamos un piso soleadas."
    ],
    "ratt": 0,
-   "why": "Siempre que = varje gång."
+   "why": "soleado = solig. Rätt form är «soleado» (singular)."
   }
  ]
 }

@@ -1,961 +1,1235 @@
 {
  "vecka_start": "2027-03-29",
- "tema": "Mobil, sociala medier och chattslang",
+ "tema": "Mobil och dator",
  "ord": [
   {
    "dag": 1,
-   "es": "el wasap",
-   "sv": "WhatsApp-meddelande",
-   "ton": "Neutral, vardaglig",
-   "reg": "RAE/Fundéu godkänner 'wasap' och verbet 'wasapear'.",
-   "anv": "Ett meddelande på WhatsApp: 'te mando un wasap'. Fundéu rekommenderar stavningen wasap (plural wasaps) och verbet wasapear.",
-   "uttal": "[waˈsap] · ua-SAP",
-   "bojning": "Substantiv, maskulinum: el wasap, los wasaps. Wasapear: wasapeo, wasapeas; wasapeé.",
-   "ex": "Cuando llegues, mándame un ___.",
-   "svar": "wasap",
-   "exSv": "När du kommer fram, skicka ett WhatsApp till mig.",
+   "es": "borrar",
+   "sv": "radera, sudda",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att ta bort filer, meddelanden eller sudda. Ett suddgummi är una goma de borrar.",
+   "uttal": "[boˈraɾ] · bo-RRAR",
+   "bojning": "Presens: borro, borras, borra, borramos, borráis, borran. Preteritum: borré, borraste, borró, borramos, borrasteis, borraron. Particip: borrado. Konjunktiv: que borre.",
+   "ex": "He ___ tu mensaje sin querer.",
+   "svar": "borrado",
+   "exSv": "Jag har raderat ditt meddelande av misstag.",
+   "x": [
+    "agobiado",
+    "aterrizado"
+   ],
    "acc": [
-    "wasap",
-    "el wasap"
+    "borrado"
    ],
    "prov": [
     {
-     "sit": "Du ber henne skicka ett meddelande.",
+     "sit": "Säg på spanska: ”Jag måste radera bilder.”",
      "opts": [
-      "Mándame un wasap cuando llegues.",
-      "Mándame un wasap cuando llegas.",
-      "Mándame una wasap cuando llegues."
+      "Tengo que borrar fotos.",
+      "Tengo que borrando fotos.",
+      "Tengo que facturar fotos."
      ],
      "ratt": 0,
-     "why": "Cuando + subjunktiv om framtid."
+     "why": "borrar = radera, sudda. Rätt form är «borrar» (infinitiv)."
     },
     {
-     "sit": "Du fick många meddelanden.",
+     "sit": "Säg på spanska: ”I går raderade jag appen.”",
      "opts": [
-      "Tengo veinte wasaps sin leer.",
-      "Tengo veinte wasapes sin leer.",
-      "Tengo veinte wasaps sin leído."
+      "Ayer borré la aplicación.",
+      "Ayer borraste la aplicación.",
+      "Ayer aparqué la aplicación."
      ],
      "ratt": 0,
-     "why": "Plural wasaps; sin + infinitiv."
+     "why": "borrar = radera, sudda. Rätt form är «borré» (preteritum, yo)."
     },
     {
-     "sit": "Ni chattar hela dagen.",
+     "sit": "Säg på spanska: ”Jag har raderat ditt meddelande av misstag.”",
      "opts": [
-      "Nos pasamos el día wasapeando.",
-      "Nos pasamos el día wasapeado.",
-      "Pasamos nos el día wasapeando."
+      "He borrado tu mensaje sin querer.",
+      "He borrar tu mensaje sin querer.",
+      "He agobiado tu mensaje sin querer."
      ],
      "ratt": 0,
-     "why": "Gerundium."
+     "why": "borrar = radera, sudda. Rätt form är «borrado» (particip)."
     },
     {
-     "sit": "Du skickade ett meddelande för säkerhets skull.",
+     "sit": "Säg på spanska: ”Om du raderar det går det inte att få tillbaka.”",
      "opts": [
-      "Te mandé un wasap por si acaso.",
-      "Te mandé un wasap para si acaso.",
-      "Te mandé una wasap por si acaso."
+      "Si lo borras, no se recupera.",
+      "Si lo borro, no se recupera.",
+      "Si lo curras, no se recupera."
      ],
      "ratt": 0,
-     "why": "Por si acaso (vecka 9)."
+     "why": "borrar = radera, sudda. Rätt form är «borras» (presens, tú)."
     },
     {
-     "sit": "Formellt: skicka ett meddelande.",
+     "sit": "Säg på spanska: ”Mitt ex raderade alla våra bilder.”",
      "opts": [
-      "Le enviaré un mensaje.",
-      "Le enviaré un wasap, atentamente señor.",
-      "Le enviaré una mensaje."
+      "Mi ex borró todas nuestras fotos.",
+      "Mi ex borrasteis todas nuestras fotos.",
+      "Mi ex reservó todas nuestras fotos."
      ],
      "ratt": 0,
-     "why": "Formellt: mensaje."
+     "why": "borrar = radera, sudda. Rätt form är «borró» (preteritum, él/ella)."
     }
    ],
    "exempel": [
     {
-     "ex": "No me has contestado al ___.",
-     "svar": "wasap",
-     "exSv": "Du har inte svarat på mitt meddelande."
+     "ex": "Tengo que ___ fotos.",
+     "svar": "borrar",
+     "exSv": "Jag måste radera bilder.",
+     "x": [
+      "facturar",
+      "doler"
+     ]
     },
     {
-     "ex": "Te mando un ___ cuando salga del curro.",
-     "svar": "wasap",
-     "exSv": "Jag skickar ett meddelande när jag går från jobbet."
+     "ex": "¿Por qué ___ los chats?",
+     "svar": "borras",
+     "exSv": "Varför raderar du chattarna?",
+     "x": [
+      "enchufas",
+      "apagas"
+     ]
     },
     {
-     "ex": "Te mando un ___ con la dirección.",
-     "svar": "wasap",
-     "exSv": "Jag skickar ett meddelande med adressen."
+     "ex": "Ayer ___ la aplicación.",
+     "svar": "borré",
+     "exSv": "I går raderade jag appen.",
+     "x": [
+      "aparqué",
+      "reservé"
+     ]
     },
     {
-     "ex": "Mi madre me manda veinte ___ al día.",
-     "svar": "wasaps",
-     "exSv": "Mamma skickar tjugo meddelanden om dagen till mig."
+     "ex": "Nunca ___ nada.",
+     "svar": "borro",
+     "exSv": "Jag raderar aldrig något.",
+     "x": [
+      "entrego",
+      "cuelgo"
+     ]
     },
     {
-     "ex": "¿Has leído mi ___?",
-     "svar": "wasap",
-     "exSv": "Har du läst mitt meddelande?"
+     "ex": "Mi ex ___ todas nuestras fotos.",
+     "svar": "borró",
+     "exSv": "Mitt ex raderade alla våra bilder.",
+     "x": [
+      "reservó",
+      "facturó"
+     ]
     },
     {
-     "ex": "Me dejó por ___, ¡qué cobarde!",
-     "svar": "wasap",
-     "exSv": "Han gjorde slut via WhatsApp, vilken feg typ!"
+     "ex": "No ___ ese vídeo.",
+     "svar": "borres",
+     "exSv": "Radera inte den videon.",
+     "x": [
+      "tosas",
+      "aterrices"
+     ]
     },
     {
-     "ex": "El grupo de ___ de la familia es un caos.",
-     "svar": "wasap",
-     "exSv": "Familjens WhatsApp-grupp är ett kaos."
+     "ex": "Estoy ___ correos viejos.",
+     "svar": "borrando",
+     "exSv": "Jag håller på att radera gamla mejl.",
+     "x": [
+      "apagando",
+      "doliendo"
+     ]
     },
     {
-     "ex": "No me llames, mándame un ___.",
-     "svar": "wasap",
-     "exSv": "Ring inte, skicka ett meddelande."
+     "ex": "El profesor ___ la pizarra.",
+     "svar": "borra",
+     "exSv": "Läraren suddar tavlan.",
+     "x": [
+      "apaga",
+      "frena"
+     ]
     },
     {
-     "ex": "Tengo cien ___ sin leer.",
-     "svar": "wasaps",
-     "exSv": "Jag har hundra olästa meddelanden."
+     "ex": "Si lo ___, no se recupera.",
+     "svar": "borras",
+     "exSv": "Om du raderar det går det inte att få tillbaka.",
+     "x": [
+      "curras",
+      "descansas"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "dejar en visto",
-   "sv": "lämna på läst (inte svara)",
-   "ton": "Negativ, vardaglig",
-   "reg": "Om de blå bockarna i WhatsApp.",
-   "anv": "När någon läst ditt meddelande men inte svarar: 'me ha dejado en visto'. Kommer från 'visto' (läst) i chattappar.",
-   "uttal": "[deˈxaɾ en ˈbisto] · de-CHAR en BIS-to",
-   "bojning": "Regelbundet -ar-verb: me deja en visto; me dejó en visto; no me dejes en visto.",
-   "ex": "Le escribí a las nueve y me ha dejado en ___.",
-   "svar": "visto",
-   "exSv": "Jag skrev till honom klockan nio och han har lämnat mig på läst.",
+   "es": "la pantalla",
+   "sv": "skärm",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Skärm på mobil, dator och tv, eller bioduk. Captura de pantalla = skärmdump.",
+   "uttal": "[la panˈtaʎa] · la pan-TA-lla (ll som svenskt j)",
+   "bojning": "Substantiv, femininum: la pantalla, las pantallas.",
+   "ex": "Se me ha roto la ___ del móvil.",
+   "svar": "pantalla",
+   "exSv": "Skärmen på min mobil har gått sönder.",
+   "x": [
+    "acera",
+    "pena"
+   ],
    "acc": [
-    "visto",
-    "dejar en visto"
+    "pantalla"
    ],
    "prov": [
     {
-     "sit": "Han lämnade dig på läst.",
+     "sit": "Säg på spanska: ”Vi sitter i timmar framför skärmarna.”",
      "opts": [
-      "Me ha dejado en visto.",
-      "Me ha dejado a visto.",
-      "Me ha dejado en vista."
+      "Pasamos horas delante de las pantallas.",
+      "Pasamos horas delante de las pantalla.",
+      "Pasamos horas delante de las aceras."
      ],
      "ratt": 0,
-     "why": "Dejar en visto."
+     "why": "la pantalla = skärm. Rätt form är «pantallas» (plural)."
     },
     {
-     "sit": "Du ber henne inte lämna dig på läst.",
+     "sit": "Säg på spanska: ”Skicka en skärmdump till mig.”",
      "opts": [
-      "No me dejes en visto, cari.",
-      "No me dejas en visto, cari.",
-      "No me dejes al visto, cari."
+      "Mándame una captura de pantalla.",
+      "Mándame una captura de pantallas.",
+      "Mándame una captura de herida."
      ],
      "ratt": 0,
-     "why": "Negativ imperativ: no me dejes."
+     "why": "la pantalla = skärm. Rätt form är «pantalla» (singular)."
     },
     {
-     "sit": "Det gjorde dig sur.",
+     "sit": "Säg på spanska: ”På bion är duken gigantisk.”",
      "opts": [
-      "Me mosqueé porque me dejó en visto.",
-      "Me mosqueé porque me dejó en vista.",
-      "Mosqueé porque me dejó en visto."
+      "En el cine, la pantalla es gigante.",
+      "En el cine, la pantallas es gigante.",
+      "En el cine, la herida es gigante."
      ],
      "ratt": 0,
-     "why": "Mosquearse (vecka 1)."
+     "why": "la pantalla = skärm. Rätt form är «pantalla» (singular)."
     },
     {
-     "sit": "Han lämnar dig ändå på läst.",
+     "sit": "Säg på spanska: ”Sänk ljusstyrkan på skärmen.”",
      "opts": [
-      "No le escribas, total, te va a dejar en visto.",
-      "No le escribes, total, te va a dejar en visto.",
-      "No le escribas, total, te va dejar en visto."
+      "Baja el brillo de la pantalla.",
+      "Baja el brillo de la pantallas.",
+      "Baja el brillo de la pena."
      ],
      "ratt": 0,
-     "why": "Negativ imperativ; ir a + infinitiv."
+     "why": "la pantalla = skärm. Rätt form är «pantalla» (singular)."
     },
     {
-     "sit": "Du ältar varför hon inte svarar.",
+     "sit": "Säg på spanska: ”Skärmen på min mobil har gått sönder.”",
      "opts": [
-      "Le doy vueltas a por qué me ha dejado en visto.",
-      "Doy vueltas a por qué me ha dejado en visto.",
-      "Le doy vueltas a porque me ha dejado en visto."
+      "Se me ha roto la pantalla del móvil.",
+      "Se me ha roto la pantallas del móvil.",
+      "Se me ha roto la acera del móvil."
      ],
      "ratt": 0,
-     "why": "Darle vueltas (vecka 1); por qué."
+     "why": "la pantalla = skärm. Rätt form är «pantalla» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Odio que me dejen en ___.",
-     "svar": "visto",
-     "exSv": "Jag hatar när folk lämnar mig på läst."
+     "ex": "Mándame una captura de ___.",
+     "svar": "pantalla",
+     "exSv": "Skicka en skärmdump till mig.",
+     "x": [
+      "herida",
+      "contraseña"
+     ]
     },
     {
-     "ex": "Me has ___ en visto toda la tarde.",
-     "svar": "dejado",
-     "exSv": "Du har lämnat mig på läst hela eftermiddagen."
+     "ex": "La ___ está negra.",
+     "svar": "pantalla",
+     "exSv": "Skärmen är svart.",
+     "x": [
+      "contraseña",
+      "acera"
+     ]
     },
     {
-     "ex": "Mi hermano siempre me deja en ___.",
-     "svar": "visto",
-     "exSv": "Min bror lämnar mig alltid på läst."
+     "ex": "Pasamos horas delante de las ___.",
+     "svar": "pantallas",
+     "exSv": "Vi sitter i timmar framför skärmarna.",
+     "x": [
+      "aceras",
+      "vergüenzas"
+     ]
     },
     {
-     "ex": "Me ha dejado en ___ desde ayer.",
-     "svar": "visto",
-     "exSv": "Han har lämnat mig på läst sedan i går."
+     "ex": "Limpia la ___ con un paño.",
+     "svar": "pantalla",
+     "exSv": "Torka av skärmen med en trasa.",
+     "x": [
+      "vergüenza",
+      "pena"
+     ]
     },
     {
-     "ex": "No me ___ en visto, contéstame.",
-     "svar": "dejes",
-     "exSv": "Lämna mig inte på läst, svara mig."
+     "ex": "Esta tele tiene una ___ enorme.",
+     "svar": "pantalla",
+     "exSv": "Den här tv:n har en enorm skärm.",
+     "x": [
+      "pastilla",
+      "acera"
+     ]
     },
     {
-     "ex": "Le escribí y me ___ en visto.",
-     "svar": "dejó",
-     "exSv": "Jag skrev till henne och hon lämnade mig på läst."
+     "ex": "Trabajo con dos ___.",
+     "svar": "pantallas",
+     "exSv": "Jag jobbar med två skärmar.",
+     "x": [
+      "vergüenzas",
+      "penas"
+     ]
     },
     {
-     "ex": "Odio ___ a la gente en visto.",
-     "svar": "dejar",
-     "exSv": "Jag hatar att lämna folk på läst."
+     "ex": "Baja el brillo de la ___.",
+     "svar": "pantalla",
+     "exSv": "Sänk ljusstyrkan på skärmen.",
+     "x": [
+      "pena",
+      "pastilla"
+     ]
     },
     {
-     "ex": "Desactivé el doble check para no ___ en visto a nadie.",
-     "svar": "dejar",
-     "exSv": "Jag stängde av läskvittot för att inte lämna någon på läst."
+     "ex": "En el cine, la ___ es gigante.",
+     "svar": "pantalla",
+     "exSv": "På bion är duken gigantisk.",
+     "x": [
+      "herida",
+      "vergüenza"
+     ]
     },
     {
-     "ex": "¿Por qué me has ___ en visto?",
-     "svar": "dejado",
-     "exSv": "Varför har du lämnat mig på läst?"
+     "ex": "No toques la ___ con los dedos sucios.",
+     "svar": "pantalla",
+     "exSv": "Rör inte skärmen med smutsiga fingrar.",
+     "x": [
+      "contraseña",
+      "herida"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "el audio",
-   "sv": "röstmeddelande",
-   "ton": "Neutral, vardaglig",
-   "reg": "I Spanien säger man 'mandar un audio'.",
-   "anv": "Röstmeddelande i chattappar: 'te mando un audio'. Ett ständigt skämt i Spanien om folk som skickar audios på fem minuter.",
-   "uttal": "[ˈawðjo] · AU-djo",
-   "bojning": "Substantiv, maskulinum: el audio, los audios.",
-   "ex": "Te mando un ___, que no me apetece escribir.",
-   "svar": "audio",
-   "exSv": "Jag skickar ett röstmeddelande, jag orkar inte skriva.",
+   "es": "colgar",
+   "sv": "lägga på; hänga upp",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "I telefon: lägga på. Annars hänga upp, till exempel en tavla. Me ha colgado = hen la på.",
+   "uttal": "[kolˈɣaɾ] · col-GAR",
+   "bojning": "Presens: cuelgo, cuelgas, cuelga, colgamos, colgáis, cuelgan. Preteritum: colgué, colgaste, colgó, colgamos, colgasteis, colgaron. Particip: colgado. Konjunktiv: que cuelgue.",
+   "ex": "No ___, por favor.",
+   "svar": "cuelgues",
+   "exSv": "Lägg inte på, är du snäll.",
+   "x": [
+    "aterrices",
+    "frenes"
+   ],
    "acc": [
-    "audio",
-    "el audio"
+    "cuelgues"
    ],
    "prov": [
     {
-     "sit": "Du skickar ett röstmeddelande.",
+     "sit": "Säg på spanska: ”Varför lägger du på?”",
      "opts": [
-      "Te mando un audio.",
-      "Te mando una audia.",
-      "Te mando un audio de voz a ti."
+      "¿Por qué me cuelgas?",
+      "¿Por qué me cuelgan?",
+      "¿Por qué me descansas?"
      ],
      "ratt": 0,
-     "why": "Un audio."
+     "why": "colgar = lägga på; hänga upp. Rätt form är «cuelgas» (presens, tú)."
     },
     {
-     "sit": "Hon skickar långa röstmeddelanden.",
+     "sit": "Säg på spanska: ”Lägg inte på, är du snäll.”",
      "opts": [
-      "Me manda audios de cinco minutos.",
-      "Me manda audias de cinco minutos.",
-      "Me mandan audios de cinco minutos (om henne)."
+      "No cuelgues, por favor.",
+      "No colguemos, por favor.",
+      "No aterrices, por favor."
      ],
      "ratt": 0,
-     "why": "Plural audios, singular verb."
+     "why": "colgar = lägga på; hänga upp. Rätt form är «cuelgues» (konjunktiv, tú)."
     },
     {
-     "sit": "Du kan inte lyssna nu.",
+     "sit": "Säg på spanska: ”Jag hängde upp kappan i hallen.”",
      "opts": [
-      "Ahora no puedo escuchar el audio.",
-      "Ahora no puedo oír al audio.",
-      "Ahora no puedo escuchando el audio."
+      "Colgué el abrigo en la entrada.",
+      "Colgaron el abrigo en la entrada.",
+      "Conduje el abrigo en la entrada."
      ],
      "ratt": 0,
-     "why": "Escuchar + infinitiv."
+     "why": "colgar = lägga på; hänga upp. Rätt form är «colgué» (preteritum, yo)."
     },
     {
-     "sit": "Du ber honom skriva i stället.",
+     "sit": "Säg på spanska: ”Nycklarna hänger på väggen.”",
      "opts": [
-      "No me mandes audios, escríbeme.",
-      "No me mandas audios, escríbeme.",
-      "No me mandes audios, escribe me."
+      "Las llaves cuelgan de la pared.",
+      "Las llaves cuelga de la pared.",
+      "Las llaves descansan de la pared."
      ],
      "ratt": 0,
-     "why": "Negativ imperativ; pronomen fästs i positiv."
+     "why": "colgar = lägga på; hänga upp. Rätt form är «cuelgan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du lyssnade på röstmeddelandet i pendeln.",
+     "sit": "Säg på spanska: ”Jag vill hänga upp den här tavlan.”",
      "opts": [
-      "Escuché tu audio en el cercanías.",
-      "Escuché tu audio en la cercanías.",
-      "Escuchaba tu audio en el cercanías ayer una vez."
+      "Quiero colgar este cuadro.",
+      "Quiero cuelga este cuadro.",
+      "Quiero aterrizar este cuadro."
      ],
      "ratt": 0,
-     "why": "Cercanías (vecka 8)."
+     "why": "colgar = lägga på; hänga upp. Rätt form är «colgar» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "Tu madre me ha mandado un ___ de cinco minutos.",
-     "svar": "audio",
-     "exSv": "Din mamma har skickat mig ett röstmeddelande på fem minuter."
+     "ex": "Me ha ___ el teléfono.",
+     "svar": "colgado",
+     "exSv": "Hon har lagt på luren.",
+     "x": [
+      "cotilleado",
+      "preocupado"
+     ]
     },
     {
-     "ex": "No puedo escuchar ___ ahora, estoy en una reunión.",
-     "svar": "audios",
-     "exSv": "Jag kan inte lyssna på röstmeddelanden nu, jag sitter i möte."
+     "ex": "Te ___, que llega el metro.",
+     "svar": "cuelgo",
+     "exSv": "Jag lägger på, tunnelbanan kommer.",
+     "x": [
+      "freno",
+      "apago"
+     ]
     },
     {
-     "ex": "Te escucho el ___ cuando salga del metro.",
-     "svar": "audio",
-     "exSv": "Jag lyssnar på röstmeddelandet när jag kommer ut från tunnelbanan."
+     "ex": "¿Por qué me ___?",
+     "svar": "cuelgas",
+     "exSv": "Varför lägger du på?",
+     "x": [
+      "descansas",
+      "contratas"
+     ]
     },
     {
-     "ex": "Mi novia me manda ___ larguísimos.",
-     "svar": "audios",
-     "exSv": "Min flickvän skickar mig jättelånga röstmeddelanden."
+     "ex": "Quiero ___ este cuadro.",
+     "svar": "colgar",
+     "exSv": "Jag vill hänga upp den här tavlan.",
+     "x": [
+      "aterrizar",
+      "enchufar"
+     ]
     },
     {
-     "ex": "Pon el ___ a doble velocidad.",
-     "svar": "audio",
-     "exSv": "Spela upp röstmeddelandet i dubbel hastighet."
+     "ex": "Ayer me ___ sin despedirse.",
+     "svar": "colgó",
+     "exSv": "I går la han på utan att säga hej då.",
+     "x": [
+      "frenó",
+      "aparcó"
+     ]
     },
     {
-     "ex": "No me mandes ___, que estoy en la oficina.",
-     "svar": "audios",
-     "exSv": "Skicka inga röstmeddelanden, jag är på kontoret."
+     "ex": "___ el abrigo en la entrada.",
+     "svar": "Colgué",
+     "exSv": "Jag hängde upp kappan i hallen.",
+     "x": [
+      "Conduje",
+      "Tosí"
+     ]
     },
     {
-     "ex": "Grabé un ___ para felicitar a mi abuela.",
-     "svar": "audio",
-     "exSv": "Jag spelade in ett röstmeddelande för att gratta mormor."
+     "ex": "Las llaves ___ de la pared.",
+     "svar": "cuelgan",
+     "exSv": "Nycklarna hänger på väggen.",
+     "x": [
+      "descansan",
+      "frenan"
+     ]
     },
     {
-     "ex": "El ___ se cortó a la mitad.",
-     "svar": "audio",
-     "exSv": "Röstmeddelandet bröts mitt i."
+     "ex": "Mi madre nunca ___ primero.",
+     "svar": "cuelga",
+     "exSv": "Min mamma lägger aldrig på först.",
+     "x": [
+      "borra",
+      "enchufa"
+     ]
     },
     {
-     "ex": "Prefiero los ___ porque escribir me cansa.",
-     "svar": "audios",
-     "exSv": "Jag föredrar röstmeddelanden för att skriva tröttar ut mig."
+     "ex": "Estamos ___ las fotos.",
+     "svar": "colgando",
+     "exSv": "Vi håller på att hänga upp bilderna.",
+     "x": [
+      "entregando",
+      "currando"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "cotillear",
-   "sv": "skvallra; snoka",
-   "ton": "Neutral, vardaglig",
-   "reg": "'Cotilla' = skvallerbytta; 'el cotilleo' = skvaller.",
-   "anv": "Att skvallra eller nyfiket snoka i andras liv, t.ex. på sociala medier: 'cotillear el Instagram de alguien'. En 'cotilla' är en skvallerbytta.",
-   "uttal": "[kotiʎeˈaɾ] · ko-ti-je-AR",
-   "bojning": "Regelbundet -ar-verb: cotilleo, cotilleas; cotilleé; que cotillee; cotilleado.",
-   "ex": "Deja de ___ el Instagram de tu ex.",
-   "svar": "cotillear",
-   "exSv": "Sluta snoka på din ex Instagram.",
+   "es": "inalámbrico",
+   "sv": "trådlös",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Om hörlurar, laddare och tangentbord. El alambre är metalltråd, därav ordet. Betoningen ligger på lám.",
+   "uttal": "[inaˈlambɾiko] · i-na-LÁM-bri-co",
+   "bojning": "Adjektiv: inalámbrico, inalámbrica, inalámbricos, inalámbricas.",
+   "ex": "Tengo un cargador ___.",
+   "svar": "inalámbrico",
+   "exSv": "Jag har en trådlös laddare.",
+   "x": [
+    "acogedor",
+    "orgulloso"
+   ],
    "acc": [
-    "cotillear"
+    "inalámbrico"
    ],
    "prov": [
     {
-     "sit": "Hon snokar på din ex Instagram.",
+     "sit": "Säg på spanska: ”Den trådlösa mikrofonen fungerar inte.”",
      "opts": [
-      "Está cotilleando el Instagram de mi ex.",
-      "Está cotilleado el Instagram de mi ex.",
-      "Está cotilleando a Instagram de mi ex."
+      "El micrófono inalámbrico no funciona.",
+      "El micrófono inalámbricas no funciona.",
+      "El micrófono estrecho no funciona."
      ],
      "ratt": 0,
-     "why": "Gerundium."
+     "why": "inalámbrico = trådlös. Rätt form är «inalámbrico» (singular)."
     },
     {
-     "sit": "Din granne är en skvallerbytta.",
+     "sit": "Säg på spanska: ”Jag har köpt ett trådlöst tangentbord.”",
      "opts": [
-      "Mi vecina es una cotilla.",
-      "Mi vecina es un cotilla.",
-      "Mi vecina está una cotilla."
+      "He comprado un teclado inalámbrico.",
+      "He comprado un teclado inalámbricas.",
+      "He comprado un teclado orgulloso."
      ],
      "ratt": 0,
-     "why": "Una cotilla."
+     "why": "inalámbrico = trådlös. Rätt form är «inalámbrico» (singular)."
     },
     {
-     "sit": "Berätta skvallret!",
+     "sit": "Säg på spanska: ”Vår dörrklocka är trådlös.”",
      "opts": [
-      "¡Cuéntame el cotilleo!",
-      "¡Cuéntame la cotilleo!",
-      "¡Cuentame el cotilleo!"
+      "El timbre de casa es inalámbrico.",
+      "El timbre de casa es inalámbricos.",
+      "El timbre de casa es acogedor."
      ],
      "ratt": 0,
-     "why": "Accent i cuéntame."
+     "why": "inalámbrico = trådlös. Rätt form är «inalámbrico» (singular)."
     },
     {
-     "sit": "Ni skvallrade hela kvällen.",
+     "sit": "Säg på spanska: ”Kamerorna är trådlösa.”",
      "opts": [
-      "Estuvimos toda la noche cotilleando.",
-      "Estuvimos toda la noche cotilleados.",
-      "Estábamos toda la noche cotilleando ayer una vez."
+      "Las cámaras son inalámbricas.",
+      "Las cámaras son inalámbrico.",
+      "Las cámaras son acogedoras."
      ],
      "ratt": 0,
-     "why": "Estar + gerundium."
+     "why": "inalámbrico = trådlös. Rätt form är «inalámbricas» (plural)."
     },
     {
-     "sit": "Sluta snoka.",
+     "sit": "Säg på spanska: ”Skrivaren är trådlös.”",
      "opts": [
-      "Deja de cotillear.",
-      "Deja cotillear.",
-      "Deja de cotilleando."
+      "La impresora es inalámbrica.",
+      "La impresora es inalámbricas.",
+      "La impresora es estrecha."
      ],
      "ratt": 0,
-     "why": "Dejar de + infinitiv."
+     "why": "inalámbrico = trådlös. Rätt form är «inalámbrica» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Me encanta ___ con mi hermana.",
-     "svar": "cotillear",
-     "exSv": "Jag älskar att skvallra med min syster."
+     "ex": "Los auriculares son ___.",
+     "svar": "inalámbricos",
+     "exSv": "Hörlurarna är trådlösa.",
+     "x": [
+      "orgullosos",
+      "exigentes"
+     ]
     },
     {
-     "ex": "¿Estás ___ mi móvil?",
-     "svar": "cotilleando",
-     "exSv": "Snokar du i min mobil?"
+     "ex": "Uso un ratón ___.",
+     "svar": "inalámbrico",
+     "exSv": "Jag använder en trådlös mus.",
+     "x": [
+      "exigente",
+      "orgulloso"
+     ]
     },
     {
-     "ex": "A mi vecina le encanta ___ sobre todos.",
-     "svar": "cotillear",
-     "exSv": "Min granne älskar att skvallra om alla."
+     "ex": "La conexión ___ va lenta.",
+     "svar": "inalámbrica",
+     "exSv": "Den trådlösa uppkopplingen är långsam.",
+     "x": [
+      "resfriada",
+      "acogedora"
+     ]
     },
     {
-     "ex": "Estuvimos toda la tarde ___ en el bar.",
-     "svar": "cotilleando",
-     "exSv": "Vi satt och skvallrade hela eftermiddagen i baren."
+     "ex": "He comprado un teclado ___.",
+     "svar": "inalámbrico",
+     "exSv": "Jag har köpt ett trådlöst tangentbord.",
+     "x": [
+      "orgulloso",
+      "exigente"
+     ]
     },
     {
-     "ex": "Deja de ___ las fotos de tu ex.",
-     "svar": "cotillear",
-     "exSv": "Sluta snoka bland ditt ex bilder."
+     "ex": "Las cámaras son ___.",
+     "svar": "inalámbricas",
+     "exSv": "Kamerorna är trådlösa.",
+     "x": [
+      "acogedoras",
+      "estrechas"
+     ]
     },
     {
-     "ex": "Mi abuela ___ desde la ventana.",
-     "svar": "cotillea",
-     "exSv": "Mormor snokar från fönstret."
+     "ex": "El micrófono ___ no funciona.",
+     "svar": "inalámbrico",
+     "exSv": "Den trådlösa mikrofonen fungerar inte.",
+     "x": [
+      "estrecho",
+      "orgulloso"
+     ]
     },
     {
-     "ex": "¡No ___, que es un secreto!",
-     "svar": "cotillees",
-     "exSv": "Skvallra inte, det är en hemlighet!"
+     "ex": "Me gustan los altavoces ___.",
+     "svar": "inalámbricos",
+     "exSv": "Jag gillar trådlösa högtalare.",
+     "x": [
+      "estrechos",
+      "orgullosos"
+     ]
     },
     {
-     "ex": "Me pilló ___ su móvil.",
-     "svar": "cotilleando",
-     "exSv": "Hon kom på mig med att snoka i hennes mobil."
+     "ex": "La impresora es ___.",
+     "svar": "inalámbrica",
+     "exSv": "Skrivaren är trådlös.",
+     "x": [
+      "estrecha",
+      "resfriada"
+     ]
     },
     {
-     "ex": "En la peluquería todo el mundo ___.",
-     "svar": "cotillea",
-     "exSv": "På frisörsalongen skvallrar alla."
+     "ex": "El timbre de casa es ___.",
+     "svar": "inalámbrico",
+     "exSv": "Vår dörrklocka är trådlös.",
+     "x": [
+      "acogedor",
+      "orgulloso"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "el postureo",
-   "sv": "poserande, fejkad image (sociala medier)",
-   "ton": "Negativ, ironisk",
-   "reg": "Mycket spanskt modeord; 'eso es puro postureo'.",
-   "anv": "Att göra saker mest för att visa upp sig, särskilt på sociala medier: 'eso es puro postureo'. Ett spanskt modeord som Fundéu tagit upp.",
-   "uttal": "[postuˈɾeo] · pås-tu-RE-o",
-   "bojning": "Substantiv, maskulinum, oräknebart: el postureo.",
-   "ex": "Va al gimnasio solo por ___, para subir fotos.",
-   "svar": "postureo",
-   "exSv": "Han går på gymmet bara för att posera, för att lägga upp bilder.",
+   "es": "apagar",
+   "sv": "stänga av, släcka",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Om apparater, ljus och eld. Motsatsen är encender.",
+   "uttal": "[apaˈɣaɾ] · a-pa-GAR",
+   "bojning": "Presens: apago, apagas, apaga, apagamos, apagáis, apagan. Preteritum: apagué, apagaste, apagó, apagamos, apagasteis, apagaron. Particip: apagado. Konjunktiv: que apague.",
+   "ex": "¿Puedes ___ la luz?",
+   "svar": "apagar",
+   "exSv": "Kan du släcka lampan?",
+   "x": [
+    "contratar",
+    "facturar"
+   ],
    "acc": [
-    "postureo",
-    "el postureo"
+    "apagar"
    ],
    "prov": [
     {
-     "sit": "Det är bara poserande.",
+     "sit": "Säg på spanska: ”Brandmännen släckte elden.”",
      "opts": [
-      "Eso es puro postureo.",
-      "Eso es pura postureo.",
-      "Eso está puro postureo."
+      "Los bomberos apagaron el fuego.",
+      "Los bomberos apagamos el fuego.",
+      "Los bomberos descansaron el fuego."
      ],
      "ratt": 0,
-     "why": "Puro + maskulinum."
+     "why": "apagar = stänga av, släcka. Rätt form är «apagaron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "Hon tar bilder bara för att posera.",
+     "sit": "Säg på spanska: ”I går stängde jag inte av tv:n.”",
      "opts": [
-      "Se hace fotos por postureo.",
-      "Se hace fotos para postureo.",
-      "Hace se fotos por postureo."
+      "Ayer no apagué la tele.",
+      "Ayer no apagó la tele.",
+      "Ayer no crucé la tele."
      ],
      "ratt": 0,
-     "why": "Por = på grund av."
+     "why": "apagar = stänga av, släcka. Rätt form är «apagué» (preteritum, yo)."
     },
     {
-     "sit": "Mycket poserande på Instagram.",
+     "sit": "Säg på spanska: ”Stäng av musiken, är du snäll.”",
      "opts": [
-      "En Instagram hay mucho postureo.",
-      "En Instagram hay mucha postureo.",
-      "En Instagram está mucho postureo."
+      "Apaga la música, por favor.",
+      "Apagan la música, por favor.",
+      "Frena la música, por favor."
      ],
      "ratt": 0,
-     "why": "Mucho + maskulinum."
+     "why": "apagar = stänga av, släcka. Rätt form är «apaga» (presens, él/ella)."
     },
     {
-     "sit": "Han går uppklädd bara för att posera.",
+     "sit": "Säg på spanska: ”Jag håller på att släcka ljusen.”",
      "opts": [
-      "Va hecho un pincel por puro postureo.",
-      "Va hecho una pincel por puro postureo.",
-      "Va hecho un pincel para puro postureo."
+      "Estoy apagando las velas.",
+      "Estoy apagado las velas.",
+      "Estoy aparcando las velas."
      ],
      "ratt": 0,
-     "why": "Hecho un pincel (vecka 11)."
+     "why": "apagar = stänga av, släcka. Rätt form är «apagando» (gerundium)."
     },
     {
-     "sit": "Du erkänner att det var poserande.",
+     "sit": "Säg på spanska: ”Stäng inte av det, jag tittar på det.”",
      "opts": [
-      "Vale, lo admito, fue postureo.",
-      "Vale, lo admito, era postureo una vez.",
-      "Vale, la admito, fue postureo."
+      "No lo apagues, lo estoy viendo.",
+      "No lo apaguemos, lo estoy viendo.",
+      "No lo aterrices, lo estoy viendo."
      ],
      "ratt": 0,
-     "why": "Avslutat: fue."
+     "why": "apagar = stänga av, släcka. Rätt form är «apagues» (konjunktiv, tú)."
     }
    ],
    "exempel": [
     {
-     "ex": "Ese viaje fue puro ___.",
-     "svar": "postureo",
-     "exSv": "Den resan var bara för att posera."
+     "ex": "___ el móvil para dormir.",
+     "svar": "Apago",
+     "exSv": "Jag stänger av mobilen när jag ska sova.",
+     "x": [
+      "Borro",
+      "Cuelgo"
+     ]
     },
     {
-     "ex": "Hay mucho ___ en Instagram.",
-     "svar": "postureo",
-     "exSv": "Det är mycket poserande på Instagram."
+     "ex": "¿Has ___ el horno?",
+     "svar": "apagado",
+     "exSv": "Har du stängt av ugnen?",
+     "x": [
+      "cruzado",
+      "conducido"
+     ]
     },
     {
-     "ex": "Su vida en redes es todo ___.",
-     "svar": "postureo",
-     "exSv": "Hennes liv på sociala medier är bara posering."
+     "ex": "Ayer no ___ la tele.",
+     "svar": "apagué",
+     "exSv": "I går stängde jag inte av tv:n.",
+     "x": [
+      "crucé",
+      "colgué"
+     ]
     },
     {
-     "ex": "Pidió el cóctel solo por ___.",
-     "svar": "postureo",
-     "exSv": "Han beställde cocktailen bara för att posera."
+     "ex": "El ordenador se ___ solo.",
+     "svar": "apaga",
+     "exSv": "Datorn stänger av sig själv.",
+     "x": [
+      "descansa",
+      "contrata"
+     ]
     },
     {
-     "ex": "El ___ en el gimnasio me pone de los nervios.",
-     "svar": "postureo",
-     "exSv": "Poserandet på gymmet gör mig galen."
+     "ex": "___ la música, por favor.",
+     "svar": "Apaga",
+     "exSv": "Stäng av musiken, är du snäll.",
+     "x": [
+      "Frena",
+      "Curra"
+     ]
     },
     {
-     "ex": "Ese restaurante es puro ___, la comida es normal.",
-     "svar": "postureo",
-     "exSv": "Den restaurangen är bara fasad, maten är medelmåttig."
+     "ex": "Los bomberos ___ el fuego.",
+     "svar": "apagaron",
+     "exSv": "Brandmännen släckte elden.",
+     "x": [
+      "descansaron",
+      "aparcaron"
+     ]
     },
     {
-     "ex": "Hacer ___ en vacaciones es muy típico.",
-     "svar": "postureo",
-     "exSv": "Att posera på semestern är väldigt typiskt."
+     "ex": "Mis hijos nunca ___ las luces.",
+     "svar": "apagan",
+     "exSv": "Mina barn släcker aldrig lamporna.",
+     "x": [
+      "reservan",
+      "tosen"
+     ]
     },
     {
-     "ex": "Eso no es amor, es ___.",
-     "svar": "postureo",
-     "exSv": "Det där är inte kärlek, det är posering."
+     "ex": "Estoy ___ las velas.",
+     "svar": "apagando",
+     "exSv": "Jag håller på att släcka ljusen.",
+     "x": [
+      "aparcando",
+      "entregando"
+     ]
     },
     {
-     "ex": "Mucho ___ y poca realidad.",
-     "svar": "postureo",
-     "exSv": "Mycket posering och lite verklighet."
+     "ex": "No lo ___, lo estoy viendo.",
+     "svar": "apagues",
+     "exSv": "Stäng inte av det, jag tittar på det.",
+     "x": [
+      "aterrices",
+      "borres"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "estar enganchado",
-   "sv": "vara beroende, fast (vid något)",
-   "ton": "Negativ, vardaglig",
-   "reg": "'Enganchado al móvil', 'a una serie'.",
-   "anv": "Att vara beroende eller inte kunna sluta: 'estoy enganchado a esta serie', 'está enganchada al móvil'. Kongruerar i genus.",
-   "uttal": "[eŋɡanˈtʃaðo] · eng-gan-TJA-do",
-   "bojning": "Adjektiv/particip: enganchado, enganchada. Engancharse: me engancho, me enganché.",
-   "ex": "Está ___ al móvil todo el día.",
-   "svar": "enganchado",
-   "exSv": "Han sitter fast vid mobilen hela dagen.",
+   "es": "la contraseña",
+   "sv": "lösenord",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Det vanliga ordet för lösenord, till exempel la contraseña del wifi.",
+   "uttal": "[la kontɾaˈseɲa] · la con-tra-SE-ña (ñ som nj)",
+   "bojning": "Substantiv, femininum: la contraseña, las contraseñas.",
+   "ex": "¿Cuál es la ___ del wifi?",
+   "svar": "contraseña",
+   "exSv": "Vad är lösenordet till wifi?",
+   "x": [
+    "herida",
+    "vergüenza"
+   ],
    "acc": [
-    "enganchado",
-    "estar enganchado"
+    "contraseña"
    ],
    "prov": [
     {
-     "sit": "Han är fast vid mobilen.",
+     "sit": "Säg på spanska: ”Någon har stulit mitt lösenord.”",
      "opts": [
-      "Está enganchado al móvil.",
-      "Está enganchado del móvil.",
-      "Es enganchado al móvil."
+      "Alguien ha robado mi contraseña.",
+      "Alguien ha robado mi contraseñas.",
+      "Alguien ha robado mi pena."
      ],
      "ratt": 0,
-     "why": "Enganchado a."
+     "why": "la contraseña = lösenord. Rätt form är «contraseña» (singular)."
     },
     {
-     "sit": "Hon är beroende av en serie.",
+     "sit": "Säg på spanska: ”Ge inte ditt lösenord till någon.”",
      "opts": [
-      "Está enganchada a una serie.",
-      "Está enganchado a una serie (om henne).",
-      "Está enganchada en una serie."
+      "No le des tu contraseña a nadie.",
+      "No le des tu contraseñas a nadie.",
+      "No le des tu herida a nadie."
      ],
      "ratt": 0,
-     "why": "Kongruens; a."
+     "why": "la contraseña = lösenord. Rätt form är «contraseña» (singular)."
     },
     {
-     "sit": "Du fastnade för serien direkt.",
+     "sit": "Säg på spanska: ”Lösenordet är inte rätt.”",
      "opts": [
-      "Me enganché a la serie enseguida.",
-      "Enganché a la serie enseguida.",
-      "Me enganchaba a la serie enseguida una vez."
+      "La contraseña no es correcta.",
+      "La contraseñas no es correcta.",
+      "La pantalla no es correcta."
      ],
      "ratt": 0,
-     "why": "Reflexivt; preteritum."
+     "why": "la contraseña = lösenord. Rätt form är «contraseña» (singular)."
     },
     {
-     "sit": "Kort sagt är han beroende.",
+     "sit": "Säg på spanska: ”Mina lösenord är väldigt långa.”",
      "opts": [
-      "Vamos, que está enganchado.",
-      "Vamos, que es enganchado.",
-      "Vamos, que está enganchando."
+      "Mis contraseñas son muy largas.",
+      "Mis contraseña son muy largas.",
+      "Mis pastillas son muy largas."
      ],
      "ratt": 0,
-     "why": "Vamos = kort sagt."
+     "why": "la contraseña = lösenord. Rätt form är «contraseñas» (plural)."
     },
     {
-     "sit": "Ditt nyårslöfte är att släppa mobilen.",
+     "sit": "Säg på spanska: ”Jag måste byta lösenord.”",
      "opts": [
-      "Mi propósito es no estar tan enganchado al móvil.",
-      "Mi propósito es no ser tan enganchado al móvil.",
-      "Mi propósito es no estar tanto enganchado al móvil."
+      "Tengo que cambiar la contraseña.",
+      "Tengo que cambiar la contraseñas.",
+      "Tengo que cambiar la acera."
      ],
      "ratt": 0,
-     "why": "Propósito (vecka 3); tan + adjektiv."
+     "why": "la contraseña = lösenord. Rätt form är «contraseña» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Estoy ___ a esta serie, no puedo parar.",
-     "svar": "enganchado",
-     "exSv": "Jag har fastnat för den här serien, jag kan inte sluta."
+     "ex": "He olvidado mi ___.",
+     "svar": "contraseña",
+     "exSv": "Jag har glömt mitt lösenord.",
+     "x": [
+      "vergüenza",
+      "herida"
+     ]
     },
     {
-     "ex": "Los niños están muy ___ a las pantallas.",
-     "svar": "enganchados",
-     "exSv": "Barnen sitter fast framför skärmarna."
+     "ex": "Tengo que cambiar la ___.",
+     "svar": "contraseña",
+     "exSv": "Jag måste byta lösenord.",
+     "x": [
+      "acera",
+      "pastilla"
+     ]
     },
     {
-     "ex": "Mi hermano ___ enganchado a los videojuegos.",
-     "svar": "está",
-     "exSv": "Min bror är beroende av tv-spel."
+     "ex": "No uses la misma ___ para todo.",
+     "svar": "contraseña",
+     "exSv": "Använd inte samma lösenord till allt.",
+     "x": [
+      "pantalla",
+      "herida"
+     ]
     },
     {
-     "ex": "Estoy ___ a este podcast.",
-     "svar": "enganchado",
-     "exSv": "Jag har fastnat för den här podden."
+     "ex": "Mis ___ son muy largas.",
+     "svar": "contraseñas",
+     "exSv": "Mina lösenord är väldigt långa.",
+     "x": [
+      "pastillas",
+      "pantallas"
+     ]
     },
     {
-     "ex": "Mi madre está ___ a las telenovelas.",
-     "svar": "enganchada",
-     "exSv": "Mamma är fast i såpoperorna."
+     "ex": "La ___ no es correcta.",
+     "svar": "contraseña",
+     "exSv": "Lösenordet är inte rätt.",
+     "x": [
+      "pantalla",
+      "vergüenza"
+     ]
     },
     {
-     "ex": "Estaba tan ___ al libro que no dormí.",
-     "svar": "enganchada",
-     "exSv": "Jag var så uppslukad av boken att jag inte sov."
+     "ex": "No le des tu ___ a nadie.",
+     "svar": "contraseña",
+     "exSv": "Ge inte ditt lösenord till någon.",
+     "x": [
+      "herida",
+      "pena"
+     ]
     },
     {
-     "ex": "Mucha gente ___ enganchada al café.",
-     "svar": "está",
-     "exSv": "Många är beroende av kaffe."
+     "ex": "Guardo las ___ en el móvil.",
+     "svar": "contraseñas",
+     "exSv": "Jag sparar lösenorden i mobilen.",
+     "x": [
+      "vergüenzas",
+      "pastillas"
+     ]
     },
     {
-     "ex": "Me he quedado ___ al Wordle.",
-     "svar": "enganchado",
-     "exSv": "Jag har fastnat för Wordle."
+     "ex": "Escribe la ___ otra vez.",
+     "svar": "contraseña",
+     "exSv": "Skriv lösenordet en gång till.",
+     "x": [
+      "acera",
+      "pena"
+     ]
     },
     {
-     "ex": "Los adolescentes están ___ a TikTok.",
-     "svar": "enganchados",
-     "exSv": "Tonåringarna är fast i TikTok."
+     "ex": "Alguien ha robado mi ___.",
+     "svar": "contraseña",
+     "exSv": "Någon har stulit mitt lösenord.",
+     "x": [
+      "pena",
+      "acera"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "subir una foto",
-   "sv": "lägga upp en bild",
+   "es": "enchufar",
+   "sv": "koppla in, sätta i",
    "ton": "Neutral",
-   "reg": "'Subir' om att publicera på nätet; motsats 'descargar/bajar'.",
-   "anv": "Att publicera en bild eller video på sociala medier: 'he subido una foto a Instagram'. 'Subir una historia' = lägga upp en story.",
-   "uttal": "[suˈβiɾ ˈuna ˈfoto] · su-BIR U-na FO-to",
-   "bojning": "Regelbundet -ir-verb: subo, subes, subís; subí; subía; que suba; subido.",
-   "ex": "No ___ esa foto, que salgo fatal.",
-   "svar": "subas",
-   "exSv": "Lägg inte upp den bilden, jag ser hemsk ut.",
+   "reg": "",
+   "anv": "Att sätta i en kontakt. Vägguttaget heter el enchufe, som vardagligt också betyder kontakter som ger dig jobb.",
+   "uttal": "[entʃuˈfaɾ] · en-chu-FAR",
+   "bojning": "Presens: enchufo, enchufas, enchufa, enchufamos, enchufáis, enchufan. Preteritum: enchufé, enchufaste, enchufó, enchufamos, enchufasteis, enchufaron. Particip: enchufado. Konjunktiv: que enchufe.",
+   "ex": "¿Dónde puedo ___ el cargador?",
+   "svar": "enchufar",
+   "exSv": "Var kan jag koppla in laddaren?",
+   "x": [
+    "borrar",
+    "toser"
+   ],
    "acc": [
-    "subas",
-    "subir una foto"
+    "enchufar"
    ],
    "prov": [
     {
-     "sit": "Du ber henne inte lägga upp bilden.",
+     "sit": "Säg på spanska: ”Den är inte inkopplad.”",
      "opts": [
-      "No subas esa foto, que salgo fatal.",
-      "No subes esa foto, que salgo fatal.",
-      "No subas esa foto, que salo fatal."
+      "No está enchufado.",
+      "No está enchufar.",
+      "No está preocupado."
      ],
      "ratt": 0,
-     "why": "Negativ imperativ: no subas."
+     "why": "enchufar = koppla in, sätta i. Rätt form är «enchufado» (particip)."
     },
     {
-     "sit": "Hon lade upp en story.",
+     "sit": "Säg på spanska: ”Koppla inte in så många saker där.”",
      "opts": [
-      "Ha subido una historia a Instagram.",
-      "Ha subido una historia en Instagram de.",
-      "Ha subida una historia a Instagram."
+      "No enchufes tantas cosas ahí.",
+      "No enchuféis tantas cosas ahí.",
+      "No descanses tantas cosas ahí."
      ],
      "ratt": 0,
-     "why": "Subir a; particip oböjligt."
+     "why": "enchufar = koppla in, sätta i. Rätt form är «enchufes» (konjunktiv, tú)."
     },
     {
-     "sit": "Du lade upp bilder från processionen.",
+     "sit": "Säg på spanska: ”I går kopplade jag in den nya tvättmaskinen.”",
      "opts": [
-      "Subí fotos de la procesión.",
-      "Subí fotos del procesión.",
-      "Subía fotos de la procesión ayer una vez."
+      "Ayer enchufé la lavadora nueva.",
+      "Ayer enchufasteis la lavadora nueva.",
+      "Ayer facturé la lavadora nueva."
      ],
      "ratt": 0,
-     "why": "Procesión (vecka 15)."
+     "why": "enchufar = koppla in, sätta i. Rätt form är «enchufé» (preteritum, yo)."
     },
     {
-     "sit": "Han lägger upp allt för att posera.",
+     "sit": "Säg på spanska: ”Koppla in datorn, är du snäll.”",
      "opts": [
-      "Sube fotos por postureo.",
-      "Sube fotos para postureo.",
-      "Sube fotos por la postureo."
+      "Enchufa el ordenador, por favor.",
+      "Enchufáis el ordenador, por favor.",
+      "Aparca el ordenador, por favor."
      ],
      "ratt": 0,
-     "why": "Postureo (samma vecka)."
+     "why": "enchufar = koppla in, sätta i. Rätt form är «enchufa» (presens, él/ella)."
     },
     {
-     "sit": "Ladda ner (motsats).",
+     "sit": "Säg på spanska: ”De kopplade in högtalarna och festen började.”",
      "opts": [
-      "Descárgate la app.",
-      "Súbete la app.",
-      "Descargate la app."
+      "Enchufaron los altavoces y empezó la fiesta.",
+      "Enchufé los altavoces y empezó la fiesta.",
+      "Tosieron los altavoces y empezó la fiesta."
      ],
      "ratt": 0,
-     "why": "Ladda ner = descargar."
+     "why": "enchufar = koppla in, sätta i. Rätt form är «enchufaron» (preteritum, ellos/ellas)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Has ___ las fotos de la boda?",
-     "svar": "subido",
-     "exSv": "Har du lagt upp bilderna från bröllopet?"
+     "ex": "___ la tele y no funciona.",
+     "svar": "Enchufo",
+     "exSv": "Jag kopplar in tv:n och den funkar inte.",
+     "x": [
+      "Conduzco",
+      "Entrego"
+     ]
     },
     {
-     "ex": "Voy a ___ una foto de la paella.",
-     "svar": "subir",
-     "exSv": "Jag ska lägga upp en bild på paellan."
+     "ex": "No está ___.",
+     "svar": "enchufado",
+     "exSv": "Den är inte inkopplad.",
+     "x": [
+      "preocupado",
+      "aparcado"
+     ]
     },
     {
-     "ex": "¿Puedo ___ esta foto a Instagram?",
-     "svar": "subir",
-     "exSv": "Får jag lägga upp den här bilden på Instagram?"
+     "ex": "Ayer ___ la lavadora nueva.",
+     "svar": "enchufé",
+     "exSv": "I går kopplade jag in den nya tvättmaskinen.",
+     "x": [
+      "facturé",
+      "reservé"
+     ]
     },
     {
-     "ex": "Mi novia ___ una foto nuestra ayer.",
-     "svar": "subió",
-     "exSv": "Min flickvän lade upp en bild på oss i går."
+     "ex": "___ el ordenador, por favor.",
+     "svar": "Enchufa",
+     "exSv": "Koppla in datorn, är du snäll.",
+     "x": [
+      "Aparca",
+      "Curra"
+     ]
     },
     {
-     "ex": "No ___ fotos de los niños a internet.",
-     "svar": "subas",
-     "exSv": "Lägg inte upp bilder på barnen på internet."
+     "ex": "¿Por qué no ___ la lámpara?",
+     "svar": "enchufas",
+     "exSv": "Varför sätter du inte i lampan?",
+     "x": [
+      "aterrizas",
+      "descansas"
+     ]
     },
     {
-     "ex": "Acabo de ___ las fotos del viaje.",
-     "svar": "subir",
-     "exSv": "Jag har precis lagt upp bilderna från resan."
+     "ex": "Mi abuelo nunca ___ el router.",
+     "svar": "enchufa",
+     "exSv": "Morfar kopplar aldrig in routern.",
+     "x": [
+      "cruza",
+      "borra"
+     ]
     },
     {
-     "ex": "Siempre ___ una foto de lo que come.",
-     "svar": "sube",
-     "exSv": "Han lägger alltid upp en bild på det han äter."
+     "ex": "Estoy ___ la aspiradora.",
+     "svar": "enchufando",
+     "exSv": "Jag håller på att koppla in dammsugaren.",
+     "x": [
+      "conduciendo",
+      "tosiendo"
+     ]
     },
     {
-     "ex": "Hemos ___ un álbum de la boda.",
-     "svar": "subido",
-     "exSv": "Vi har lagt upp ett album från bröllopet."
+     "ex": "No ___ tantas cosas ahí.",
+     "svar": "enchufes",
+     "exSv": "Koppla inte in så många saker där.",
+     "x": [
+      "descanses",
+      "cuelgues"
+     ]
     },
     {
-     "ex": "___ la foto antes de que se te olvide.",
-     "svar": "Sube",
-     "exSv": "Lägg upp bilden innan du glömmer det."
+     "ex": "___ los altavoces y empezó la fiesta.",
+     "svar": "Enchufaron",
+     "exSv": "De kopplade in högtalarna och festen började.",
+     "x": [
+      "Tosieron",
+      "Entregaron"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "igual",
-   "sv": "kanske (vardagligt)",
-   "ex": "___ te llamo luego, que ahora estoy liado.",
-   "svar": "Igual",
-   "exSv": "Jag kanske ringer dig sen, nu är jag upptagen.",
+   "es": "sobre",
+   "sv": "om, angående",
+   "ex": "Hablamos ___ el viaje.",
+   "svar": "sobre",
+   "exSv": "Vi pratar om resan.",
    "acc": [
-    "igual"
+    "sobre"
    ]
   },
   {
-   "es": "total",
-   "sv": "ändå, hur som helst (uppgivet)",
-   "ex": "No le escribas más, ___, te va a dejar en visto.",
-   "svar": "total",
-   "exSv": "Skriv inte mer till honom, han lämnar dig ändå på läst.",
+   "es": "durante",
+   "sv": "under (en tid)",
+   "ex": "No hables ___ la película.",
+   "svar": "durante",
+   "exSv": "Prata inte under filmen.",
    "acc": [
-    "total"
+    "durante"
    ]
   },
   {
-   "es": "vamos",
-   "sv": "alltså, kort sagt",
-   "ex": "Se pasa el día con el móvil; ___, que está enganchado.",
-   "svar": "vamos",
-   "exSv": "Han håller på med mobilen hela dagen; kort sagt är han beroende.",
+   "es": "hasta",
+   "sv": "tills, ända till",
+   "ex": "Me quedo ___ el domingo.",
+   "svar": "hasta",
+   "exSv": "Jag stannar till söndag.",
    "acc": [
-    "vamos"
+    "hasta"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Du skickar ett WhatsApp-meddelande.",
+   "sit": "Säg på spanska: ”Hörlurarna är trådlösa.”",
    "opts": [
-    "Te mando un wasap.",
-    "Te mando un postureo.",
-    "Te mando un visto.",
-    "Te mando un cotilleo enganchado."
+    "Los auriculares son inalámbricos.",
+    "Los auriculares son inalámbrica.",
+    "Los auriculares son orgullosos.",
+    "Los auriculares son inalámbrico."
    ],
    "ratt": 0,
-   "why": "WhatsApp-meddelande = wasap."
+   "why": "inalámbrico = trådlös. Rätt form är «inalámbricos» (plural)."
   },
   {
-   "sit": "Han har läst men inte svarat.",
+   "sit": "Säg på spanska: ”Min mamma lägger aldrig på först.”",
    "opts": [
-    "Me ha dejado en visto.",
-    "Me ha dejado en audio.",
-    "Me ha dejado en postureo.",
-    "Me ha dejado enganchado en wasap."
+    "Mi madre nunca cuelga primero.",
+    "Mi madre nunca colgáis primero.",
+    "Mi madre nunca borra primero.",
+    "Mi madre nunca cuelgo primero."
    ],
    "ratt": 0,
-   "why": "Lämna på läst = dejar en visto."
+   "why": "colgar = lägga på; hänga upp. Rätt form är «cuelga» (presens, él/ella)."
   },
   {
-   "sit": "Hon pratar in ett meddelande.",
+   "sit": "Säg på spanska: ”Radera inte den videon.”",
    "opts": [
-    "Me manda un audio.",
-    "Me manda un visto.",
-    "Me manda un postureo.",
-    "Me manda una foto de voz subida."
+    "No borres ese vídeo.",
+    "No borre ese vídeo.",
+    "No tosas ese vídeo.",
+    "No borremos ese vídeo."
    ],
    "ratt": 0,
-   "why": "Röstmeddelande = audio."
+   "why": "borrar = radera, sudda. Rätt form är «borres» (konjunktiv, tú)."
   },
   {
-   "sit": "Grannen snokar i allas liv.",
+   "sit": "Säg på spanska: ”I går la han på utan att säga hej då.”",
    "opts": [
-    "Le encanta cotillear.",
-    "Le encanta subir.",
-    "Le encanta dejar en visto.",
-    "Le encanta enganchar."
+    "Ayer me colgó sin despedirse.",
+    "Ayer me colgué sin despedirse.",
+    "Ayer me frenó sin despedirse.",
+    "Ayer me colgasteis sin despedirse."
    ],
    "ratt": 0,
-   "why": "Snoka/skvallra = cotillear."
+   "why": "colgar = lägga på; hänga upp. Rätt form är «colgó» (preteritum, él/ella)."
   },
   {
-   "sit": "Han lägger upp gymbilder bara för att synas.",
+   "sit": "Säg på spanska: ”Jag har glömt mitt lösenord.”",
    "opts": [
-    "Es puro postureo.",
-    "Es puro cotilleo de audio.",
-    "Es puro visto.",
-    "Es puro wasap."
+    "He olvidado mi contraseña.",
+    "He olvidado mi contraseñas.",
+    "He olvidado mi vergüenza.",
+    "He olvidado mi herida."
    ],
    "ratt": 0,
-   "why": "Poserande = postureo."
+   "why": "la contraseña = lösenord. Rätt form är «contraseña» (singular)."
   },
   {
-   "sit": "Du kan inte släppa serien.",
+   "sit": "Säg på spanska: ”Läraren suddar tavlan.”",
    "opts": [
-    "Estoy enganchado a la serie.",
-    "Estoy en visto a la serie.",
-    "Estoy de postureo a la serie.",
-    "Estoy subido a la serie."
+    "El profesor borra la pizarra.",
+    "El profesor borran la pizarra.",
+    "El profesor apaga la pizarra.",
+    "El profesor borráis la pizarra."
    ],
    "ratt": 0,
-   "why": "Beroende = enganchado."
+   "why": "borrar = radera, sudda. Rätt form är «borra» (presens, él/ella)."
   },
   {
-   "sit": "Du publicerar en bild från semestern.",
+   "sit": "Säg på spanska: ”Datorn stänger av sig själv.”",
    "opts": [
-    "Subo una foto de las vacaciones.",
-    "Cotilleo una foto de las vacaciones.",
-    "Dejo en visto una foto de las vacaciones.",
-    "Engancho una foto de las vacaciones."
+    "El ordenador se apaga solo.",
+    "El ordenador se apagáis solo.",
+    "El ordenador se descansa solo.",
+    "El ordenador se apago solo."
    ],
    "ratt": 0,
-   "why": "Lägga upp = subir."
+   "why": "apagar = stänga av, släcka. Rätt form är «apaga» (presens, él/ella)."
   },
   {
-   "sit": "Du kanske ringer senare.",
+   "sit": "Säg på spanska: ”Jag håller på att koppla in dammsugaren.”",
    "opts": [
-    "Igual te llamo luego.",
-    "Igual te dejo en visto luego por audio.",
-    "Igual te cotilleo luego.",
-    "Igual te postureo luego."
+    "Estoy enchufando la aspiradora.",
+    "Estoy enchufado la aspiradora.",
+    "Estoy conduciendo la aspiradora.",
+    "Estoy enchufar la aspiradora."
    ],
    "ratt": 0,
-   "why": "Igual = kanske."
+   "why": "enchufar = koppla in, sätta i. Rätt form är «enchufando» (gerundium)."
   },
   {
-   "sit": "Skriv inte, han lämnar dig ändå på läst.",
+   "sit": "Säg på spanska: ”Jag gillar trådlösa högtalare.”",
    "opts": [
-    "No le escribas; total, te va a dejar en visto.",
-    "No le escribas; total, te va a subir en visto.",
-    "No le escribas; total, te va a cotillear el audio.",
-    "No le escribas; total, te va a enganchar."
+    "Me gustan los altavoces inalámbricos.",
+    "Me gustan los altavoces inalámbrico.",
+    "Me gustan los altavoces estrechos.",
+    "Me gustan los altavoces inalámbrica."
    ],
    "ratt": 0,
-   "why": "Total = ändå."
+   "why": "inalámbrico = trådlös. Rätt form är «inalámbricos» (plural)."
   },
   {
-   "sit": "Kort sagt är hon mobilberoende.",
+   "sit": "Säg på spanska: ”Jag jobbar med två skärmar.”",
    "opts": [
-    "Vamos, que está enganchada al móvil.",
-    "Vamos, que está en visto al móvil.",
-    "Vamos, que es postureo al móvil.",
-    "Vamos, que sube el móvil."
+    "Trabajo con dos pantallas.",
+    "Trabajo con dos pantalla.",
+    "Trabajo con dos vergüenzas.",
+    "Trabajo con dos penas."
    ],
    "ratt": 0,
-   "why": "Vamos = kort sagt."
+   "why": "la pantalla = skärm. Rätt form är «pantallas» (plural)."
   }
  ]
 }

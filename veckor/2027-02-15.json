@@ -1,962 +1,1231 @@
 {
  "vecka_start": "2027-02-15",
- "tema": "Tid, planering och tidsuttryck",
+ "tema": "Prata och berätta",
  "ord": [
   {
    "dag": 1,
-   "es": "ir con el tiempo justo",
-   "sv": "ha ont om tid, vara knapp med tiden",
-   "ton": "Neutral, vardaglig",
-   "reg": "Mycket vanligt: 'voy con el tiempo justo'.",
-   "anv": "Att precis hinna eller ha mycket ont om tid: 'vamos con el tiempo justo para coger el tren'. 'Justo' kongruerar inte här, det är fast uttryck.",
-   "uttal": "[ˈiɾ kon el ˈtjempo ˈxusto] · IR kån el TJEM-po CHUS-to",
-   "bojning": "Ir är oregelbundet: voy, vas, va, vamos, vais, van; fui, fue; iba.",
-   "ex": "Date prisa, que vamos con el ___ justo.",
-   "svar": "tiempo",
-   "exSv": "Skynda dig, vi har ont om tid.",
+   "es": "charlar",
+   "sv": "småprata",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Att prata avslappnat med någon. En pratstund är una charla.",
+   "uttal": "[tʃaɾˈlaɾ] · char-LAR",
+   "bojning": "Presens: charlo, charlas, charla, charlamos, charláis, charlan. Preteritum: charlé, charlaste, charló, charlamos, charlasteis, charlaron. Particip: charlado. Konjunktiv: que charle.",
+   "ex": "Me encanta ___ contigo.",
+   "svar": "charlar",
+   "exSv": "Jag älskar att småprata med dig.",
+   "x": [
+    "aplazar",
+    "cuidar"
+   ],
    "acc": [
-    "tiempo",
-    "ir con el tiempo justo"
+    "charlar"
    ],
    "prov": [
     {
-     "sit": "Ni har ont om tid till flyget.",
+     "sit": "Säg på spanska: ”Vi har pratat en bra stund.”",
      "opts": [
-      "Vamos con el tiempo justo para el vuelo.",
-      "Vamos con el tiempo justa para el vuelo.",
-      "Vamos al tiempo justo para el vuelo."
+      "Hemos charlado un buen rato.",
+      "Hemos charlar un buen rato.",
+      "Hemos quedado un buen rato."
      ],
      "ratt": 0,
-     "why": "Fast uttryck: con el tiempo justo."
+     "why": "charlar = småprata. Rätt form är «charlado» (particip)."
     },
     {
-     "sit": "Du hann precis i morse.",
+     "sit": "Säg på spanska: ”Ring mig så pratar vi lite.”",
      "opts": [
-      "Esta mañana iba con el tiempo justo.",
-      "Esta mañana fui con el tiempo justo siempre.",
-      "Esta mañana iba en el tiempo justo."
+      "Llámame y charlamos un poco.",
+      "Llámame y charlas un poco.",
+      "Llámame y envolvemos un poco."
      ],
      "ratt": 0,
-     "why": "Bakgrund: imperfekt."
+     "why": "charlar = småprata. Rätt form är «charlamos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Du kan inte stanna och prata.",
+     "sit": "Säg på spanska: ”Min mamma småpratar med alla grannar.”",
      "opts": [
-      "No puedo pararme, voy con el tiempo justo.",
-      "No puedo pararme, voy con tiempo justo el.",
-      "No puedo pararme, estoy con el tiempo justo de ir."
+      "Mi madre charla con todos los vecinos.",
+      "Mi madre charlamos con todos los vecinos.",
+      "Mi madre susurra con todos los vecinos."
      ],
      "ratt": 0,
-     "why": "Ir con el tiempo justo."
+     "why": "charlar = småprata. Rätt form är «charla» (presens, él/ella)."
     },
     {
-     "sit": "På grund av kön hade du ont om tid.",
+     "sit": "Säg på spanska: ”Jag älskar att småprata med dig.”",
      "opts": [
-      "Con el atasco fui con el tiempo justo.",
-      "Con la atasca fui con el tiempo justo.",
-      "Con el atasco iba con el tiempo justa."
+      "Me encanta charlar contigo.",
+      "Me encanta charlando contigo.",
+      "Me encanta aplazar contigo."
      ],
      "ratt": 0,
-     "why": "Atasco (vecka 8)."
+     "why": "charlar = småprata. Rätt form är «charlar» (infinitiv)."
     },
     {
-     "sit": "Du ber henne skynda sig.",
+     "sit": "Säg på spanska: ”I går satt vi och pratade till klockan två.”",
      "opts": [
-      "Date prisa, cari, que vamos con el tiempo justo.",
-      "Dé prisa, cari, que vamos con el tiempo justo.",
-      "Date prisa, cari, que vamos con tiempo el justo."
+      "Ayer charlamos hasta las dos.",
+      "Ayer charlan hasta las dos.",
+      "Ayer ligamos hasta las dos."
      ],
      "ratt": 0,
-     "why": "Imperativ darse prisa: date prisa."
+     "why": "charlar = småprata. Rätt form är «charlamos» (presens (nosotros) eller preteritum (nosotros))."
     }
    ],
    "exempel": [
     {
-     "ex": "Vamos con el tiempo ___, coge un taxi.",
-     "svar": "justo",
-     "exSv": "Vi har ont om tid, ta en taxi."
+     "ex": "Mi madre ___ con todos los vecinos.",
+     "svar": "charla",
+     "exSv": "Min mamma småpratar med alla grannar.",
+     "x": [
+      "susurra",
+      "pica"
+     ]
     },
     {
-     "ex": "Siempre voy con el ___ justo a todas partes.",
-     "svar": "tiempo",
-     "exSv": "Jag är alltid sent ute överallt."
+     "ex": "Ayer ___ hasta las dos.",
+     "svar": "charlamos",
+     "exSv": "I går satt vi och pratade till klockan två.",
+     "x": [
+      "ligamos",
+      "susurramos"
+     ]
     },
     {
-     "ex": "Sal ya, que ___ con el tiempo justo.",
-     "svar": "vas",
-     "exSv": "Gå nu, du har ont om tid."
+     "ex": "Están ___ en la terraza.",
+     "svar": "charlando",
+     "exSv": "De sitter på uteserveringen och pratar.",
+     "x": [
+      "tendiendo",
+      "quedando"
+     ]
     },
     {
-     "ex": "Siempre llego con el tiempo ___ al aeropuerto.",
-     "svar": "justo",
-     "exSv": "Jag kommer alltid till flygplatsen i sista stund."
+     "ex": "¿De qué ___?",
+     "svar": "charláis",
+     "exSv": "Vad pratar ni om?",
+     "x": [
+      "freís",
+      "fregáis"
+     ]
     },
     {
-     "ex": "No paramos a comer, vamos con el ___ justo.",
-     "svar": "tiempo",
-     "exSv": "Vi stannar inte och äter, vi har ont om tid."
+     "ex": "Hemos ___ un buen rato.",
+     "svar": "charlado",
+     "exSv": "Vi har pratat en bra stund.",
+     "x": [
+      "quedado",
+      "abrigado"
+     ]
     },
     {
-     "ex": "Íbamos con el tiempo ___ y perdimos el tren.",
-     "svar": "justo",
-     "exSv": "Vi hade ont om tid och missade tåget."
+     "ex": "A veces ___ con el camarero.",
+     "svar": "charlo",
+     "exSv": "Ibland småpratar jag med servitören.",
+     "x": [
+      "quedo",
+      "envuelvo"
+     ]
     },
     {
-     "ex": "Con tanto tráfico vamos con el ___ justo.",
-     "svar": "tiempo",
-     "exSv": "Med så mycket trafik har vi ont om tid."
+     "ex": "Los abuelos ___ en el parque.",
+     "svar": "charlan",
+     "exSv": "De gamla sitter i parken och pratar.",
+     "x": [
+      "cobran",
+      "abrazan"
+     ]
     },
     {
-     "ex": "No me gusta ___ con el tiempo justo.",
-     "svar": "ir",
-     "exSv": "Jag gillar inte att vara sent ute."
+     "ex": "Antes ___ más.",
+     "svar": "charlábamos",
+     "exSv": "Förr småpratade vi mer.",
+     "x": [
+      "tendíamos",
+      "removíamos"
+     ]
     },
     {
-     "ex": "Hoy voy con el tiempo ___, te llamo luego.",
-     "svar": "justo",
-     "exSv": "Idag har jag ont om tid, jag ringer dig sen."
+     "ex": "Llámame y ___ un poco.",
+     "svar": "charlamos",
+     "exSv": "Ring mig så pratar vi lite.",
+     "x": [
+      "envolvemos",
+      "removemos"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "a última hora",
-   "sv": "i sista minuten",
-   "ton": "Neutral",
-   "reg": "Även 'de última hora' som adjektiv: 'un cambio de última hora'.",
-   "anv": "I sista stund: 'canceló a última hora'. Som adjektiv: 'noticias de última hora' (senaste nytt). Inte att förväxla med 'por última vez' (för sista gången).",
-   "uttal": "[a ˈultima ˈoɾa] · a UL-ti-ma O-ra",
-   "bojning": "Oböjligt uttryck.",
-   "ex": "Siempre lo dejas todo para ___.",
-   "svar": "última hora",
-   "exSv": "Du lämnar alltid allt till sista minuten.",
+   "es": "el chiste",
+   "sv": "rolig historia",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "En vits eller rolig historia man berättar. Una broma är ett skämt eller spratt man gör.",
+   "uttal": "[el ˈtʃiste] · el CHIS-te",
+   "bojning": "Substantiv, maskulinum: el chiste, los chistes.",
+   "ex": "Cuéntame un ___.",
+   "svar": "chiste",
+   "exSv": "Berätta en rolig historia för mig.",
+   "x": [
+    "rumor",
+    "recibo"
+   ],
    "acc": [
-    "última hora",
-    "ultima hora",
-    "a última hora",
-    "a ultima hora"
+    "chiste"
    ],
    "prov": [
     {
-     "sit": "Han ställde in i sista minuten.",
+     "sit": "Säg på spanska: ”Hon tyckte inte att vitsen var rolig.”",
      "opts": [
-      "Canceló a última hora.",
-      "Canceló en última hora.",
-      "Canceló a la última hora de."
+      "El chiste no le hizo gracia.",
+      "El chistes no le hizo gracia.",
+      "El polvo no le hizo gracia."
      ],
      "ratt": 0,
-     "why": "A última hora."
+     "why": "el chiste = rolig historia. Rätt form är «chiste» (singular)."
     },
     {
-     "sit": "Du lämnar allt till sista stund.",
+     "sit": "Säg på spanska: ”Korta vitsar är bäst.”",
      "opts": [
-      "Lo dejo todo para última hora.",
-      "Lo dejo todo para la última horas.",
-      "Lo dejo todo por última hora."
+      "Los chistes cortos son los mejores.",
+      "Los chiste cortos son los mejores.",
+      "Los rumores cortos son los mejores."
      ],
      "ratt": 0,
-     "why": "Dejar para última hora."
+     "why": "el chiste = rolig historia. Rätt form är «chistes» (plural)."
     },
     {
-     "sit": "En ändring i sista stund.",
+     "sit": "Säg på spanska: ”Berätta en rolig historia för mig.”",
      "opts": [
-      "Ha habido un cambio de última hora.",
-      "Ha habido un cambio a última hora de.",
-      "Han habido un cambio de última hora."
+      "Cuéntame un chiste.",
+      "Cuéntame un chistes.",
+      "Cuéntame un rumor."
      ],
      "ratt": 0,
-     "why": "De última hora som adjektiv."
+     "why": "el chiste = rolig historia. Rätt form är «chiste» (singular)."
     },
     {
-     "sit": "Han uteblev i sista minuten.",
+     "sit": "Säg på spanska: ”Jag förstår inte den roliga historien.”",
      "opts": [
-      "Me dio plantón a última hora.",
-      "Me dio plantón en última hora.",
-      "Me dio plantón a la última hora de todo."
+      "No entiendo el chiste.",
+      "No entiendo el chistes.",
+      "No entiendo el cepillo."
      ],
      "ratt": 0,
-     "why": "Dar plantón (vecka 7)."
+     "why": "el chiste = rolig historia. Rätt form är «chiste» (singular)."
     },
     {
-     "sit": "Senaste nytt.",
+     "sit": "Säg på spanska: ”Han drar alltid samma vits.”",
      "opts": [
-      "Noticias de última hora.",
-      "Noticias a última hora.",
-      "Noticias de últimas horas."
+      "Siempre repite el mismo chiste.",
+      "Siempre repite el mismo chistes.",
+      "Siempre repite el mismo retraso."
      ],
      "ratt": 0,
-     "why": "Fast uttryck."
+     "why": "el chiste = rolig historia. Rätt form är «chiste» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Cancelaron el concierto a ___ hora.",
-     "svar": "última",
-     "exSv": "De ställde in konserten i sista minuten."
+     "ex": "No entiendo el ___.",
+     "svar": "chiste",
+     "exSv": "Jag förstår inte den roliga historien.",
+     "x": [
+      "cepillo",
+      "rumor"
+     ]
     },
     {
-     "ex": "Lo compré a última ___ y salió carísimo.",
-     "svar": "hora",
-     "exSv": "Jag köpte det i sista minuten och det blev jättedyrt."
+     "ex": "Mi tío cuenta ___ malísimos.",
+     "svar": "chistes",
+     "exSv": "Min morbror berättar urdåliga vitsar.",
+     "x": [
+      "polvos",
+      "cariños"
+     ]
     },
     {
-     "ex": "Siempre hace la maleta a última ___.",
-     "svar": "hora",
-     "exSv": "Hon packar alltid väskan i sista minuten."
+     "ex": "Ese ___ ya me lo sé.",
+     "svar": "chiste",
+     "exSv": "Den vitsen kan jag redan.",
+     "x": [
+      "cepillo",
+      "polvo"
+     ]
     },
     {
-     "ex": "El vuelo se canceló a ___ hora.",
-     "svar": "última",
-     "exSv": "Flyget ställdes in i sista minuten."
+     "ex": "Todos se rieron del ___.",
+     "svar": "chiste",
+     "exSv": "Alla skrattade åt vitsen.",
+     "x": [
+      "polvo",
+      "recibo"
+     ]
     },
     {
-     "ex": "Me avisaron a última ___ de la reunión.",
-     "svar": "hora",
-     "exSv": "De meddelade mig om mötet i sista minuten."
+     "ex": "Es difícil traducir un ___.",
+     "svar": "chiste",
+     "exSv": "Det är svårt att översätta en vits.",
+     "x": [
+      "rumor",
+      "recibo"
+     ]
     },
     {
-     "ex": "No dejes los regalos para ___ hora.",
-     "svar": "última",
-     "exSv": "Lämna inte presenterna till sista minuten."
+     "ex": "Los ___ cortos son los mejores.",
+     "svar": "chistes",
+     "exSv": "Korta vitsar är bäst.",
+     "x": [
+      "rumores",
+      "cariños"
+     ]
     },
     {
-     "ex": "A última ___ decidimos quedarnos en casa.",
-     "svar": "hora",
-     "exSv": "I sista minuten bestämde vi oss för att stanna hemma."
+     "ex": "No sé contar ___.",
+     "svar": "chistes",
+     "exSv": "Jag kan inte berätta roliga historier.",
+     "x": [
+      "cepillos",
+      "cariños"
+     ]
     },
     {
-     "ex": "Cambió los planes a ___ hora.",
-     "svar": "última",
-     "exSv": "Han ändrade planerna i sista minuten."
+     "ex": "El ___ no le hizo gracia.",
+     "svar": "chiste",
+     "exSv": "Hon tyckte inte att vitsen var rolig.",
+     "x": [
+      "polvo",
+      "retraso"
+     ]
     },
     {
-     "ex": "Compré los billetes a última ___ y salieron baratos.",
-     "svar": "hora",
-     "exSv": "Jag köpte biljetterna i sista minuten och de blev billiga."
+     "ex": "Siempre repite el mismo ___.",
+     "svar": "chiste",
+     "exSv": "Han drar alltid samma vits.",
+     "x": [
+      "retraso",
+      "cepillo"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "aplazar",
-   "sv": "skjuta upp",
+   "es": "contar",
+   "sv": "berätta; räkna",
    "ton": "Neutral",
-   "reg": "Synonymer: posponer, dejar para más adelante.",
-   "anv": "Att flytta fram något till senare: 'hemos aplazado la boda'. Neutralt och användbart både på jobbet och privat. Substantiv: el aplazamiento.",
-   "uttal": "[aplaˈθaɾ] · a-pla-THAR",
-   "bojning": "Regelbundet -ar-verb, z→c före e: aplazo, aplazas; aplacé (pret. jag); que aplace; aplazado.",
-   "ex": "Han ___ la reunión al jueves.",
-   "svar": "aplazado",
-   "exSv": "De har skjutit upp mötet till torsdag.",
+   "reg": "",
+   "anv": "Två betydelser: berätta och räkna. ¿Qué me cuentas? = vad har du att berätta?",
+   "uttal": "[konˈtaɾ] · con-TAR",
+   "bojning": "Presens: cuento, cuentas, cuenta, contamos, contáis, cuentan. Preteritum: conté, contaste, contó, contamos, contasteis, contaron. Particip: contado. Konjunktiv: que cuente.",
+   "ex": "Te voy a ___ un secreto.",
+   "svar": "contar",
+   "exSv": "Jag ska berätta en hemlighet för dig.",
+   "x": [
+    "avisar",
+    "probar"
+   ],
    "acc": [
-    "aplazado",
-    "aplazar"
+    "contar"
    ],
    "prov": [
     {
-     "sit": "Mötet sköts upp.",
+     "sit": "Säg på spanska: ”Vad har du att berätta?”",
      "opts": [
-      "Han aplazado la reunión.",
-      "Han aplazada la reunión.",
-      "Han aplazado a la reunión."
+      "¿Qué me cuentas?",
+      "¿Qué me cuento?",
+      "¿Qué me friegas?"
      ],
      "ratt": 0,
-     "why": "Particip oböjligt med haber."
+     "why": "contar = berätta; räkna. Rätt form är «cuentas» (presens, tú)."
     },
     {
-     "sit": "Du sköt upp tandläkaren.",
+     "sit": "Säg på spanska: ”Jag berättar aldrig något för min bror.”",
      "opts": [
-      "Aplacé la cita con el dentista.",
-      "Aplazé la cita con el dentista.",
-      "Aplazé a la cita con el dentista."
+      "Nunca le cuento nada a mi hermano.",
+      "Nunca le cuentas nada a mi hermano.",
+      "Nunca le pico nada a mi hermano."
      ],
      "ratt": 0,
-     "why": "z→c: aplacé."
+     "why": "contar = berätta; räkna. Rätt form är «cuento» (presens, yo)."
     },
     {
-     "sit": "Du vill inte att de skjuter upp resan.",
+     "sit": "Säg på spanska: ”Jag ska berätta en hemlighet för dig.”",
      "opts": [
-      "No quiero que aplacen el viaje.",
-      "No quiero que aplazan el viaje.",
-      "No quiero que aplacen al viaje."
+      "Te voy a contar un secreto.",
+      "Te voy a cuenta un secreto.",
+      "Te voy a avisar un secreto."
      ],
      "ratt": 0,
-     "why": "Quiero que + subjunktiv: aplacen."
+     "why": "contar = berätta; räkna. Rätt form är «contar» (infinitiv)."
     },
     {
-     "sit": "Ni sköt upp middagen till långhelgen.",
+     "sit": "Säg på spanska: ”Har du berättat det för din mamma?”",
      "opts": [
-      "Aplazamos la cena al puente.",
-      "Aplazamos la cena para el puente de.",
-      "Aplazamos el cena al puente."
+      "¿Se lo has contado a tu madre?",
+      "¿Se lo has contar a tu madre?",
+      "¿Se lo has cuidado a tu madre?"
      ],
      "ratt": 0,
-     "why": "Puente (vecka 8); la cena."
+     "why": "contar = berätta; räkna. Rätt form är «contado» (particip)."
     },
     {
-     "sit": "Du ska inte skjuta upp diskandet.",
+     "sit": "Säg på spanska: ”I går berättade hon allt för mig.”",
      "opts": [
-      "No aplaces más lo de fregar.",
-      "No aplazas más lo de fregar.",
-      "No aplaces más lo de fregando."
+      "Ayer me lo contó todo.",
+      "Ayer me lo contasteis todo.",
+      "Ayer me lo susurró todo."
      ],
      "ratt": 0,
-     "why": "Negativ imperativ: no aplaces; fregar (vecka 6)."
+     "why": "contar = berätta; räkna. Rätt form är «contó» (preteritum, él/ella)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Podemos ___ la cena a la semana que viene?",
-     "svar": "aplazar",
-     "exSv": "Kan vi skjuta upp middagen till nästa vecka?"
+     "ex": "¿Qué me ___?",
+     "svar": "cuentas",
+     "exSv": "Vad har du att berätta?",
+     "x": [
+      "friegas",
+      "devuelves"
+     ]
     },
     {
-     "ex": "El partido se ha ___ por la lluvia.",
-     "svar": "aplazado",
-     "exSv": "Matchen har skjutits upp på grund av regnet."
+     "ex": "Mi abuelo ___ historias de la guerra.",
+     "svar": "cuenta",
+     "exSv": "Morfar berättar historier från kriget.",
+     "x": [
+      "friega",
+      "aplaza"
+     ]
     },
     {
-     "ex": "Vamos a ___ la boda hasta el verano.",
-     "svar": "aplazar",
-     "exSv": "Vi skjuter upp bröllopet till sommaren."
+     "ex": "Ayer me lo ___ todo.",
+     "svar": "contó",
+     "exSv": "I går berättade hon allt för mig.",
+     "x": [
+      "susurró",
+      "aplazó"
+     ]
     },
     {
-     "ex": "El examen se ha ___ una semana.",
-     "svar": "aplazado",
-     "exSv": "Provet har skjutits upp en vecka."
+     "ex": "Nunca le ___ nada a mi hermano.",
+     "svar": "cuento",
+     "exSv": "Jag berättar aldrig något för min bror.",
+     "x": [
+      "pico",
+      "friego"
+     ]
     },
     {
-     "ex": "No ___ más la visita al médico.",
-     "svar": "aplaces",
-     "exSv": "Skjut inte upp läkarbesöket längre."
+     "ex": "¿Se lo has ___ a tu madre?",
+     "svar": "contado",
+     "exSv": "Har du berättat det för din mamma?",
+     "x": [
+      "cuidado",
+      "abrazado"
+     ]
     },
     {
-     "ex": "Siempre ___ las cosas importantes.",
-     "svar": "aplazo",
-     "exSv": "Jag skjuter alltid upp de viktiga sakerna."
+     "ex": "Los niños ___ hasta cien.",
+     "svar": "cuentan",
+     "exSv": "Barnen räknar till hundra.",
+     "x": [
+      "cuidan",
+      "susurran"
+     ]
     },
     {
-     "ex": "___ la cena porque mi hijo estaba enfermo.",
-     "svar": "Aplazamos",
-     "exSv": "Vi sköt upp middagen för att min son var sjuk."
+     "ex": "___ cómo te ha ido el día.",
+     "svar": "Cuéntame",
+     "exSv": "Berätta för mig hur din dag har varit."
     },
     {
-     "ex": "¿Se puede ___ el pago al mes que viene?",
-     "svar": "aplazar",
-     "exSv": "Kan man skjuta upp betalningen till nästa månad?"
+     "ex": "Estaba ___ un chiste.",
+     "svar": "contando",
+     "exSv": "Han höll på att berätta ett skämt.",
+     "x": [
+      "cobrando",
+      "envolviendo"
+     ]
     },
     {
-     "ex": "Han ___ el concierto por la lluvia.",
-     "svar": "aplazado",
-     "exSv": "De har skjutit upp konserten på grund av regnet."
+     "ex": "No se lo ___ a nadie.",
+     "svar": "cuentes",
+     "exSv": "Berätta det inte för någon.",
+     "x": [
+      "friegues",
+      "tiendas"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "madrugar",
-   "sv": "gå upp tidigt",
+   "es": "callado",
+   "sv": "tyst, tystlåten",
    "ton": "Neutral",
-   "reg": "Ordspråk: 'A quien madruga, Dios le ayuda'. 'El madrugón' = att gå upp väldigt tidigt.",
-   "anv": "Att stiga upp tidigt på morgonen: 'mañana tengo que madrugar'. 'Darse un madrugón' = gå upp extremt tidigt. Ordspråk: 'No por mucho madrugar amanece más temprano'.",
-   "uttal": "[maðɾuˈɣaɾ] · ma-dru-GAR",
-   "bojning": "Regelbundet -ar-verb, g→gu före e: madrugo, madrugas; madrugué; que madrugue; madrugado.",
-   "ex": "Mañana tengo vuelo a las seis, así que me toca ___.",
-   "svar": "madrugar",
-   "exSv": "I morgon har jag flyg klockan sex, så jag måste gå upp tidigt.",
+   "reg": "",
+   "anv": "Estar callado = vara tyst just nu. Ser callado = vara en tystlåten person.",
+   "uttal": "[kaˈʎaðo] · ca-LLA-do (ll som svenskt j)",
+   "bojning": "Adjektiv: callado, callada, callados, calladas.",
+   "ex": "Mi hermano es muy ___.",
+   "svar": "callado",
+   "exSv": "Min bror är väldigt tystlåten.",
+   "x": [
+    "crudo",
+    "pegajoso"
+   ],
    "acc": [
-    "madrugar"
+    "callado"
    ],
    "prov": [
     {
-     "sit": "Du måste gå upp tidigt i morgon.",
+     "sit": "Säg på spanska: ”Som liten var Marta tystlåten.”",
      "opts": [
-      "Mañana tengo que madrugar.",
-      "Mañana tengo que madrugarme.",
-      "Mañana tengo madrugar."
+      "De pequeña, Marta era callada.",
+      "De pequeña, Marta era callados.",
+      "De pequeña, Marta era pegajosa."
      ],
      "ratt": 0,
-     "why": "Inte reflexivt; tener que."
+     "why": "callado = tyst, tystlåten. Rätt form är «callada» (singular)."
     },
     {
-     "sit": "Du gick upp väldigt tidigt.",
+     "sit": "Säg på spanska: ”I dag är Ana tyst.”",
      "opts": [
-      "Me di un madrugón tremendo.",
-      "Me di una madrugona tremenda.",
-      "Di un madrugón tremendo me."
+      "Hoy Ana está callada.",
+      "Hoy Ana está callados.",
+      "Hoy Ana está agotada."
      ],
      "ratt": 0,
-     "why": "Darse un madrugón."
+     "why": "callado = tyst, tystlåten. Rätt form är «callada» (singular)."
     },
     {
-     "sit": "Du gick upp tidigt i går.",
+     "sit": "Säg på spanska: ”Barnen är väldigt tysta.”",
      "opts": [
-      "Ayer madrugué para ir al aeropuerto.",
-      "Ayer madrugé para ir al aeropuerto.",
-      "Ayer madrugaba para ir al aeropuerto una vez."
+      "Los niños están muy callados.",
+      "Los niños están muy callada.",
+      "Los niños están muy agotados."
      ],
      "ratt": 0,
-     "why": "g→gu: madrugué."
+     "why": "callado = tyst, tystlåten. Rätt form är «callados» (plural)."
     },
     {
-     "sit": "Du hatar att gå upp tidigt.",
+     "sit": "Säg på spanska: ”Pablo var tyst under hela middagen.”",
      "opts": [
-      "Odio madrugar.",
-      "Odio madrugando.",
-      "Odio a madrugar."
+      "Pablo estuvo callado toda la cena.",
+      "Pablo estuvo calladas toda la cena.",
+      "Pablo estuvo crudo toda la cena."
      ],
      "ratt": 0,
-     "why": "Infinitiv som objekt."
+     "why": "callado = tyst, tystlåten. Rätt form är «callado» (singular)."
     },
     {
-     "sit": "Ordspråket.",
+     "sit": "Säg på spanska: ”Min bror är väldigt tystlåten.”",
      "opts": [
-      "A quien madruga, Dios le ayuda.",
-      "A quien madrugue, Dios le ayuda.",
-      "Quien madruga, Dios le ayuda a."
+      "Mi hermano es muy callado.",
+      "Mi hermano es muy callados.",
+      "Mi hermano es muy crudo."
      ],
      "ratt": 0,
-     "why": "Fast ordspråk."
+     "why": "callado = tyst, tystlåten. Rätt form är «callado» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "No me gusta nada ___ los domingos.",
-     "svar": "madrugar",
-     "exSv": "Jag gillar inte alls att gå upp tidigt på söndagar."
+     "ex": "¿Por qué está tu madre tan ___?",
+     "svar": "callada",
+     "exSv": "Varför är din mamma så tyst?",
+     "x": [
+      "celosa",
+      "pegajosa"
+     ]
     },
     {
-     "ex": "Mañana ___ para coger el primer tren.",
-     "svar": "madrugo",
-     "exSv": "I morgon går jag upp tidigt för att hinna med första tåget."
+     "ex": "Los niños están muy ___.",
+     "svar": "callados",
+     "exSv": "Barnen är väldigt tysta.",
+     "x": [
+      "agotados",
+      "pegajosos"
+     ]
     },
     {
-     "ex": "Los lunes tengo que ___ mucho.",
-     "svar": "madrugar",
-     "exSv": "På måndagar måste jag gå upp väldigt tidigt."
+     "ex": "Hoy Ana está ___.",
+     "svar": "callada",
+     "exSv": "I dag är Ana tyst.",
+     "x": [
+      "agotada",
+      "cruda"
+     ]
     },
     {
-     "ex": "Mi padre ___ todos los días a las cinco.",
-     "svar": "madruga",
-     "exSv": "Pappa går upp klockan fem varje dag."
+     "ex": "El público se quedó ___.",
+     "svar": "callado",
+     "exSv": "Publiken blev tyst.",
+     "x": [
+      "puntual",
+      "agotado"
+     ]
     },
     {
-     "ex": "Hoy he ___ para ver el amanecer.",
-     "svar": "madrugado",
-     "exSv": "Idag har jag gått upp tidigt för att se soluppgången."
+     "ex": "De pequeña, Marta era ___.",
+     "svar": "callada",
+     "exSv": "Som liten var Marta tystlåten.",
+     "x": [
+      "pegajosa",
+      "puntual"
+     ]
     },
     {
-     "ex": "A quien ___, Dios le ayuda.",
-     "svar": "madruga",
-     "exSv": "Morgonstund har guld i mun."
+     "ex": "Mis suegros son bastante ___.",
+     "svar": "callados",
+     "exSv": "Mina svärföräldrar är ganska tystlåtna.",
+     "x": [
+      "crudos",
+      "agotados"
+     ]
     },
     {
-     "ex": "No me gusta nada ___ en vacaciones.",
-     "svar": "madrugar",
-     "exSv": "Jag gillar inte alls att gå upp tidigt på semestern."
+     "ex": "Las alumnas se quedaron ___.",
+     "svar": "calladas",
+     "exSv": "De kvinnliga eleverna blev tysta.",
+     "x": [
+      "puntuales",
+      "crudas"
+     ]
     },
     {
-     "ex": "Mañana ___, que salimos de viaje a las seis.",
-     "svar": "madrugamos",
-     "exSv": "I morgon går vi upp tidigt, vi åker klockan sex."
+     "ex": "Pablo estuvo ___ toda la cena.",
+     "svar": "callado",
+     "exSv": "Pablo var tyst under hela middagen.",
+     "x": [
+      "crudo",
+      "pegajoso"
+     ]
     },
     {
-     "ex": "Cuando trabajaba en la panadería, ___ muchísimo.",
-     "svar": "madrugaba",
-     "exSv": "När jag jobbade på bageriet gick jag upp jättetidigt."
+     "ex": "El bebé por fin está ___.",
+     "svar": "callado",
+     "exSv": "Bebisen är äntligen tyst.",
+     "x": [
+      "puntual",
+      "crudo"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "pegársele las sábanas a alguien",
-   "sv": "försova sig",
-   "ton": "Negativ, vardaglig",
-   "reg": "Konstrueras som gustar: 'se me pegaron las sábanas'.",
-   "anv": "Att försova sig, bokstavligen att lakanen fastnade på en. Konstrueras med indirekt objekt: 'se me han pegado las sábanas'. Mycket vardagligt och vanligt.",
-   "uttal": "[peˈɣaɾsele las ˈsaβanas] · pe-GAR-se-le las SA-ba-nas",
-   "bojning": "Se me pegan / se me pegaron / se te han pegado las sábanas (verbet kongruerar med sábanas).",
-   "ex": "Perdón por llegar tarde, se me ___ las sábanas.",
-   "svar": "pegaron",
-   "exSv": "Förlåt att jag är sen, jag försov mig.",
+   "es": "susurrar",
+   "sv": "viska",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att viska. En viskning är un susurro.",
+   "uttal": "[susuˈraɾ] · su-su-RRAR",
+   "bojning": "Presens: susurro, susurras, susurra, susurramos, susurráis, susurran. Preteritum: susurré, susurraste, susurró, susurramos, susurrasteis, susurraron. Particip: susurrado. Konjunktiv: que susurre.",
+   "ex": "Me ___ algo al oído.",
+   "svar": "susurró",
+   "exSv": "Hon viskade något i mitt öra.",
+   "x": [
+    "quedó",
+    "avisó"
+   ],
    "acc": [
-    "pegaron",
-    "pegársele las sábanas a alguien",
-    "pegarsele las sabanas a alguien"
+    "susurró"
    ],
    "prov": [
     {
-     "sit": "Du försov dig.",
+     "sit": "Säg på spanska: ”På biblioteket måste man viska.”",
      "opts": [
-      "Se me pegaron las sábanas.",
-      "Me pegué las sábanas.",
-      "Se me pegó las sábanas."
+      "En la biblioteca hay que susurrar.",
+      "En la biblioteca hay que susurrando.",
+      "En la biblioteca hay que charlar."
      ],
      "ratt": 0,
-     "why": "Se me + verb i plural."
+     "why": "susurrar = viska. Rätt form är «susurrar» (infinitiv)."
     },
     {
-     "sit": "Din flickvän försov sig.",
+     "sit": "Säg på spanska: ”Jag har viskat att jag älskar dig.”",
      "opts": [
-      "Se le han pegado las sábanas.",
-      "Se la han pegado las sábanas.",
-      "Se le ha pegado las sábanas."
+      "Te he susurrado que te quiero.",
+      "Te he susurrar que te quiero.",
+      "Te he frito que te quiero."
      ],
      "ratt": 0,
-     "why": "Indirekt objekt le; plural."
+     "why": "susurrar = viska. Rätt form är «susurrado» (particip)."
     },
     {
-     "sit": "Du frågar om han försov sig.",
+     "sit": "Säg på spanska: ”Barnen viskar i sängen.”",
      "opts": [
-      "¿Se te han pegado las sábanas?",
-      "¿Te has pegado las sábanas?",
-      "¿Se te ha pegado las sábanas?"
+      "Los niños susurran en la cama.",
+      "Los niños susurra en la cama.",
+      "Los niños envuelven en la cama."
      ],
      "ratt": 0,
-     "why": "Konstruktionen med se te."
+     "why": "susurrar = viska. Rätt form är «susurran» (presens, ellos/ellas)."
     },
     {
-     "sit": "Ni försov er och missade flyget.",
+     "sit": "Säg på spanska: ”Jag viskar för att inte väcka dig.”",
      "opts": [
-      "Se nos pegaron las sábanas y perdimos el vuelo.",
-      "Se nos pegó las sábanas y perdimos el vuelo.",
-      "Nos pegamos las sábanas y perdimos el vuelo."
+      "Yo susurro para no despertarte.",
+      "Yo susurran para no despertarte.",
+      "Yo ligo para no despertarte."
      ],
      "ratt": 0,
-     "why": "Se nos + plural."
+     "why": "susurrar = viska. Rätt form är «susurro» (presens, yo)."
     },
     {
-     "sit": "Trots att du skulle gå upp tidigt försov du dig.",
+     "sit": "Säg på spanska: ”Viska inte, jag hör dig inte.”",
      "opts": [
-      "Tenía que madrugar, pero se me pegaron las sábanas.",
-      "Tenía que madrugarme, pero se me pegaron las sábanas.",
-      "Tenía que madrugar, pero me pegaron las sábanas."
+      "No susurres, no te oigo.",
+      "No susurremos, no te oigo.",
+      "No aplaces, no te oigo."
      ],
      "ratt": 0,
-     "why": "Madrugar inte reflexivt."
+     "why": "susurrar = viska. Rätt form är «susurres» (konjunktiv, tú)."
     }
    ],
    "exempel": [
     {
-     "ex": "Se le ___ las sábanas y perdió el vuelo.",
-     "svar": "pegaron",
-     "exSv": "Han försov sig och missade flyget."
+     "ex": "¿Por qué ___?",
+     "svar": "susurras",
+     "exSv": "Varför viskar du?",
+     "x": [
+      "abrazas",
+      "picas"
+     ]
     },
     {
-     "ex": "Pon dos alarmas, que no se te peguen las ___.",
-     "svar": "sábanas",
-     "exSv": "Ställ två larm så att du inte försover dig."
+     "ex": "En la biblioteca hay que ___.",
+     "svar": "susurrar",
+     "exSv": "På biblioteket måste man viska.",
+     "x": [
+      "charlar",
+      "barrer"
+     ]
     },
     {
-     "ex": "Hoy se me han ___ las sábanas.",
-     "svar": "pegado",
-     "exSv": "Idag har jag försovit mig."
+     "ex": "Los niños ___ en la cama.",
+     "svar": "susurran",
+     "exSv": "Barnen viskar i sängen.",
+     "x": [
+      "envuelven",
+      "prueban"
+     ]
     },
     {
-     "ex": "Si se te ___ las sábanas, llegas tarde al examen.",
-     "svar": "pegan",
-     "exSv": "Om du försover dig kommer du sent till provet."
+     "ex": "Estaban ___ detrás de mí.",
+     "svar": "susurrando",
+     "exSv": "De satt och viskade bakom mig.",
+     "x": [
+      "fregando",
+      "aplazando"
+     ]
     },
     {
-     "ex": "Al jefe se le ___ las sábanas y no vino a la reunión.",
-     "svar": "pegaron",
-     "exSv": "Chefen försov sig och kom inte till mötet."
+     "ex": "Yo ___ para no despertarte.",
+     "svar": "susurro",
+     "exSv": "Jag viskar för att inte väcka dig.",
+     "x": [
+      "ligo",
+      "devuelvo"
+     ]
     },
     {
-     "ex": "Los domingos siempre se me pegan las ___.",
-     "svar": "sábanas",
-     "exSv": "På söndagar försover jag mig alltid."
+     "ex": "Te he ___ que te quiero.",
+     "svar": "susurrado",
+     "exSv": "Jag har viskat att jag älskar dig.",
+     "x": [
+      "frito",
+      "tendido"
+     ]
     },
     {
-     "ex": "Perdona, se me pegaron las ___ y no oí el despertador.",
-     "svar": "sábanas",
-     "exSv": "Förlåt, jag försov mig och hörde inte väckarklockan."
+     "ex": "En el cine siempre ___.",
+     "svar": "susurrábamos",
+     "exSv": "På bio viskade vi alltid.",
+     "x": [
+      "picábamos",
+      "ligábamos"
+     ]
     },
     {
-     "ex": "A mi hermano se le ___ las sábanas todos los días.",
-     "svar": "pegan",
-     "exSv": "Min bror försover sig varje dag."
+     "ex": "Le ___ la respuesta.",
+     "svar": "susurré",
+     "exSv": "Jag viskade svaret till honom.",
+     "x": [
+      "probé",
+      "devolví"
+     ]
     },
     {
-     "ex": "Que no se te ___ las sábanas mañana.",
-     "svar": "peguen",
-     "exSv": "Försov dig inte i morgon."
+     "ex": "No ___, no te oigo.",
+     "svar": "susurres",
+     "exSv": "Viska inte, jag hör dig inte.",
+     "x": [
+      "aplaces",
+      "ligues"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "a estas alturas",
-   "sv": "i det här läget, så här långt",
+   "es": "el rumor",
+   "sv": "rykte",
    "ton": "Neutral",
-   "reg": "Ofta med förvåning eller irritation: 'a estas alturas ya deberías saberlo'.",
-   "anv": "I det här skedet, med tanke på hur långt man kommit: 'a estas alturas no vamos a aplazarlo'. Ofta med lite irritation eller förvåning.",
-   "uttal": "[a ˈestas alˈtuɾas] · a ES-tas al-TU-ras",
-   "bojning": "Oböjligt uttryck.",
-   "ex": "___ ya no podemos cancelar el viaje.",
-   "svar": "A estas alturas",
-   "exSv": "I det här läget kan vi inte längre ställa in resan.",
+   "reg": "",
+   "anv": "Corre el rumor de que... = det går ett rykte om att... Una fama är också rykte, men om någons anseende.",
+   "uttal": "[el ruˈmoɾ] · el ru-MOR",
+   "bojning": "Substantiv, maskulinum: el rumor, los rumores.",
+   "ex": "Es solo un ___.",
+   "svar": "rumor",
+   "exSv": "Det är bara ett rykte.",
+   "x": [
+    "chiste",
+    "recibo"
+   ],
    "acc": [
-    "a estas alturas"
+    "rumor"
    ],
    "prov": [
     {
-     "sit": "I det här läget kan ni inte ställa in.",
+     "sit": "Säg på spanska: ”Jag tror inte på rykten.”",
      "opts": [
-      "A estas alturas ya no podemos cancelar.",
-      "En estas alturas ya no podemos cancelar.",
-      "A estas altura ya no podemos cancelar."
+      "No me creo los rumores.",
+      "No me creo los rumor.",
+      "No me creo los chistes."
      ],
      "ratt": 0,
-     "why": "Fast uttryck, plural."
+     "why": "el rumor = rykte. Rätt form är «rumores» (plural)."
     },
     {
-     "sit": "Du borde veta det vid det här laget.",
+     "sit": "Säg på spanska: ”Ryktet visade sig vara sant.”",
      "opts": [
-      "A estas alturas ya deberías saberlo.",
-      "A estas alturas ya deberías sabiendo.",
-      "A esas alturas ya deberías saberlo ahora."
+      "El rumor resultó ser verdad.",
+      "El rumores resultó ser verdad.",
+      "El retraso resultó ser verdad."
      ],
      "ratt": 0,
-     "why": "Deber + infinitiv."
+     "why": "el rumor = rykte. Rätt form är «rumor» (singular)."
     },
     {
-     "sit": "Det är för sent att skjuta upp.",
+     "sit": "Säg på spanska: ”Bry dig inte om ryktena.”",
      "opts": [
-      "A estas alturas no tiene sentido aplazarlo.",
-      "A estas alturas no tiene sentido aplazándolo.",
-      "A estas alturas no tiene sentido aplazarla el viaje."
+      "No hagas caso a los rumores.",
+      "No hagas caso a los rumor.",
+      "No hagas caso a los chistes."
      ],
      "ratt": 0,
-     "why": "Aplazar (samma vecka)."
+     "why": "el rumor = rykte. Rätt form är «rumores» (plural)."
     },
     {
-     "sit": "Förvånad: du hade inte väntat dig detta nu.",
+     "sit": "Säg på spanska: ”Rykten sprids snabbt i byn.”",
      "opts": [
-      "¿A estas alturas me dices esto?",
-      "¿A estas alturas me digas esto?",
-      "¿En estas alturas me dices esto?"
+      "Los rumores vuelan en el pueblo.",
+      "Los rumor vuelan en el pueblo.",
+      "Los chistes vuelan en el pueblo."
      ],
      "ratt": 0,
-     "why": "Indikativ."
+     "why": "el rumor = rykte. Rätt form är «rumores» (plural)."
     },
     {
-     "sit": "Det förflutna: vid den tidpunkten.",
+     "sit": "Säg på spanska: ”Det är bara ett rykte.”",
      "opts": [
-      "A esas alturas ya estábamos colados el uno por el otro.",
-      "A esas alturas ya estuvimos colados el uno por el otro siempre.",
-      "A esas alturas ya estábamos colado el uno por el otro."
+      "Es solo un rumor.",
+      "Es solo un rumores.",
+      "Es solo un chiste."
      ],
      "ratt": 0,
-     "why": "A esas alturas om det förflutna; colado (vecka 9)."
+     "why": "el rumor = rykte. Rätt form är «rumor» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "A estas ___ ya deberías saberlo.",
-     "svar": "alturas",
-     "exSv": "Så här långt borde du redan veta det."
+     "ex": "Corre el ___ de que se casan.",
+     "svar": "rumor",
+     "exSv": "Det går ett rykte om att de ska gifta sig.",
+     "x": [
+      "retraso",
+      "chiste"
+     ]
     },
     {
-     "ex": "¿Cambiar de piso a estas ___? Ni hablar.",
-     "svar": "alturas",
-     "exSv": "Byta lägenhet i det här läget? Inte en chans."
+     "ex": "¿Quién empezó ese ___?",
+     "svar": "rumor",
+     "exSv": "Vem startade det ryktet?",
+     "x": [
+      "retraso",
+      "polvo"
+     ]
     },
     {
-     "ex": "A estas ___ ya no hay entradas.",
-     "svar": "alturas",
-     "exSv": "Så här sent finns det inga biljetter kvar."
+     "ex": "No me creo los ___.",
+     "svar": "rumores",
+     "exSv": "Jag tror inte på rykten.",
+     "x": [
+      "chistes",
+      "retrasos"
+     ]
     },
     {
-     "ex": "¿Me lo dices ahora, a estas ___?",
-     "svar": "alturas",
-     "exSv": "Säger du det nu, så här sent?"
+     "ex": "El ___ resultó ser verdad.",
+     "svar": "rumor",
+     "exSv": "Ryktet visade sig vara sant.",
+     "x": [
+      "retraso",
+      "recibo"
+     ]
     },
     {
-     "ex": "A estas alturas de la ___, ya deberíamos haberlo terminado.",
-     "svar": "semana",
-     "exSv": "Så här långt in i veckan borde vi redan ha gjort klart det."
+     "ex": "En la oficina hay muchos ___.",
+     "svar": "rumores",
+     "exSv": "På kontoret går det många rykten.",
+     "x": [
+      "chistes",
+      "retrasos"
+     ]
     },
     {
-     "ex": "A estas ___ no me sorprende nada.",
-     "svar": "alturas",
-     "exSv": "I det här läget förvånar ingenting mig."
+     "ex": "He oído un ___ sobre tu jefe.",
+     "svar": "rumor",
+     "exSv": "Jag har hört ett rykte om din chef.",
+     "x": [
+      "cariño",
+      "retraso"
+     ]
     },
     {
-     "ex": "A estas ___ de la vida, ya sé lo que quiero.",
-     "svar": "alturas",
-     "exSv": "Så här långt i livet vet jag vad jag vill."
+     "ex": "Los ___ vuelan en el pueblo.",
+     "svar": "rumores",
+     "exSv": "Rykten sprids snabbt i byn.",
+     "x": [
+      "chistes",
+      "retrasos"
+     ]
     },
     {
-     "ex": "A estas ___ todavía no sé dónde vamos a cenar.",
-     "svar": "alturas",
-     "exSv": "Än så länge vet jag inte var vi ska äta middag."
+     "ex": "La actriz negó el ___.",
+     "svar": "rumor",
+     "exSv": "Skådespelerskan förnekade ryktet.",
+     "x": [
+      "chiste",
+      "recibo"
+     ]
     },
     {
-     "ex": "A estas ___ del año, ya hace frío en Madrid.",
-     "svar": "alturas",
-     "exSv": "Så här års är det redan kallt i Madrid."
+     "ex": "No hagas caso a los ___.",
+     "svar": "rumores",
+     "exSv": "Bry dig inte om ryktena.",
+     "x": [
+      "chistes",
+      "retrasos"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "dentro de nada",
-   "sv": "snart, alldeles strax",
+   "es": "cotillear",
+   "sv": "skvallra, snoka",
    "ton": "Neutral, vardaglig",
-   "reg": "Vardagligt; 'en nada' används också.",
-   "anv": "Om väldigt kort tid: 'dentro de nada es Navidad'. Vardagligt och vanligt i Spanien. Även 'en nada'.",
-   "uttal": "[ˈdentɾo ðe ˈnaða] · DEN-tro de NA-da",
-   "bojning": "Oböjligt uttryck.",
-   "ex": "Tranquila, llego ___.",
-   "svar": "dentro de nada",
-   "exSv": "Lugn, jag är där alldeles strax.",
+   "reg": "",
+   "anv": "Spanska från Spanien för att skvallra eller snoka. Skvaller är un cotilleo, och en skvallrig person är un cotilla.",
+   "uttal": "[kotiʎeˈaɾ] · co-ti-lle-AR (ll som svenskt j)",
+   "bojning": "Presens: cotilleo, cotilleas, cotillea, cotilleamos, cotilleáis, cotillean. Preteritum: cotilleé, cotilleaste, cotilleó, cotilleamos, cotilleasteis, cotillearon. Particip: cotilleado. Konjunktiv: que cotillee.",
+   "ex": "Me encanta ___ con mi prima.",
+   "svar": "cotillear",
+   "exSv": "Jag älskar att skvallra med min kusin.",
+   "x": [
+    "cuidar",
+    "susurrar"
+   ],
    "acc": [
-    "dentro de nada"
+    "cotillear"
    ],
    "prov": [
     {
-     "sit": "Du är där strax.",
+     "sit": "Säg på spanska: ”Mina mostrar satt i köket och skvallrade.”",
      "opts": [
-      "Llego dentro de nada.",
-      "Llego dentro nada.",
-      "Llego en dentro de nada."
+      "Mis tías cotilleaban en la cocina.",
+      "Mis tías cotilleabais en la cocina.",
+      "Mis tías removían en la cocina."
      ],
      "ratt": 0,
-     "why": "Dentro de nada."
+     "why": "cotillear = skvallra, snoka. Rätt form är «cotilleaban» (imperfekt, ellos/ellas)."
     },
     {
-     "sit": "Snart är det långhelg.",
+     "sit": "Säg på spanska: ”Vi har skvallrat hela eftermiddagen.”",
      "opts": [
-      "Dentro de nada es el puente.",
-      "Dentro de nada está el puente.",
-      "Dentro de nada es la puente."
+      "Hemos cotilleado toda la tarde.",
+      "Hemos cotillear toda la tarde.",
+      "Hemos devuelto toda la tarde."
      ],
      "ratt": 0,
-     "why": "Händelse: ser; el puente (vecka 8)."
+     "why": "cotillear = skvallra, snoka. Rätt form är «cotilleado» (particip)."
     },
     {
-     "sit": "Snart ses ni igen.",
+     "sit": "Säg på spanska: ”På kontoret skvallrar alla.”",
      "opts": [
-      "Dentro de nada nos vemos, cari.",
-      "Dentro de nada nos veamos, cari.",
-      "Dentro de nada nos vemos, caria."
+      "En la oficina todos cotillean.",
+      "En la oficina todos cotilleas.",
+      "En la oficina todos friegan."
      ],
      "ratt": 0,
-     "why": "Indikativ; cari (vecka 9)."
+     "why": "cotillear = skvallra, snoka. Rätt form är «cotillean» (presens, ellos/ellas)."
     },
     {
-     "sit": "Snart är det sommar.",
+     "sit": "Säg på spanska: ”Jag snokar inte, jag bara frågar.”",
      "opts": [
-      "En nada estamos en verano.",
-      "En nada somos en verano.",
-      "En nadas estamos en verano."
+      "Yo no cotilleo, solo pregunto.",
+      "Yo no cotillean, solo pregunto.",
+      "Yo no barro, solo pregunto."
      ],
      "ratt": 0,
-     "why": "Estar en verano."
+     "why": "cotillear = skvallra, snoka. Rätt form är «cotilleo» (presens, yo)."
     },
     {
-     "sit": "Paraden börjar snart.",
+     "sit": "Säg på spanska: ”I går snokade jag på hans profil.”",
      "opts": [
-      "La cabalgata empieza dentro de nada.",
-      "La cabalgata empiece dentro de nada.",
-      "El cabalgata empieza dentro de nada."
+      "Ayer cotilleé su perfil.",
+      "Ayer cotilleamos su perfil.",
+      "Ayer devolví su perfil."
      ],
      "ratt": 0,
-     "why": "Cabalgata (vecka 3)."
+     "why": "cotillear = skvallra, snoka. Rätt form är «cotilleé» (preteritum, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Dentro de ___ es Navidad otra vez.",
-     "svar": "nada",
-     "exSv": "Snart är det jul igen."
+     "ex": "¿Ya estáis ___?",
+     "svar": "cotilleando",
+     "exSv": "Sitter ni och skvallrar nu igen?",
+     "x": [
+      "cuidando",
+      "removiendo"
+     ]
     },
     {
-     "ex": "Espera, que salgo ___ de nada.",
-     "svar": "dentro",
-     "exSv": "Vänta, jag kommer ut alldeles strax."
+     "ex": "Mi vecina ___ desde la ventana.",
+     "svar": "cotillea",
+     "exSv": "Min granne snokar från fönstret.",
+     "x": [
+      "prueba",
+      "aplaza"
+     ]
     },
     {
-     "ex": "___ de nada empiezan las vacaciones.",
-     "svar": "Dentro",
-     "exSv": "Snart börjar semestern."
+     "ex": "Ayer ___ su perfil.",
+     "svar": "cotilleé",
+     "exSv": "I går snokade jag på hans profil.",
+     "x": [
+      "devolví",
+      "tendí"
+     ]
     },
     {
-     "ex": "La película empieza dentro de ___.",
-     "svar": "nada",
-     "exSv": "Filmen börjar alldeles strax."
+     "ex": "En la oficina todos ___.",
+     "svar": "cotillean",
+     "exSv": "På kontoret skvallrar alla.",
+     "x": [
+      "friegan",
+      "cuidan"
+     ]
     },
     {
-     "ex": "Dentro de ___ cumples cuarenta años.",
-     "svar": "nada",
-     "exSv": "Snart fyller du fyrtio."
+     "ex": "Yo no ___, solo pregunto.",
+     "svar": "cotilleo",
+     "exSv": "Jag snokar inte, jag bara frågar.",
+     "x": [
+      "barro",
+      "envuelvo"
+     ]
     },
     {
-     "ex": "Ya voy, estoy ahí ___ de nada.",
-     "svar": "dentro",
-     "exSv": "Jag kommer, jag är där alldeles strax."
+     "ex": "No ___ mi móvil.",
+     "svar": "cotillees",
+     "exSv": "Snoka inte i min mobil.",
+     "x": [
+      "frías",
+      "susurres"
+     ]
     },
     {
-     "ex": "Dentro de ___ nos vemos en Madrid.",
-     "svar": "nada",
-     "exSv": "Snart ses vi i Madrid."
+     "ex": "Hemos ___ toda la tarde.",
+     "svar": "cotilleado",
+     "exSv": "Vi har skvallrat hela eftermiddagen.",
+     "x": [
+      "devuelto",
+      "probado"
+     ]
     },
     {
-     "ex": "No te preocupes, dentro de ___ se te pasa.",
-     "svar": "nada",
-     "exSv": "Oroa dig inte, snart går det över."
+     "ex": "¿Tú ___ las fotos de tu ex?",
+     "svar": "cotilleas",
+     "exSv": "Snokar du bland ditt ex bilder?",
+     "x": [
+      "remueves",
+      "picas"
+     ]
     },
     {
-     "ex": "___ de nada es Semana Santa.",
-     "svar": "Dentro",
-     "exSv": "Snart är det påskvecka."
+     "ex": "Mis tías ___ en la cocina.",
+     "svar": "cotilleaban",
+     "exSv": "Mina mostrar satt i köket och skvallrade.",
+     "x": [
+      "removían",
+      "avisaban"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "hasta que",
-   "sv": "tills (+ subjunktiv om framtid)",
-   "ex": "No me voy ___ termines.",
-   "svar": "hasta que",
-   "exSv": "Jag går inte förrän du är klar.",
+   "es": "pues",
+   "sv": "tja, då så",
+   "ex": "___ no lo sé, la verdad.",
+   "svar": "Pues",
+   "exSv": "Tja, jag vet faktiskt inte.",
    "acc": [
-    "hasta que"
+    "pues"
    ]
   },
   {
-   "es": "mientras tanto",
-   "sv": "under tiden",
-   "ex": "Tú facturas; ___, yo compro agua.",
-   "svar": "mientras tanto",
-   "exSv": "Du checkar in; under tiden köper jag vatten.",
+   "es": "porque",
+   "sv": "eftersom, därför att",
+   "ex": "No salgo ___ estoy malo.",
+   "svar": "porque",
+   "exSv": "Jag går inte ut därför att jag är sjuk.",
    "acc": [
-    "mientras tanto"
+    "porque"
    ]
   },
   {
-   "es": "a medida que",
-   "sv": "allteftersom",
-   "ex": "___ pasan los días, te echo más de menos.",
-   "svar": "A medida que",
-   "exSv": "Allteftersom dagarna går saknar jag dig mer.",
+   "es": "cuando",
+   "sv": "när",
+   "ex": "Llámame ___ llegues.",
+   "svar": "cuando",
+   "exSv": "Ring mig när du kommer fram.",
    "acc": [
-    "a medida que"
+    "cuando"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Ni hinner precis till tåget.",
+   "sit": "Säg på spanska: ”Varför viskar du?”",
    "opts": [
-    "Vamos con el tiempo justo.",
-    "Vamos a última hora justo.",
-    "Vamos a estas alturas.",
-    "Vamos madrugando el tiempo."
+    "¿Por qué susurras?",
+    "¿Por qué susurráis?",
+    "¿Por qué abrazas?",
+    "¿Por qué susurra?"
    ],
    "ratt": 0,
-   "why": "Ont om tid = con el tiempo justo."
+   "why": "susurrar = viska. Rätt form är «susurras» (presens, tú)."
   },
   {
-   "sit": "Han ställde in i sista stund.",
+   "sit": "Säg på spanska: ”Min granne snokar från fönstret.”",
    "opts": [
-    "Canceló a última hora.",
-    "Canceló con el tiempo justo de nada.",
-    "Canceló dentro de nada.",
-    "Canceló a estas alturas de madrugar."
+    "Mi vecina cotillea desde la ventana.",
+    "Mi vecina cotilleamos desde la ventana.",
+    "Mi vecina prueba desde la ventana.",
+    "Mi vecina cotilleáis desde la ventana."
    ],
    "ratt": 0,
-   "why": "I sista minuten = a última hora."
+   "why": "cotillear = skvallra, snoka. Rätt form är «cotillea» (presens, él/ella)."
   },
   {
-   "sit": "Mötet flyttas till nästa vecka.",
+   "sit": "Säg på spanska: ”Sitter ni och skvallrar nu igen?”",
    "opts": [
-    "Aplazan la reunión.",
-    "Madrugan la reunión.",
-    "Pegan la reunión.",
-    "Alturan la reunión."
+    "¿Ya estáis cotilleando?",
+    "¿Ya estáis cotillear?",
+    "¿Ya estáis cuidando?",
+    "¿Ya estáis cotilleado?"
    ],
    "ratt": 0,
-   "why": "Skjuta upp = aplazar."
+   "why": "cotillear = skvallra, snoka. Rätt form är «cotilleando» (gerundium)."
   },
   {
-   "sit": "Du ska upp klockan fem.",
+   "sit": "Säg på spanska: ”Jag kan inte berätta roliga historier.”",
    "opts": [
-    "Mañana madrugo.",
-    "Mañana aplazo.",
-    "Mañana se me pegan las sábanas a las cinco.",
-    "Mañana voy a última hora."
+    "No sé contar chistes.",
+    "No sé contar chiste.",
+    "No sé contar cepillos.",
+    "No sé contar cariños."
    ],
    "ratt": 0,
-   "why": "Gå upp tidigt = madrugar."
+   "why": "el chiste = rolig historia. Rätt form är «chistes» (plural)."
   },
   {
-   "sit": "Du sov för länge.",
+   "sit": "Säg på spanska: ”Barnen räknar till hundra.”",
    "opts": [
-    "Se me pegaron las sábanas.",
-    "Se me aplazaron las sábanas.",
-    "Se me madrugaron las sábanas.",
-    "Se me alturaron las sábanas."
+    "Los niños cuentan hasta cien.",
+    "Los niños cuento hasta cien.",
+    "Los niños cuidan hasta cien.",
+    "Los niños contamos hasta cien."
    ],
    "ratt": 0,
-   "why": "Försova sig = pegársele las sábanas."
+   "why": "contar = berätta; räkna. Rätt form är «cuentan» (presens, ellos/ellas)."
   },
   {
-   "sit": "I det här läget är det för sent.",
+   "sit": "Säg på spanska: ”Det är svårt att översätta en vits.”",
    "opts": [
-    "A estas alturas ya es tarde.",
-    "Dentro de nada ya es tarde.",
-    "Con el tiempo justo ya es tarde.",
-    "A última hora ya es tarde siempre."
+    "Es difícil traducir un chiste.",
+    "Es difícil traducir un chistes.",
+    "Es difícil traducir un rumor.",
+    "Es difícil traducir un recibo."
    ],
    "ratt": 0,
-   "why": "A estas alturas = i det här läget."
+   "why": "el chiste = rolig historia. Rätt form är «chiste» (singular)."
   },
   {
-   "sit": "Du är där alldeles strax.",
+   "sit": "Säg på spanska: ”Han höll på att berätta ett skämt.”",
    "opts": [
-    "Llego dentro de nada.",
-    "Llego a estas alturas.",
-    "Llego aplazado.",
-    "Llego madrugando de nada."
+    "Estaba contando un chiste.",
+    "Estaba contado un chiste.",
+    "Estaba cobrando un chiste.",
+    "Estaba contar un chiste."
    ],
    "ratt": 0,
-   "why": "Strax = dentro de nada."
+   "why": "contar = berätta; räkna. Rätt form är «contando» (gerundium)."
   },
   {
-   "sit": "Du går inte förrän hon är klar.",
+   "sit": "Säg på spanska: ”På kontoret går det många rykten.”",
    "opts": [
-    "No me voy hasta que termines.",
-    "No me voy hasta que terminas.",
-    "No me aplazo hasta que termines.",
-    "No madrugo hasta que termines."
+    "En la oficina hay muchos rumores.",
+    "En la oficina hay muchos rumor.",
+    "En la oficina hay muchos chistes.",
+    "En la oficina hay muchos retrasos."
    ],
    "ratt": 0,
-   "why": "Hasta que + subjunktiv om framtid."
+   "why": "el rumor = rykte. Rätt form är «rumores» (plural)."
   },
   {
-   "sit": "Du checkar in; under tiden köper hon kaffe.",
+   "sit": "Säg på spanska: ”Bebisen är äntligen tyst.”",
    "opts": [
-    "Yo facturo; mientras tanto, ella compra café.",
-    "Yo aplazo; mientras tanto, ella compra café.",
-    "Yo madrugo la maleta; mientras tanto, ella compra café.",
-    "Yo facturo; a estas alturas, ella compra café."
+    "El bebé por fin está callado.",
+    "El bebé por fin está calladas.",
+    "El bebé por fin está puntual.",
+    "El bebé por fin está callados."
    ],
    "ratt": 0,
-   "why": "Mientras tanto = under tiden; facturar (vecka 8)."
+   "why": "callado = tyst, tystlåten. Rätt form är «callado» (singular)."
   },
   {
-   "sit": "Allteftersom dagarna går saknar du henne mer.",
+   "sit": "Säg på spanska: ”Förr småpratade vi mer.”",
    "opts": [
-    "A medida que pasan los días, la echo más de menos.",
-    "A medida que pasen los días, la echo más de menos ayer.",
-    "A medida que pasan los días, la aplazo más.",
-    "A medida que pasan los días, me madruga más."
+    "Antes charlábamos más.",
+    "Antes charlabas más.",
+    "Antes tendíamos más.",
+    "Antes charlaban más."
    ],
    "ratt": 0,
-   "why": "A medida que + indikativ; echar de menos (vecka 9)."
+   "why": "charlar = småprata. Rätt form är «charlábamos» (imperfekt, nosotros)."
   }
  ]
 }

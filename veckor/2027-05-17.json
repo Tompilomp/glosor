@@ -1,961 +1,1235 @@
 {
  "vecka_start": "2027-05-17",
- "tema": "Känslor och relationer",
+ "tema": "Bråka och bli sams",
  "ord": [
   {
    "dag": 1,
-   "es": "sentirse dolido",
-   "sv": "känna sig sårad",
+   "es": "discutir",
+   "sv": "bråka, gräla",
    "ton": "Negativ",
-   "reg": "'Dolido' = sårad (känslomässigt), inte fysiskt skadad.",
-   "anv": "Att vara sårad av något någon sagt eller gjort: 'me sentí dolida por su comentario'. Lite mjukare än 'herido'.",
-   "uttal": "[senˈtiɾse ðoˈliðo] · sen-TIR-se do-LI-do",
-   "bojning": "Sentir e→ie/i: me siento, te sientes; me sentí, se sintió; dolido/dolida kongruerar.",
-   "ex": "Se sintió muy ___ por lo que le dijiste.",
-   "svar": "dolido",
-   "exSv": "Han kände sig mycket sårad av det du sa till honom.",
+   "reg": "",
+   "anv": "Discutir betyder oftast gräla, inte diskutera lugnt. Ett gräl är una discusión.",
+   "uttal": "[diskuˈtiɾ] · dis-cu-TIR",
+   "bojning": "Presens: discuto, discutes, discute, discutimos, discutís, discuten. Preteritum: discutí, discutiste, discutió, discutimos, discutisteis, discutieron. Particip: discutido. Konjunktiv: que discuta.",
+   "ex": "No quiero ___ contigo.",
+   "svar": "discutir",
+   "exSv": "Jag vill inte bråka med dig.",
+   "x": [
+    "suspender",
+    "crecer"
+   ],
    "acc": [
-    "dolido",
-    "sentirse dolido"
+    "discutir"
    ],
    "prov": [
     {
-     "sit": "Hon kände sig sårad.",
+     "sit": "Säg på spanska: ”I går bråkade vi om pengar.”",
      "opts": [
-      "Se sintió dolida.",
-      "Se sintió dolido (hon).",
-      "Se sentió dolida."
+      "Ayer discutimos por el dinero.",
+      "Ayer discutís por el dinero.",
+      "Ayer averiguamos por el dinero."
      ],
      "ratt": 0,
-     "why": "Sintió; kongruens."
+     "why": "discutir = bråka, gräla. Rätt form är «discutimos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Du är sårad av kommentaren.",
+     "sit": "Säg på spanska: ”Jag har grälat med min chef.”",
      "opts": [
-      "Me siento dolido por su comentario.",
-      "Me sento dolido por su comentario.",
-      "Me siento dolido para su comentario."
+      "He discutido con mi jefe.",
+      "He discutiendo con mi jefe.",
+      "He mojado con mi jefe."
      ],
      "ratt": 0,
-     "why": "Siento; por = orsak."
+     "why": "discutir = bråka, gräla. Rätt form är «discutido» (particip)."
     },
     {
-     "sit": "Han var sårad i flera dagar.",
+     "sit": "Säg på spanska: ”Min syster grälar med alla.”",
      "opts": [
-      "Estuvo dolido varios días.",
-      "Fue dolido varios días.",
-      "Estuvo dolidos varios días."
+      "Mi hermana discute con todos.",
+      "Mi hermana discuto con todos.",
+      "Mi hermana averigua con todos."
      ],
      "ratt": 0,
-     "why": "Estar för känslotillstånd."
+     "why": "discutir = bråka, gräla. Rätt form är «discute» (presens, él/ella)."
     },
     {
-     "sit": "Hon är sårad för att han glömde.",
+     "sit": "Säg på spanska: ”De bråkade och pratar inte med varandra.”",
      "opts": [
-      "Está dolida porque se le olvidó.",
-      "Está dolida porque se la olvidó.",
-      "Es dolida porque se le olvidó."
+      "Discutieron y no se hablan.",
+      "Discutimos y no se hablan.",
+      "Crecieron y no se hablan."
      ],
      "ratt": 0,
-     "why": "Se le olvidó."
+     "why": "discutir = bråka, gräla. Rätt form är «discutieron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "Han kastade det i ansiktet på henne, hon blev sårad.",
+     "sit": "Säg på spanska: ”Varför bråkar ni så mycket?”",
      "opts": [
-      "Se lo echó en cara y ella se sintió dolida.",
-      "Se lo echó a cara y ella se sintió dolida.",
-      "Se lo echó en cara y ella se sentía dolida una vez."
+      "¿Por qué discutís tanto?",
+      "¿Por qué discutes tanto?",
+      "¿Por qué flipáis tanto?"
      ],
      "ratt": 0,
-     "why": "Echar en cara (vecka 1)."
+     "why": "discutir = bråka, gräla. Rätt form är «discutís» (presens, vosotros)."
     }
    ],
    "exempel": [
     {
-     "ex": "Me ___ dolido porque no me invitaste.",
-     "svar": "siento",
-     "exSv": "Jag känner mig sårad för att du inte bjöd mig."
+     "ex": "Mis padres ___ por todo.",
+     "svar": "discuten",
+     "exSv": "Mina föräldrar grälar om allt.",
+     "x": [
+      "repasan",
+      "crecen"
+     ]
     },
     {
-     "ex": "Estaba muy ___ con su hermano.",
-     "svar": "dolida",
-     "exSv": "Hon var väldigt sårad av sin bror."
+     "ex": "Ayer ___ por el dinero.",
+     "svar": "discutimos",
+     "exSv": "I går bråkade vi om pengar.",
+     "x": [
+      "averiguamos",
+      "repasamos"
+     ]
     },
     {
-     "ex": "Me sentí ___ cuando no me llamaste en mi cumpleaños.",
-     "svar": "dolido",
-     "exSv": "Jag kände mig sårad när du inte ringde på min födelsedag."
+     "ex": "¿Por qué ___ tanto?",
+     "svar": "discutís",
+     "exSv": "Varför bråkar ni så mycket?",
+     "x": [
+      "flipáis",
+      "averiguáis"
+     ]
     },
     {
-     "ex": "Mi madre se ___ dolida porque no fuimos a comer.",
-     "svar": "siente",
-     "exSv": "Mamma känner sig sårad för att vi inte kom på lunch."
+     "ex": "He ___ con mi jefe.",
+     "svar": "discutido",
+     "exSv": "Jag har grälat med min chef.",
+     "x": [
+      "mojado",
+      "imaginado"
+     ]
     },
     {
-     "ex": "Está ___ con su mejor amiga por un comentario.",
-     "svar": "dolida",
-     "exSv": "Hon är sårad av sin bästa väninna på grund av en kommentar."
+     "ex": "Nunca ___ por mensaje.",
+     "svar": "discuto",
+     "exSv": "Jag bråkar aldrig över meddelanden.",
+     "x": [
+      "suspendo",
+      "opino"
+     ]
     },
     {
-     "ex": "No quiero que te ___ dolido, pero no puedo ir.",
-     "svar": "sientas",
-     "exSv": "Jag vill inte att du ska känna dig sårad, men jag kan inte komma."
+     "ex": "Los vecinos están ___.",
+     "svar": "discutiendo",
+     "exSv": "Grannarna håller på att gräla.",
+     "x": [
+      "conviviendo",
+      "suspendiendo"
+     ]
     },
     {
-     "ex": "Se sintieron ___ porque no los invitaron a la boda.",
-     "svar": "dolidos",
-     "exSv": "De kände sig sårade för att de inte blev bjudna till bröllopet."
+     "ex": "Mi hermana ___ con todos.",
+     "svar": "discute",
+     "exSv": "Min syster grälar med alla.",
+     "x": [
+      "averigua",
+      "refresca"
+     ]
     },
     {
-     "ex": "Todavía me ___ dolido por lo que pasó.",
-     "svar": "siento",
-     "exSv": "Jag känner mig fortfarande sårad över det som hände."
+     "ex": "___ y no se hablan.",
+     "svar": "Discutieron",
+     "exSv": "De bråkade och pratar inte med varandra.",
+     "x": [
+      "Crecieron",
+      "Refrescaron"
+     ]
     },
     {
-     "ex": "Si se siente ___, habla con él.",
-     "svar": "dolido",
-     "exSv": "Om han känner sig sårad, prata med honom."
+     "ex": "No ___ con él, no sirve de nada.",
+     "svar": "discutas",
+     "exSv": "Bråka inte med honom, det tjänar ingenting till.",
+     "x": [
+      "mientas",
+      "suspendas"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "sacar de quicio",
-   "sv": "göra någon tokig, reta gallfeber på",
+   "es": "la culpa",
+   "sv": "skuld",
    "ton": "Negativ",
-   "reg": "'Quicio' = dörrens gångjärnssida. Även 'sacar las cosas de quicio' = överdriva.",
-   "anv": "Att irritera någon till max: 'me saca de quicio cuando hace eso'. 'Sacar las cosas de quicio' = förstora upp saker.",
-   "uttal": "[saˈkaɾ ðe ˈkiθjo] · sa-KAR de KI-thjo",
-   "bojning": "Sacar c→qu: saco, sacas; saqué, sacó; que saque.",
-   "ex": "Me saca de ___ que llegue siempre tarde.",
-   "svar": "quicio",
-   "exSv": "Det gör mig tokig att han alltid kommer sent.",
+   "reg": "",
+   "anv": "Es culpa mía = det är mitt fel. Echar la culpa a alguien = skylla på någon. Por culpa de = på grund av.",
+   "uttal": "[la ˈkulpa] · la CUL-pa",
+   "bojning": "Substantiv, femininum: la culpa, las culpas.",
+   "ex": "No es ___ tuya.",
+   "svar": "culpa",
+   "exSv": "Det är inte ditt fel.",
+   "x": [
+    "asignatura",
+    "copa"
+   ],
    "acc": [
-    "quicio",
-    "sacar de quicio"
+    "culpa"
    ],
    "prov": [
     {
-     "sit": "Det gör dig galen.",
+     "sit": "Säg på spanska: ”Jag erkänner min skuld.”",
      "opts": [
-      "Me saca de quicio.",
-      "Me saca del quicio.",
-      "Me saca a quicio."
+      "Reconozco mi culpa.",
+      "Reconozco mi culpas.",
+      "Reconozco mi duda."
      ],
      "ratt": 0,
-     "why": "Fast: de quicio."
+     "why": "la culpa = skuld. Rätt form är «culpa» (singular)."
     },
     {
-     "sit": "Hon gjorde dig tokig igår.",
+     "sit": "Säg på spanska: ”Hon skyllde på hunden.”",
      "opts": [
-      "Ayer me sacó de quicio.",
-      "Ayer me sacé de quicio (hon).",
-      "Ayer me sacaba de quicio una vez."
+      "Le echó la culpa al perro.",
+      "Le echó la culpas al perro.",
+      "Le echó la copa al perro."
      ],
      "ratt": 0,
-     "why": "Sacó."
+     "why": "la culpa = skuld. Rätt form är «culpa» (singular)."
     },
     {
-     "sit": "Överdriv inte!",
+     "sit": "Säg på spanska: ”Det är trafikens fel.”",
      "opts": [
-      "No saques las cosas de quicio.",
-      "No sacas las cosas de quicio.",
-      "No saques las cosas del quicio."
+      "La culpa es del tráfico.",
+      "La culpas es del tráfico.",
+      "La infancia es del tráfico."
      ],
      "ratt": 0,
-     "why": "Negativ imperativ: saques."
+     "why": "la culpa = skuld. Rätt form är «culpa» (singular)."
     },
     {
-     "sit": "Det gör dig tokig att han kommer sent.",
+     "sit": "Säg på spanska: ”Vi har alla en del av skulden.”",
      "opts": [
-      "Me saca de quicio que llegue tarde.",
-      "Me saca de quicio que llega tarde.",
-      "Me saca de quicio de que llegue tarde."
+      "Todos tenemos parte de la culpa.",
+      "Todos tenemos parte de la culpas.",
+      "Todos tenemos parte de la confianza."
      ],
      "ratt": 0,
-     "why": "Que + subjunktiv efter känsla."
+     "why": "la culpa = skuld. Rätt form är «culpa» (singular)."
     },
     {
-     "sit": "Besserwisser-svågern gör dig tokig.",
+     "sit": "Säg på spanska: ”Vems fel är det?”",
      "opts": [
-      "Mi cuñado me saca de quicio.",
-      "Mi cuñado me saca de quicios.",
-      "Mi cuñado se saca de quicio a mí."
+      "¿De quién es la culpa?",
+      "¿De quién es la culpas?",
+      "¿De quién es la duda?"
      ],
      "ratt": 0,
-     "why": "Cuñado (vecka 18)."
+     "why": "la culpa = skuld. Rätt form är «culpa» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Ese ruido me ___ de quicio.",
-     "svar": "saca",
-     "exSv": "Det där ljudet gör mig tokig."
+     "ex": "Siempre me echas la ___.",
+     "svar": "culpa",
+     "exSv": "Du skyller alltid på mig.",
+     "x": [
+      "duda",
+      "copa"
+     ]
     },
     {
-     "ex": "No me saques de ___, que estoy cansado.",
-     "svar": "quicio",
-     "exSv": "Reta mig inte, jag är trött."
+     "ex": "La ___ es del tráfico.",
+     "svar": "culpa",
+     "exSv": "Det är trafikens fel.",
+     "x": [
+      "infancia",
+      "copa"
+     ]
     },
     {
-     "ex": "Los ruidos de la obra me sacan de ___.",
-     "svar": "quicio",
-     "exSv": "Ljudet från bygget gör mig tokig."
+     "ex": "Se siente mal y tiene ___.",
+     "svar": "culpa",
+     "exSv": "Han mår dåligt och känner skuld.",
+     "x": [
+      "confianza",
+      "resaca"
+     ]
     },
     {
-     "ex": "Mi hermano me ___ de quicio con sus bromas.",
-     "svar": "saca",
-     "exSv": "Min bror retar gallfeber på mig med sina skämt."
+     "ex": "Por tu ___ hemos perdido el tren.",
+     "svar": "culpa",
+     "exSv": "På grund av dig har vi missat tåget.",
+     "x": [
+      "resaca",
+      "herramienta"
+     ]
     },
     {
-     "ex": "Me ___ de quicio que no contestes.",
-     "svar": "saca",
-     "exSv": "Det gör mig galen att du inte svarar."
+     "ex": "Todos tenemos parte de la ___.",
+     "svar": "culpa",
+     "exSv": "Vi har alla en del av skulden.",
+     "x": [
+      "confianza",
+      "asignatura"
+     ]
     },
     {
-     "ex": "El tráfico de Madrid me saca de ___.",
-     "svar": "quicio",
-     "exSv": "Trafiken i Madrid gör mig tokig."
+     "ex": "¿De quién es la ___?",
+     "svar": "culpa",
+     "exSv": "Vems fel är det?",
+     "x": [
+      "duda",
+      "resaca"
+     ]
     },
     {
-     "ex": "Ese niño ___ de quicio a la profesora.",
-     "svar": "sacó",
-     "exSv": "Den pojken gjorde läraren tokig."
+     "ex": "Reconozco mi ___.",
+     "svar": "culpa",
+     "exSv": "Jag erkänner min skuld.",
+     "x": [
+      "duda",
+      "tormenta"
+     ]
     },
     {
-     "ex": "No dejes que te ___ de quicio.",
-     "svar": "saquen",
-     "exSv": "Låt dem inte reta upp dig."
+     "ex": "Los niños no tienen la ___.",
+     "svar": "culpa",
+     "exSv": "Det är inte barnens fel.",
+     "x": [
+      "asignatura",
+      "infancia"
+     ]
     },
     {
-     "ex": "Las colas me ___ de quicio.",
-     "svar": "sacan",
-     "exSv": "Köer gör mig galen."
+     "ex": "Le echó la ___ al perro.",
+     "svar": "culpa",
+     "exSv": "Hon skyllde på hunden.",
+     "x": [
+      "copa",
+      "resaca"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "rencoroso",
-   "sv": "långsint",
+   "es": "mentir",
+   "sv": "ljuga",
    "ton": "Negativ",
-   "reg": "'El rencor' = agg. 'Guardar rencor' = bära agg.",
-   "anv": "Om någon som inte glömmer oförrätter: 'no soy rencorosa'. 'Guardar rencor a alguien' = bära agg mot någon.",
-   "uttal": "[reŋkoˈɾoso] · rreng-ko-RO-so",
-   "bojning": "Adjektiv: rencoroso, rencorosa, rencorosos, rencorosas.",
-   "ex": "Ella no es nada ___, perdona enseguida.",
-   "svar": "rencorosa",
-   "exSv": "Hon är inte alls långsint, hon förlåter direkt.",
+   "reg": "",
+   "anv": "Att ljuga. En lögn är una mentira och en lögnare un mentiroso.",
+   "uttal": "[menˈtiɾ] · men-TIR",
+   "bojning": "Presens: miento, mientes, miente, mentimos, mentís, mienten. Preteritum: mentí, mentiste, mintió, mentimos, mentisteis, mintieron. Particip: mentido. Konjunktiv: que mienta.",
+   "ex": "No me ___.",
+   "svar": "mientas",
+   "exSv": "Ljug inte för mig.",
+   "x": [
+    "montes",
+    "discutas"
+   ],
    "acc": [
-    "rencorosa",
-    "rencoroso"
+    "mientas"
    ],
    "prov": [
     {
-     "sit": "Du är inte långsint.",
+     "sit": "Säg på spanska: ”Hon ljög för mig om sin ålder.”",
      "opts": [
-      "No soy rencoroso.",
-      "No estoy rencoroso.",
-      "No soy rencorosa (om dig som man)."
+      "Me mintió sobre su edad.",
+      "Me mentiste sobre su edad.",
+      "Me suspendió sobre su edad."
      ],
      "ratt": 0,
-     "why": "Ser för egenskap."
+     "why": "mentir = ljuga. Rätt form är «mintió» (preteritum, él/ella)."
     },
     {
-     "sit": "Han bär agg mot dig.",
+     "sit": "Säg på spanska: ”Han har ljugit för mig igen.”",
      "opts": [
-      "Me guarda rencor.",
-      "Me tiene rencor guardado de.",
-      "Me guarda rencoroso."
+      "Me ha mentido otra vez.",
+      "Me ha mentir otra vez.",
+      "Me ha mudado otra vez."
      ],
      "ratt": 0,
-     "why": "Guardar rencor."
+     "why": "mentir = ljuga. Rätt form är «mentido» (particip)."
     },
     {
-     "sit": "Hon är väldigt långsint.",
+     "sit": "Säg på spanska: ”Pablo ljuger väldigt dåligt.”",
      "opts": [
-      "Es muy rencorosa.",
-      "Es muy rencoroso (hon).",
-      "Está muy rencorosa."
+      "Pablo miente muy mal.",
+      "Pablo mienten muy mal.",
+      "Pablo crece muy mal."
      ],
      "ratt": 0,
-     "why": "Kongruens; ser."
+     "why": "mentir = ljuga. Rätt form är «miente» (presens, él/ella)."
     },
     {
-     "sit": "Han är långsint, inte förlåtande.",
+     "sit": "Säg på spanska: ”Barn ljuger ibland.”",
      "opts": [
-      "Es rencoroso, no comprensivo.",
-      "Es rencoroso, no comprensiva (han).",
-      "Es rencorosa, no comprensivo (han)."
+      "Los niños mienten a veces.",
+      "Los niños mentís a veces.",
+      "Los niños crecen a veces."
      ],
      "ratt": 0,
-     "why": "Kongruens."
+     "why": "mentir = ljuga. Rätt form är «mienten» (presens, ellos/ellas)."
     },
     {
-     "sit": "Trots allt bär du inget agg.",
+     "sit": "Säg på spanska: ”Han ljuger, det märks.”",
      "opts": [
-      "Pese a todo, no le guardo rencor.",
-      "Pese todo, no le guardo rencor.",
-      "Pese a todo, no le guardo rencoroso."
+      "Está mintiendo, se le nota.",
+      "Está mentir, se le nota.",
+      "Está discutiendo, se le nota."
      ],
      "ratt": 0,
-     "why": "Pese a."
+     "why": "mentir = ljuga. Rätt form är «mintiendo» (gerundium)."
     }
    ],
    "exempel": [
     {
-     "ex": "No seas tan ___, ya te pidió perdón.",
-     "svar": "rencoroso",
-     "exSv": "Var inte så långsint, han har redan bett om förlåtelse."
+     "ex": "Yo nunca te ___.",
+     "svar": "miento",
+     "exSv": "Jag ljuger aldrig för dig.",
+     "x": [
+      "repaso",
+      "averiguo"
+     ]
     },
     {
-     "ex": "Mi abuela era muy ___, no olvidaba nada.",
-     "svar": "rencorosa",
-     "exSv": "Mormor var väldigt långsint, hon glömde ingenting."
+     "ex": "¿Por qué ___?",
+     "svar": "mientes",
+     "exSv": "Varför ljuger du?",
+     "x": [
+      "flipas",
+      "mides"
+     ]
     },
     {
-     "ex": "Soy un poco ___, me cuesta perdonar.",
-     "svar": "rencoroso",
-     "exSv": "Jag är lite långsint, jag har svårt att förlåta."
+     "ex": "Me ha ___ otra vez.",
+     "svar": "mentido",
+     "exSv": "Han har ljugit för mig igen.",
+     "x": [
+      "mudado",
+      "perdonado"
+     ]
     },
     {
-     "ex": "Mi abuelo es muy ___ con sus hermanos.",
-     "svar": "rencoroso",
-     "exSv": "Morfar är väldigt långsint mot sina syskon."
+     "ex": "Ayer ___ a mi madre.",
+     "svar": "mentí",
+     "exSv": "I går ljög jag för min mamma.",
+     "x": [
+      "crecí",
+      "flipé"
+     ]
     },
     {
-     "ex": "No seas ___, fue hace años.",
-     "svar": "rencorosa",
-     "exSv": "Var inte så långsint, det var flera år sedan."
+     "ex": "Pablo ___ muy mal.",
+     "svar": "miente",
+     "exSv": "Pablo ljuger väldigt dåligt.",
+     "x": [
+      "crece",
+      "monta"
+     ]
     },
     {
-     "ex": "Las personas ___ sufren más.",
-     "svar": "rencorosas",
-     "exSv": "Långsinta människor lider mer."
+     "ex": "No me gusta ___.",
+     "svar": "mentir",
+     "exSv": "Jag tycker inte om att ljuga.",
+     "x": [
+      "averiguar",
+      "convivir"
+     ]
     },
     {
-     "ex": "Es buena gente, pero muy ___.",
-     "svar": "rencoroso",
-     "exSv": "Han är en bra människa, men väldigt långsint."
+     "ex": "Me ___ sobre su edad.",
+     "svar": "mintió",
+     "exSv": "Hon ljög för mig om sin ålder.",
+     "x": [
+      "suspendió",
+      "averiguó"
+     ]
     },
     {
-     "ex": "Mis padres no son nada ___.",
-     "svar": "rencorosos",
-     "exSv": "Mina föräldrar är inte alls långsinta."
+     "ex": "Los niños ___ a veces.",
+     "svar": "mienten",
+     "exSv": "Barn ljuger ibland.",
+     "x": [
+      "crecen",
+      "averiguan"
+     ]
     },
     {
-     "ex": "Ella dice que no es ___, pero no olvida nada.",
-     "svar": "rencorosa",
-     "exSv": "Hon säger att hon inte är långsint, men hon glömmer ingenting."
+     "ex": "Está ___, se le nota.",
+     "svar": "mintiendo",
+     "exSv": "Han ljuger, det märks.",
+     "x": [
+      "discutiendo",
+      "aprobando"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "desahogarse",
-   "sv": "lätta sitt hjärta, ösa ur sig",
-   "ton": "Neutral",
-   "reg": "'El desahogo' = lättnad.",
-   "anv": "Att prata av sig eller gråta ut för att må bättre: 'necesito desahogarme'. Ofta med en vän.",
-   "uttal": "[desaoˈɣaɾse] · de-sa-o-GAR-se",
-   "bojning": "g→gu framför e: me desahogo; me desahogué; que me desahogue.",
-   "ex": "Llámame si necesitas ___.",
-   "svar": "desahogarte",
-   "exSv": "Ring mig om du behöver lätta ditt hjärta.",
+   "es": "sincero",
+   "sv": "ärlig, uppriktig",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Ser sincero = vara uppriktig. Si te soy sincero... = om jag ska vara ärlig... Honesto används mer om heder och pengar.",
+   "uttal": "[sinˈθeɾo] · sin-CE-ro (z och mjukt c som engelskt th)",
+   "bojning": "Adjektiv: sincero, sincera, sinceros, sinceras.",
+   "ex": "Mi hermano es muy ___.",
+   "svar": "sincero",
+   "exSv": "Min bror är väldigt ärlig.",
+   "x": [
+    "flojo",
+    "mimado"
+   ],
    "acc": [
-    "desahogarte",
-    "desahogarse"
+    "sincero"
    ],
    "prov": [
     {
-     "sit": "Du behöver prata av dig.",
+     "sit": "Säg på spanska: ”Jag vill ha ett ärligt svar.”",
      "opts": [
-      "Necesito desahogarme.",
-      "Necesito desahogar.",
-      "Necesito desahogarse yo."
+      "Quiero una respuesta sincera.",
+      "Quiero una respuesta sinceras.",
+      "Quiero una respuesta mimada."
      ],
      "ratt": 0,
-     "why": "Eget pronomen."
+     "why": "sincero = ärlig, uppriktig. Rätt form är «sincera» (singular)."
     },
     {
-     "sit": "Du pratade ut med en vän.",
+     "sit": "Säg på spanska: ”Ana är alltid ärlig mot mig.”",
      "opts": [
-      "Me desahogué con una amiga.",
-      "Me desahogé con una amiga.",
-      "Me desahogué a una amiga."
+      "Ana siempre es sincera conmigo.",
+      "Ana siempre es sinceras conmigo.",
+      "Ana siempre es cabezota conmigo."
      ],
      "ratt": 0,
-     "why": "Preteritum: desahogué."
+     "why": "sincero = ärlig, uppriktig. Rätt form är «sincera» (singular)."
     },
     {
-     "sit": "Ring om du behöver.",
+     "sit": "Säg på spanska: ”Mina vänner är ärliga även om det gör ont.”",
      "opts": [
-      "Llámame si necesitas desahogarte.",
-      "Llámame si necesites desahogarte.",
-      "Llámeme si necesitas desahogarte (du)."
+      "Mis amigos son sinceros, aunque duela.",
+      "Mis amigos son sincero, aunque duela.",
+      "Mis amigos son ruidosos, aunque duela."
      ],
      "ratt": 0,
-     "why": "Si + indikativ."
+     "why": "sincero = ärlig, uppriktig. Rätt form är «sinceros» (plural)."
     },
     {
-     "sit": "Hon grät för att få ur sig det.",
+     "sit": "Säg på spanska: ”Pablo var inte ärlig mot sin flickvän.”",
      "opts": [
-      "Lloró para desahogarse.",
-      "Lloró por desahogarse.",
-      "Lloró para desahogarla."
+      "Pablo no fue sincero con su novia.",
+      "Pablo no fue sinceros con su novia.",
+      "Pablo no fue ruidoso con su novia."
      ],
      "ratt": 0,
-     "why": "Para = syfte."
+     "why": "sincero = ärlig, uppriktig. Rätt form är «sincero» (singular)."
     },
     {
-     "sit": "Det var en lättnad.",
+     "sit": "Säg på spanska: ”Din mamma är snäll och ärlig.”",
      "opts": [
-      "Fue un desahogo.",
-      "Fue una desahoga.",
-      "Estuvo un desahogo."
+      "Tu madre es amable y sincera.",
+      "Tu madre es amable y sinceros.",
+      "Tu madre es amable y mimada."
      ],
      "ratt": 0,
-     "why": "El desahogo."
+     "why": "sincero = ärlig, uppriktig. Rätt form är «sincera» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Necesitaba ___ con alguien.",
-     "svar": "desahogarme",
-     "exSv": "Jag behövde lätta mitt hjärta för någon."
+     "ex": "Ana siempre es ___ conmigo.",
+     "svar": "sincera",
+     "exSv": "Ana är alltid ärlig mot mig.",
+     "x": [
+      "cabezota",
+      "ruidosa"
+     ]
     },
     {
-     "ex": "Llora, que te vas a ___.",
-     "svar": "desahogar",
-     "exSv": "Gråt, då lättar det."
+     "ex": "Me dio un consejo ___.",
+     "svar": "sincero",
+     "exSv": "Han gav mig ett uppriktigt råd.",
+     "x": [
+      "ruidoso",
+      "mimado"
+     ]
     },
     {
-     "ex": "Hablar con mi hermana me ayuda a ___.",
-     "svar": "desahogarme",
-     "exSv": "Att prata med min syster hjälper mig att lätta mitt hjärta."
+     "ex": "Los niños son muy ___.",
+     "svar": "sinceros",
+     "exSv": "Barn är väldigt ärliga.",
+     "x": [
+      "cabezotas",
+      "ruidosos"
+     ]
     },
     {
-     "ex": "Se ___ llorando toda la tarde.",
-     "svar": "desahogó",
-     "exSv": "Hon lättade på trycket genom att gråta hela eftermiddagen."
+     "ex": "Quiero una respuesta ___.",
+     "svar": "sincera",
+     "exSv": "Jag vill ha ett ärligt svar.",
+     "x": [
+      "mimada",
+      "cabezota"
+     ]
     },
     {
-     "ex": "Escribir un diario sirve para ___.",
-     "svar": "desahogarse",
-     "exSv": "Att skriva dagbok hjälper en att få ur sig saker."
+     "ex": "Sus disculpas no eran ___.",
+     "svar": "sinceras",
+     "exSv": "Hennes ursäkter var inte uppriktiga.",
+     "x": [
+      "flojas",
+      "mimadas"
+     ]
     },
     {
-     "ex": "Ven, ___ conmigo, te escucho.",
-     "svar": "desahógate",
-     "exSv": "Kom, berätta allt för mig, jag lyssnar."
+     "ex": "Pablo no fue ___ con su novia.",
+     "svar": "sincero",
+     "exSv": "Pablo var inte ärlig mot sin flickvän.",
+     "x": [
+      "ruidoso",
+      "flojo"
+     ]
     },
     {
-     "ex": "Después de ___ me sentí mucho mejor.",
-     "svar": "desahogarme",
-     "exSv": "Efter att ha fått ur mig allt kände jag mig mycket bättre."
+     "ex": "Mis amigos son ___, aunque duela.",
+     "svar": "sinceros",
+     "exSv": "Mina vänner är ärliga även om det gör ont.",
+     "x": [
+      "ruidosos",
+      "listos"
+     ]
     },
     {
-     "ex": "Necesito correr para ___.",
-     "svar": "desahogarme",
-     "exSv": "Jag måste springa för att få utlopp för det."
+     "ex": "Fue un abrazo ___.",
+     "svar": "sincero",
+     "exSv": "Det var en uppriktig kram.",
+     "x": [
+      "cabezota",
+      "ruidoso"
+     ]
     },
     {
-     "ex": "Mi amigo se ___ conmigo por teléfono.",
-     "svar": "desahoga",
-     "exSv": "Min kompis lättar sitt hjärta för mig i telefon."
+     "ex": "Tu madre es amable y ___.",
+     "svar": "sincera",
+     "exSv": "Din mamma är snäll och ärlig.",
+     "x": [
+      "mimada",
+      "lista"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "dar el brazo a torcer",
-   "sv": "ge med sig, erkänna sig besegrad",
-   "ton": "Neutral",
-   "reg": "Oftast negerat: 'no da su brazo a torcer'.",
-   "anv": "Att ge efter i en diskussion: 'es muy cabezota, nunca da su brazo a torcer'. Används oftast med 'no'.",
-   "uttal": "[ˈdaɾ el ˈβɾaθo a toɾˈθeɾ] · DAR el BRA-tho a tor-THER",
-   "bojning": "Dar: doy, das, da; di, dio. Possessiv kan bytas: su/mi brazo.",
-   "ex": "Es tan cabezota que nunca da su brazo a ___.",
-   "svar": "torcer",
-   "exSv": "Han är så envis att han aldrig ger med sig.",
+   "es": "perdonar",
+   "sv": "förlåta",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Att förlåta. Perdona = ursäkta, till någon du säger tú till.",
+   "uttal": "[peɾðoˈnaɾ] · per-do-NAR",
+   "bojning": "Presens: perdono, perdonas, perdona, perdonamos, perdonáis, perdonan. Preteritum: perdoné, perdonaste, perdonó, perdonamos, perdonasteis, perdonaron. Particip: perdonado. Konjunktiv: que perdone.",
+   "ex": "¿Me ___?",
+   "svar": "perdonas",
+   "exSv": "Förlåter du mig?",
+   "x": [
+    "mides",
+    "averiguas"
+   ],
    "acc": [
-    "torcer",
-    "dar el brazo a torcer"
+    "perdonas"
    ],
    "prov": [
     {
-     "sit": "Han ger aldrig med sig.",
+     "sit": "Säg på spanska: ”Förlåt att jag kommer sent.”",
      "opts": [
-      "Nunca da su brazo a torcer.",
-      "Nunca da su brazo para torcer.",
-      "Nunca da su brazo a torcido."
+      "Perdona que llegue tarde.",
+      "Perdono que llegue tarde.",
+      "Monta que llegue tarde."
      ],
      "ratt": 0,
-     "why": "A torcer."
+     "why": "perdonar = förlåta. Rätt form är «perdona» (presens, él/ella)."
     },
     {
-     "sit": "Till slut gav du med dig.",
+     "sit": "Säg på spanska: ”Det är svårt att förlåta en lögn.”",
      "opts": [
-      "Al final di mi brazo a torcer.",
-      "Al final dí mi brazo a torcer.",
-      "Al final di su brazo a torcer (jag)."
+      "Es difícil perdonar una mentira.",
+      "Es difícil perdona una mentira.",
+      "Es difícil convivir una mentira."
      ],
      "ratt": 0,
-     "why": "Di; mi."
+     "why": "perdonar = förlåta. Rätt form är «perdonar» (infinitiv)."
     },
     {
-     "sit": "Hon vägrar ge med sig.",
+     "sit": "Säg på spanska: ”Förlåter du mig?”",
      "opts": [
-      "No quiere dar su brazo a torcer.",
-      "No quiere dar sus brazos a torcer.",
-      "No quiere dar su brazo a torcer se."
+      "¿Me perdonas?",
+      "¿Me perdonan?",
+      "¿Me mides?"
      ],
      "ratt": 0,
-     "why": "Singular brazo."
+     "why": "perdonar = förlåta. Rätt form är «perdonas» (presens, tú)."
     },
     {
-     "sit": "Ni gav båda med er och blev sams.",
+     "sit": "Säg på spanska: ”Mormor förlåter alltid.”",
      "opts": [
-      "Los dos dimos nuestro brazo a torcer.",
-      "Los dos dimos nuestros brazo a torcer.",
-      "Los dos dieron nuestro brazo a torcer."
+      "Mi abuela perdona siempre.",
+      "Mi abuela perdonáis siempre.",
+      "Mi abuela repasa siempre."
      ],
      "ratt": 0,
-     "why": "Vi: dimos."
+     "why": "perdonar = förlåta. Rätt form är «perdona» (presens, él/ella)."
     },
     {
-     "sit": "Om det inte vore för henne hade du inte gett med dig.",
+     "sit": "Säg på spanska: ”Jag hoppas att du förlåter mig.”",
      "opts": [
-      "De no ser por ella, no habría dado mi brazo a torcer.",
-      "De no ser por ella, no habría dado mi brazo para torcer.",
-      "De no ser ella, no habría dado mi brazo a torcer."
+      "Espero que me perdones.",
+      "Espero que me perdone.",
+      "Espero que me apruebes."
      ],
      "ratt": 0,
-     "why": "De no ser por."
+     "why": "perdonar = förlåta. Rätt form är «perdones» (konjunktiv, tú)."
     }
    ],
    "exempel": [
     {
-     "ex": "Al final di mi ___ a torcer y fuimos a la playa.",
-     "svar": "brazo",
-     "exSv": "Till slut gav jag med mig och vi åkte till stranden."
+     "ex": "Te ___, pero no lo olvido.",
+     "svar": "perdono",
+     "exSv": "Jag förlåter dig, men jag glömmer det inte.",
+     "x": [
+      "monto",
+      "opino"
+     ]
     },
     {
-     "ex": "Ninguno de los dos quiere ___ su brazo a torcer.",
-     "svar": "dar",
-     "exSv": "Ingen av dem vill ge med sig."
+     "ex": "Es difícil ___ una mentira.",
+     "svar": "perdonar",
+     "exSv": "Det är svårt att förlåta en lögn.",
+     "x": [
+      "convivir",
+      "suspender"
+     ]
     },
     {
-     "ex": "Mi padre nunca ___ su brazo a torcer.",
-     "svar": "da",
-     "exSv": "Pappa ger sig aldrig."
+     "ex": "Ella me ha ___.",
+     "svar": "perdonado",
+     "exSv": "Hon har förlåtit mig.",
+     "x": [
+      "reído",
+      "flipado"
+     ]
     },
     {
-     "ex": "Al final ___ mi brazo a torcer y fuimos a casa de su madre.",
-     "svar": "di",
-     "exSv": "Till slut gav jag med mig och vi åkte hem till hennes mamma."
+     "ex": "Al final lo ___.",
+     "svar": "perdoné",
+     "exSv": "Till slut förlät jag honom.",
+     "x": [
+      "medí",
+      "crecí"
+     ]
     },
     {
-     "ex": "No pienso dar mi brazo a ___.",
-     "svar": "torcer",
-     "exSv": "Jag tänker inte ge mig."
+     "ex": "Mi abuela ___ siempre.",
+     "svar": "perdona",
+     "exSv": "Mormor förlåter alltid.",
+     "x": [
+      "repasa",
+      "opina"
+     ]
     },
     {
-     "ex": "Después de horas de discusión, ___ su brazo a torcer.",
-     "svar": "dio",
-     "exSv": "Efter flera timmars diskussion gav han med sig."
+     "ex": "___ que llegue tarde.",
+     "svar": "Perdona",
+     "exSv": "Förlåt att jag kommer sent.",
+     "x": [
+      "Monta",
+      "Miente"
+     ]
     },
     {
-     "ex": "Es muy orgullosa y no da su ___ a torcer.",
-     "svar": "brazo",
-     "exSv": "Hon är väldigt stolt och ger sig inte."
+     "ex": "Nunca me ___.",
+     "svar": "perdonaron",
+     "exSv": "De förlät mig aldrig.",
+     "x": [
+      "averiguaron",
+      "mintieron"
+     ]
     },
     {
-     "ex": "A veces hay que ___ el brazo a torcer.",
-     "svar": "dar",
-     "exSv": "Ibland måste man ge med sig."
+     "ex": "Espero que me ___.",
+     "svar": "perdones",
+     "exSv": "Jag hoppas att du förlåter mig.",
+     "x": [
+      "apruebes",
+      "flipes"
+     ]
     },
     {
-     "ex": "El sindicato no ___ su brazo a torcer.",
-     "svar": "dio",
-     "exSv": "Facket gav inte med sig."
+     "ex": "No se lo ___ nunca.",
+     "svar": "perdonaré",
+     "exSv": "Jag kommer aldrig att förlåta honom för det.",
+     "x": [
+      "conviviré",
+      "montaré"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "comprensivo",
-   "sv": "förstående",
+   "es": "la confianza",
+   "sv": "förtroende, tillit",
    "ton": "Positiv",
-   "reg": "OBS: 'comprensivo' = förstående; 'comprensible' = begriplig.",
-   "anv": "Om någon som visar förståelse och tålamod: 'mi jefa es muy comprensiva'. Förväxla inte med comprensible (begriplig).",
-   "uttal": "[kompɾenˈsiβo] · kom-pren-SI-bo",
-   "bojning": "Adjektiv: comprensivo, comprensiva, comprensivos, comprensivas.",
-   "ex": "Gracias por ser tan ___ conmigo.",
-   "svar": "comprensivo",
-   "exSv": "Tack för att du är så förstående mot mig.",
+   "reg": "",
+   "anv": "Tener confianza en alguien = ha förtroende för någon. De confianza = pålitlig. Verbet är confiar.",
+   "uttal": "[la konˈfjanθa] · la con-FIAN-za (z och mjukt c som engelskt th)",
+   "bojning": "Substantiv, femininum: la confianza, las confianzas.",
+   "ex": "Perdí la ___ en él.",
+   "svar": "confianza",
+   "exSv": "Jag förlorade förtroendet för honom.",
+   "x": [
+    "resaca",
+    "asignatura"
+   ],
    "acc": [
-    "comprensivo"
+    "confianza"
    ],
    "prov": [
     {
-     "sit": "Chefen är förstående.",
+     "sit": "Säg på spanska: ”Han är en pålitlig vän.”",
      "opts": [
-      "Mi jefa es muy comprensiva.",
-      "Mi jefa es muy comprensible.",
-      "Mi jefa está muy comprensiva."
+      "Es un amigo de confianza.",
+      "Es un amigo de confianzas.",
+      "Es un amigo de culpa."
      ],
      "ratt": 0,
-     "why": "Comprensiva = förstående."
+     "why": "la confianza = förtroende, tillit. Rätt form är «confianza» (singular)."
     },
     {
-     "sit": "Tack för att du är förstående.",
+     "sit": "Säg på spanska: ”Jag saknar självförtroende.”",
      "opts": [
-      "Gracias por ser tan comprensivo.",
-      "Gracias por estar tan comprensible.",
-      "Gracias para ser tan comprensivo."
+      "Me falta confianza en mí mismo.",
+      "Me falta confianzas en mí mismo.",
+      "Me falta copa en mí mismo."
      ],
      "ratt": 0,
-     "why": "Ser; por."
+     "why": "la confianza = förtroende, tillit. Rätt form är «confianza» (singular)."
     },
     {
-     "sit": "Det är begripligt att du är arg.",
+     "sit": "Säg på spanska: ”Jag förlorade förtroendet för honom.”",
      "opts": [
-      "Es comprensible que estés enfadado.",
-      "Es comprensivo que estés enfadado.",
-      "Es comprensible que estás enfadado."
+      "Perdí la confianza en él.",
+      "Perdí la confianzas en él.",
+      "Perdí la resaca en él."
      ],
      "ratt": 0,
-     "why": "Comprensible = begripligt; + subjunktiv."
+     "why": "la confianza = förtroende, tillit. Rätt form är «confianza» (singular)."
     },
     {
-     "sit": "Svärföräldrarna var förstående.",
+     "sit": "Säg på spanska: ”Tack för ditt förtroende.”",
      "opts": [
-      "Mis suegros fueron muy comprensivos.",
-      "Mis suegros fueron muy comprensivo.",
-      "Mis suegros fueron muy comprensibles."
+      "Gracias por tu confianza.",
+      "Gracias por tu confianzas.",
+      "Gracias por tu resaca."
      ],
      "ratt": 0,
-     "why": "Plural."
+     "why": "la confianza = förtroende, tillit. Rätt form är «confianza» (singular)."
     },
     {
-     "sit": "Hon var förstående när du var sjuk.",
+     "sit": "Säg på spanska: ”Jag känner en pålitlig mekaniker.”",
      "opts": [
-      "Fue comprensiva cuando estuve pachucho.",
-      "Fue comprensiva cuando estuve pachucha (du man).",
-      "Fue comprensible cuando estuve pachucho."
+      "Conozco un mecánico de confianza.",
+      "Conozco un mecánico de confianzas.",
+      "Conozco un mecánico de asignatura."
      ],
      "ratt": 0,
-     "why": "Pachucho (vecka 13)."
+     "why": "la confianza = förtroende, tillit. Rätt form är «confianza» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi jefa ha sido muy ___ con lo de mi padre.",
-     "svar": "comprensiva",
-     "exSv": "Min chef har varit väldigt förstående med det om min pappa."
+     "ex": "La ___ es lo más importante.",
+     "svar": "confianza",
+     "exSv": "Tilliten är det viktigaste.",
+     "x": [
+      "culpa",
+      "herramienta"
+     ]
     },
     {
-     "ex": "Intenta ser más ___ con él.",
-     "svar": "comprensivo",
-     "exSv": "Försök vara mer förstående mot honom."
+     "ex": "Tengo mucha ___ en ti.",
+     "svar": "confianza",
+     "exSv": "Jag har stort förtroende för dig.",
+     "x": [
+      "culpa",
+      "duda"
+     ]
     },
     {
-     "ex": "Mi novia es muy ___ cuando trabajo hasta tarde.",
-     "svar": "comprensiva",
-     "exSv": "Min flickvän är väldigt förstående när jag jobbar sent."
+     "ex": "Es un amigo de ___.",
+     "svar": "confianza",
+     "exSv": "Han är en pålitlig vän.",
+     "x": [
+      "culpa",
+      "asignatura"
+     ]
     },
     {
-     "ex": "Necesito un jefe más ___.",
-     "svar": "comprensivo",
-     "exSv": "Jag behöver en mer förstående chef."
+     "ex": "Hay que recuperar la ___.",
+     "svar": "confianza",
+     "exSv": "Man måste återfå förtroendet.",
+     "x": [
+      "infancia",
+      "copa"
+     ]
     },
     {
-     "ex": "Mis padres fueron muy ___ cuando dejé la carrera.",
-     "svar": "comprensivos",
-     "exSv": "Mina föräldrar var väldigt förstående när jag hoppade av utbildningen."
+     "ex": "Me falta ___ en mí mismo.",
+     "svar": "confianza",
+     "exSv": "Jag saknar självförtroende.",
+     "x": [
+      "copa",
+      "herramienta"
+     ]
     },
     {
-     "ex": "Gracias por ser tan ___, de verdad.",
-     "svar": "comprensiva",
-     "exSv": "Tack för att du är så förstående, verkligen."
+     "ex": "Gracias por tu ___.",
+     "svar": "confianza",
+     "exSv": "Tack för ditt förtroende.",
+     "x": [
+      "resaca",
+      "copa"
+     ]
     },
     {
-     "ex": "El médico fue muy ___ con mi madre.",
-     "svar": "comprensivo",
-     "exSv": "Läkaren var väldigt förstående mot min mamma."
+     "ex": "Con ella tengo mucha ___.",
+     "svar": "confianza",
+     "exSv": "Henne står jag väldigt nära.",
+     "x": [
+      "resaca",
+      "culpa"
+     ]
     },
     {
-     "ex": "Intenta ser ___, está pasando un mal momento.",
-     "svar": "comprensivo",
-     "exSv": "Försök vara förstående, han har det tungt just nu."
+     "ex": "Sin ___ no hay relación.",
+     "svar": "confianza",
+     "exSv": "Utan tillit finns ingen relation.",
+     "x": [
+      "infancia",
+      "herramienta"
+     ]
     },
     {
-     "ex": "Las profesoras de mi hijo son muy ___.",
-     "svar": "comprensivas",
-     "exSv": "Min sons lärare är väldigt förstående."
+     "ex": "Conozco un mecánico de ___.",
+     "svar": "confianza",
+     "exSv": "Jag känner en pålitlig mekaniker.",
+     "x": [
+      "asignatura",
+      "culpa"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "estar hecho polvo",
-   "sv": "vara helt slut (fysiskt eller psykiskt)",
-   "ton": "Vardaglig",
-   "reg": "Bokstavligt 'vara gjord till damm'.",
-   "anv": "Att vara utmattad eller nedbruten: 'estoy hecha polvo después del viaje'; 'la ruptura lo dejó hecho polvo'.",
-   "uttal": "[esˈtaɾ ˈetʃo ˈpolβo] · es-TAR E-tjo POL-bo",
-   "bojning": "Hecho kongruerar: hecho, hecha, hechos, hechas polvo.",
-   "ex": "Después del viaje estoy hecha ___.",
-   "svar": "polvo",
-   "exSv": "Efter resan är jag helt slut.",
+   "es": "reconciliarse",
+   "sv": "försonas, bli sams",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Reconciliarse con alguien = bli sams med någon. Vardagligt säger man också hacer las paces.",
+   "uttal": "[rekonθiˈljaɾse] · re-con-ci-LIAR-se (z och mjukt c som engelskt th)",
+   "bojning": "Presens: me reconcilio, te reconcilias, se reconcilia, nos reconciliamos, os reconciliáis, se reconcilian. Preteritum: me reconcilié, te reconciliaste, se reconcilió, nos reconciliamos, os reconciliasteis, se reconciliaron. Particip: reconciliado. Konjunktiv: que me reconcilie.",
+   "ex": "Quiero ___ con mi hermano.",
+   "svar": "reconciliarme",
+   "exSv": "Jag vill bli sams med min bror.",
+   "x": [
+    "imaginarme",
+    "parecerme"
+   ],
    "acc": [
-    "polvo",
-    "estar hecho polvo"
+    "reconciliarme"
    ],
    "prov": [
     {
-     "sit": "Hon är helt slut.",
+     "sit": "Säg på spanska: ”Jag blir snabbt sams med henne.”",
      "opts": [
-      "Está hecha polvo.",
-      "Está hecho polvo (hon).",
-      "Es hecha polvo."
+      "Me reconcilio rápido con ella.",
+      "Te reconcilias rápido con ella.",
+      "Me apaño rápido con ella."
      ],
      "ratt": 0,
-     "why": "Hecha; estar."
+     "why": "reconciliarse = försonas, bli sams. Rätt form är «me reconcilio» (presens, yo)."
     },
     {
-     "sit": "Uppbrottet förstörde honom.",
+     "sit": "Säg på spanska: ”I går blev vi sams.”",
      "opts": [
-      "La ruptura lo dejó hecho polvo.",
-      "La ruptura lo dejó hecha polvo.",
-      "La ruptura le dejó hecho polvos."
+      "Ayer nos reconciliamos.",
+      "Ayer te reconcilias.",
+      "Ayer nos esforzamos."
      ],
      "ratt": 0,
-     "why": "Kongruens; singular polvo."
+     "why": "reconciliarse = försonas, bli sams. Rätt form är «nos reconciliamos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Ni är helt slut efter festen.",
+     "sit": "Säg på spanska: ”De försonades efter flera år.”",
      "opts": [
-      "Estamos hechos polvo después de la fiesta.",
-      "Estamos hecho polvo después de la fiesta.",
-      "Somos hechos polvo después de la fiesta."
+      "Se reconciliaron después de años.",
+      "Me reconcilié después de años.",
+      "Se imaginaron después de años."
      ],
      "ratt": 0,
-     "why": "Plural."
+     "why": "reconciliarse = försonas, bli sams. Rätt form är «se reconciliaron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "Du är slut efter att ha jobbat övertid.",
+     "sit": "Säg på spanska: ”Det är aldrig för sent att bli sams.”",
      "opts": [
-      "Estoy hecho polvo de echar horas.",
-      "Estoy hecho polvo de echar hora.",
-      "Estoy hecho polvo por echo horas."
+      "Nunca es tarde para reconciliarse.",
+      "Nunca es tarde para me reconcilio.",
+      "Nunca es tarde para colarse."
      ],
      "ratt": 0,
-     "why": "Echar horas (vecka 12)."
+     "why": "reconciliarse = försonas, bli sams. Rätt form är «reconciliarse» (infinitiv)."
     },
     {
-     "sit": "Han var slut och lättade sitt hjärta.",
+     "sit": "Säg på spanska: ”Mina föräldrar blir alltid sams innan de somnar.”",
      "opts": [
-      "Estaba hecho polvo y se desahogó conmigo.",
-      "Estaba hecho polvo y se desahogó a mí.",
-      "Era hecho polvo y se desahogó conmigo."
+      "Mis padres siempre se reconcilian antes de dormir.",
+      "Mis padres siempre te reconcilias antes de dormir.",
+      "Mis padres siempre se apañan antes de dormir."
      ],
      "ratt": 0,
-     "why": "Conmigo."
+     "why": "reconciliarse = försonas, bli sams. Rätt form är «se reconcilian» (presens, ellos/ellas)."
     }
    ],
    "exempel": [
     {
-     "ex": "Después del partido estoy hecho ___.",
-     "svar": "polvo",
-     "exSv": "Efter matchen är jag helt slut."
+     "ex": "Ayer ___.",
+     "svar": "nos reconciliamos",
+     "exSv": "I går blev vi sams.",
+     "x": [
+      "nos esforzamos",
+      "nos estropeamos"
+     ]
     },
     {
-     "ex": "La mudanza nos ha dejado ___ polvo.",
-     "svar": "hechos",
-     "exSv": "Flytten har gjort oss helt slutkörda."
+     "ex": "¿Os habéis ___?",
+     "svar": "reconciliado",
+     "exSv": "Har ni blivit sams?",
+     "x": [
+      "acordado",
+      "divertido"
+     ]
     },
     {
-     "ex": "Después de la mudanza estoy hecho ___.",
-     "svar": "polvo",
-     "exSv": "Efter flytten är jag helt slut."
+     "ex": "Mis padres siempre ___ antes de dormir.",
+     "svar": "se reconcilian",
+     "exSv": "Mina föräldrar blir alltid sams innan de somnar.",
+     "x": [
+      "se apañan",
+      "se estropean"
+     ]
     },
     {
-     "ex": "Mi madre está hecha ___ con tanto trabajo.",
-     "svar": "polvo",
-     "exSv": "Mamma är helt slutkörd av allt jobb."
+     "ex": "___ con su padre.",
+     "svar": "Se reconcilió",
+     "exSv": "Hon försonades med sin pappa.",
+     "x": [
+      "Se pareció",
+      "Se estropeó"
+     ]
     },
     {
-     "ex": "Volví del gimnasio ___ polvo.",
-     "svar": "hecho",
-     "exSv": "Jag kom hem från gymmet helt slut."
+     "ex": "Nunca es tarde para ___.",
+     "svar": "reconciliarse",
+     "exSv": "Det är aldrig för sent att bli sams.",
+     "x": [
+      "colarse",
+      "imaginarse"
+     ]
     },
     {
-     "ex": "Estamos hechos ___, nos vamos a dormir.",
-     "svar": "polvo",
-     "exSv": "Vi är helt slut, vi går och lägger oss."
+     "ex": "___ rápido con ella.",
+     "svar": "Me reconcilio",
+     "exSv": "Jag blir snabbt sams med henne.",
+     "x": [
+      "Me apaño",
+      "Me imagino"
+     ]
     },
     {
-     "ex": "La ruptura la dejó hecha ___.",
-     "svar": "polvo",
-     "exSv": "Uppbrottet gjorde henne helt förkrossad."
+     "ex": "Si ___ con él, invítalo.",
+     "svar": "te reconcilias",
+     "exSv": "Om du blir sams med honom, bjud in honom.",
+     "x": [
+      "te diviertes",
+      "te estropeas"
+     ]
     },
     {
-     "ex": "Este sofá está hecho ___, hay que cambiarlo.",
-     "svar": "polvo",
-     "exSv": "Den här soffan är helt sliten, den måste bytas."
+     "ex": "___ después de años.",
+     "svar": "Se reconciliaron",
+     "exSv": "De försonades efter flera år.",
+     "x": [
+      "Se imaginaron",
+      "Se parecieron"
+     ]
     },
     {
-     "ex": "Después del vuelo de doce horas, ___ hecha polvo.",
-     "svar": "estoy",
-     "exSv": "Efter tolv timmars flygning är jag helt slut."
+     "ex": "Espero que ___.",
+     "svar": "se reconcilien",
+     "exSv": "Jag hoppas att de blir sams.",
+     "x": [
+      "se rían",
+      "se acuerden"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "pese a",
-   "sv": "trots",
-   "ex": "___ todo, sigo confiando en ella.",
-   "svar": "Pese a",
-   "exSv": "Trots allt litar jag fortfarande på henne.",
+   "es": "sino",
+   "sv": "utan",
+   "ex": "No es sueco, ___ noruego.",
+   "svar": "sino",
+   "exSv": "Han är inte svensk utan norsk.",
    "acc": [
-    "pese a"
+    "sino"
    ]
   },
   {
-   "es": "de no ser por",
-   "sv": "om det inte vore för",
-   "ex": "___ ti, me habría rendido.",
-   "svar": "De no ser por",
-   "exSv": "Om det inte vore för dig hade jag gett upp.",
+   "es": "enseguida",
+   "sv": "genast, strax",
+   "ex": "Espera, vuelvo ___.",
+   "svar": "enseguida",
+   "exSv": "Vänta, jag kommer strax tillbaka.",
    "acc": [
-    "de no ser por"
+    "enseguida"
    ]
   },
   {
-   "es": "lo cual",
-   "sv": "vilket",
-   "ex": "No me llamó, ___ me dolió bastante.",
-   "svar": "lo cual",
-   "exSv": "Hon ringde inte, vilket sårade mig ganska mycket.",
+   "es": "casi",
+   "sv": "nästan",
+   "ex": "___ pierdo el tren.",
+   "svar": "Casi",
+   "exSv": "Jag höll nästan på att missa tåget.",
    "acc": [
-    "lo cual"
+    "casi"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Kommentaren sårade dig.",
+   "sit": "Säg på spanska: ”Min bror är väldigt ärlig.”",
    "opts": [
-    "Me sentí dolido.",
-    "Me sentí comprensivo.",
-    "Me sentí rencoroso de dolor.",
-    "Me sentí hecho quicio."
+    "Mi hermano es muy sincero.",
+    "Mi hermano es muy sinceras.",
+    "Mi hermano es muy flojo.",
+    "Mi hermano es muy sinceros."
    ],
    "ratt": 0,
-   "why": "Sårad = dolido."
+   "why": "sincero = ärlig, uppriktig. Rätt form är «sincero» (singular)."
   },
   {
-   "sit": "Ljudet gör dig galen.",
+   "sit": "Säg på spanska: ”Barn är väldigt ärliga.”",
    "opts": [
-    "Me saca de quicio.",
-    "Me saca de polvo.",
-    "Me saca de brazo.",
-    "Me desahoga de quicio."
+    "Los niños son muy sinceros.",
+    "Los niños son muy sincero.",
+    "Los niños son muy cabezotas.",
+    "Los niños son muy sincera."
    ],
    "ratt": 0,
-   "why": "Göra tokig = sacar de quicio."
+   "why": "sincero = ärlig, uppriktig. Rätt form är «sinceros» (plural)."
   },
   {
-   "sit": "Han glömmer aldrig en oförrätt.",
+   "sit": "Säg på spanska: ”Grannarna håller på att gräla.”",
    "opts": [
-    "Es rencoroso.",
-    "Es comprensivo.",
-    "Es dolido.",
-    "Es hecho polvo."
+    "Los vecinos están discutiendo.",
+    "Los vecinos están discutido.",
+    "Los vecinos están conviviendo.",
+    "Los vecinos están discutir."
    ],
    "ratt": 0,
-   "why": "Långsint = rencoroso."
+   "why": "discutir = bråka, gräla. Rätt form är «discutiendo» (gerundium)."
   },
   {
-   "sit": "Du behöver prata av dig.",
+   "sit": "Säg på spanska: ”Jag förlåter dig, men jag glömmer det inte.”",
    "opts": [
-    "Necesito desahogarme.",
-    "Necesito sacarme de quicio.",
-    "Necesito dar el brazo.",
-    "Necesito rencorarme."
+    "Te perdono, pero no lo olvido.",
+    "Te perdonas, pero no lo olvido.",
+    "Te monto, pero no lo olvido.",
+    "Te perdonáis, pero no lo olvido."
    ],
    "ratt": 0,
-   "why": "Lätta hjärtat = desahogarse."
+   "why": "perdonar = förlåta. Rätt form är «perdono» (presens, yo)."
   },
   {
-   "sit": "Hon ger sig aldrig i en diskussion.",
+   "sit": "Säg på spanska: ”Mina föräldrar grälar om allt.”",
    "opts": [
-    "No da su brazo a torcer.",
-    "No da su quicio a torcer.",
-    "No da su polvo a torcer.",
-    "No da su brazo a torcido."
+    "Mis padres discuten por todo.",
+    "Mis padres discutimos por todo.",
+    "Mis padres repasan por todo.",
+    "Mis padres discuto por todo."
    ],
    "ratt": 0,
-   "why": "Dar el brazo a torcer."
+   "why": "discutir = bråka, gräla. Rätt form är «discuten» (presens, ellos/ellas)."
   },
   {
-   "sit": "Din vän visar mycket förståelse.",
+   "sit": "Säg på spanska: ”Har ni blivit sams?”",
    "opts": [
-    "Es muy comprensiva.",
-    "Es muy comprensible.",
-    "Es muy rencorosa.",
-    "Es muy dolida."
+    "¿Os habéis reconciliado?",
+    "¿Os habéis reconciliarse?",
+    "¿Os habéis acordado?",
+    "¿Os habéis reconciliando?"
    ],
    "ratt": 0,
-   "why": "Förstående = comprensivo."
+   "why": "reconciliarse = försonas, bli sams. Rätt form är «reconciliado» (particip)."
   },
   {
-   "sit": "Efter veckan är du helt slut.",
+   "sit": "Säg på spanska: ”Jag ljuger aldrig för dig.”",
    "opts": [
-    "Estoy hecho polvo.",
-    "Estoy hecho quicio.",
-    "Estoy dolido de polvo.",
-    "Soy hecho polvo."
+    "Yo nunca te miento.",
+    "Yo nunca te mientes.",
+    "Yo nunca te repaso.",
+    "Yo nunca te mentimos."
    ],
    "ratt": 0,
-   "why": "Vara slut = estar hecho polvo."
+   "why": "mentir = ljuga. Rätt form är «miento» (presens, yo)."
   },
   {
-   "sit": "Trots regnet gick ni ut.",
+   "sit": "Säg på spanska: ”Hon har förlåtit mig.”",
    "opts": [
-    "Pese a la lluvia, salimos.",
-    "De no ser por la lluvia, salimos.",
-    "Lo cual la lluvia, salimos.",
-    "Pese la lluvia, salimos."
+    "Ella me ha perdonado.",
+    "Ella me ha perdonar.",
+    "Ella me ha reído.",
+    "Ella me ha perdonando."
    ],
    "ratt": 0,
-   "why": "Pese a = trots."
+   "why": "perdonar = förlåta. Rätt form är «perdonado» (particip)."
   },
   {
-   "sit": "Om det inte vore för dig hade du gett upp.",
+   "sit": "Säg på spanska: ”Jag har stort förtroende för dig.”",
    "opts": [
-    "De no ser por ti, me habría rendido.",
-    "Pese a ti, me habría rendido.",
-    "Lo cual ti, me habría rendido.",
-    "De no ser para ti, me habría rendido."
+    "Tengo mucha confianza en ti.",
+    "Tengo mucha confianzas en ti.",
+    "Tengo mucha culpa en ti.",
+    "Tengo mucha duda en ti."
    ],
    "ratt": 0,
-   "why": "De no ser por."
+   "why": "la confianza = förtroende, tillit. Rätt form är «confianza» (singular)."
   },
   {
-   "sit": "Han ljög, vilket gjorde dig ledsen.",
+   "sit": "Säg på spanska: ”Henne står jag väldigt nära.”",
    "opts": [
-    "Mintió, lo cual me entristeció.",
-    "Mintió, lo que cual me entristeció.",
-    "Mintió, pese a me entristeció.",
-    "Mintió, la cual me entristeció."
+    "Con ella tengo mucha confianza.",
+    "Con ella tengo mucha confianzas.",
+    "Con ella tengo mucha resaca.",
+    "Con ella tengo mucha culpa."
    ],
    "ratt": 0,
-   "why": "Lo cual syftar på hela satsen."
+   "why": "la confianza = förtroende, tillit. Rätt form är «confianza» (singular)."
   }
  ]
 }

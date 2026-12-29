@@ -1,965 +1,1235 @@
 {
  "vecka_start": "2027-03-01",
- "tema": "Arbete och karriär",
+ "tema": "På jobbet",
  "ord": [
   {
    "dag": 1,
    "es": "currar",
-   "sv": "jobba (slang)",
+   "sv": "jobba, knega",
    "ton": "Neutral, vardaglig",
-   "reg": "Supervanligt i Spanien; 'el curro' = jobbet.",
-   "anv": "Vardagligt för att jobba: 'curro en una consultora'. 'El curro' = jobbet. 'Currarse algo' = lägga ner mycket jobb på något: 'te lo has currado'.",
-   "uttal": "[kuˈraɾ] · ku-RRAR (rullat r)",
-   "bojning": "Regelbundet -ar-verb: curro, curras, curráis; curré; curraba; que curre; currado.",
-   "ex": "Mañana no puedo quedar, ___ hasta las ocho.",
+   "reg": "",
+   "anv": "Vardagligt i Spanien för trabajar. Jobbet heter el curro. Undvik i formella sammanhang.",
+   "uttal": "[kuˈraɾ] · cu-RRAR",
+   "bojning": "Presens: curro, curras, curra, curramos, curráis, curran. Preteritum: curré, curraste, curró, curramos, currasteis, curraron. Particip: currado. Konjunktiv: que curre.",
+   "ex": "Hoy ___ hasta las seis.",
    "svar": "curro",
-   "exSv": "I morgon kan jag inte ses, jag jobbar till åtta.",
+   "exSv": "I dag jobbar jag till sex.",
+   "x": [
+    "quedo",
+    "remuevo"
+   ],
    "acc": [
-    "curro",
-    "currar"
+    "curro"
    ],
    "prov": [
     {
-     "sit": "Du jobbar till sent.",
+     "sit": "Säg på spanska: ”I går jobbade jag tolv timmar.”",
      "opts": [
-      "Curro hasta las ocho.",
-      "Curo hasta las ocho.",
-      "Me curro hasta las ocho."
+      "Ayer curré doce horas.",
+      "Ayer curramos doce horas.",
+      "Ayer devolví doce horas."
      ],
      "ratt": 0,
-     "why": "Currar med rr, inte reflexivt här."
+     "why": "currar = jobba, knega. Rätt form är «curré» (preteritum, yo)."
     },
     {
-     "sit": "Hon har lagt ner mycket jobb på presentationen.",
+     "sit": "Säg på spanska: ”Som student jobbade jag som servitör.”",
      "opts": [
-      "Te lo has currado mucho.",
-      "Lo has currado mucho.",
-      "Te la has currado mucho el trabajo."
+      "De estudiante curraba de camarero.",
+      "De estudiante currabas de camarero.",
+      "De estudiante contaba de camarero."
      ],
      "ratt": 0,
-     "why": "Currarse algo: te lo has currado."
+     "why": "currar = jobba, knega. Rätt form är «curraba» (imperfekt (yo) eller imperfekt (él/ella))."
     },
     {
-     "sit": "Du berättar var du jobbar.",
+     "sit": "Säg på spanska: ”Var jobbar du?”",
      "opts": [
-      "Curro en una empresa de software.",
-      "Curro a una empresa de software.",
-      "Curro de una empresa de software."
+      "¿Dónde curras?",
+      "¿Dónde curran?",
+      "¿Dónde charlas?"
      ],
      "ratt": 0,
-     "why": "Currar en."
+     "why": "currar = jobba, knega. Rätt form är «curras» (presens, tú)."
     },
     {
-     "sit": "Du jobbade hela långhelgen.",
+     "sit": "Säg på spanska: ”I augusti jobbar vi inte.”",
      "opts": [
-      "Curré todo el puente.",
-      "Curraba todo el puente una vez.",
-      "Curré toda la puente."
+      "En agosto no curramos.",
+      "En agosto no curráis.",
+      "En agosto no devolvemos."
      ],
      "ratt": 0,
-     "why": "Puente (vecka 8)."
+     "why": "currar = jobba, knega. Rätt form är «curramos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Formellt i ett mejl.",
+     "sit": "Säg på spanska: ”Vi har jobbat jättemycket.”",
      "opts": [
-      "Trabajo en el departamento de ventas.",
-      "Curro en el departamento de ventas, atentamente.",
-      "Trabajo a el departamento de ventas."
+      "Hemos currado un montón.",
+      "Hemos currar un montón.",
+      "Hemos enamorado un montón."
      ],
      "ratt": 0,
-     "why": "Formellt: trabajar."
+     "why": "currar = jobba, knega. Rätt form är «currado» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "Llevo todo el día ___, estoy muerto.",
-     "svar": "currando",
-     "exSv": "Jag har jobbat hela dagen, jag är död."
-    },
-    {
-     "ex": "¿Dónde ___ ahora?",
+     "ex": "¿Dónde ___?",
      "svar": "curras",
-     "exSv": "Var jobbar du nu?"
+     "exSv": "Var jobbar du?",
+     "x": [
+      "charlas",
+      "cuentas"
+     ]
     },
     {
-     "ex": "Mañana ___ temprano, así que me voy a dormir.",
-     "svar": "curro",
-     "exSv": "I morgon jobbar jag tidigt, så jag går och lägger mig."
-    },
-    {
-     "ex": "Mi hermano ___ en un bar de copas.",
-     "svar": "curra",
-     "exSv": "Min bror jobbar på en cocktailbar."
-    },
-    {
-     "ex": "Este finde me toca ___.",
+     "ex": "No me apetece ___ mañana.",
      "svar": "currar",
-     "exSv": "Den här helgen måste jag jobba."
+     "exSv": "Jag har ingen lust att jobba i morgon.",
+     "x": [
+      "remover",
+      "ahorrar"
+     ]
     },
     {
-     "ex": "He ___ diez horas seguidas.",
+     "ex": "Mi colega ___ en un bar.",
+     "svar": "curra",
+     "exSv": "Min kompis jobbar på en bar.",
+     "x": [
+      "devuelve",
+      "cotillea"
+     ]
+    },
+    {
+     "ex": "Ayer ___ doce horas.",
+     "svar": "curré",
+     "exSv": "I går jobbade jag tolv timmar.",
+     "x": [
+      "devolví",
+      "ahorré"
+     ]
+    },
+    {
+     "ex": "Hemos ___ un montón.",
      "svar": "currado",
-     "exSv": "Jag har jobbat tio timmar i sträck."
+     "exSv": "Vi har jobbat jättemycket.",
+     "x": [
+      "enamorado",
+      "contratado"
+     ]
     },
     {
-     "ex": "Hay que ___ mucho para pagar el alquiler.",
-     "svar": "currar",
-     "exSv": "Man måste jobba mycket för att betala hyran."
+     "ex": "Mis hermanos ___ los fines de semana.",
+     "svar": "curran",
+     "exSv": "Mina bröder jobbar på helgerna.",
+     "x": [
+      "cuentan",
+      "quedan"
+     ]
     },
     {
-     "ex": "¿Dónde ___ tu novia?",
-     "svar": "curra",
-     "exSv": "Var jobbar din flickvän?"
+     "ex": "Estoy ___, te llamo luego.",
+     "svar": "currando",
+     "exSv": "Jag jobbar, jag ringer dig sen.",
+     "x": [
+      "envolviendo",
+      "ligando"
+     ]
     },
     {
-     "ex": "Cuando era estudiante ___ de camarero en verano.",
+     "ex": "De estudiante ___ de camarero.",
      "svar": "curraba",
-     "exSv": "När jag var student jobbade jag som servitör på sommaren."
+     "exSv": "Som student jobbade jag som servitör.",
+     "x": [
+      "contaba",
+      "aplazaba"
+     ]
+    },
+    {
+     "ex": "En agosto no ___.",
+     "svar": "curramos",
+     "exSv": "I augusti jobbar vi inte.",
+     "x": [
+      "devolvemos",
+      "cuidamos"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "echar horas",
-   "sv": "jobba många timmar, lägga ner tid",
-   "ton": "Neutral, vardaglig",
-   "reg": "'Echar horas extra' = jobba övertid.",
-   "anv": "Att lägga ner många timmar på jobbet eller något annat: 'echo muchas horas en la oficina'. 'Horas extra' = övertid.",
-   "uttal": "[eˈtʃaɾ ˈoɾas] · e-TJAR O-ras",
-   "bojning": "Regelbundet -ar-verb: echo, echas; eché; echaba; que eche.",
-   "ex": "Este mes he ___ muchísimas horas.",
-   "svar": "echado",
-   "exSv": "Den här månaden har jag jobbat jättemånga timmar.",
+   "es": "el sueldo",
+   "sv": "lön",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Lönen man får varje månad. Un aumento de sueldo = löneförhöjning. Lönebeskedet heter la nómina.",
+   "uttal": "[el ˈsweldo] · el SUEL-do",
+   "bojning": "Substantiv, maskulinum: el sueldo, los sueldos.",
+   "ex": "Me han subido el ___.",
+   "svar": "sueldo",
+   "exSv": "Jag har fått höjd lön.",
+   "x": [
+    "cariño",
+    "chiste"
+   ],
    "acc": [
-    "echado",
-    "echar horas"
+    "sueldo"
    ],
    "prov": [
     {
-     "sit": "Du jobbar mycket.",
+     "sit": "Säg på spanska: ”Företaget sänkte lönerna.”",
      "opts": [
-      "Echo muchas horas en el curro.",
-      "Hecho muchas horas en el curro.",
-      "Echo muchos horas en el curro."
+      "La empresa bajó los sueldos.",
+      "La empresa bajó los sueldo.",
+      "La empresa bajó los horarios."
      ],
      "ratt": 0,
-     "why": "Echar utan h; horas femininum."
+     "why": "el sueldo = lön. Rätt form är «sueldos» (plural)."
     },
     {
-     "sit": "Du jobbade övertid.",
+     "sit": "Säg på spanska: ”Jag vill be om löneförhöjning.”",
      "opts": [
-      "Eché horas extra toda la semana.",
-      "Eché horas extras toda la semana el.",
-      "Echaba horas extra ayer una vez."
+      "Quiero pedir un aumento de sueldo.",
+      "Quiero pedir un aumento de sueldos.",
+      "Quiero pedir un aumento de chiste."
      ],
      "ratt": 0,
-     "why": "Horas extra."
+     "why": "el sueldo = lön. Rätt form är «sueldo» (singular)."
     },
     {
-     "sit": "Du ältade och lade timmar på projektet.",
+     "sit": "Säg på spanska: ”Hon har en bra lön men jobbar mycket.”",
      "opts": [
-      "Le he echado horas al proyecto.",
-      "He echado horas el proyecto.",
-      "Le he hechado horas al proyecto."
+      "Tiene un buen sueldo, pero trabaja mucho.",
+      "Tiene un buen sueldos, pero trabaja mucho.",
+      "Tiene un buen rumor, pero trabaja mucho."
      ],
      "ratt": 0,
-     "why": "Echarle horas a algo."
+     "why": "el sueldo = lön. Rätt form är «sueldo» (singular)."
     },
     {
-     "sit": "Han jobbar mycket men tjänar lite.",
+     "sit": "Säg på spanska: ”Lönerna i Sverige är högre.”",
      "opts": [
-      "Echa muchas horas, pero cobra poco.",
-      "Echa muchas horas, pero cobre poco.",
-      "Echa muchas horas, pero cobra poca."
+      "Los sueldos en Suecia son más altos.",
+      "Los sueldo en Suecia son más altos.",
+      "Los rumores en Suecia son más altos."
      ],
      "ratt": 0,
-     "why": "Indikativ; cobrar poco."
+     "why": "el sueldo = lön. Rätt form är «sueldos» (plural)."
     },
     {
-     "sit": "Du skjuter upp att jobba övertid.",
+     "sit": "Säg på spanska: ”På den lönen klarar jag mig inte månaden ut.”",
      "opts": [
-      "Aplazo lo de echar horas extra.",
-      "Aplazo lo de hechar horas extra.",
-      "Aplazo lo de echando horas extra."
+      "Con ese sueldo no llego a fin de mes.",
+      "Con ese sueldos no llego a fin de mes.",
+      "Con ese recibo no llego a fin de mes."
      ],
      "ratt": 0,
-     "why": "Aplazar (vecka 10)."
+     "why": "el sueldo = lön. Rätt form är «sueldo» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi novia ___ horas en el hospital sin parar.",
-     "svar": "echa",
-     "exSv": "Min flickvän jobbar massor av timmar på sjukhuset."
+     "ex": "¿Qué ___ ofrecen?",
+     "svar": "sueldo",
+     "exSv": "Vilken lön erbjuder de?",
+     "x": [
+      "recibo",
+      "cariño"
+     ]
     },
     {
-     "ex": "Le he echado muchas ___ a este proyecto.",
-     "svar": "horas",
-     "exSv": "Jag har lagt ner många timmar på det här projektet."
+     "ex": "Con ese ___ no llego a fin de mes.",
+     "svar": "sueldo",
+     "exSv": "På den lönen klarar jag mig inte månaden ut.",
+     "x": [
+      "recibo",
+      "horario"
+     ]
     },
     {
-     "ex": "En mi empresa todo el mundo ___ horas sin cobrarlas.",
-     "svar": "echa",
-     "exSv": "På mitt företag jobbar alla övertid utan att få betalt."
+     "ex": "Los ___ en Suecia son más altos.",
+     "svar": "sueldos",
+     "exSv": "Lönerna i Sverige är högre.",
+     "x": [
+      "rumores",
+      "cariños"
+     ]
     },
     {
-     "ex": "Le ___ horas al gimnasio para el verano.",
-     "svar": "echo",
-     "exSv": "Jag lägger ner timmar på gymmet inför sommaren."
+     "ex": "Quiero pedir un aumento de ___.",
+     "svar": "sueldo",
+     "exSv": "Jag vill be om löneförhöjning.",
+     "x": [
+      "chiste",
+      "cariño"
+     ]
     },
     {
-     "ex": "No quiero ___ horas los fines de semana.",
-     "svar": "echar",
-     "exSv": "Jag vill inte jobba massor på helgerna."
+     "ex": "Gasta todo su ___ en ropa.",
+     "svar": "sueldo",
+     "exSv": "Han gör av med hela sin lön på kläder.",
+     "x": [
+      "rumor",
+      "retraso"
+     ]
     },
     {
-     "ex": "Mi padre ___ muchas horas en la fábrica.",
-     "svar": "echaba",
-     "exSv": "Pappa jobbade många timmar på fabriken."
+     "ex": "Mi ___ llega el día veinticinco.",
+     "svar": "sueldo",
+     "exSv": "Min lön kommer den tjugofemte.",
+     "x": [
+      "cariño",
+      "horario"
+     ]
     },
     {
-     "ex": "Hemos echado muchas ___ a esta reforma.",
-     "svar": "horas",
-     "exSv": "Vi har lagt ner många timmar på den här renoveringen."
+     "ex": "Tiene un buen ___, pero trabaja mucho.",
+     "svar": "sueldo",
+     "exSv": "Hon har en bra lön men jobbar mycket.",
+     "x": [
+      "rumor",
+      "cariño"
+     ]
     },
     {
-     "ex": "Si ___ más horas, terminamos el viernes.",
-     "svar": "echamos",
-     "exSv": "Om vi lägger ner fler timmar blir vi klara på fredag."
+     "ex": "La empresa bajó los ___.",
+     "svar": "sueldos",
+     "exSv": "Företaget sänkte lönerna.",
+     "x": [
+      "horarios",
+      "cariños"
+     ]
     },
     {
-     "ex": "Para aprender español hay que ___ horas.",
-     "svar": "echarle",
-     "exSv": "För att lära sig spanska måste man lägga ner tid."
+     "ex": "Vivimos con un solo ___.",
+     "svar": "sueldo",
+     "exSv": "Vi lever på en enda lön.",
+     "x": [
+      "horario",
+      "recibo"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "el enchufe",
-   "sv": "kontakter, att ha 'någon på insidan'",
-   "ton": "Negativ, vardaglig",
-   "reg": "Bokstavligen eluttag. 'Tener enchufe', 'enchufado' = någon som fått jobbet via kontakter.",
-   "anv": "Bokstavligen eluttag, men vardagligt om att få fördelar eller jobb genom kontakter: 'entró por enchufe'. 'Un enchufado' = någon som fått jobbet genom kontakter.",
-   "uttal": "[enˈtʃufe] · en-TJU-fe",
-   "bojning": "Substantiv, maskulinum: el enchufe. Adjektiv/substantiv: enchufado/enchufada.",
-   "ex": "Consiguió el puesto por ___, su tío es el jefe.",
-   "svar": "enchufe",
-   "exSv": "Han fick tjänsten genom kontakter, hans farbror är chef.",
+   "es": "contratar",
+   "sv": "anställa, teckna",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att anställa någon eller teckna ett abonnemang. Avtalet heter el contrato.",
+   "uttal": "[kontɾaˈtaɾ] · con-tra-TAR",
+   "bojning": "Presens: contrato, contratas, contrata, contratamos, contratáis, contratan. Preteritum: contraté, contrataste, contrató, contratamos, contratasteis, contrataron. Particip: contratado. Konjunktiv: que contrate.",
+   "ex": "Van a ___ a dos personas.",
+   "svar": "contratar",
+   "exSv": "De ska anställa två personer.",
+   "x": [
+    "aplazar",
+    "cobrar"
+   ],
    "acc": [
-    "enchufe",
-    "el enchufe"
+    "contratar"
    ],
    "prov": [
     {
-     "sit": "Han fick jobbet genom kontakter.",
+     "sit": "Säg på spanska: ”De anställer servitörer just nu.”",
      "opts": [
-      "Entró por enchufe.",
-      "Entró para enchufe.",
-      "Entró con la enchufe."
+      "Están contratando camareros.",
+      "Están contratar camareros.",
+      "Están ligando camareros."
      ],
      "ratt": 0,
-     "why": "Por enchufe."
+     "why": "contratar = anställa, teckna. Rätt form är «contratando» (gerundium)."
     },
     {
-     "sit": "Hon är chefens favorit med kontakter.",
+     "sit": "Säg på spanska: ”På sommaren anställer hotellen mycket folk.”",
      "opts": [
-      "Es una enchufada.",
-      "Es un enchufado (om henne).",
-      "Está una enchufada."
+      "En verano los hoteles contratan a mucha gente.",
+      "En verano los hoteles contrato a mucha gente.",
+      "En verano los hoteles ligan a mucha gente."
      ],
      "ratt": 0,
-     "why": "Kongruens."
+     "why": "contratar = anställa, teckna. Rätt form är «contratan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du har inga kontakter.",
+     "sit": "Säg på spanska: ”Företaget anställer unga.”",
      "opts": [
-      "Yo no tengo enchufe en ninguna parte.",
-      "Yo no tengo enchufes en ninguna parte de.",
-      "Yo no tengo la enchufe en ninguna parte."
+      "La empresa contrata a jóvenes.",
+      "La empresa contrato a jóvenes.",
+      "La empresa liga a jóvenes."
      ],
      "ratt": 0,
-     "why": "Tener enchufe."
+     "why": "contratar = anställa, teckna. Rätt form är «contrata» (presens, él/ella)."
     },
     {
-     "sit": "Det irriterar dig.",
+     "sit": "Säg på spanska: ”Jag hoppas att de anställer mig.”",
      "opts": [
-      "Me raya que haya tanto enchufe.",
-      "Me raya que hay tanto enchufe.",
-      "Me rayo que haya tanto enchufe."
+      "Espero que me contraten.",
+      "Espero que me contrate.",
+      "Espero que me cotilleen."
      ],
      "ratt": 0,
-     "why": "Me raya que + subjunktiv (vecka 5)."
+     "why": "contratar = anställa, teckna. Rätt form är «contraten» (konjunktiv, ellos/ellas)."
     },
     {
-     "sit": "Du letar efter ett eluttag.",
+     "sit": "Säg på spanska: ”Jag tecknade en reseförsäkring.”",
      "opts": [
-      "¿Hay algún enchufe para cargar el móvil?",
-      "¿Hay alguna enchufe para cargar el móvil?",
-      "¿Está algún enchufe para cargar el móvil?"
+      "Contraté un seguro de viaje.",
+      "Contratasteis un seguro de viaje.",
+      "Avisé un seguro de viaje."
      ],
      "ratt": 0,
-     "why": "Bokstavlig betydelse."
+     "why": "contratar = anställa, teckna. Rätt form är «contraté» (preteritum, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Aquí sin ___ no entras.",
-     "svar": "enchufe",
-     "exSv": "Här kommer man inte in utan kontakter."
+     "ex": "Me han ___ en un banco.",
+     "svar": "contratado",
+     "exSv": "Jag har blivit anställd på en bank.",
+     "x": [
+      "envuelto",
+      "enfadado"
+     ]
     },
     {
-     "ex": "Dicen que tiene ___ con el director.",
-     "svar": "enchufe",
-     "exSv": "De säger att han har kontakter hos direktören."
+     "ex": "La empresa ___ a jóvenes.",
+     "svar": "contrata",
+     "exSv": "Företaget anställer unga.",
+     "x": [
+      "liga",
+      "prueba"
+     ]
     },
     {
-     "ex": "Entró en la empresa por ___.",
-     "svar": "enchufe",
-     "exSv": "Han kom in på företaget via kontakter."
+     "ex": "Ayer ___ internet.",
+     "svar": "contratamos",
+     "exSv": "I går tecknade vi bredband.",
+     "x": [
+      "cotilleamos",
+      "ligamos"
+     ]
     },
     {
-     "ex": "En este país sin ___ es difícil encontrar curro.",
-     "svar": "enchufe",
-     "exSv": "I det här landet är det svårt att hitta jobb utan kontakter."
+     "ex": "¿Por qué no ___ a mi primo?",
+     "svar": "contratas",
+     "exSv": "Varför anställer du inte min kusin?",
+     "x": [
+      "cuentas",
+      "envuelves"
+     ]
     },
     {
-     "ex": "Tiene un buen ___ en el ayuntamiento.",
-     "svar": "enchufe",
-     "exSv": "Han har bra kontakter på kommunen."
+     "ex": "En verano los hoteles ___ a mucha gente.",
+     "svar": "contratan",
+     "exSv": "På sommaren anställer hotellen mycket folk.",
+     "x": [
+      "ligan",
+      "curran"
+     ]
     },
     {
-     "ex": "No me gusta usar ___, quiero conseguirlo solo.",
-     "svar": "enchufes",
-     "exSv": "Jag gillar inte att använda kontakter, jag vill klara det själv."
+     "ex": "___ un seguro de viaje.",
+     "svar": "Contraté",
+     "exSv": "Jag tecknade en reseförsäkring.",
+     "x": [
+      "Avisé",
+      "Curré"
+     ]
     },
     {
-     "ex": "Ese puesto es de ___, no lo dudes.",
-     "svar": "enchufe",
-     "exSv": "Den tjänsten har gått via kontakter, tvivla inte på det."
+     "ex": "Están ___ camareros.",
+     "svar": "contratando",
+     "exSv": "De anställer servitörer just nu.",
+     "x": [
+      "ligando",
+      "currando"
+     ]
     },
     {
-     "ex": "Gracias a un ___ conseguimos entradas para la final.",
-     "svar": "enchufe",
-     "exSv": "Tack vare kontakter fick vi biljetter till finalen."
+     "ex": "Antes ___ sin entrevista.",
+     "svar": "contrataban",
+     "exSv": "Förr anställde de utan intervju.",
+     "x": [
+      "entregaban",
+      "contaban"
+     ]
     },
     {
-     "ex": "¿Tienes algún ___ para entrar en esa discoteca?",
-     "svar": "enchufe",
-     "exSv": "Har du någon kontakt för att komma in på det där diskot?"
+     "ex": "Espero que me ___.",
+     "svar": "contraten",
+     "exSv": "Jag hoppas att de anställer mig.",
+     "x": [
+      "cotilleen",
+      "abracen"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "estar en paro",
-   "sv": "vara arbetslös",
-   "ton": "Negativ, neutral",
-   "reg": "'El paro' = arbetslöshet/a-kassa. 'Cobrar el paro' = få a-kassa.",
-   "anv": "Att vara arbetslös: 'está en paro desde enero'. 'El paro' är också arbetslösheten i landet och a-kassan: 'cobrar el paro'.",
-   "uttal": "[esˈtaɾ en ˈpaɾo] · es-TAR en PA-ro",
-   "bojning": "Estar: estoy, estás; estuve; estaba; que esté. El paro, maskulinum.",
-   "ex": "Mi primo lleva un año en ___.",
-   "svar": "paro",
-   "exSv": "Min kusin har varit arbetslös i ett år.",
+   "es": "exigente",
+   "sv": "krävande",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Om chefer, jobb och kunder. Samma form för han och hon, plural exigentes. Verbet är exigir, kräva.",
+   "uttal": "[exiˈxente] · e-xi-GEN-te (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Adjektiv: exigente, exigentes.",
+   "ex": "Mi jefa es muy ___.",
+   "svar": "exigente",
+   "exSv": "Min chef är väldigt krävande.",
+   "x": [
+    "orgulloso",
+    "puntual"
+   ],
    "acc": [
-    "paro",
-    "estar en paro"
+    "exigente"
    ],
    "prov": [
     {
-     "sit": "Han är arbetslös.",
+     "sit": "Säg på spanska: ”Tränaren är hård och krävande.”",
      "opts": [
-      "Está en paro.",
-      "Es en paro.",
-      "Está de paro."
+      "El entrenador es duro y exigente.",
+      "El entrenador es duro y exigentes.",
+      "El entrenador es duro y agotado."
      ],
      "ratt": 0,
-     "why": "Estar en paro."
+     "why": "exigente = krävande. Rätt form är «exigente» (singular)."
     },
     {
-     "sit": "Hon får a-kassa.",
+     "sit": "Säg på spanska: ”Min chef är väldigt krävande.”",
      "opts": [
-      "Cobra el paro.",
-      "Cobra la paro.",
-      "Cobra el paro de."
+      "Mi jefa es muy exigente.",
+      "Mi jefa es muy exigentes.",
+      "Mi jefa es muy orgulloso."
      ],
      "ratt": 0,
-     "why": "El paro, maskulinum."
+     "why": "exigente = krävande. Rätt form är «exigente» (singular)."
     },
     {
-     "sit": "Arbetslösheten har sjunkit.",
+     "sit": "Säg på spanska: ”Mina föräldrar var aldrig krävande.”",
      "opts": [
-      "Ha bajado el paro.",
-      "Ha bajado la para.",
-      "Han bajado el paro."
+      "Mis padres nunca fueron exigentes.",
+      "Mis padres nunca fueron exigente.",
+      "Mis padres nunca fueron agotados."
      ],
      "ratt": 0,
-     "why": "Singular."
+     "why": "exigente = krävande. Rätt form är «exigentes» (plural)."
     },
     {
-     "sit": "Han är deppig för att han är arbetslös.",
+     "sit": "Säg på spanska: ”Ana är kräsen med maten.”",
      "opts": [
-      "Está de bajón porque está en paro.",
-      "Está de bajón porque es en paro.",
-      "Es de bajón porque está en paro."
+      "Ana es exigente con la comida.",
+      "Ana es exigentes con la comida.",
+      "Ana es celoso con la comida."
      ],
      "ratt": 0,
-     "why": "De bajón (vecka 5)."
+     "why": "exigente = krävande. Rätt form är «exigente» (singular)."
     },
     {
-     "sit": "Du var arbetslös ett tag.",
+     "sit": "Säg på spanska: ”Kunderna blir allt mer krävande.”",
      "opts": [
-      "Estuve en paro unos meses.",
-      "Estaba en paro unos meses una vez.",
-      "Fui en paro unos meses."
+      "Los clientes son cada vez más exigentes.",
+      "Los clientes son cada vez más exigente.",
+      "Los clientes son cada vez más agotados."
      ],
      "ratt": 0,
-     "why": "Avgränsad period: estuve."
+     "why": "exigente = krävande. Rätt form är «exigentes» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Desde que cerró la tienda está en ___.",
-     "svar": "paro",
-     "exSv": "Sedan affären stängde är hon arbetslös."
+     "ex": "Es un trabajo ___.",
+     "svar": "exigente",
+     "exSv": "Det är ett krävande jobb.",
+     "x": [
+      "puntual",
+      "celoso"
+     ]
     },
     {
-     "ex": "Me he apuntado al ___ mientras busco trabajo.",
-     "svar": "paro",
-     "exSv": "Jag har skrivit in mig som arbetslös medan jag söker jobb."
+     "ex": "Los clientes son cada vez más ___.",
+     "svar": "exigentes",
+     "exSv": "Kunderna blir allt mer krävande.",
+     "x": [
+      "agotados",
+      "puntuales"
+     ]
     },
     {
-     "ex": "Lleva seis meses en ___.",
-     "svar": "paro",
-     "exSv": "Han har varit arbetslös i sex månader."
+     "ex": "Tuve un profesor muy ___.",
+     "svar": "exigente",
+     "exSv": "Jag hade en väldigt krävande lärare.",
+     "x": [
+      "orgulloso",
+      "agotado"
+     ]
     },
     {
-     "ex": "Mucha gente joven está en ___ en España.",
-     "svar": "paro",
-     "exSv": "Många unga är arbetslösa i Spanien."
+     "ex": "Mis padres nunca fueron ___.",
+     "svar": "exigentes",
+     "exSv": "Mina föräldrar var aldrig krävande.",
+     "x": [
+      "agotados",
+      "callados"
+     ]
     },
     {
-     "ex": "Cuando ___ en paro aproveché para estudiar inglés.",
-     "svar": "estaba",
-     "exSv": "När jag var arbetslös passade jag på att plugga engelska."
+     "ex": "Ana es ___ con la comida.",
+     "svar": "exigente",
+     "exSv": "Ana är kräsen med maten.",
+     "x": [
+      "celoso",
+      "callado"
+     ]
     },
     {
-     "ex": "Cobra el ___ mientras busca trabajo.",
-     "svar": "paro",
-     "exSv": "Han får a-kassa medan han söker jobb."
+     "ex": "El entrenador es duro y ___.",
+     "svar": "exigente",
+     "exSv": "Tränaren är hård och krävande.",
+     "x": [
+      "agotado",
+      "celoso"
+     ]
     },
     {
-     "ex": "Me quedé en ___ cuando cerró la empresa.",
-     "svar": "paro",
-     "exSv": "Jag blev arbetslös när företaget stängde."
+     "ex": "Las empresas ___ pagan mejor.",
+     "svar": "exigentes",
+     "exSv": "Krävande företag betalar bättre.",
+     "x": [
+      "agotados",
+      "orgullosos"
+     ]
     },
     {
-     "ex": "Mi padre ___ en paro desde enero.",
-     "svar": "está",
-     "exSv": "Pappa är arbetslös sedan januari."
+     "ex": "Este puesto es bastante ___.",
+     "svar": "exigente",
+     "exSv": "Den här tjänsten är ganska krävande.",
+     "x": [
+      "agotado",
+      "callado"
+     ]
     },
     {
-     "ex": "Las cifras del ___ han bajado este mes.",
-     "svar": "paro",
-     "exSv": "Arbetslöshetssiffrorna har sjunkit den här månaden."
+     "ex": "Los exámenes son ___.",
+     "svar": "exigentes",
+     "exSv": "Proven är krävande.",
+     "x": [
+      "orgullosos",
+      "callados"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "la nómina",
-   "sv": "lönebesked, lönen",
+   "es": "entregar",
+   "sv": "lämna in, överlämna",
    "ton": "Neutral",
-   "reg": "'Cobrar la nómina' = få lön; 'estar en nómina' = vara anställd.",
-   "anv": "Lönespecifikationen och lönen man får varje månad: 'ya ha llegado la nómina'. 'Estar en nómina' = vara anställd på lönelistan.",
-   "uttal": "[ˈnomina] · NO-mi-na",
-   "bojning": "Substantiv, femininum: la nómina, las nóminas.",
-   "ex": "A final de mes cobro la ___.",
-   "svar": "nómina",
-   "exSv": "I slutet av månaden får jag lönen.",
+   "reg": "",
+   "anv": "Att lämna in ett arbete eller överlämna något. Leverans eller inlämning heter la entrega.",
+   "uttal": "[entɾeˈɣaɾ] · en-tre-GAR",
+   "bojning": "Presens: entrego, entregas, entrega, entregamos, entregáis, entregan. Preteritum: entregué, entregaste, entregó, entregamos, entregasteis, entregaron. Particip: entregado. Konjunktiv: que entregue.",
+   "ex": "Tengo que ___ el informe hoy.",
+   "svar": "entregar",
+   "exSv": "Jag måste lämna in rapporten i dag.",
+   "x": [
+    "abrazar",
+    "quedar"
+   ],
    "acc": [
-    "nómina",
-    "nomina",
-    "la nómina",
-    "la nomina"
+    "entregar"
    ],
    "prov": [
     {
-     "sit": "Lönen har kommit.",
+     "sit": "Säg på spanska: ”Brevbäraren delar ut paketen på eftermiddagen.”",
      "opts": [
-      "Ya ha llegado la nómina.",
-      "Ya ha llegado el nómino.",
-      "Ya han llegado la nómina."
+      "El cartero entrega los paquetes por la tarde.",
+      "El cartero entregáis los paquetes por la tarde.",
+      "El cartero aplaza los paquetes por la tarde."
      ],
      "ratt": 0,
-     "why": "Femininum singular."
+     "why": "entregar = lämna in, överlämna. Rätt form är «entrega» (presens, él/ella)."
     },
     {
-     "sit": "Banken vill se lönebeskeden.",
+     "sit": "Säg på spanska: ”Vi fick tillträde till lägenheten i juni.”",
      "opts": [
-      "El banco pide las tres últimas nóminas.",
-      "El banco pide las tres últimos nóminas.",
-      "El banco pide las tres últimas nominas."
+      "Nos entregaron el piso en junio.",
+      "Nos entregué el piso en junio.",
+      "Nos cobraron el piso en junio."
      ],
      "ratt": 0,
-     "why": "Accent: nóminas."
+     "why": "entregar = lämna in, överlämna. Rätt form är «entregaron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "Du har pengar igen.",
+     "sit": "Säg på spanska: ”Du lämnar alltid in allt sent.”",
      "opts": [
-      "Acabo de cobrar la nómina.",
-      "Acabo cobrar la nómina.",
-      "Acabo de cobrar el nómina."
+      "Siempre entregas todo tarde.",
+      "Siempre entregáis todo tarde.",
+      "Siempre cobras todo tarde."
      ],
      "ratt": 0,
-     "why": "Acabar de + infinitiv."
+     "why": "entregar = lämna in, överlämna. Rätt form är «entregas» (presens, tú)."
     },
     {
-     "sit": "Rean kom precis efter lönen.",
+     "sit": "Säg på spanska: ”I morgon lämnar jag över nycklarna.”",
      "opts": [
-      "Las rebajas llegaron justo después de la nómina.",
-      "Las rebajas llegó justo después de la nómina.",
-      "Los rebajas llegaron justo después de la nómina."
+      "Mañana entrego las llaves.",
+      "Mañana entregáis las llaves.",
+      "Mañana aplazo las llaves."
      ],
      "ratt": 0,
-     "why": "Rebajas (vecka 11)."
+     "why": "entregar = lämna in, överlämna. Rätt form är «entrego» (presens, yo)."
     },
     {
-     "sit": "Han är anställd hos dem.",
+     "sit": "Säg på spanska: ”Har du lämnat in arbetet?”",
      "opts": [
-      "Está en nómina en esa empresa.",
-      "Es en nómina en esa empresa.",
-      "Está a nómina en esa empresa."
+      "¿Has entregado el trabajo?",
+      "¿Has entregando el trabajo?",
+      "¿Has encargado el trabajo?"
      ],
      "ratt": 0,
-     "why": "Estar en nómina."
+     "why": "entregar = lämna in, överlämna. Rätt form är «entregado» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "Este mes la ___ ha llegado tarde.",
-     "svar": "nómina",
-     "exSv": "Den här månaden kom lönen sent."
+     "ex": "Mañana ___ las llaves.",
+     "svar": "entrego",
+     "exSv": "I morgon lämnar jag över nycklarna.",
+     "x": [
+      "aplazo",
+      "contrato"
+     ]
     },
     {
-     "ex": "Para alquilar el piso te piden las tres últimas ___.",
-     "svar": "nóminas",
-     "exSv": "För att hyra lägenheten vill de se de tre senaste lönebeskeden."
+     "ex": "¿Has ___ el trabajo?",
+     "svar": "entregado",
+     "exSv": "Har du lämnat in arbetet?",
+     "x": [
+      "encargado",
+      "cuidado"
+     ]
     },
     {
-     "ex": "Me han subido la ___ un poco.",
-     "svar": "nómina",
-     "exSv": "De har höjt min lön lite."
+     "ex": "Ayer ___ los papeles.",
+     "svar": "entregué",
+     "exSv": "I går lämnade jag in papperen.",
+     "x": [
+      "conté",
+      "contraté"
+     ]
     },
     {
-     "ex": "La ___ entra el día 28 de cada mes.",
-     "svar": "nómina",
-     "exSv": "Lönen kommer in den 28:e varje månad."
+     "ex": "El cartero ___ los paquetes por la tarde.",
+     "svar": "entrega",
+     "exSv": "Brevbäraren delar ut paketen på eftermiddagen.",
+     "x": [
+      "aplaza",
+      "devuelve"
+     ]
     },
     {
-     "ex": "Domicilia la ___ en el banco y no pagas comisiones.",
-     "svar": "nómina",
-     "exSv": "Sätt in lönen på banken så slipper du avgifter."
+     "ex": "Nos ___ el piso en junio.",
+     "svar": "entregaron",
+     "exSv": "Vi fick tillträde till lägenheten i juni.",
+     "x": [
+      "cobraron",
+      "envolvieron"
+     ]
     },
     {
-     "ex": "Revisa la ___, creo que falta la paga extra.",
-     "svar": "nómina",
-     "exSv": "Kolla lönebeskedet, jag tror att extralönen saknas."
+     "ex": "Siempre ___ todo tarde.",
+     "svar": "entregas",
+     "exSv": "Du lämnar alltid in allt sent.",
+     "x": [
+      "cobras",
+      "cuentas"
+     ]
     },
     {
-     "ex": "Con esta ___ no llego a fin de mes.",
-     "svar": "nómina",
-     "exSv": "Med den här lönen klarar jag mig inte månaden ut."
+     "ex": "Están ___ los premios.",
+     "svar": "entregando",
+     "exSv": "De håller på att dela ut priserna.",
+     "x": [
+      "ligando",
+      "cuidando"
+     ]
     },
     {
-     "ex": "Para el préstamo me piden las últimas ___.",
-     "svar": "nóminas",
-     "exSv": "För lånet vill de se de senaste lönebeskeden."
+     "ex": "___ los exámenes, por favor.",
+     "svar": "Entregad",
+     "exSv": "Lämna in proven, tack.",
+     "x": [
+      "Charlad",
+      "Currad"
+     ]
     },
     {
-     "ex": "Este mes la ___ ha llegado con retraso.",
-     "svar": "nómina",
-     "exSv": "Den här månaden kom lönen sent."
+     "ex": "Si no lo ___ hoy, hay problemas.",
+     "svar": "entregamos",
+     "exSv": "Om vi inte lämnar in det i dag blir det problem.",
+     "x": [
+      "envolvemos",
+      "avisamos"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "el teletrabajo",
-   "sv": "distansarbete, jobba hemifrån",
+   "es": "el horario",
+   "sv": "schema, arbetstid",
    "ton": "Neutral",
-   "reg": "Verb: teletrabajar.",
-   "anv": "Arbete hemifrån: 'tengo teletrabajo los viernes'. Verbet är teletrabajar. Mycket vanligt sedan pandemin.",
-   "uttal": "[teleteɾaˈβaxo] · te-le-tra-BA-cho",
-   "bojning": "Substantiv, maskulinum: el teletrabajo. Teletrabajar: teletrabajo, teletrabajas; teletrabajé.",
-   "ex": "Los viernes hago ___ desde casa.",
-   "svar": "teletrabajo",
-   "exSv": "På fredagar jobbar jag hemifrån.",
+   "reg": "",
+   "anv": "Arbetstider, öppettider eller skolschema. Horario flexible = flexibla arbetstider.",
+   "uttal": "[el oˈɾaɾjo] · el ho-RA-rio (h är stumt)",
+   "bojning": "Substantiv, maskulinum: el horario, los horarios.",
+   "ex": "¿Qué ___ tienes mañana?",
+   "svar": "horario",
+   "exSv": "Vilka tider jobbar du i morgon?",
+   "x": [
+    "rumor",
+    "chiste"
+   ],
    "acc": [
-    "teletrabajo",
-    "el teletrabajo"
+    "horario"
    ],
    "prov": [
     {
-     "sit": "Du jobbar hemifrån på fredagar.",
+     "sit": "Säg på spanska: ”Titta på tågtiderna.”",
      "opts": [
-      "Los viernes teletrabajo.",
-      "Los viernes teletrabajando.",
-      "El viernes teletrabajo siempre los."
+      "Mira el horario de los trenes.",
+      "Mira el horarios de los trenes.",
+      "Mira el sueldo de los trenes."
      ],
      "ratt": 0,
-     "why": "Presens: teletrabajo."
+     "why": "el horario = schema, arbetstid. Rätt form är «horario» (singular)."
     },
     {
-     "sit": "Ditt företag tillåter distansarbete.",
+     "sit": "Säg på spanska: ”Våra scheman går inte ihop.”",
      "opts": [
-      "Mi empresa permite el teletrabajo.",
-      "Mi empresa permite la teletrabajo.",
-      "Mi empresa permita el teletrabajo."
+      "Nuestros horarios no coinciden.",
+      "Nuestros horario no coinciden.",
+      "Nuestros sueldos no coinciden."
      ],
      "ratt": 0,
-     "why": "El teletrabajo, indikativ."
+     "why": "el horario = schema, arbetstid. Rätt form är «horarios» (plural)."
     },
     {
-     "sit": "Du jobbade hemifrån i går.",
+     "sit": "Säg på spanska: ”Butikens öppettider står på dörren.”",
      "opts": [
-      "Ayer teletrabajé.",
-      "Ayer teletrabají.",
-      "Ayer teletrabajaba una vez."
+      "El horario de la tienda está en la puerta.",
+      "El horarios de la tienda está en la puerta.",
+      "El rumor de la tienda está en la puerta."
      ],
      "ratt": 0,
-     "why": "Preteritum: teletrabajé."
+     "why": "el horario = schema, arbetstid. Rätt form är «horario» (singular)."
     },
     {
-     "sit": "Du kör tvätt mellan möten.",
+     "sit": "Säg på spanska: ”Jag gillar inte mitt nya schema.”",
      "opts": [
-      "Con el teletrabajo pongo lavadoras entre reuniones.",
-      "Con el teletrabajo hago lavadoras entre reuniones.",
-      "Con la teletrabajo pongo lavadoras entre reuniones."
+      "No me gusta mi nuevo horario.",
+      "No me gusta mi nuevo horarios.",
+      "No me gusta mi nuevo retraso."
      ],
      "ratt": 0,
-     "why": "Poner una lavadora (vecka 6)."
+     "why": "el horario = schema, arbetstid. Rätt form är «horario» (singular)."
     },
     {
-     "sit": "Distansarbete, det vill säga du går inte in.",
+     "sit": "Säg på spanska: ”Vilka tider jobbar du i morgon?”",
      "opts": [
-      "Teletrabajo, es decir, no voy a la oficina.",
-      "Teletrabajo, es decir, no vaya a la oficina.",
-      "Teletrabajo, es a decir, no voy a la oficina."
+      "¿Qué horario tienes mañana?",
+      "¿Qué horarios tienes mañana?",
+      "¿Qué rumor tienes mañana?"
      ],
      "ratt": 0,
-     "why": "Es decir = det vill säga."
+     "why": "el horario = schema, arbetstid. Rätt form är «horario» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Con el ___ me ahorro una hora de metro.",
-     "svar": "teletrabajo",
-     "exSv": "Med distansjobbet sparar jag en timme tunnelbana."
+     "ex": "Tengo un ___ flexible.",
+     "svar": "horario",
+     "exSv": "Jag har flexibla arbetstider.",
+     "x": [
+      "sueldo",
+      "rumor"
+     ]
     },
     {
-     "ex": "Mi empresa permite dos días de ___ a la semana.",
-     "svar": "teletrabajo",
-     "exSv": "Mitt företag tillåter två dagars distansjobb i veckan."
+     "ex": "El ___ de la tienda está en la puerta.",
+     "svar": "horario",
+     "exSv": "Butikens öppettider står på dörren.",
+     "x": [
+      "rumor",
+      "retraso"
+     ]
     },
     {
-     "ex": "El ___ me permite vivir fuera de Madrid.",
-     "svar": "teletrabajo",
-     "exSv": "Distansjobbet gör att jag kan bo utanför Madrid."
+     "ex": "No me gusta mi nuevo ___.",
+     "svar": "horario",
+     "exSv": "Jag gillar inte mitt nya schema.",
+     "x": [
+      "retraso",
+      "chiste"
+     ]
     },
     {
-     "ex": "Con el ___ echo de menos a mis compañeros.",
-     "svar": "teletrabajo",
-     "exSv": "Med distansarbetet saknar jag mina kollegor."
+     "ex": "Los ___ en España son distintos.",
+     "svar": "horarios",
+     "exSv": "Tiderna i Spanien är annorlunda.",
+     "x": [
+      "chistes",
+      "sueldos"
+     ]
     },
     {
-     "ex": "Mi empresa ha quitado el ___.",
-     "svar": "teletrabajo",
-     "exSv": "Mitt företag har tagit bort distansarbetet."
+     "ex": "Me han cambiado el ___.",
+     "svar": "horario",
+     "exSv": "De har ändrat mitt schema.",
+     "x": [
+      "recibo",
+      "sueldo"
+     ]
     },
     {
-     "ex": "Hago ___ tres días a la semana.",
-     "svar": "teletrabajo",
-     "exSv": "Jag jobbar hemifrån tre dagar i veckan."
+     "ex": "Con este ___ no puedo entrenar.",
+     "svar": "horario",
+     "exSv": "Med det här schemat kan jag inte träna.",
+     "x": [
+      "sueldo",
+      "retraso"
+     ]
     },
     {
-     "ex": "El ___ tiene ventajas e inconvenientes.",
-     "svar": "teletrabajo",
-     "exSv": "Distansarbete har för- och nackdelar."
+     "ex": "Mira el ___ de los trenes.",
+     "svar": "horario",
+     "exSv": "Titta på tågtiderna.",
+     "x": [
+      "sueldo",
+      "chiste"
+     ]
     },
     {
-     "ex": "Durante el ___ trabajo en pijama.",
-     "svar": "teletrabajo",
-     "exSv": "När jag jobbar hemifrån jobbar jag i pyjamas."
+     "ex": "Trabajo en ___ de tarde.",
+     "svar": "horario",
+     "exSv": "Jag jobbar kvällsskift.",
+     "x": [
+      "recibo",
+      "rumor"
+     ]
     },
     {
-     "ex": "Busco un trabajo que permita el ___.",
-     "svar": "teletrabajo",
-     "exSv": "Jag söker ett jobb där man får jobba på distans."
+     "ex": "Nuestros ___ no coinciden.",
+     "svar": "horarios",
+     "exSv": "Våra scheman går inte ihop.",
+     "x": [
+      "sueldos",
+      "retrasos"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "estar quemado",
-   "sv": "vara utbränd, less",
-   "ton": "Negativ, vardaglig",
-   "reg": "'Estar quemado del curro'; även 'el síndrome del trabajador quemado'.",
-   "anv": "Att vara utmattad och less på jobbet eller en situation: 'estoy quemado del curro'. Kongruerar i genus. 'Quemarse' = bli utbränd.",
-   "uttal": "[keˈmaðo] · ke-MA-do",
-   "bojning": "Adjektiv/particip: quemado, quemada, quemados, quemadas. Quemarse: me quemo, me quemé.",
-   "ex": "Después de tantas horas extra estoy ___.",
-   "svar": "quemado",
-   "exSv": "Efter så mycket övertid är jag utbränd.",
+   "es": "encargarse",
+   "sv": "ta hand om, ansvara för",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Encargarse de algo = ta på sig en uppgift. Yo me encargo = jag fixar det.",
+   "uttal": "[enkaɾˈɣaɾse] · en-car-GAR-se",
+   "bojning": "Presens: me encargo, te encargas, se encarga, nos encargamos, os encargáis, se encargan. Preteritum: me encargué, te encargaste, se encargó, nos encargamos, os encargasteis, se encargaron. Particip: encargado. Konjunktiv: que me encargue.",
+   "ex": "Yo ___ de la cena.",
+   "svar": "me encargo",
+   "exSv": "Jag fixar middagen.",
+   "x": [
+    "me apunto",
+    "me preocupo"
+   ],
    "acc": [
-    "quemado",
-    "estar quemado"
+    "me encargo"
    ],
    "prov": [
     {
-     "sit": "Du är less på jobbet.",
+     "sit": "Säg på spanska: ”I går tog jag hand om allt.”",
      "opts": [
-      "Estoy quemado del curro.",
-      "Soy quemado del curro.",
-      "Estoy quemando del curro."
+      "Ayer me encargué de todo.",
+      "Ayer nos encargamos de todo.",
+      "Ayer me enamoré de todo."
      ],
      "ratt": 0,
-     "why": "Estar quemado de."
+     "why": "encargarse = ta hand om, ansvara för. Rätt form är «me encargué» (preteritum, yo)."
     },
     {
-     "sit": "Hon är utbränd.",
+     "sit": "Säg på spanska: ”Marta ansvarar för försäljningen.”",
      "opts": [
-      "Está quemadísima.",
-      "Está quemadísimo (om henne).",
-      "Es quemadísima."
+      "Marta se encarga de las ventas.",
+      "Marta os encargáis de las ventas.",
+      "Marta se desahoga de las ventas."
      ],
      "ratt": 0,
-     "why": "Kongruens."
+     "why": "encargarse = ta hand om, ansvara för. Rätt form är «se encarga» (presens, él/ella)."
     },
     {
-     "sit": "Han blev utbränd förra året.",
+     "sit": "Säg på spanska: ”Mina kollegor tar hand om kunderna.”",
      "opts": [
-      "Se quemó el año pasado.",
-      "Quemó el año pasado.",
-      "Se quemaba el año pasado una vez."
+      "Mis compañeros se encargan de los clientes.",
+      "Mis compañeros se encarga de los clientes.",
+      "Mis compañeros se enamoran de los clientes."
      ],
      "ratt": 0,
-     "why": "Quemarse, preteritum."
+     "why": "encargarse = ta hand om, ansvara för. Rätt form är «se encargan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Efter så mycket övertid.",
+     "sit": "Säg på spanska: ”Vem ska ta hand om det här?”",
      "opts": [
-      "Después de echar tantas horas, estoy quemado.",
-      "Después de hechar tantas horas, estoy quemado.",
-      "Después de echar tantos horas, estoy quemado."
+      "¿Quién va a encargarse de esto?",
+      "¿Quién va a se encarga de esto?",
+      "¿Quién va a enfadarse de esto?"
      ],
      "ratt": 0,
-     "why": "Echar horas (samma vecka)."
+     "why": "encargarse = ta hand om, ansvara för. Rätt form är «encargarse» (infinitiv)."
     },
     {
-     "sit": "Å ena sidan gillar du jobbet, å andra är du utbränd.",
+     "sit": "Säg på spanska: ”Förr skötte min pappa det.”",
      "opts": [
-      "Por un lado me gusta; por otro, estoy quemado.",
-      "Por un lado me gusta; por el otro, soy quemado.",
-      "Por un lado me gusto; por otro, estoy quemado."
+      "Antes se encargaba mi padre.",
+      "Antes se encargaban mi padre.",
+      "Antes se enamoraba mi padre."
      ],
      "ratt": 0,
-     "why": "Por un lado... por otro."
+     "why": "encargarse = ta hand om, ansvara för. Rätt form är «se encargaba» (imperfekt, él/ella)."
     }
    ],
    "exempel": [
     {
-     "ex": "Estoy muy ___ con este trabajo, necesito vacaciones.",
-     "svar": "quemado",
-     "exSv": "Jag är så less på det här jobbet, jag behöver semester."
+     "ex": "¿___ tú de las bebidas?",
+     "svar": "Te encargas",
+     "exSv": "Fixar du drickan?",
+     "x": [
+      "Te preocupas",
+      "Te apuntas"
+     ]
     },
     {
-     "ex": "Los médicos están ___ después de tantas guardias.",
-     "svar": "quemados",
-     "exSv": "Läkarna är utbrända efter så många jourpass."
+     "ex": "Marta ___ de las ventas.",
+     "svar": "se encarga",
+     "exSv": "Marta ansvarar för försäljningen.",
+     "x": [
+      "se desahoga",
+      "se enamora"
+     ]
     },
     {
-     "ex": "Mi hermana está ___ con su jefe.",
-     "svar": "quemada",
-     "exSv": "Min syster är less på sin chef."
+     "ex": "¿Quién va a ___ de esto?",
+     "svar": "encargarse",
+     "exSv": "Vem ska ta hand om det här?",
+     "x": [
+      "enfadarse",
+      "desahogarse"
+     ]
     },
     {
-     "ex": "Después de diez años en el mismo puesto, estoy ___.",
-     "svar": "quemado",
-     "exSv": "Efter tio år på samma tjänst är jag utbränd."
+     "ex": "Ayer ___ de todo.",
+     "svar": "me encargué",
+     "exSv": "I går tog jag hand om allt.",
+     "x": [
+      "me enamoré",
+      "me enfadé"
+     ]
     },
     {
-     "ex": "Los profesores están ___ al final del curso.",
-     "svar": "quemados",
-     "exSv": "Lärarna är slutkörda i slutet av läsåret."
+     "ex": "Mis compañeros ___ de los clientes.",
+     "svar": "se encargan",
+     "exSv": "Mina kollegor tar hand om kunderna.",
+     "x": [
+      "se enamoran",
+      "se desahogan"
+     ]
     },
     {
-     "ex": "Estoy ___ de tanto estudiar.",
-     "svar": "quemado",
-     "exSv": "Jag är helt slut av allt pluggande."
+     "ex": "Nos hemos ___ de la música.",
+     "svar": "encargado",
+     "exSv": "Vi har fixat musiken.",
+     "x": [
+      "entregado",
+      "devuelto"
+     ]
     },
     {
-     "ex": "Si sigues así, vas a acabar ___.",
-     "svar": "quemado",
-     "exSv": "Om du fortsätter så kommer du att bli utbränd."
+     "ex": "Antes ___ mi padre.",
+     "svar": "se encargaba",
+     "exSv": "Förr skötte min pappa det.",
+     "x": [
+      "se enamoraba",
+      "se agobiaba"
+     ]
     },
     {
-     "ex": "___ tan quemada que pidió una excedencia.",
-     "svar": "Estaba",
-     "exSv": "Hon var så utbränd att hon tog tjänstledigt."
+     "ex": "No puedo ___ de más cosas.",
+     "svar": "encargarme",
+     "exSv": "Jag kan inte ta på mig fler saker.",
+     "x": [
+      "enamorarme",
+      "agobiarme"
+     ]
     },
     {
-     "ex": "Mucha gente está ___ con la política.",
-     "svar": "quemada",
-     "exSv": "Många är less på politiken."
+     "ex": "Prefiero que ___ tú.",
+     "svar": "te encargues",
+     "exSv": "Jag föredrar att du tar hand om det.",
+     "x": [
+      "te enamores",
+      "te desahogues"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "a la hora de",
-   "sv": "när det gäller att",
-   "ex": "___ pedir un aumento, me pongo nervioso.",
-   "svar": "A la hora de",
-   "exSv": "När det gäller att be om löneökning blir jag nervös.",
+   "es": "entonces",
+   "sv": "då, i så fall",
+   "ex": "Si no vienes, ___ me quedo en casa.",
+   "svar": "entonces",
+   "exSv": "Om du inte kommer, då stannar jag hemma.",
    "acc": [
-    "a la hora de"
+    "entonces"
    ]
   },
   {
-   "es": "es decir",
-   "sv": "det vill säga",
-   "ex": "Teletrabajo los viernes, ___, no voy a la oficina.",
-   "svar": "es decir",
-   "exSv": "Jag jobbar hemifrån på fredagar, det vill säga jag går inte till kontoret.",
+   "es": "todavía",
+   "sv": "fortfarande, ännu",
+   "ex": "___ no he comido.",
+   "svar": "Todavía",
+   "exSv": "Jag har inte ätit än.",
    "acc": [
-    "es decir"
+    "todavía"
    ]
   },
   {
-   "es": "por un lado... por otro",
-   "sv": "å ena sidan... å andra sidan",
-   "ex": "___ me gusta el curro; por otro, estoy quemado.",
-   "svar": "Por un lado",
-   "exSv": "Å ena sidan gillar jag jobbet; å andra sidan är jag utbränd.",
+   "es": "incluso",
+   "sv": "till och med",
+   "ex": "Le gusta a todos, ___ a mi padre.",
+   "svar": "incluso",
+   "exSv": "Alla gillar det, till och med min pappa.",
    "acc": [
-    "por un lado",
-    "por un lado... por otro"
+    "incluso"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Du jobbar i Madrid (vardagligt).",
+   "sit": "Säg på spanska: ”Krävande företag betalar bättre.”",
    "opts": [
-    "Curro en Madrid.",
-    "Echo en Madrid.",
-    "Enchufo en Madrid.",
-    "Nómina en Madrid."
+    "Las empresas exigentes pagan mejor.",
+    "Las empresas exigente pagan mejor.",
+    "Las empresas agotados pagan mejor.",
+    "Las empresas orgullosos pagan mejor."
    ],
    "ratt": 0,
-   "why": "Jobba = currar."
+   "why": "exigente = krävande. Rätt form är «exigentes» (plural)."
   },
   {
-   "sit": "Du jobbade övertid hela veckan.",
+   "sit": "Säg på spanska: ”Jag kan inte ta på mig fler saker.”",
    "opts": [
-    "Eché muchas horas.",
-    "Curré muchas nóminas.",
-    "Enchufé muchas horas.",
-    "Quemé muchas horas de paro."
+    "No puedo encargarme de más cosas.",
+    "No puedo se encarga de más cosas.",
+    "No puedo enamorarme de más cosas.",
+    "No puedo me encargo de más cosas."
    ],
    "ratt": 0,
-   "why": "Lägga ner timmar = echar horas."
+   "why": "encargarse = ta hand om, ansvara för. Rätt form är «encargarme» (infinitiv)."
   },
   {
-   "sit": "Han fick jobbet för att pappa känner chefen.",
+   "sit": "Säg på spanska: ”Vilken lön erbjuder de?”",
    "opts": [
-    "Entró por enchufe.",
-    "Entró por paro.",
-    "Entró por teletrabajo.",
-    "Entró por nómina."
+    "¿Qué sueldo ofrecen?",
+    "¿Qué sueldos ofrecen?",
+    "¿Qué recibo ofrecen?",
+    "¿Qué cariño ofrecen?"
    ],
    "ratt": 0,
-   "why": "Kontakter = enchufe."
+   "why": "el sueldo = lön. Rätt form är «sueldo» (singular)."
   },
   {
-   "sit": "Hon har inget jobb just nu.",
+   "sit": "Säg på spanska: ”De ska anställa två personer.”",
    "opts": [
-    "Está en paro.",
-    "Está en nómina.",
-    "Está en enchufe.",
-    "Está en teletrabajo."
+    "Van a contratar a dos personas.",
+    "Van a contratando a dos personas.",
+    "Van a aplazar a dos personas.",
+    "Van a contrata a dos personas."
    ],
    "ratt": 0,
-   "why": "Arbetslös = en paro."
+   "why": "contratar = anställa, teckna. Rätt form är «contratar» (infinitiv)."
   },
   {
-   "sit": "Lönen kommer i slutet av månaden.",
+   "sit": "Säg på spanska: ”Jag fixar middagen.”",
    "opts": [
-    "La nómina llega a final de mes.",
-    "El paro llega a final de mes de nómina.",
-    "El enchufe llega a final de mes.",
-    "El teletrabajo llega a final de mes."
+    "Yo me encargo de la cena.",
+    "Yo te encargas de la cena.",
+    "Yo me apunto de la cena.",
+    "Yo nos encargamos de la cena."
    ],
    "ratt": 0,
-   "why": "Lön = nómina."
+   "why": "encargarse = ta hand om, ansvara för. Rätt form är «me encargo» (presens, yo)."
   },
   {
-   "sit": "Du jobbar hemifrån på fredagar.",
+   "sit": "Säg på spanska: ”Tiderna i Spanien är annorlunda.”",
    "opts": [
-    "Los viernes hago teletrabajo.",
-    "Los viernes hago enchufe.",
-    "Los viernes hago paro.",
-    "Los viernes hago nómina."
+    "Los horarios en España son distintos.",
+    "Los horario en España son distintos.",
+    "Los chistes en España son distintos.",
+    "Los sueldos en España son distintos."
    ],
    "ratt": 0,
-   "why": "Distansarbete = teletrabajo."
+   "why": "el horario = schema, arbetstid. Rätt form är «horarios» (plural)."
   },
   {
-   "sit": "Du orkar inte mer med jobbet.",
+   "sit": "Säg på spanska: ”I går lämnade jag in papperen.”",
    "opts": [
-    "Estoy quemado.",
-    "Estoy en nómina.",
-    "Estoy enchufado de cansancio.",
-    "Estoy teletrabajo."
+    "Ayer entregué los papeles.",
+    "Ayer entregamos los papeles.",
+    "Ayer conté los papeles.",
+    "Ayer entregaste los papeles."
    ],
    "ratt": 0,
-   "why": "Utbränd = quemado."
+   "why": "entregar = lämna in, överlämna. Rätt form är «entregué» (preteritum, yo)."
   },
   {
-   "sit": "När det gäller att be om löneökning blir du nervös.",
+   "sit": "Säg på spanska: ”Om vi inte lämnar in det i dag blir det problem.”",
    "opts": [
-    "A la hora de pedir un aumento, me pongo nervioso.",
-    "A la hora de pedir un paro, me pongo nervioso.",
-    "A la hora de pedir un enchufe, me pongo nervioso de aumento.",
-    "A la hora de quemar un aumento, me pongo nervioso."
+    "Si no lo entregamos hoy, hay problemas.",
+    "Si no lo entregas hoy, hay problemas.",
+    "Si no lo envolvemos hoy, hay problemas.",
+    "Si no lo entrega hoy, hay problemas."
    ],
    "ratt": 0,
-   "why": "A la hora de = när det gäller att."
+   "why": "entregar = lämna in, överlämna. Rätt form är «entregamos» (presens (nosotros) eller preteritum (nosotros))."
   },
   {
-   "sit": "Distansarbete, dvs du går inte till kontoret.",
+   "sit": "Säg på spanska: ”Proven är krävande.”",
    "opts": [
-    "Teletrabajo, es decir, no voy a la oficina.",
-    "Enchufe, es decir, no voy a la oficina.",
-    "Paro, es decir, voy a la oficina.",
-    "Nómina, es decir, no voy a la oficina."
+    "Los exámenes son exigentes.",
+    "Los exámenes son exigente.",
+    "Los exámenes son orgullosos.",
+    "Los exámenes son callados."
    ],
    "ratt": 0,
-   "why": "Es decir = det vill säga."
+   "why": "exigente = krävande. Rätt form är «exigentes» (plural)."
   },
   {
-   "sit": "Å ena sidan gillar du jobbet, å andra är du less.",
+   "sit": "Säg på spanska: ”Mina bröder jobbar på helgerna.”",
    "opts": [
-    "Por un lado me mola el curro; por otro, estoy quemado.",
-    "Por un lado me mola el paro; por otro, estoy en nómina.",
-    "Por un lado me mola el enchufe; por otro, estoy quemado de nómina.",
-    "Por un lado me mola; por otro, estoy enchufado de horas."
+    "Mis hermanos curran los fines de semana.",
+    "Mis hermanos curro los fines de semana.",
+    "Mis hermanos cuentan los fines de semana.",
+    "Mis hermanos curra los fines de semana."
    ],
    "ratt": 0,
-   "why": "Por un lado... por otro; molar (vecka 7)."
+   "why": "currar = jobba, knega. Rätt form är «curran» (presens, ellos/ellas)."
   }
  ]
 }

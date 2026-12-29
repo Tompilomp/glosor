@@ -1,964 +1,1235 @@
 {
  "vecka_start": "2027-03-15",
- "tema": "Pengar, köp och ekonomi",
+ "tema": "Resa",
  "ord": [
   {
    "dag": 1,
-   "es": "estar sin blanca",
-   "sv": "vara pank",
-   "ton": "Negativ, vardaglig",
-   "reg": "Spanien; även 'estar tieso' (slang).",
-   "anv": "Att inte ha några pengar alls: 'estoy sin blanca hasta que cobre'. Blanca var ett gammalt mynt. Slangsynonym: 'estar tieso'.",
-   "uttal": "[sin ˈblaŋka] · sin BLANG-ka",
-   "bojning": "Estar: estoy, estás; estuve; estaba; que esté. Oböjligt uttryck.",
-   "ex": "No puedo salir, estoy ___ blanca.",
-   "svar": "sin",
-   "exSv": "Jag kan inte gå ut, jag är pank.",
+   "es": "reservar",
+   "sv": "boka",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att boka bord, hotell eller biljett. En bokning är una reserva.",
+   "uttal": "[reseɾˈβaɾ] · re-ser-VAR",
+   "bojning": "Presens: reservo, reservas, reserva, reservamos, reserváis, reservan. Preteritum: reservé, reservaste, reservó, reservamos, reservasteis, reservaron. Particip: reservado. Konjunktiv: que reserve.",
+   "ex": "Quiero ___ una mesa para dos.",
+   "svar": "reservar",
+   "exSv": "Jag vill boka ett bord för två.",
+   "x": [
+    "toser",
+    "entregar"
+   ],
    "acc": [
-    "sin",
-    "estar sin blanca"
+    "reservar"
    ],
    "prov": [
     {
-     "sit": "Du är pank.",
+     "sit": "Säg på spanska: ”Jag vill boka ett bord för två.”",
      "opts": [
-      "Estoy sin blanca.",
-      "Soy sin blanca.",
-      "Estoy sin blanco."
+      "Quiero reservar una mesa para dos.",
+      "Quiero reserva una mesa para dos.",
+      "Quiero toser una mesa para dos."
      ],
      "ratt": 0,
-     "why": "Estar sin blanca, femininum."
+     "why": "reservar = boka. Rätt form är «reservar» (infinitiv)."
     },
     {
-     "sit": "Du är pank tills lönen kommer.",
+     "sit": "Säg på spanska: ”Man måste boka före fredag.”",
      "opts": [
-      "Estoy sin blanca hasta que cobre la nómina.",
-      "Estoy sin blanca hasta que cobro la nómina.",
-      "Estoy sin blanca hasta cobre la nómina."
+      "Hay que reservar antes del viernes.",
+      "Hay que reservando antes del viernes.",
+      "Hay que aterrizar antes del viernes."
      ],
      "ratt": 0,
-     "why": "Hasta que + subjunktiv; nómina (vecka 12)."
+     "why": "reservar = boka. Rätt form är «reservar» (infinitiv)."
     },
     {
-     "sit": "Ni var panka som studenter.",
+     "sit": "Säg på spanska: ”Har du bokat hotellet?”",
      "opts": [
-      "De estudiantes estábamos siempre sin blanca.",
-      "De estudiantes estuvimos siempre sin blanca una vez.",
-      "De estudiantes estábamos siempre sin blancas."
+      "¿Has reservado el hotel?",
+      "¿Has reservar el hotel?",
+      "¿Has mareado el hotel?"
      ],
      "ratt": 0,
-     "why": "Vana: imperfekt."
+     "why": "reservar = boka. Rätt form är «reservado» (particip)."
     },
     {
-     "sit": "Eftersom du är pank bjuder hon.",
+     "sit": "Säg på spanska: ”Jag bokar alltid i god tid.”",
      "opts": [
-      "Ya que estás sin blanca, invito yo.",
-      "Ya que estés sin blanca, invito yo.",
-      "Ya que estás sin blanca, invite yo."
+      "Siempre reservo con tiempo.",
+      "Siempre reservamos con tiempo.",
+      "Siempre entrego con tiempo."
      ],
      "ratt": 0,
-     "why": "Ya que + indikativ."
+     "why": "reservar = boka. Rätt form är «reservo» (presens, yo)."
     },
     {
-     "sit": "Slang: han är pank.",
+     "sit": "Säg på spanska: ”Jag håller på att boka biljetterna.”",
      "opts": [
-      "Está tieso.",
-      "Es tieso.",
-      "Está tiesa (om honom)."
+      "Estoy reservando las entradas.",
+      "Estoy reservado las entradas.",
+      "Estoy ligando las entradas."
      ],
      "ratt": 0,
-     "why": "Estar tieso, kongruens."
+     "why": "reservar = boka. Rätt form är «reservando» (gerundium)."
     }
    ],
    "exempel": [
     {
-     "ex": "Hasta que cobre estoy sin ___.",
-     "svar": "blanca",
-     "exSv": "Tills jag får lön är jag pank."
+     "ex": "¿Has ___ el hotel?",
+     "svar": "reservado",
+     "exSv": "Har du bokat hotellet?",
+     "x": [
+      "mareado",
+      "cotilleado"
+     ]
     },
     {
-     "ex": "Me quedé sin ___ después del viaje.",
-     "svar": "blanca",
-     "exSv": "Jag blev pank efter resan."
+     "ex": "Ayer ___ los vuelos.",
+     "svar": "reservé",
+     "exSv": "I går bokade jag flygen.",
+     "x": [
+      "aterricé",
+      "abracé"
+     ]
     },
     {
-     "ex": "No puedo ir al concierto, estoy sin ___.",
-     "svar": "blanca",
-     "exSv": "Jag kan inte gå på konserten, jag är pank."
+     "ex": "Siempre ___ con tiempo.",
+     "svar": "reservo",
+     "exSv": "Jag bokar alltid i god tid.",
+     "x": [
+      "entrego",
+      "contrato"
+     ]
     },
     {
-     "ex": "Después de Navidad todos ___ sin blanca.",
-     "svar": "estamos",
-     "exSv": "Efter jul är vi alla panka."
+     "ex": "Mis padres ___ por teléfono.",
+     "svar": "reservan",
+     "exSv": "Mina föräldrar bokar per telefon.",
+     "x": [
+      "susurran",
+      "curran"
+     ]
     },
     {
-     "ex": "Me invitó porque sabía que yo estaba sin ___.",
-     "svar": "blanca",
-     "exSv": "Han bjöd mig för att han visste att jag var pank."
+     "ex": "Hay que ___ antes del viernes.",
+     "svar": "reservar",
+     "exSv": "Man måste boka före fredag.",
+     "x": [
+      "aterrizar",
+      "abrazar"
+     ]
     },
     {
-     "ex": "A final de mes siempre ___ sin blanca.",
-     "svar": "estoy",
-     "exSv": "I slutet av månaden är jag alltid pank."
+     "ex": "¿Por qué no ___ tú?",
+     "svar": "reservas",
+     "exSv": "Varför bokar inte du?",
+     "x": [
+      "cuidas",
+      "dueles"
+     ]
     },
     {
-     "ex": "Se quedó sin ___ después de comprar el coche.",
-     "svar": "blanca",
-     "exSv": "Han blev pank efter att ha köpt bilen."
+     "ex": "___ la habitación con vistas.",
+     "svar": "Reservaron",
+     "exSv": "De bokade rummet med utsikt.",
+     "x": [
+      "Cuidaron",
+      "Descansaron"
+     ]
     },
     {
-     "ex": "Cuando era estudiante ___ siempre sin blanca.",
-     "svar": "estaba",
-     "exSv": "När jag var student var jag alltid pank."
+     "ex": "Estoy ___ las entradas.",
+     "svar": "reservando",
+     "exSv": "Jag håller på att boka biljetterna.",
+     "x": [
+      "ligando",
+      "cuidando"
+     ]
     },
     {
-     "ex": "No me pidas dinero, que estoy sin ___.",
-     "svar": "blanca",
-     "exSv": "Be mig inte om pengar, jag är pank."
+     "ex": "Si ___ hoy, es más barato.",
+     "svar": "reservamos",
+     "exSv": "Om vi bokar i dag är det billigare.",
+     "x": [
+      "charlamos",
+      "contratamos"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "la pasta",
-   "sv": "stålar, pengar (slang)",
-   "ton": "Neutral, vardaglig",
-   "reg": "Supervanligt i Spanien för pengar.",
-   "anv": "Vardagligt för pengar i Spanien: 'no tengo pasta', 'gana mucha pasta'. Betyder också pasta (mat), så sammanhanget avgör.",
-   "uttal": "[ˈpasta] · PAS-ta",
-   "bojning": "Substantiv, femininum, oräknebart: la pasta.",
-   "ex": "Ese piso cuesta mucha ___.",
-   "svar": "pasta",
-   "exSv": "Den lägenheten kostar mycket stålar.",
+   "es": "el equipaje",
+   "sv": "bagage",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Nästan alltid i singular. Equipaje de mano = handbagage. En enskild väska är una maleta.",
+   "uttal": "[el ekiˈpaxe] · el e-qui-PA-je (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Substantiv, maskulinum: el equipaje, los equipajes.",
+   "ex": "Solo llevo ___ de mano.",
+   "svar": "equipaje",
+   "exSv": "Jag har bara handbagage.",
+   "x": [
+    "rumor",
+    "retraso"
+   ],
    "acc": [
-    "pasta",
-    "la pasta"
+    "equipaje"
    ],
    "prov": [
     {
-     "sit": "Han tjänar mycket pengar.",
+     "sit": "Säg på spanska: ”Bagaget kommer på band fyra.”",
      "opts": [
-      "Gana mucha pasta.",
-      "Gana mucho pasta.",
-      "Gana muchas pastas."
+      "El equipaje sale por la cinta cuatro.",
+      "El equipajes sale por la cinta cuatro.",
+      "El billete sale por la cinta cuatro."
      ],
      "ratt": 0,
-     "why": "Oräknebart femininum."
+     "why": "el equipaje = bagage. Rätt form är «equipaje» (singular)."
     },
     {
-     "sit": "Du har inga pengar.",
+     "sit": "Säg på spanska: ”Håll koll på bagaget ett ögonblick.”",
      "opts": [
-      "No tengo pasta.",
-      "No tengo pastas.",
-      "No estoy pasta."
+      "Vigila el equipaje un momento.",
+      "Vigila el equipajes un momento.",
+      "Vigila el billete un momento."
      ],
      "ratt": 0,
-     "why": "Oräknebart."
+     "why": "el equipaje = bagage. Rätt form är «equipaje» (singular)."
     },
     {
-     "sit": "Du frågar vad det kostade (slang).",
+     "sit": "Säg på spanska: ”Jag reser alltid med lite bagage.”",
      "opts": [
-      "¿Cuánta pasta te ha costado?",
-      "¿Cuánto pasta te ha costado?",
-      "¿Cuánta pasta te han costado?"
+      "Viajo siempre con poco equipaje.",
+      "Viajo siempre con poco equipajes.",
+      "Viajo siempre con poco rumor."
      ],
      "ratt": 0,
-     "why": "Cuánta + femininum."
+     "why": "el equipaje = bagage. Rätt form är «equipaje» (singular)."
     },
     {
-     "sit": "Han fick jobbet via kontakter och tjänar massor.",
+     "sit": "Säg på spanska: ”Jag betalade trettio euro för bagaget.”",
      "opts": [
-      "Entró por enchufe y gana una pasta.",
-      "Entró por enchufe y gana un pasta.",
-      "Entró para enchufe y gana una pasta."
+      "Pagué treinta euros por el equipaje.",
+      "Pagué treinta euros por el equipajes.",
+      "Pagué treinta euros por el cariño."
      ],
      "ratt": 0,
-     "why": "Enchufe (vecka 12)."
+     "why": "el equipaje = bagage. Rätt form är «equipaje» (singular)."
     },
     {
-     "sit": "I ett formellt mejl.",
+     "sit": "Säg på spanska: ”Allt bagage får inte plats i bilen.”",
      "opts": [
-      "No dispongo de suficiente dinero.",
-      "No dispongo de suficiente pasta, atentamente.",
-      "No dispongo suficiente dinero."
+      "No cabe todo el equipaje en el coche.",
+      "No cabe todo el equipajes en el coche.",
+      "No cabe todo el rumor en el coche."
      ],
      "ratt": 0,
-     "why": "Formellt: dinero."
+     "why": "el equipaje = bagage. Rätt form är «equipaje» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Cuánta ___ te ha costado el móvil?",
-     "svar": "pasta",
-     "exSv": "Hur mycket stålar kostade mobilen?"
+     "ex": "Han perdido mi ___.",
+     "svar": "equipaje",
+     "exSv": "De har tappat bort mitt bagage.",
+     "x": [
+      "cariño",
+      "horario"
+     ]
     },
     {
-     "ex": "Ganar ___ no lo es todo.",
-     "svar": "pasta",
-     "exSv": "Att tjäna pengar är inte allt."
+     "ex": "¿Dónde se recoge el ___?",
+     "svar": "equipaje",
+     "exSv": "Var hämtar man bagaget?",
+     "x": [
+      "billete",
+      "rumor"
+     ]
     },
     {
-     "ex": "Ese coche cuesta una ___.",
-     "svar": "pasta",
-     "exSv": "Den bilen kostar en massa stålar."
+     "ex": "Deja el ___ en el hotel.",
+     "svar": "equipaje",
+     "exSv": "Lämna bagaget på hotellet.",
+     "x": [
+      "cariño",
+      "rumor"
+     ]
     },
     {
-     "ex": "Mi cuñado gana mucha ___ en el banco.",
-     "svar": "pasta",
-     "exSv": "Min svåger tjänar mycket stålar på banken."
+     "ex": "Viajo siempre con poco ___.",
+     "svar": "equipaje",
+     "exSv": "Jag reser alltid med lite bagage.",
+     "x": [
+      "rumor",
+      "retraso"
+     ]
     },
     {
-     "ex": "No tengo ___ para irme de vacaciones.",
-     "svar": "pasta",
-     "exSv": "Jag har inga pengar att åka på semester för."
+     "ex": "El ___ pesa demasiado.",
+     "svar": "equipaje",
+     "exSv": "Bagaget väger för mycket.",
+     "x": [
+      "chiste",
+      "sueldo"
+     ]
     },
     {
-     "ex": "¿Me prestas algo de ___ hasta el lunes?",
-     "svar": "pasta",
-     "exSv": "Kan du låna mig lite stålar till måndag?"
+     "ex": "Vigila el ___ un momento.",
+     "svar": "equipaje",
+     "exSv": "Håll koll på bagaget ett ögonblick.",
+     "x": [
+      "billete",
+      "chiste"
+     ]
     },
     {
-     "ex": "Se gastó toda la ___ en ropa.",
-     "svar": "pasta",
-     "exSv": "Hon gjorde av med alla pengarna på kläder."
+     "ex": "Pagué treinta euros por el ___.",
+     "svar": "equipaje",
+     "exSv": "Jag betalade trettio euro för bagaget.",
+     "x": [
+      "cariño",
+      "retraso"
+     ]
     },
     {
-     "ex": "Con esa ___ nos podemos ir a Perú.",
-     "svar": "pasta",
-     "exSv": "Med de pengarna kan vi åka till Peru."
+     "ex": "El ___ sale por la cinta cuatro.",
+     "svar": "equipaje",
+     "exSv": "Bagaget kommer på band fyra.",
+     "x": [
+      "billete",
+      "rumor"
+     ]
     },
     {
-     "ex": "Ganar ___ fácil siempre es sospechoso.",
-     "svar": "pasta",
-     "exSv": "Lättförtjänta pengar är alltid misstänkta."
+     "ex": "No cabe todo el ___ en el coche.",
+     "svar": "equipaje",
+     "exSv": "Allt bagage får inte plats i bilen.",
+     "x": [
+      "rumor",
+      "retraso"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "un pastón",
-   "sv": "en förmögenhet, massor av pengar",
-   "ton": "Neutral, vardaglig",
-   "reg": "Augmentativ av pasta.",
-   "anv": "Väldigt mycket pengar: 'me costó un pastón'. Vardagligt och förstärkande, maskulinum trots att pasta är femininum.",
-   "uttal": "[pasˈton] · pas-TON",
-   "bojning": "Substantiv, maskulinum: un pastón, pastones.",
-   "ex": "El viaje nos costó un ___.",
-   "svar": "pastón",
-   "exSv": "Resan kostade oss en förmögenhet.",
+   "es": "facturar",
+   "sv": "checka in (bagage)",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Facturar la maleta = checka in resväskan. I affärer betyder det också fakturera eller omsätta.",
+   "uttal": "[faktuˈɾaɾ] · fac-tu-RAR",
+   "bojning": "Presens: facturo, facturas, factura, facturamos, facturáis, facturan. Preteritum: facturé, facturaste, facturó, facturamos, facturasteis, facturaron. Particip: facturado. Konjunktiv: que facture.",
+   "ex": "¿Vas a ___ la maleta?",
+   "svar": "facturar",
+   "exSv": "Ska du checka in väskan?",
+   "x": [
+    "entregar",
+    "reservar"
+   ],
    "acc": [
-    "pastón",
-    "paston",
-    "un pastón",
-    "un paston"
+    "facturar"
    ],
    "prov": [
     {
-     "sit": "Resan kostade en förmögenhet.",
+     "sit": "Säg på spanska: ”Checka inte in något, det är en kort resa.”",
      "opts": [
-      "El viaje costó un pastón.",
-      "El viaje costó una pastona.",
-      "El viaje costó un pastones."
+      "No factures, es un viaje corto.",
+      "No facturemos, es un viaje corto.",
+      "No contrates, es un viaje corto."
      ],
      "ratt": 0,
-     "why": "Un pastón, maskulinum."
+     "why": "facturar = checka in (bagage). Rätt form är «factures» (konjunktiv, tú)."
     },
     {
-     "sit": "Du gjorde av med mycket på rean.",
+     "sit": "Säg på spanska: ”Grupperna checkar in där.”",
      "opts": [
-      "Me gasté un pastón en las rebajas.",
-      "Gasté me un pastón en las rebajas.",
-      "Me gasté una pastón en las rebajas."
+      "Los grupos facturan allí.",
+      "Los grupos facturáis allí.",
+      "Los grupos reservan allí."
      ],
      "ratt": 0,
-     "why": "Gastarse; rebajas (vecka 11)."
+     "why": "facturar = checka in (bagage). Rätt form är «facturan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Han tjänar massor.",
+     "sit": "Säg på spanska: ”Jag checkar aldrig in, jag har bara en ryggsäck.”",
      "opts": [
-      "Gana un pastón.",
-      "Gana un pastona.",
-      "Gana pastón un."
+      "Nunca facturo, llevo solo una mochila.",
+      "Nunca facturamos, llevo solo una mochila.",
+      "Nunca abrazo, llevo solo una mochila."
      ],
      "ratt": 0,
-     "why": "Un pastón."
+     "why": "facturar = checka in (bagage). Rätt form är «facturo» (presens, yo)."
     },
     {
-     "sit": "Du gjorde av med massor, så du sparar inget.",
+     "sit": "Säg på spanska: ”Min flickvän checkar alltid in bagage.”",
      "opts": [
-      "Gasté un pastón, de modo que no ahorro nada.",
-      "Gasté un pastón, de modo que no ahorre nada ayer.",
-      "Gasté una pastón, de modo que no ahorro nada."
+      "Mi novia siempre factura.",
+      "Mi novia siempre facturamos.",
+      "Mi novia siempre curra."
      ],
      "ratt": 0,
-     "why": "De modo que."
+     "why": "facturar = checka in (bagage). Rätt form är «factura» (presens, él/ella)."
     },
     {
-     "sit": "Det kostar inte en förmögenhet.",
+     "sit": "Säg på spanska: ”Ska du checka in väskan?”",
      "opts": [
-      "Tampoco cuesta un pastón.",
-      "Tampoco cuesta una pastón.",
-      "Tampoco cuesta un pastones."
+      "¿Vas a facturar la maleta?",
+      "¿Vas a facturando la maleta?",
+      "¿Vas a entregar la maleta?"
      ],
      "ratt": 0,
-     "why": "Tampoco + indikativ."
+     "why": "facturar = checka in (bagage). Rätt form är «facturar» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "La boda les costó un ___.",
-     "svar": "pastón",
-     "exSv": "Bröllopet kostade dem en förmögenhet."
+     "ex": "Nunca ___, llevo solo una mochila.",
+     "svar": "facturo",
+     "exSv": "Jag checkar aldrig in, jag har bara en ryggsäck.",
+     "x": [
+      "abrazo",
+      "aterrizo"
+     ]
     },
     {
-     "ex": "Se gasta un ___ en ropa.",
-     "svar": "pastón",
-     "exSv": "Hon lägger massor av pengar på kläder."
+     "ex": "Hemos ___ dos maletas.",
+     "svar": "facturado",
+     "exSv": "Vi har checkat in två resväskor.",
+     "x": [
+      "ligado",
+      "currado"
+     ]
     },
     {
-     "ex": "Arreglar el coche me costó un ___.",
-     "svar": "pastón",
-     "exSv": "Att laga bilen kostade mig en förmögenhet."
+     "ex": "Ayer ___ y perdieron mi equipaje.",
+     "svar": "facturé",
+     "exSv": "I går checkade jag in och de tappade bort mitt bagage.",
+     "x": [
+      "conté",
+      "reservé"
+     ]
     },
     {
-     "ex": "Las entradas para el concierto valen un ___.",
-     "svar": "pastón",
-     "exSv": "Biljetterna till konserten kostar skjortan."
+     "ex": "Mi novia siempre ___.",
+     "svar": "factura",
+     "exSv": "Min flickvän checkar alltid in bagage.",
+     "x": [
+      "curra",
+      "cuida"
+     ]
     },
     {
-     "ex": "Ese futbolista cobra un ___.",
-     "svar": "pastón",
-     "exSv": "Den fotbollsspelaren tjänar massor av pengar."
+     "ex": "Si ___, pagas treinta euros.",
+     "svar": "facturas",
+     "exSv": "Om du checkar in betalar du trettio euro.",
+     "x": [
+      "descansas",
+      "cotilleas"
+     ]
     },
     {
-     "ex": "Nos gastamos un ___ en la boda.",
-     "svar": "pastón",
-     "exSv": "Vi lade en förmögenhet på bröllopet."
+     "ex": "Están ___ en el mostrador doce.",
+     "svar": "facturando",
+     "exSv": "De checkar in vid disk tolv.",
+     "x": [
+      "reservando",
+      "tosiendo"
+     ]
     },
     {
-     "ex": "Un piso en el centro cuesta un ___.",
-     "svar": "pastón",
-     "exSv": "En lägenhet i centrum kostar en förmögenhet."
+     "ex": "Los grupos ___ allí.",
+     "svar": "facturan",
+     "exSv": "Grupperna checkar in där.",
+     "x": [
+      "reservan",
+      "contratan"
+     ]
     },
     {
-     "ex": "Ganó un ___ con la venta de la empresa.",
-     "svar": "pastón",
-     "exSv": "Han tjänade en förmögenhet på försäljningen av företaget."
+     "ex": "Antes ___ gratis.",
+     "svar": "facturábamos",
+     "exSv": "Förr checkade vi in bagage gratis.",
+     "x": [
+      "aterrizábamos",
+      "tosíamos"
+     ]
     },
     {
-     "ex": "¡Qué ___ por un café!",
-     "svar": "pastón",
-     "exSv": "Så mycket pengar för en kaffe!"
+     "ex": "No ___, es un viaje corto.",
+     "svar": "factures",
+     "exSv": "Checka inte in något, det är en kort resa.",
+     "x": [
+      "contrates",
+      "cuides"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "llegar a fin de mes",
-   "sv": "få pengarna att räcka månaden ut",
-   "ton": "Negativ",
-   "reg": "Ofta i negation: 'no llego a fin de mes'.",
-   "anv": "Att klara sig ekonomiskt till nästa lön: 'con este sueldo no llego a fin de mes'. Vanligt i samtal om ekonomi och samhälle.",
-   "uttal": "[ʎeˈɣaɾ a fin de ˈmes] · je-GAR a fin de MES",
-   "bojning": "Llegar, g→gu före e: llego, llegas; llegué; que llegue; llegado.",
-   "ex": "Con lo que cobra no ___ a fin de mes.",
-   "svar": "llega",
-   "exSv": "Med det han tjänar får han inte pengarna att räcka.",
+   "es": "acogedor",
+   "sv": "mysig, hemtrevlig",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Om platser som känns varma och välkomnande. Femininum acogedora. Om personer: gästvänlig.",
+   "uttal": "[akoxeˈðoɾ] · a-co-ge-DOR (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Adjektiv: acogedor, acogedora, acogedores, acogedoras.",
+   "ex": "El hotel es pequeño pero ___.",
+   "svar": "acogedor",
+   "exSv": "Hotellet är litet men mysigt.",
+   "x": [
+    "resfriado",
+    "orgulloso"
+   ],
    "acc": [
-    "llega",
-    "llegar a fin de mes"
+    "acogedor"
    ],
    "prov": [
     {
-     "sit": "Du får inte pengarna att räcka.",
+     "sit": "Säg på spanska: ”Folk här är gästvänliga.”",
      "opts": [
-      "No llego a fin de mes.",
-      "No llego al fin del mes.",
-      "No llego en fin de mes."
+      "La gente de aquí es acogedora.",
+      "La gente de aquí es acogedoras.",
+      "La gente de aquí es resfriada."
      ],
      "ratt": 0,
-     "why": "Fast uttryck."
+     "why": "acogedor = mysig, hemtrevlig. Rätt form är «acogedora» (singular)."
     },
     {
-     "sit": "Förra månaden klarade du det knappt.",
+     "sit": "Säg på spanska: ”Rummet var mysigt.”",
      "opts": [
-      "El mes pasado llegué justo a fin de mes.",
-      "El mes pasado llegé justo a fin de mes.",
-      "El mes pasado llegaba justo a fin de mes una vez."
+      "La habitación era acogedora.",
+      "La habitación era acogedores.",
+      "La habitación era celosa."
      ],
      "ratt": 0,
-     "why": "g→gu: llegué."
+     "why": "acogedor = mysig, hemtrevlig. Rätt form är «acogedora» (singular)."
     },
     {
-     "sit": "Många familjer klarar sig inte.",
+     "sit": "Säg på spanska: ”Med ljus blir vardagsrummet mysigare.”",
      "opts": [
-      "Muchas familias no llegan a fin de mes.",
-      "Muchas familias no llega a fin de mes.",
-      "Muchas familias no lleguen a fin de mes."
+      "Con velas, el salón queda más acogedor.",
+      "Con velas, el salón queda más acogedoras.",
+      "Con velas, el salón queda más resfriado."
      ],
      "ratt": 0,
-     "why": "Plural, indikativ."
+     "why": "acogedor = mysig, hemtrevlig. Rätt form är «acogedor» (singular)."
     },
     {
-     "sit": "Han är arbetslös och klarar sig inte.",
+     "sit": "Säg på spanska: ”Vi letar efter en mysig bar.”",
      "opts": [
-      "Está en paro y no llega a fin de mes.",
-      "Es en paro y no llega a fin de mes.",
-      "Está en paro y no llegue a fin de mes."
+      "Buscamos un bar acogedor.",
+      "Buscamos un bar acogedores.",
+      "Buscamos un bar orgulloso."
      ],
      "ratt": 0,
-     "why": "En paro (vecka 12)."
+     "why": "acogedor = mysig, hemtrevlig. Rätt form är «acogedor» (singular)."
     },
     {
-     "sit": "Du hoppas klara dig.",
+     "sit": "Säg på spanska: ”Vi hittade ett mysigt ställe att äta middag på.”",
      "opts": [
-      "Ojalá lleguemos a fin de mes.",
-      "Ojalá llegamos a fin de mes.",
-      "Ojalá lleguemos al fin de mes."
+      "Encontramos un sitio acogedor para cenar.",
+      "Encontramos un sitio acogedoras para cenar.",
+      "Encontramos un sitio orgulloso para cenar."
      ],
      "ratt": 0,
-     "why": "Ojalá + subjunktiv."
+     "why": "acogedor = mysig, hemtrevlig. Rätt form är «acogedor» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Con el alquiler tan alto, cuesta llegar a fin de ___.",
-     "svar": "mes",
-     "exSv": "Med så hög hyra är det svårt att få pengarna att räcka."
+     "ex": "Tu casa es muy ___.",
+     "svar": "acogedora",
+     "exSv": "Ditt hem är väldigt hemtrevligt.",
+     "x": [
+      "celosa",
+      "orgullosa"
+     ]
     },
     {
-     "ex": "Muchas familias no ___ a fin de mes.",
-     "svar": "llegan",
-     "exSv": "Många familjer får inte pengarna att räcka månaden ut."
+     "ex": "Buscamos un bar ___.",
+     "svar": "acogedor",
+     "exSv": "Vi letar efter en mysig bar.",
+     "x": [
+      "orgulloso",
+      "resfriado"
+     ]
     },
     {
-     "ex": "Con dos sueldos ___ a fin de mes sin problema.",
-     "svar": "llegamos",
-     "exSv": "Med två löner klarar vi oss månaden ut utan problem."
+     "ex": "Los pueblos del norte son ___.",
+     "svar": "acogedores",
+     "exSv": "Byarna i norr är mysiga.",
+     "x": [
+      "exigentes",
+      "orgullosos"
+     ]
     },
     {
-     "ex": "Muchos jóvenes no llegan a fin de ___.",
-     "svar": "mes",
-     "exSv": "Många unga får inte pengarna att räcka månaden ut."
+     "ex": "La habitación era ___.",
+     "svar": "acogedora",
+     "exSv": "Rummet var mysigt.",
+     "x": [
+      "celosa",
+      "orgullosa"
+     ]
     },
     {
-     "ex": "Este mes no sé si voy a ___ a fin de mes.",
-     "svar": "llegar",
-     "exSv": "Den här månaden vet jag inte om pengarna kommer att räcka."
+     "ex": "Con velas, el salón queda más ___.",
+     "svar": "acogedor",
+     "exSv": "Med ljus blir vardagsrummet mysigare.",
+     "x": [
+      "resfriado",
+      "exigente"
+     ]
     },
     {
-     "ex": "Mi abuela, con su pensión, apenas ___ a fin de mes.",
-     "svar": "llega",
-     "exSv": "Mormor klarar sig knappt månaden ut med sin pension."
+     "ex": "Las cafeterías del barrio son ___.",
+     "svar": "acogedoras",
+     "exSv": "Kaféerna i kvarteret är mysiga.",
+     "x": [
+      "orgullosas",
+      "resfriadas"
+     ]
     },
     {
-     "ex": "Para llegar a fin de ___ hago horas extra.",
-     "svar": "mes",
-     "exSv": "För att pengarna ska räcka jobbar jag övertid."
+     "ex": "Encontramos un sitio ___ para cenar.",
+     "svar": "acogedor",
+     "exSv": "Vi hittade ett mysigt ställe att äta middag på.",
+     "x": [
+      "orgulloso",
+      "celoso"
+     ]
     },
     {
-     "ex": "Antes no ___ a fin de mes, ahora ahorro algo.",
-     "svar": "llegaba",
-     "exSv": "Förut räckte inte pengarna, nu sparar jag lite."
+     "ex": "La gente de aquí es ___.",
+     "svar": "acogedora",
+     "exSv": "Folk här är gästvänliga.",
+     "x": [
+      "resfriada",
+      "celosa"
+     ]
     },
     {
-     "ex": "Es difícil ___ a fin de mes en Madrid.",
-     "svar": "llegar",
-     "exSv": "Det är svårt att få pengarna att räcka i Madrid."
+     "ex": "El piso es frío y poco ___.",
+     "svar": "acogedor",
+     "exSv": "Lägenheten är kall och inte särskilt hemtrevlig.",
+     "x": [
+      "resfriado",
+      "celoso"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "ahorrar",
-   "sv": "spara (pengar)",
-   "ton": "Positiv",
-   "reg": "'Los ahorros' = besparingar.",
-   "anv": "Att spara pengar eller tid: 'estoy ahorrando para el viaje'. 'Los ahorros' = besparingarna. 'Ahorrarse algo' = slippa något.",
-   "uttal": "[aoˈraɾ] · a-o-RRAR (rullat r)",
-   "bojning": "Regelbundet -ar-verb: ahorro, ahorras, ahorráis; ahorré; ahorraba; que ahorre; ahorrado.",
-   "ex": "Estoy ___ para ir a Madrid en verano.",
-   "svar": "ahorrando",
-   "exSv": "Jag sparar för att åka till Madrid i sommar.",
+   "es": "aterrizar",
+   "sv": "landa",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att landa. Acabo de aterrizar är perfekt att skriva när du kommit fram.",
+   "uttal": "[ateriˈθaɾ] · a-te-rri-ZAR (z och mjukt c som engelskt th)",
+   "bojning": "Presens: aterrizo, aterrizas, aterriza, aterrizamos, aterrizáis, aterrizan. Preteritum: aterricé, aterrizaste, aterrizó, aterrizamos, aterrizasteis, aterrizaron. Particip: aterrizado. Konjunktiv: que aterrice.",
+   "ex": "Acabo de ___ en Barajas.",
+   "svar": "aterrizar",
+   "exSv": "Jag har precis landat på Barajas.",
+   "x": [
+    "reservar",
+    "toser"
+   ],
    "acc": [
-    "ahorrando",
-    "ahorrar"
+    "aterrizar"
    ],
    "prov": [
     {
-     "sit": "Du sparar till resan.",
+     "sit": "Säg på spanska: ”Passagerarna applåderade när det landade.”",
      "opts": [
-      "Estoy ahorrando para el viaje.",
-      "Estoy ahorrado para el viaje.",
-      "Estoy ahorrando por el viaje."
+      "Los pasajeros aplaudieron cuando aterrizó.",
+      "Los pasajeros aplaudieron cuando aterrizamos.",
+      "Los pasajeros aplaudieron cuando descansó."
      ],
      "ratt": 0,
-     "why": "Gerundium; para = syfte."
+     "why": "aterrizar = landa. Rätt form är «aterrizó» (preteritum, él/ella)."
     },
     {
-     "sit": "Du sparade lite förra året.",
+     "sit": "Säg på spanska: ”Hur dags landar du?”",
      "opts": [
-      "El año pasado ahorré algo.",
-      "El año pasado ahoré algo.",
-      "El año pasado ahorraba algo una vez."
+      "¿A qué hora aterrizas?",
+      "¿A qué hora aterrizáis?",
+      "¿A qué hora contratas?"
      ],
      "ratt": 0,
-     "why": "Dubbel-r: ahorré."
+     "why": "aterrizar = landa. Rätt form är «aterrizas» (presens, tú)."
     },
     {
-     "sit": "Du slapp kön.",
+     "sit": "Säg på spanska: ”Jag har precis landat på Barajas.”",
      "opts": [
-      "Me ahorré la cola.",
-      "Ahorré me la cola.",
-      "Me ahorró la cola (om dig)."
+      "Acabo de aterrizar en Barajas.",
+      "Acabo de aterrizando en Barajas.",
+      "Acabo de reservar en Barajas."
      ],
      "ratt": 0,
-     "why": "Ahorrarse = slippa."
+     "why": "aterrizar = landa. Rätt form är «aterrizar» (infinitiv)."
     },
     {
-     "sit": "Era besparingar.",
+     "sit": "Säg på spanska: ”Vi håller på att landa, stäng av mobilen.”",
      "opts": [
-      "Tenemos algunos ahorros.",
-      "Tenemos algunas ahorros.",
-      "Tenemos algunos ahorrados de."
+      "Estamos aterrizando, apaga el móvil.",
+      "Estamos aterrizado, apaga el móvil.",
+      "Estamos abrazando, apaga el móvil."
      ],
      "ratt": 0,
-     "why": "Los ahorros, maskulinum."
+     "why": "aterrizar = landa. Rätt form är «aterrizando» (gerundium)."
     },
     {
-     "sit": "Med distansarbete sparar du på resor.",
+     "sit": "Säg på spanska: ”Jag landar klockan sju.”",
      "opts": [
-      "Con el teletrabajo ahorro en transporte.",
-      "Con la teletrabajo ahorro en transporte.",
-      "Con el teletrabajo ahorre en transporte."
+      "Aterrizo a las siete.",
+      "Aterrizas a las siete.",
+      "Susurro a las siete."
      ],
      "ratt": 0,
-     "why": "Teletrabajo (vecka 12)."
+     "why": "aterrizar = landa. Rätt form är «aterrizo» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Si cocinas en casa, ___ mucho.",
-     "svar": "ahorras",
-     "exSv": "Om du lagar mat hemma sparar du mycket."
+     "ex": "¿A qué hora ___?",
+     "svar": "aterrizas",
+     "exSv": "Hur dags landar du?",
+     "x": [
+      "contratas",
+      "ligas"
+     ]
     },
     {
-     "ex": "Hemos ___ para la entrada del piso.",
-     "svar": "ahorrado",
-     "exSv": "Vi har sparat till kontantinsatsen för lägenheten."
+     "ex": "___ a las siete.",
+     "svar": "Aterrizo",
+     "exSv": "Jag landar klockan sju.",
+     "x": [
+      "Susurro",
+      "Cuento"
+     ]
     },
     {
-     "ex": "Este año quiero ___ para un coche.",
-     "svar": "ahorrar",
-     "exSv": "I år vill jag spara till en bil."
+     "ex": "El avión ha ___ tarde.",
+     "svar": "aterrizado",
+     "exSv": "Planet har landat sent.",
+     "x": [
+      "charlado",
+      "reservado"
+     ]
     },
     {
-     "ex": "Mi novia y yo ___ para la boda.",
-     "svar": "ahorramos",
-     "exSv": "Min flickvän och jag sparar till bröllopet."
+     "ex": "Ayer ___ con mucho viento.",
+     "svar": "aterrizamos",
+     "exSv": "I går landade vi i stark blåst.",
+     "x": [
+      "abrazamos",
+      "tosemos"
+     ]
     },
     {
-     "ex": "Si vas en bici, ___ en transporte.",
-     "svar": "ahorras",
-     "exSv": "Om du cyklar sparar du på transporter."
+     "ex": "El vuelo ___ en la terminal cuatro.",
+     "svar": "aterriza",
+     "exSv": "Flyget landar vid terminal fyra.",
+     "x": [
+      "factura",
+      "curra"
+     ]
     },
     {
-     "ex": "Mi abuelo ___ toda su vida.",
-     "svar": "ahorró",
-     "exSv": "Morfar sparade hela sitt liv."
+     "ex": "___ y te llamé enseguida.",
+     "svar": "Aterricé",
+     "exSv": "Jag landade och ringde dig direkt.",
+     "x": [
+      "Entregué",
+      "Contraté"
+     ]
     },
     {
-     "ex": "Con esta app ___ un poco cada mes.",
-     "svar": "ahorro",
-     "exSv": "Med den här appen sparar jag lite varje månad."
+     "ex": "Los pasajeros aplaudieron cuando ___.",
+     "svar": "aterrizó",
+     "exSv": "Passagerarna applåderade när det landade.",
+     "x": [
+      "descansó",
+      "charló"
+     ]
     },
     {
-     "ex": "___ tiempo yendo en metro.",
-     "svar": "Ahorro",
-     "exSv": "Jag sparar tid genom att åka tunnelbana."
+     "ex": "Avísame cuando ___.",
+     "svar": "aterrices",
+     "exSv": "Säg till när du landar.",
+     "x": [
+      "curres",
+      "cotillees"
+     ]
     },
     {
-     "ex": "¿Cuánto has ___ este año?",
-     "svar": "ahorrado",
-     "exSv": "Hur mycket har du sparat i år?"
+     "ex": "Estamos ___, apaga el móvil.",
+     "svar": "aterrizando",
+     "exSv": "Vi håller på att landa, stäng av mobilen.",
+     "x": [
+      "abrazando",
+      "contando"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "el timo",
-   "sv": "bluff, lurendrejeri; ocker",
-   "ton": "Negativ, vardaglig",
-   "reg": "'¡Es un timo!' om något överprisat.",
-   "anv": "Bedrägeri eller när man blir blåst: 'ese bar es un timo' (ockerpriser). Verbet timar = lura. Vanligt utrop om höga priser.",
-   "uttal": "[ˈtimo] · TI-mo",
-   "bojning": "Substantiv, maskulinum: el timo, los timos. Timar: timo, timas; timé.",
-   "ex": "¿Doce euros por una caña? ¡Esto es un ___!",
-   "svar": "timo",
-   "exSv": "Tolv euro för en öl? Det här är rena ockret!",
+   "es": "el billete",
+   "sv": "biljett; sedel",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "I Spanien: biljett till tåg, buss och flyg. Till bio och konsert heter det la entrada. Också sedel.",
+   "uttal": "[el biˈʎete] · el bi-LLE-te (ll som svenskt j)",
+   "bojning": "Substantiv, maskulinum: el billete, los billetes.",
+   "ex": "He comprado los ___ de tren.",
+   "svar": "billetes",
+   "exSv": "Jag har köpt tågbiljetterna.",
+   "x": [
+    "equipajes",
+    "cariños"
+   ],
    "acc": [
-    "timo",
-    "el timo"
+    "billetes"
    ],
    "prov": [
     {
-     "sit": "Priset är ocker.",
+     "sit": "Säg på spanska: ”Jag hittar inte min biljett.”",
      "opts": [
-      "¡Esto es un timo!",
-      "¡Esto es una tima!",
-      "¡Esto está un timo!"
+      "No encuentro mi billete.",
+      "No encuentro mi billetes.",
+      "No encuentro mi equipaje."
      ],
      "ratt": 0,
-     "why": "Ser un timo."
+     "why": "el billete = biljett; sedel. Rätt form är «billete» (singular)."
     },
     {
-     "sit": "De lurade dig.",
+     "sit": "Säg på spanska: ”Har du skrivit ut biljetterna?”",
      "opts": [
-      "Me timaron en la tienda.",
-      "Me timeron en la tienda.",
-      "Me timaban en la tienda una vez."
+      "¿Has imprimido los billetes?",
+      "¿Has imprimido los billete?",
+      "¿Has imprimido los horarios?"
      ],
      "ratt": 0,
-     "why": "Preteritum: timaron."
+     "why": "el billete = biljett; sedel. Rätt form är «billetes» (plural)."
     },
     {
-     "sit": "Det var ett telefonbedrägeri.",
+     "sit": "Säg på spanska: ”Jag har biljetten i mobilen.”",
      "opts": [
-      "Fue un timo telefónico.",
-      "Fue una timo telefónica.",
-      "Era un timo telefónico ayer una vez."
+      "Llevo el billete en el móvil.",
+      "Llevo el billetes en el móvil.",
+      "Llevo el equipaje en el móvil."
      ],
      "ratt": 0,
-     "why": "Maskulinum."
+     "why": "el billete = biljett; sedel. Rätt form är «billete» (singular)."
     },
     {
-     "sit": "Du känner dig blåst.",
+     "sit": "Säg på spanska: ”Får jag se biljetten, tack?”",
      "opts": [
-      "Me siento timado.",
-      "Me siento timando.",
-      "Siento me timado."
+      "¿Me enseña el billete, por favor?",
+      "¿Me enseña el billetes, por favor?",
+      "¿Me enseña el equipaje, por favor?"
      ],
      "ratt": 0,
-     "why": "Particip."
+     "why": "el billete = biljett; sedel. Rätt form är «billete» (singular)."
     },
     {
-     "sit": "Hon säger att det inte är ocker, det är en fynd.",
+     "sit": "Säg på spanska: ”Jag hittade en sedel på gatan.”",
      "opts": [
-      "No es un timo, es un chollo.",
-      "No es un timo, es una cholla.",
-      "No está un timo, es un chollo."
+      "Me encontré un billete en la calle.",
+      "Me encontré un billetes en la calle.",
+      "Me encontré un chiste en la calle."
      ],
      "ratt": 0,
-     "why": "Chollo (samma vecka)."
+     "why": "el billete = biljett; sedel. Rätt form är «billete» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Ese curso online es un ___.",
-     "svar": "timo",
-     "exSv": "Den där onlinekursen är en bluff."
+     "ex": "¿Me enseña el ___, por favor?",
+     "svar": "billete",
+     "exSv": "Får jag se biljetten, tack?",
+     "x": [
+      "equipaje",
+      "cariño"
+     ]
     },
     {
-     "ex": "Cuidado con ese mensaje, es un ___ para robar datos.",
-     "svar": "timo",
-     "exSv": "Akta dig för det meddelandet, det är en bluff för att stjäla uppgifter."
+     "ex": "Un ___ de ida y vuelta.",
+     "svar": "billete",
+     "exSv": "En tur och retur-biljett.",
+     "x": [
+      "chiste",
+      "cariño"
+     ]
     },
     {
-     "ex": "¡Esto es un ___! El hotel no se parece a las fotos.",
-     "svar": "timo",
-     "exSv": "Det här är en bluff! Hotellet ser inte ut som på bilderna."
+     "ex": "El ___ cuesta cuarenta euros.",
+     "svar": "billete",
+     "exSv": "Biljetten kostar fyrtio euro.",
+     "x": [
+      "chiste",
+      "rumor"
+     ]
     },
     {
-     "ex": "Ese restaurante para turistas es un ___.",
-     "svar": "timo",
-     "exSv": "Den där turistrestaurangen är rena ockret."
+     "ex": "No encuentro mi ___.",
+     "svar": "billete",
+     "exSv": "Jag hittar inte min biljett.",
+     "x": [
+      "equipaje",
+      "sueldo"
+     ]
     },
     {
-     "ex": "Casi caigo en el ___ del falso banco.",
-     "svar": "timo",
-     "exSv": "Jag gick nästan på bluffen från den falska banken."
+     "ex": "Solo tengo un ___ de cincuenta.",
+     "svar": "billete",
+     "exSv": "Jag har bara en femtiolapp.",
+     "x": [
+      "equipaje",
+      "rumor"
+     ]
     },
     {
-     "ex": "Los ___ por teléfono son cada vez más comunes.",
-     "svar": "timos",
-     "exSv": "Telefonbedrägerier blir allt vanligare."
+     "ex": "Los ___ son más baratos los martes.",
+     "svar": "billetes",
+     "exSv": "Biljetterna är billigare på tisdagar.",
+     "x": [
+      "rumores",
+      "chistes"
+     ]
     },
     {
-     "ex": "Pagar treinta euros por eso es un ___.",
-     "svar": "timo",
-     "exSv": "Att betala trettio euro för det är ocker."
+     "ex": "Llevo el ___ en el móvil.",
+     "svar": "billete",
+     "exSv": "Jag har biljetten i mobilen.",
+     "x": [
+      "equipaje",
+      "cariño"
+     ]
     },
     {
-     "ex": "Me di cuenta del ___ demasiado tarde.",
-     "svar": "timo",
-     "exSv": "Jag förstod att det var en bluff för sent."
+     "ex": "Me encontré un ___ en la calle.",
+     "svar": "billete",
+     "exSv": "Jag hittade en sedel på gatan.",
+     "x": [
+      "chiste",
+      "rumor"
+     ]
     },
     {
-     "ex": "Ese curso de inglés fue un ___ total.",
-     "svar": "timo",
-     "exSv": "Den engelskakursen var en total bluff."
+     "ex": "¿Has imprimido los ___?",
+     "svar": "billetes",
+     "exSv": "Har du skrivit ut biljetterna?",
+     "x": [
+      "horarios",
+      "sueldos"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "el chollo",
-   "sv": "fynd, kap; lätt jobb",
-   "ton": "Positiv, vardaglig",
-   "reg": "Supervanligt i Spanien; 'qué chollo'.",
-   "anv": "Ett fynd eller kap: 'este piso es un chollo'. Även om ett väldigt bekvämt jobb eller en situation: 'tu curro es un chollo'.",
-   "uttal": "[ˈtʃoʎo] · TJO-jo",
-   "bojning": "Substantiv, maskulinum: el chollo, los chollos.",
-   "ex": "¡Veinte euros por el abrigo! Es un ___.",
-   "svar": "chollo",
-   "exSv": "Tjugo euro för rocken! Det är ett fynd.",
+   "es": "perderse",
+   "sv": "gå vilse, missa",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Två betydelser: gå vilse, och gå miste om något. ¡No te lo pierdas! = missa det inte!",
+   "uttal": "[peɾˈðeɾse] · per-DER-se",
+   "bojning": "Presens: me pierdo, te pierdes, se pierde, nos perdemos, os perdéis, se pierden. Preteritum: me perdí, te perdiste, se perdió, nos perdimos, os perdisteis, se perdieron. Particip: perdido. Konjunktiv: que me pierda.",
+   "ex": "Siempre ___ en Madrid.",
+   "svar": "me pierdo",
+   "exSv": "Jag går alltid vilse i Madrid.",
+   "x": [
+    "me enamoro",
+    "me preocupo"
+   ],
    "acc": [
-    "chollo",
-    "el chollo"
+    "me pierdo"
    ],
    "prov": [
     {
-     "sit": "Rocken var ett fynd.",
+     "sit": "Säg på spanska: ”Pappa går aldrig vilse.”",
      "opts": [
-      "El abrigo fue un chollo.",
-      "El abrigo fue una cholla.",
-      "El abrigo estuvo un chollo."
+      "Mi padre nunca se pierde.",
+      "Mi padre nunca te pierdes.",
+      "Mi padre nunca se enfada."
      ],
      "ratt": 0,
-     "why": "Un chollo."
+     "why": "perderse = gå vilse, missa. Rätt form är «se pierde» (presens, él/ella)."
     },
     {
-     "sit": "Hans jobb är superbekvämt.",
+     "sit": "Säg på spanska: ”Vi har gått vilse.”",
      "opts": [
-      "Su curro es un chollo.",
-      "Su curro está un chollo.",
-      "Su curro es una chollo."
+      "Nos hemos perdido.",
+      "Nos hemos perderse.",
+      "Nos hemos reservado."
      ],
      "ratt": 0,
-     "why": "Ser un chollo."
+     "why": "perderse = gå vilse, missa. Rätt form är «perdido» (particip)."
     },
     {
-     "sit": "Du hittade flera fynd på rean.",
+     "sit": "Säg på spanska: ”I går kom jag vilse i tunnelbanan.”",
      "opts": [
-      "En las rebajas encontré varios chollos.",
-      "En las rebajas encontré varias chollas.",
-      "En las rebajas encontré varios chollo."
+      "Ayer me perdí en el metro.",
+      "Ayer nos perdimos en el metro.",
+      "Ayer me preocupé en el metro."
      ],
      "ratt": 0,
-     "why": "Plural chollos."
+     "why": "perderse = gå vilse, missa. Rätt form är «me perdí» (preteritum, yo)."
     },
     {
-     "sit": "Vilket kap!",
+     "sit": "Säg på spanska: ”Turisterna går vilse på de här gatorna.”",
      "opts": [
-      "¡Qué chollo!",
-      "¡Qué cholla!",
-      "¡Qué un chollo!"
+      "Los turistas se pierden por estas calles.",
+      "Los turistas se pierde por estas calles.",
+      "Los turistas se encargan por estas calles."
      ],
      "ratt": 0,
-     "why": "Qué + substantiv."
+     "why": "perderse = gå vilse, missa. Rätt form är «se pierden» (presens, ellos/ellas)."
     },
     {
-     "sit": "Ni hittade ett billigt flyg utan mellanlandning.",
+     "sit": "Säg på spanska: ”Jag går alltid vilse i Madrid.”",
      "opts": [
-      "Un vuelo directo por treinta euros, un chollo.",
-      "Un vuelo directo por treinta euros, una chollo.",
-      "Un vuelo directo para treinta euros, un chollo."
+      "Siempre me pierdo en Madrid.",
+      "Siempre os perdéis en Madrid.",
+      "Siempre me enamoro en Madrid."
      ],
      "ratt": 0,
-     "why": "Por + pris; escala (vecka 8)."
+     "why": "perderse = gå vilse, missa. Rätt form är «me pierdo» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "He encontrado un ___ de vuelo a Lima.",
-     "svar": "chollo",
-     "exSv": "Jag har hittat ett fynd på flyg till Lima."
+     "ex": "Nos hemos ___.",
+     "svar": "perdido",
+     "exSv": "Vi har gått vilse.",
+     "x": [
+      "reservado",
+      "agobiado"
+     ]
     },
     {
-     "ex": "Su trabajo es un ___, apenas hace nada.",
-     "svar": "chollo",
-     "exSv": "Hans jobb är en latmanssyssla, han gör knappt något."
+     "ex": "Es fácil ___ en el Rastro.",
+     "svar": "perderse",
+     "exSv": "Det är lätt att gå vilse på Rastro-marknaden.",
+     "x": [
+      "encargarse",
+      "marearse"
+     ]
     },
     {
-     "ex": "Este piso es un ___, y tiene terraza.",
-     "svar": "chollo",
-     "exSv": "Den här lägenheten är ett riktigt fynd, och den har terrass."
+     "ex": "Ayer ___ en el metro.",
+     "svar": "me perdí",
+     "exSv": "I går kom jag vilse i tunnelbanan.",
+     "x": [
+      "me preocupé",
+      "me agobié"
+     ]
     },
     {
-     "ex": "En las rebajas encontré varios ___.",
-     "svar": "chollos",
-     "exSv": "På rean hittade jag flera fynd."
+     "ex": "No ___ el concierto.",
+     "svar": "te pierdas",
+     "exSv": "Missa inte konserten.",
+     "x": [
+      "te agobies",
+      "te preocupes"
+     ]
     },
     {
-     "ex": "¡Qué ___ de trabajo! Solo cuatro horas al día.",
-     "svar": "chollo",
-     "exSv": "Vilket drömjobb! Bara fyra timmar om dagen."
+     "ex": "Los turistas ___ por estas calles.",
+     "svar": "se pierden",
+     "exSv": "Turisterna går vilse på de här gatorna.",
+     "x": [
+      "se encargan",
+      "se enfadan"
+     ]
     },
     {
-     "ex": "Busco ___ de vuelos para ir a Lima.",
-     "svar": "chollos",
-     "exSv": "Jag letar efter billiga flyg till Lima."
+     "ex": "¿___ sin el móvil?",
+     "svar": "Te pierdes",
+     "exSv": "Går du vilse utan mobilen?",
+     "x": [
+      "Te enamoras",
+      "Te preocupas"
+     ]
     },
     {
-     "ex": "El menú del día aquí es un ___.",
-     "svar": "chollo",
-     "exSv": "Dagens lunch här är ett riktigt kap."
+     "ex": "Mi padre nunca ___.",
+     "svar": "se pierde",
+     "exSv": "Pappa går aldrig vilse.",
+     "x": [
+      "se enfada",
+      "se enamora"
+     ]
     },
     {
-     "ex": "Se acabó el ___: ahora tengo que madrugar.",
-     "svar": "chollo",
-     "exSv": "Det sköna livet är slut: nu måste jag gå upp tidigt."
+     "ex": "No quiero ___ tu cumpleaños.",
+     "svar": "perderme",
+     "exSv": "Jag vill inte missa din födelsedag.",
+     "x": [
+      "marearme",
+      "preocuparme"
+     ]
     },
     {
-     "ex": "Ese coche de segunda mano es un ___.",
-     "svar": "chollo",
-     "exSv": "Den där begagnade bilen är ett fynd."
+     "ex": "De pequeño ___ en la playa.",
+     "svar": "me perdí",
+     "exSv": "När jag var liten kom jag bort på stranden.",
+     "x": [
+      "me agobié",
+      "me enamoré"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "ya que",
-   "sv": "eftersom",
-   "ex": "___ estás sin blanca, invito yo.",
-   "svar": "Ya que",
-   "exSv": "Eftersom du är pank bjuder jag.",
+   "es": "apenas",
+   "sv": "knappt",
+   "ex": "___ he dormido esta noche.",
+   "svar": "Apenas",
+   "exSv": "Jag har knappt sovit i natt.",
    "acc": [
-    "ya que"
+    "apenas"
    ]
   },
   {
-   "es": "de modo que",
-   "sv": "så att, alltså",
-   "ex": "Gasté un pastón en rebajas, ___ este mes no ahorro nada.",
-   "svar": "de modo que",
-   "exSv": "Jag gjorde av med en förmögenhet på rean, så den här månaden sparar jag ingenting.",
+   "es": "encima",
+   "sv": "dessutom (irriterat)",
+   "ex": "Llega tarde y ___ se enfada.",
+   "svar": "encima",
+   "exSv": "Han kommer sent och blir dessutom arg.",
    "acc": [
-    "de modo que"
+    "encima"
    ]
   },
   {
-   "es": "a cambio de",
-   "sv": "i utbyte mot",
-   "ex": "Te friego los platos ___ que me hagas croquetas.",
-   "svar": "a cambio de",
-   "exSv": "Jag diskar åt dig i utbyte mot att du gör kroketter.",
+   "es": "quizás",
+   "sv": "kanske",
+   "ex": "___ vaya a Madrid en mayo.",
+   "svar": "Quizás",
+   "exSv": "Kanske åker jag till Madrid i maj.",
    "acc": [
-    "a cambio de"
+    "quizás"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Du har inga pengar alls.",
+   "sit": "Säg på spanska: ”Biljetterna är billigare på tisdagar.”",
    "opts": [
-    "Estoy sin blanca.",
-    "Estoy un chollo.",
-    "Estoy un pastón.",
-    "Estoy ahorrando timo."
+    "Los billetes son más baratos los martes.",
+    "Los billete son más baratos los martes.",
+    "Los rumores son más baratos los martes.",
+    "Los chistes son más baratos los martes."
    ],
    "ratt": 0,
-   "why": "Pank = sin blanca."
+   "why": "el billete = biljett; sedel. Rätt form är «billetes» (plural)."
   },
   {
-   "sit": "Han tjänar mycket stålar.",
+   "sit": "Säg på spanska: ”I går checkade jag in och de tappade bort mitt bagage.”",
    "opts": [
-    "Gana mucha pasta.",
-    "Gana mucho timo.",
-    "Gana mucho chollo.",
-    "Gana mucha blanca."
+    "Ayer facturé y perdieron mi equipaje.",
+    "Ayer facturó y perdieron mi equipaje.",
+    "Ayer conté y perdieron mi equipaje.",
+    "Ayer facturasteis y perdieron mi equipaje."
    ],
    "ratt": 0,
-   "why": "Stålar = pasta."
+   "why": "facturar = checka in (bagage). Rätt form är «facturé» (preteritum, yo)."
   },
   {
-   "sit": "Bröllopet kostade en förmögenhet.",
+   "sit": "Säg på spanska: ”Missa inte konserten.”",
    "opts": [
-    "La boda costó un pastón.",
-    "La boda costó un chollo.",
-    "La boda costó sin blanca.",
-    "La boda costó un ahorro."
+    "No te pierdas el concierto.",
+    "No nos perdamos el concierto.",
+    "No te agobies el concierto.",
+    "No se pierdan el concierto."
    ],
    "ratt": 0,
-   "why": "Förmögenhet = un pastón."
+   "why": "perderse = gå vilse, missa. Rätt form är «te pierdas» (konjunktiv, tú)."
   },
   {
-   "sit": "Lönen räcker inte månaden ut.",
+   "sit": "Säg på spanska: ”Ditt hem är väldigt hemtrevligt.”",
    "opts": [
-    "No llego a fin de mes.",
-    "No llego a pastón.",
-    "No llego a chollo.",
-    "No llego a timo de mes."
+    "Tu casa es muy acogedora.",
+    "Tu casa es muy acogedores.",
+    "Tu casa es muy celosa.",
+    "Tu casa es muy acogedoras."
    ],
    "ratt": 0,
-   "why": "Klara sig = llegar a fin de mes."
+   "why": "acogedor = mysig, hemtrevlig. Rätt form är «acogedora» (singular)."
   },
   {
-   "sit": "Du lägger undan pengar till resan.",
+   "sit": "Säg på spanska: ”Om vi bokar i dag är det billigare.”",
    "opts": [
-    "Ahorro para el viaje.",
-    "Timo para el viaje.",
-    "Chollo para el viaje.",
-    "Llego para el viaje."
+    "Si reservamos hoy, es más barato.",
+    "Si reserváis hoy, es más barato.",
+    "Si charlamos hoy, es más barato.",
+    "Si reservas hoy, es más barato."
    ],
    "ratt": 0,
-   "why": "Spara = ahorrar."
+   "why": "reservar = boka. Rätt form är «reservamos» (presens (nosotros) eller preteritum (nosotros))."
   },
   {
-   "sit": "Tolv euro för en öl är ocker.",
+   "sit": "Säg på spanska: ”I går bokade jag flygen.”",
    "opts": [
-    "Es un timo.",
-    "Es un chollo.",
-    "Es sin blanca.",
-    "Es un ahorro."
+    "Ayer reservé los vuelos.",
+    "Ayer reservasteis los vuelos.",
+    "Ayer aterricé los vuelos.",
+    "Ayer reservó los vuelos."
    ],
    "ratt": 0,
-   "why": "Ocker = timo."
+   "why": "reservar = boka. Rätt form är «reservé» (preteritum, yo)."
   },
   {
-   "sit": "Rocken kostade bara tjugo euro.",
+   "sit": "Säg på spanska: ”Jag landade och ringde dig direkt.”",
    "opts": [
-    "Fue un chollo.",
-    "Fue un timo.",
-    "Fue un pastón.",
-    "Fue sin blanca."
+    "Aterricé y te llamé enseguida.",
+    "Aterrizó y te llamé enseguida.",
+    "Entregué y te llamé enseguida.",
+    "Aterrizaste y te llamé enseguida."
    ],
    "ratt": 0,
-   "why": "Fynd = chollo."
+   "why": "aterrizar = landa. Rätt form är «aterricé» (preteritum, yo)."
   },
   {
-   "sit": "Eftersom du är pank bjuder hon.",
+   "sit": "Säg på spanska: ”Jag har bara handbagage.”",
    "opts": [
-    "Ya que estás sin blanca, invito yo.",
-    "Ya que estás un chollo, invito yo.",
-    "Ya que estás un timo, invito yo.",
-    "Ya que estás ahorrando un pastón, invito yo."
+    "Solo llevo equipaje de mano.",
+    "Solo llevo equipajes de mano.",
+    "Solo llevo rumor de mano.",
+    "Solo llevo retraso de mano."
    ],
    "ratt": 0,
-   "why": "Ya que = eftersom."
+   "why": "el equipaje = bagage. Rätt form är «equipaje» (singular)."
   },
   {
-   "sit": "Du gjorde av med massor, så du kan inte spara.",
+   "sit": "Säg på spanska: ”Flyget landar vid terminal fyra.”",
    "opts": [
-    "Gasté un pastón, de modo que no puedo ahorrar.",
-    "Gasté un chollo, de modo que no puedo ahorrar.",
-    "Gasté un timo, de modo que no puedo ahorrar.",
-    "Gasté sin blanca, de modo que no puedo ahorrar."
+    "El vuelo aterriza en la terminal cuatro.",
+    "El vuelo aterrizan en la terminal cuatro.",
+    "El vuelo factura en la terminal cuatro.",
+    "El vuelo aterrizáis en la terminal cuatro."
    ],
    "ratt": 0,
-   "why": "De modo que = så att."
+   "why": "aterrizar = landa. Rätt form är «aterriza» (presens, él/ella)."
   },
   {
-   "sit": "Du diskar i utbyte mot kroketter.",
+   "sit": "Säg på spanska: ”Var hämtar man bagaget?”",
    "opts": [
-    "Friego a cambio de croquetas.",
-    "Friego a cambio de timo.",
-    "Friego a cambio de sin blanca.",
-    "Ahorro a cambio de fregar croquetas."
+    "¿Dónde se recoge el equipaje?",
+    "¿Dónde se recoge el equipajes?",
+    "¿Dónde se recoge el billete?",
+    "¿Dónde se recoge el rumor?"
    ],
    "ratt": 0,
-   "why": "A cambio de; fregar (vecka 6)."
+   "why": "el equipaje = bagage. Rätt form är «equipaje» (singular)."
   }
  ]
 }

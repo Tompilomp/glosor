@@ -1,963 +1,1231 @@
 {
  "vecka_start": "2027-01-25",
- "tema": "Fest, utgång och vardagsslang",
+ "tema": "Handla och pengar",
  "ord": [
   {
    "dag": 1,
-   "es": "salir de marcha",
-   "sv": "gå ut och festa",
-   "ton": "Positiv, vardaglig",
-   "reg": "Spanien. Även 'irse de fiesta'. 'Tener mucha marcha' = vara festglad.",
-   "anv": "Att gå ut på krogen eller klubbar på kvällen: 'el sábado salimos de marcha'. 'La marcha' = nattlivet; 'tener marcha' = vara pigg och festsugen.",
-   "uttal": "[saˈliɾ ðe ˈmaɾtʃa] · sa-LIR de MAR-tja",
-   "bojning": "Salir är oregelbundet: salgo, sales, salís; salí, salió; salía; que salga; salido.",
-   "ex": "Hace siglos que no ___ de marcha.",
-   "svar": "salgo",
-   "exSv": "Det är evigheter sedan jag gick ut och festade.",
+   "es": "ahorrar",
+   "sv": "spara",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Att spara pengar, tid eller energi. Sparpengar heter los ahorros.",
+   "uttal": "[aoˈraɾ] · a-ho-RRAR (h är stumt)",
+   "bojning": "Presens: ahorro, ahorras, ahorra, ahorramos, ahorráis, ahorran. Preteritum: ahorré, ahorraste, ahorró, ahorramos, ahorrasteis, ahorraron. Particip: ahorrado. Konjunktiv: que ahorre.",
+   "ex": "Quiero ___ para un viaje.",
+   "svar": "ahorrar",
+   "exSv": "Jag vill spara till en resa.",
+   "x": [
+    "brindar",
+    "tender"
+   ],
    "acc": [
-    "salgo",
-    "salir de marcha"
+    "ahorrar"
    ],
    "prov": [
     {
-     "sit": "Du föreslår att ni går ut i helgen.",
+     "sit": "Säg på spanska: ”Med den här lampan kommer vi att spara el.”",
      "opts": [
-      "¿Salimos de marcha el sábado?",
-      "¿Salimos a marcha el sábado?",
-      "¿Salemos de marcha el sábado?"
+      "Con esta lámpara ahorraremos luz.",
+      "Con esta lámpara ahorrarás luz.",
+      "Con esta lámpara trasnocharemos luz."
      ],
      "ratt": 0,
-     "why": "Salir de marcha; salimos."
+     "why": "ahorrar = spara. Rätt form är «ahorraremos» (futurum, nosotros)."
     },
     {
-     "sit": "Du har inte festat på länge.",
+     "sit": "Säg på spanska: ”Jag sparar hundra euro i månaden.”",
      "opts": [
-      "Hace mucho que no salgo de marcha.",
-      "Hace mucho que no salo de marcha.",
-      "Hace mucho que no salgo de la marcha."
+      "Ahorro cien euros al mes.",
+      "Ahorra cien euros al mes.",
+      "Estreno cien euros al mes."
      ],
      "ratt": 0,
-     "why": "Salgo, oregelbundet."
+     "why": "ahorrar = spara. Rätt form är «ahorro» (presens, yo)."
     },
     {
-     "sit": "Madrid har ett bra nattliv.",
+     "sit": "Säg på spanska: ”Om du åker tunnelbana sparar du tid.”",
      "opts": [
-      "Madrid tiene mucha marcha.",
-      "Madrid es mucha marcha.",
-      "Madrid tiene muy marcha."
+      "Si vas en metro, ahorras tiempo.",
+      "Si vas en metro, ahorráis tiempo.",
+      "Si vas en metro, picas tiempo."
      ],
      "ratt": 0,
-     "why": "Tener mucha marcha."
+     "why": "ahorrar = spara. Rätt form är «ahorras» (presens, tú)."
     },
     {
-     "sit": "Ni gick ut trots baksmällan.",
+     "sit": "Säg på spanska: ”Mina föräldrar sparade hela livet.”",
      "opts": [
-      "Salimos de marcha a pesar de la resaca.",
-      "Salimos de marcha a pesar la resaca.",
-      "Salimos a marcha a pesar de la resaca."
+      "Mis padres ahorraron toda la vida.",
+      "Mis padres ahorró toda la vida.",
+      "Mis padres barrieron toda la vida."
      ],
      "ratt": 0,
-     "why": "A pesar de (vecka 2); resaca (vecka 3)."
+     "why": "ahorrar = spara. Rätt form är «ahorraron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "Det regnar men ni går ut ändå.",
+     "sit": "Säg på spanska: ”Vi har sparat till kontantinsatsen för lägenheten.”",
      "opts": [
-      "Llueve, pero de todas formas salimos de marcha.",
-      "Llueve, pero de todas formas salemos de marcha.",
-      "Llueve, pero de todas las formas salir de marcha."
+      "Hemos ahorrado para la entrada del piso.",
+      "Hemos ahorrar para la entrada del piso.",
+      "Hemos arreglado para la entrada del piso."
      ],
      "ratt": 0,
-     "why": "De todas formas = ändå."
+     "why": "ahorrar = spara. Rätt form är «ahorrado» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "Este sábado ___ de marcha con los del curro.",
-     "svar": "salgo",
-     "exSv": "På lördag går jag ut och festar med jobbarkompisarna."
+     "ex": "___ cien euros al mes.",
+     "svar": "Ahorro",
+     "exSv": "Jag sparar hundra euro i månaden.",
+     "x": [
+      "Estreno",
+      "Envuelvo"
+     ]
     },
     {
-     "ex": "Ya no tengo edad para salir de ___ hasta las seis.",
-     "svar": "marcha",
-     "exSv": "Jag är för gammal för att festa till klockan sex."
+     "ex": "¿Tú ___ algo?",
+     "svar": "ahorras",
+     "exSv": "Sparar du något?",
+     "x": [
+      "pruebas",
+      "barres"
+     ]
     },
     {
-     "ex": "Los jueves los estudiantes ___ de marcha.",
-     "svar": "salen",
-     "exSv": "På torsdagar går studenterna ut och festar."
+     "ex": "Hemos ___ para la entrada del piso.",
+     "svar": "ahorrado",
+     "exSv": "Vi har sparat till kontantinsatsen för lägenheten.",
+     "x": [
+      "arreglado",
+      "probado"
+     ]
     },
     {
-     "ex": "Anoche salimos de ___ y volvimos a las siete.",
-     "svar": "marcha",
-     "exSv": "I går kväll gick vi ut och festade och kom hem klockan sju."
+     "ex": "Si vas en metro, ___ tiempo.",
+     "svar": "ahorras",
+     "exSv": "Om du åker tunnelbana sparar du tid.",
+     "x": [
+      "picas",
+      "devuelves"
+     ]
     },
     {
-     "ex": "¿Te apetece ___ de marcha este finde?",
-     "svar": "salir",
-     "exSv": "Har du lust att gå ut och festa i helgen?"
+     "ex": "Mis padres ___ toda la vida.",
+     "svar": "ahorraron",
+     "exSv": "Mina föräldrar sparade hela livet.",
+     "x": [
+      "barrieron",
+      "brindaron"
+     ]
     },
     {
-     "ex": "Desde que tengo hijos no ___ de marcha.",
-     "svar": "salgo",
-     "exSv": "Sedan jag fick barn går jag inte ut och festar."
+     "ex": "El año pasado ___ bastante.",
+     "svar": "ahorré",
+     "exSv": "Förra året sparade jag en hel del.",
+     "x": [
+      "recogí",
+      "fregué"
+     ]
     },
     {
-     "ex": "En Madrid se sale de ___ muy tarde.",
-     "svar": "marcha",
-     "exSv": "I Madrid går man ut och festar väldigt sent."
+     "ex": "Estamos ___ para la boda.",
+     "svar": "ahorrando",
+     "exSv": "Vi sparar till bröllopet.",
+     "x": [
+      "estrenando",
+      "removiendo"
+     ]
     },
     {
-     "ex": "Mi hermana ___ de marcha todos los sábados.",
-     "svar": "sale",
-     "exSv": "Min syster går ut och festar varje lördag."
+     "ex": "Mi abuela ___ en una caja.",
+     "svar": "ahorraba",
+     "exSv": "Mormor sparade i en låda.",
+     "x": [
+      "cobraba",
+      "tendía"
+     ]
     },
     {
-     "ex": "Cuando era joven ___ de marcha hasta el amanecer.",
-     "svar": "salía",
-     "exSv": "När jag var ung festade jag till gryningen."
+     "ex": "Con esta lámpara ___ luz.",
+     "svar": "ahorraremos",
+     "exSv": "Med den här lampan kommer vi att spara el.",
+     "x": [
+      "trasnocharemos",
+      "removeremos"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "quedar",
-   "sv": "träffas, bestämma träff",
-   "ton": "Neutral, vardaglig",
-   "reg": "Supervanligt i Spanien: 'quedar con alguien', '¿quedamos?'.",
-   "anv": "Att bestämma träff eller träffa någon: '¿quedamos el viernes?', 'he quedado con mis amigos'. 'Quedar en algo' = komma överens om något. Inte att förväxla med quedarse (stanna).",
-   "uttal": "[keˈðaɾ] · ke-DAR (mjukt d)",
-   "bojning": "Regelbundet -ar-verb: quedo, quedas, quedáis; quedé, quedó; quedaba; que quede; quedado.",
-   "ex": "¿A qué hora ___ mañana?",
-   "svar": "quedamos",
-   "exSv": "Vilken tid ses vi i morgon?",
+   "es": "el recibo",
+   "sv": "kvitto, räkning",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Ett betalningskvitto eller en räkning, till exempel el recibo de la luz. I affären säger man oftast el tique.",
+   "uttal": "[el reˈθiβo] · el re-CI-bo (z och mjukt c som engelskt th)",
+   "bojning": "Substantiv, maskulinum: el recibo, los recibos.",
+   "ex": "Guarda el ___, por favor.",
+   "svar": "recibo",
+   "exSv": "Spara kvittot, är du snäll.",
+   "x": [
+    "cepillo",
+    "deseo"
+   ],
    "acc": [
-    "quedamos",
-    "quedar"
+    "recibo"
    ],
    "prov": [
     {
-     "sit": "Du frågar när ni ses.",
+     "sit": "Säg på spanska: ”Utan kvitto går det inte att lämna tillbaka.”",
      "opts": [
-      "¿A qué hora quedamos?",
-      "¿A qué hora nos quedamos?",
-      "¿A qué hora quedemos?"
+      "Sin recibo no se puede devolver.",
+      "Sin recibos no se puede devolver.",
+      "Sin despertador no se puede devolver."
      ],
      "ratt": 0,
-     "why": "Quedar (träffas) är inte reflexivt här."
+     "why": "el recibo = kvitto, räkning. Rätt form är «recibo» (singular)."
     },
     {
-     "sit": "Du har bestämt träff med dina vänner.",
+     "sit": "Säg på spanska: ”Elräkningen har kommit.”",
      "opts": [
-      "He quedado con mis amigos.",
-      "Me he quedado con mis amigos.",
-      "He quedado a mis amigos."
+      "Ha llegado el recibo de la luz.",
+      "Ha llegado el recibos de la luz.",
+      "Ha llegado el deseo de la luz."
      ],
      "ratt": 0,
-     "why": "Quedar con alguien."
+     "why": "el recibo = kvitto, räkning. Rätt form är «recibo» (singular)."
     },
     {
-     "sit": "Ni kom överens om att ses vid metron.",
+     "sit": "Säg på spanska: ”På kvittot står datumet.”",
      "opts": [
-      "Quedamos en vernos en el metro.",
-      "Quedamos de vernos en el metro.",
-      "Nos quedamos en vernos en el metro."
+      "En el recibo pone la fecha.",
+      "En el recibos pone la fecha.",
+      "En el cepillo pone la fecha."
      ],
      "ratt": 0,
-     "why": "Quedar en + infinitiv = komma överens om."
+     "why": "el recibo = kvitto, räkning. Rätt form är «recibo» (singular)."
     },
     {
-     "sit": "Du stannade hemma i stället.",
+     "sit": "Säg på spanska: ”Jag har tappat bort kvittot.”",
      "opts": [
-      "Al final me quedé en casa.",
-      "Al final quedé en casa.",
-      "Al final me quedó en casa."
+      "He perdido el recibo.",
+      "He perdido el recibos.",
+      "He perdido el despertador."
      ],
      "ratt": 0,
-     "why": "Quedarse = stanna, reflexivt."
+     "why": "el recibo = kvitto, räkning. Rätt form är «recibo» (singular)."
     },
     {
-     "sit": "Du frågar om hon vill ses i kväll.",
+     "sit": "Säg på spanska: ”Jag betalar räkningarna via banken.”",
      "opts": [
-      "¿Te apetece quedar esta noche?",
-      "¿Te apeteces quedar esta noche?",
-      "¿Te apetece quedarte conmigo de quedar esta noche?"
+      "Pago los recibos por el banco.",
+      "Pago los recibo por el banco.",
+      "Pago los polvos por el banco."
      ],
      "ratt": 0,
-     "why": "Apetecer som gustar + quedar."
+     "why": "el recibo = kvitto, räkning. Rätt form är «recibos» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿___ para tomar algo esta tarde?",
-     "svar": "Quedamos",
-     "exSv": "Ska vi ses och ta något i eftermiddag?"
+     "ex": "Ha llegado el ___ de la luz.",
+     "svar": "recibo",
+     "exSv": "Elräkningen har kommit.",
+     "x": [
+      "deseo",
+      "cepillo"
+     ]
     },
     {
-     "ex": "He ___ con Laura en la puerta del cine.",
-     "svar": "quedado",
-     "exSv": "Jag har bestämt träff med Laura vid bioingången."
+     "ex": "¿Me da un ___?",
+     "svar": "recibo",
+     "exSv": "Kan jag få ett kvitto?",
+     "x": [
+      "deseo",
+      "cepillo"
+     ]
     },
     {
-     "ex": "___ a las ocho en la puerta del metro.",
-     "svar": "Quedamos",
-     "exSv": "Vi ses klockan åtta vid tunnelbaneingången."
+     "ex": "Sin ___ no se puede devolver.",
+     "svar": "recibo",
+     "exSv": "Utan kvitto går det inte att lämna tillbaka.",
+     "x": [
+      "despertador",
+      "cepillo"
+     ]
     },
     {
-     "ex": "Hoy no puedo, ya he ___ con mis padres.",
-     "svar": "quedado",
-     "exSv": "Idag kan jag inte, jag har redan bestämt träff med mina föräldrar."
+     "ex": "He perdido el ___.",
+     "svar": "recibo",
+     "exSv": "Jag har tappat bort kvittot.",
+     "x": [
+      "despertador",
+      "deseo"
+     ]
     },
     {
-     "ex": "¿Dónde ___ para ir al concierto?",
-     "svar": "quedamos",
-     "exSv": "Var ska vi ses för att gå på konserten?"
+     "ex": "Pago los ___ por el banco.",
+     "svar": "recibos",
+     "exSv": "Jag betalar räkningarna via banken.",
+     "x": [
+      "polvos",
+      "cepillos"
+     ]
     },
     {
-     "ex": "Mi hermana ___ con su novio todos los viernes.",
-     "svar": "queda",
-     "exSv": "Min syster träffar sin pojkvän varje fredag."
+     "ex": "El ___ del gas ha subido mucho.",
+     "svar": "recibo",
+     "exSv": "Gasräkningen har stigit mycket.",
+     "x": [
+      "polvo",
+      "despertador"
+     ]
     },
     {
-     "ex": "Vamos a ___ un día para tomar un café.",
-     "svar": "quedar",
-     "exSv": "Vi ska träffas någon dag och ta en kaffe."
+     "ex": "Aquí tiene su ___.",
+     "svar": "recibo",
+     "exSv": "Här har ni ert kvitto.",
+     "x": [
+      "cepillo",
+      "polvo"
+     ]
     },
     {
-     "ex": "Ayer ___ con unos amigos en el Retiro.",
-     "svar": "quedé",
-     "exSv": "I går träffade jag några vänner i Retiro."
+     "ex": "Tengo todos los ___ en una carpeta.",
+     "svar": "recibos",
+     "exSv": "Jag har alla kvitton i en mapp.",
+     "x": [
+      "deseos",
+      "despertadores"
+     ]
     },
     {
-     "ex": "¿___ mañana para comer?",
-     "svar": "Quedamos",
-     "exSv": "Ska vi ses i morgon och äta lunch?"
+     "ex": "En el ___ pone la fecha.",
+     "svar": "recibo",
+     "exSv": "På kvittot står datumet.",
+     "x": [
+      "cepillo",
+      "despertador"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "molar",
-   "sv": "vara cool, gilla (slang)",
-   "ton": "Positiv, vardaglig (slang)",
-   "reg": "Typiskt Spanien; konstrueras som gustar: 'me mola'.",
-   "anv": "Slang för att gilla något eller att något är coolt. Konstrueras som gustar: 'me mola este garito', 'me molan tus zapatos'. '¡Cómo mola!' = vad coolt!",
-   "uttal": "[moˈlaɾ] · mo-LAR",
-   "bojning": "Regelbundet, men oftast i tredje person som gustar: me mola, me molan; me molaba; me molaría.",
-   "ex": "Este garito me ___ mucho.",
-   "svar": "mola",
-   "exSv": "Jag gillar verkligen det här stället.",
+   "es": "cobrar",
+   "sv": "ta betalt, få lön",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Cobrar kan betyda både ta betalt och få sin lön. ¿Me cobras? är det vanliga sättet att be om att få betala på en bar.",
+   "uttal": "[koˈβɾaɾ] · co-BRAR",
+   "bojning": "Presens: cobro, cobras, cobra, cobramos, cobráis, cobran. Preteritum: cobré, cobraste, cobró, cobramos, cobrasteis, cobraron. Particip: cobrado. Konjunktiv: que cobre.",
+   "ex": "¿Me ___, por favor?",
+   "svar": "cobras",
+   "exSv": "Kan jag få betala, tack?",
+   "x": [
+    "envuelves",
+    "friegas"
+   ],
    "acc": [
-    "mola",
-    "molar"
+    "cobras"
    ],
    "prov": [
     {
-     "sit": "Du gillar hennes skor.",
+     "sit": "Säg på spanska: ”Jag får lön den trettionde.”",
      "opts": [
-      "Me molan tus zapatos.",
-      "Me mola tus zapatos.",
-      "Molo tus zapatos."
+      "Cobro el día treinta.",
+      "Cobra el día treinta.",
+      "Pruebo el día treinta."
      ],
      "ratt": 0,
-     "why": "Som gustar: me molan + plural."
+     "why": "cobrar = ta betalt, få lön. Rätt form är «cobro» (presens, yo)."
     },
     {
-     "sit": "Du tycker att festen var cool.",
+     "sit": "Säg på spanska: ”När jag får lön bjuder jag dig på middag.”",
      "opts": [
-      "¡Cómo moló la fiesta!",
-      "¡Cómo molé la fiesta!",
-      "¡Cómo mola la fiesta ayer!"
+      "Cuando cobre, te invito a cenar.",
+      "Cuando cobres, te invito a cenar.",
+      "Cuando trasnoche, te invito a cenar."
      ],
      "ratt": 0,
-     "why": "Preteritum tredje person: moló."
+     "why": "cobrar = ta betalt, få lön. Rätt form är «cobre» (konjunktiv (yo) eller konjunktiv (él/ella))."
     },
     {
-     "sit": "Du gillar inte reggaeton.",
+     "sit": "Säg på spanska: ”Förr fick vi lönen kontant.”",
      "opts": [
-      "No me mola nada el reguetón.",
-      "No mola me nada el reguetón.",
-      "No me molan nada el reguetón."
+      "Antes cobrábamos en efectivo.",
+      "Antes cobraban en efectivo.",
+      "Antes fregábamos en efectivo."
      ],
      "ratt": 0,
-     "why": "Pronomenet före verbet; singular subjekt."
+     "why": "cobrar = ta betalt, få lön. Rätt form är «cobrábamos» (imperfekt, nosotros)."
     },
     {
-     "sit": "Du frågar om hon gillar planen.",
+     "sit": "Säg på spanska: ”I går fick jag extralönen.”",
      "opts": [
-      "¿Te mola el plan?",
-      "¿Molas el plan?",
-      "¿Te mola los planes este?"
+      "Ayer cobré la paga extra.",
+      "Ayer cobramos la paga extra.",
+      "Ayer piqué la paga extra."
      ],
      "ratt": 0,
-     "why": "Te mola + singular."
+     "why": "cobrar = ta betalt, få lön. Rätt form är «cobré» (preteritum, yo)."
     },
     {
-     "sit": "Du vill säga det formellt i ett mejl.",
+     "sit": "Säg på spanska: ”Morfar får pension.”",
      "opts": [
-      "Me gusta mucho la propuesta.",
-      "Me mola mucho la propuesta, estimado señor.",
-      "Me gusto mucho la propuesta."
+      "Mi abuelo cobra una pensión.",
+      "Mi abuelo cobramos una pensión.",
+      "Mi abuelo tiende una pensión."
      ],
      "ratt": 0,
-     "why": "Molar är slang; formellt: gustar."
+     "why": "cobrar = ta betalt, få lön. Rätt form är «cobra» (presens, él/ella)."
     }
    ],
    "exempel": [
     {
-     "ex": "Me ___ tus zapatillas, ¿dónde las compraste?",
-     "svar": "molan",
-     "exSv": "Jag gillar dina skor, var köpte du dem?"
+     "ex": "___ el día treinta.",
+     "svar": "Cobro",
+     "exSv": "Jag får lön den trettionde.",
+     "x": [
+      "Pruebo",
+      "Madrugo"
+     ]
     },
     {
-     "ex": "Este plan no me ___ nada.",
-     "svar": "mola",
-     "exSv": "Den här planen gillar jag inte alls."
+     "ex": "¿Cuánto ___ un camarero?",
+     "svar": "cobra",
+     "exSv": "Hur mycket tjänar en servitör?",
+     "x": [
+      "estrena",
+      "prueba"
+     ]
     },
     {
-     "ex": "¡Cómo ___ este sitio!",
-     "svar": "mola",
-     "exSv": "Vad coolt det här stället är!"
+     "ex": "Nos han ___ de más.",
+     "svar": "cobrado",
+     "exSv": "De har tagit för mycket betalt av oss.",
+     "x": [
+      "recogido",
+      "trasnochado"
+     ]
     },
     {
-     "ex": "Me ___ mucho tu chaqueta nueva.",
-     "svar": "mola",
-     "exSv": "Jag gillar verkligen din nya jacka."
+     "ex": "Ayer ___ la paga extra.",
+     "svar": "cobré",
+     "exSv": "I går fick jag extralönen.",
+     "x": [
+      "piqué",
+      "tendí"
+     ]
     },
     {
-     "ex": "A mi sobrino le ___ los dinosaurios.",
-     "svar": "molan",
-     "exSv": "Min brorson älskar dinosaurier."
+     "ex": "No quiso ___ nada.",
+     "svar": "cobrarnos",
+     "exSv": "Han ville inte ta betalt av oss."
     },
     {
-     "ex": "El concierto ___ un montón.",
-     "svar": "moló",
-     "exSv": "Konserten var jättecool."
+     "ex": "En ese bar ___ tres euros por un café.",
+     "svar": "cobran",
+     "exSv": "På den baren tar de tre euro för en kaffe.",
+     "x": [
+      "fríen",
+      "ahorran"
+     ]
     },
     {
-     "ex": "No me ___ nada madrugar.",
-     "svar": "mola",
-     "exSv": "Jag gillar inte alls att gå upp tidigt."
+     "ex": "Mi abuelo ___ una pensión.",
+     "svar": "cobra",
+     "exSv": "Morfar får pension.",
+     "x": [
+      "tiende",
+      "brinda"
+     ]
     },
     {
-     "ex": "¿Te ___ el plan de ir a la sierra?",
-     "svar": "mola",
-     "exSv": "Gillar du planen att åka till bergen?"
+     "ex": "Cuando ___, te invito a cenar.",
+     "svar": "cobre",
+     "exSv": "När jag får lön bjuder jag dig på middag.",
+     "x": [
+      "trasnoche",
+      "ahorre"
+     ]
     },
     {
-     "ex": "Antes me ___ el reguetón, ahora no tanto.",
-     "svar": "molaba",
-     "exSv": "Förut gillade jag reggaeton, nu inte lika mycket."
+     "ex": "Antes ___ en efectivo.",
+     "svar": "cobrábamos",
+     "exSv": "Förr fick vi lönen kontant.",
+     "x": [
+      "fregábamos",
+      "madrugábamos"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "el garito",
-   "sv": "bar, ställe (vardagligt)",
-   "ton": "Neutral, vardaglig",
-   "reg": "Om barer och klubbar; kan vara positivt ('un garito chulo') eller lite sjaskigt.",
-   "anv": "Vardagligt ord för bar eller klubb. Kan låta mysigt ('un garito con buen rollo') eller sjaskigt ('un garito de mala muerte'). Mycket vanligt i Madrid.",
-   "uttal": "[ɡaˈɾito] · ga-RI-to",
-   "bojning": "Substantiv, maskulinum: el garito, los garitos.",
-   "ex": "Conozco un ___ en Malasaña con música en directo.",
-   "svar": "garito",
-   "exSv": "Jag känner till ett ställe i Malasaña med livemusik.",
+   "es": "agotado",
+   "sv": "slutsåld; utmattad",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Om varor och biljetter: slutsåld. Om personer: helt slut. Sammanhanget avgör.",
+   "uttal": "[aɣoˈtaðo] · a-go-TA-do",
+   "bojning": "Adjektiv: agotado, agotada, agotados, agotadas.",
+   "ex": "El libro está ___.",
+   "svar": "agotado",
+   "exSv": "Boken är slutsåld.",
+   "x": [
+    "ilusionado",
+    "despeinado"
+   ],
    "acc": [
-    "garito",
-    "el garito"
+    "agotado"
    ],
    "prov": [
     {
-     "sit": "Du känner till en bra bar.",
+     "sit": "Säg på spanska: ”Biljetterna är slutsålda.”",
      "opts": [
-      "Conozco un garito muy chulo.",
-      "Conozco una garita muy chula.",
-      "Sé un garito muy chulo."
+      "Las entradas están agotadas.",
+      "Las entradas están agotado.",
+      "Las entradas están despeinadas."
      ],
      "ratt": 0,
-     "why": "Conocer om ställen; maskulinum."
+     "why": "agotado = slutsåld; utmattad. Rätt form är «agotadas» (plural)."
     },
     {
-     "sit": "Det var ett sjaskigt ställe.",
+     "sit": "Säg på spanska: ”Den blå modellen är slutsåld.”",
      "opts": [
-      "Era un garito de mala muerte.",
-      "Era un garito de muerte mala.",
-      "Fue un garita de mala muerte."
+      "El modelo azul está agotado.",
+      "El modelo azul está agotadas.",
+      "El modelo azul está crudo."
      ],
      "ratt": 0,
-     "why": "Fast uttryck: de mala muerte."
+     "why": "agotado = slutsåld; utmattad. Rätt form är «agotado» (singular)."
     },
     {
-     "sit": "Det var bra stämning på stället.",
+     "sit": "Säg på spanska: ”Marta är utmattad av allt pluggande.”",
      "opts": [
-      "En ese garito hay muy buen rollo.",
-      "En ese garito está muy buen rollo.",
-      "En esa garito hay muy buen rollo."
+      "Marta está agotada de tanto estudiar.",
+      "Marta está agotadas de tanto estudiar.",
+      "Marta está cruda de tanto estudiar."
      ],
      "ratt": 0,
-     "why": "Buen rollo (vecka 5)."
+     "why": "agotado = slutsåld; utmattad. Rätt form är «agotada» (singular)."
     },
     {
-     "sit": "Ni gick till flera barer.",
+     "sit": "Säg på spanska: ”Löparna var helt slut.”",
      "opts": [
-      "Fuimos de garito en garito.",
-      "Fuimos de garitos a garitos.",
-      "Fuimos de garito a garito en."
+      "Los corredores estaban agotados.",
+      "Los corredores estaban agotada.",
+      "Los corredores estaban despeinados."
      ],
      "ratt": 0,
-     "why": "Fast uttryck: de garito en garito."
+     "why": "agotado = slutsåld; utmattad. Rätt form är «agotados» (plural)."
     },
     {
-     "sit": "Du gillar stället.",
+     "sit": "Säg på spanska: ”Storlek medium är slutsåld.”",
      "opts": [
-      "Me mola este garito.",
-      "Me molan este garito.",
-      "Molo este garito."
+      "La talla mediana está agotada.",
+      "La talla mediana está agotados.",
+      "La talla mediana está ilusionada."
      ],
      "ratt": 0,
-     "why": "Molar som gustar."
+     "why": "agotado = slutsåld; utmattad. Rätt form är «agotada» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Ese ___ cierra a las tres.",
-     "svar": "garito",
-     "exSv": "Det där stället stänger klockan tre."
+     "ex": "Las entradas están ___.",
+     "svar": "agotadas",
+     "exSv": "Biljetterna är slutsålda.",
+     "x": [
+      "despeinadas",
+      "crudas"
+     ]
     },
     {
-     "ex": "Vamos a otro ___, aquí no se puede ni hablar.",
-     "svar": "garito",
-     "exSv": "Vi går till ett annat ställe, här kan man inte ens prata."
+     "ex": "Mi padre llega ___ del trabajo.",
+     "svar": "agotado",
+     "exSv": "Pappa kommer hem helt slut från jobbet.",
+     "x": [
+      "despeinado",
+      "pegajoso"
+     ]
     },
     {
-     "ex": "Conocí a mi novia en un ___ de Lavapiés.",
-     "svar": "garito",
-     "exSv": "Jag träffade min flickvän på en bar i Lavapiés."
+     "ex": "La talla mediana está ___.",
+     "svar": "agotada",
+     "exSv": "Storlek medium är slutsåld.",
+     "x": [
+      "ilusionada",
+      "pegajosa"
+     ]
     },
     {
-     "ex": "Este ___ tiene las mejores copas de la zona.",
-     "svar": "garito",
-     "exSv": "Det här stället har de bästa drinkarna i området."
+     "ex": "Los corredores estaban ___.",
+     "svar": "agotados",
+     "exSv": "Löparna var helt slut.",
+     "x": [
+      "despeinados",
+      "crudos"
+     ]
     },
     {
-     "ex": "Han cerrado mi ___ favorito.",
-     "svar": "garito",
-     "exSv": "De har stängt mitt favoritställe."
+     "ex": "Marta está ___ de tanto estudiar.",
+     "svar": "agotada",
+     "exSv": "Marta är utmattad av allt pluggande.",
+     "x": [
+      "cruda",
+      "pegajosa"
+     ]
     },
     {
-     "ex": "Fuimos de garito en ___ toda la noche.",
-     "svar": "garito",
-     "exSv": "Vi gick från ställe till ställe hela natten."
+     "ex": "El modelo azul está ___.",
+     "svar": "agotado",
+     "exSv": "Den blå modellen är slutsåld.",
+     "x": [
+      "crudo",
+      "despeinado"
+     ]
     },
     {
-     "ex": "Es un ___ pequeño pero con mucho ambiente.",
-     "svar": "garito",
-     "exSv": "Det är ett litet ställe men med mycket stämning."
+     "ex": "Los billetes baratos están ___.",
+     "svar": "agotados",
+     "exSv": "De billiga biljetterna är slutsålda.",
+     "x": [
+      "ilusionados",
+      "pegajosos"
+     ]
     },
     {
-     "ex": "En ese ___ ponen música de los ochenta.",
-     "svar": "garito",
-     "exSv": "På det stället spelar de åttiotalsmusik."
+     "ex": "Las enfermeras están ___.",
+     "svar": "agotadas",
+     "exSv": "Sjuksköterskorna är utmattade.",
+     "x": [
+      "pegajosas",
+      "despeinadas"
+     ]
     },
     {
-     "ex": "Malasaña está lleno de ___.",
-     "svar": "garitos",
-     "exSv": "Malasaña är fullt av barer."
+     "ex": "Mi móvil tiene la batería ___.",
+     "svar": "agotada",
+     "exSv": "Min mobil har slut på batteri.",
+     "x": [
+      "pegajosa",
+      "ilusionada"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "ir piripi",
-   "sv": "vara lätt berusad, fnissig",
-   "ton": "Positiv, skämtsam",
-   "reg": "Gulligt och skämtsamt, inte grovt. Oböjligt.",
-   "anv": "Skämtsamt och gulligt för att vara lätt berusad: 'iba un poco piripi'. Mycket mildare än 'borracho' och oböjligt.",
-   "uttal": "[piˈɾipi] · pi-RI-pi",
-   "bojning": "Oböjligt adjektiv: él/ella/ellos va(n) piripi. Ir är oregelbundet: voy, vas, va; fui, fue; iba.",
-   "ex": "Con dos copas de cava ya voy ___.",
-   "svar": "piripi",
-   "exSv": "Med två glas cava är jag redan lite lullig.",
+   "es": "devolver",
+   "sv": "lämna tillbaka",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att lämna tillbaka ett köp, ett lån eller en bok. Participet är devuelto.",
+   "uttal": "[deβolˈβeɾ] · de-vol-VER",
+   "bojning": "Presens: devuelvo, devuelves, devuelve, devolvemos, devolvéis, devuelven. Preteritum: devolví, devolviste, devolvió, devolvimos, devolvisteis, devolvieron. Particip: devuelto. Konjunktiv: que devuelva.",
+   "ex": "Quiero ___ estos zapatos.",
+   "svar": "devolver",
+   "exSv": "Jag vill lämna tillbaka de här skorna.",
+   "x": [
+    "cobrar",
+    "freír"
+   ],
    "acc": [
-    "piripi",
-    "ir piripi"
+    "devolver"
    ],
    "prov": [
     {
-     "sit": "Du blev lullig av cava.",
+     "sit": "Säg på spanska: ”I går lämnade jag tillbaka nycklarna.”",
      "opts": [
-      "Con el cava me puse un poco piripi.",
-      "Con el cava me puse un poco piripa.",
-      "Con el cava me pusí un poco piripi."
+      "Ayer devolví las llaves.",
+      "Ayer devolvió las llaves.",
+      "Ayer envolví las llaves."
      ],
      "ratt": 0,
-     "why": "Oböjligt; ponerse → me puse."
+     "why": "devolver = lämna tillbaka. Rätt form är «devolví» (preteritum, yo)."
     },
     {
-     "sit": "Hon var lite fnissig.",
+     "sit": "Säg på spanska: ”Jag vill att du lämnar tillbaka min jacka.”",
      "opts": [
-      "Iba un poco piripi.",
-      "Iba un poco piripia.",
-      "Fue un poco piripi toda la noche."
+      "Quiero que me devuelvas la chaqueta.",
+      "Quiero que me devuelvan la chaqueta.",
+      "Quiero que me cobres la chaqueta."
      ],
      "ratt": 0,
-     "why": "Oböjligt; bakgrund i imperfekt."
+     "why": "devolver = lämna tillbaka. Rätt form är «devuelvas» (konjunktiv, tú)."
     },
     {
-     "sit": "Ni var alla lulliga.",
+     "sit": "Säg på spanska: ”Butiken ger inte pengarna tillbaka.”",
      "opts": [
-      "Íbamos todos piripi.",
-      "Íbamos todos piripis.",
-      "Fuimos todos piripises."
+      "La tienda no devuelve el dinero.",
+      "La tienda no devolvemos el dinero.",
+      "La tienda no remueve el dinero."
      ],
      "ratt": 0,
-     "why": "Oböjligt även i plural."
+     "why": "devolver = lämna tillbaka. Rätt form är «devuelve» (presens, él/ella)."
     },
     {
-     "sit": "Du vill säga det skämtsamt, inte grovt.",
+     "sit": "Säg på spanska: ”Jag håller på att skicka tillbaka ett paket.”",
      "opts": [
-      "Estaba piripi, nada grave.",
-      "Estaba borracho perdido, nada grave.",
-      "Estaba piripi, nada graves."
+      "Estoy devolviendo un paquete.",
+      "Estoy devuelto un paquete.",
+      "Estoy recogiendo un paquete."
      ],
      "ratt": 0,
-     "why": "Piripi är milt och skämtsamt."
+     "why": "devolver = lämna tillbaka. Rätt form är «devolviendo» (gerundium)."
     },
     {
-     "sit": "Hon var typ superlullig.",
+     "sit": "Säg på spanska: ”I morgon lämnar jag tillbaka boken till dig.”",
      "opts": [
-      "Estaba en plan súper piripi.",
-      "Estaba en plan súper piripia.",
-      "Estaba de plan súper piripi."
+      "Mañana te devuelvo el libro.",
+      "Mañana te devolvéis el libro.",
+      "Mañana te cobro el libro."
      ],
      "ratt": 0,
-     "why": "En plan = typ (slang)."
+     "why": "devolver = lämna tillbaka. Rätt form är «devuelvo» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi tía en Nochevieja siempre va un poco ___.",
-     "svar": "piripi",
-     "exSv": "Min faster är alltid lite på lyset på nyårsafton."
+     "ex": "Mañana te ___ el libro.",
+     "svar": "devuelvo",
+     "exSv": "I morgon lämnar jag tillbaka boken till dig.",
+     "x": [
+      "cobro",
+      "pruebo"
+     ]
     },
     {
-     "ex": "Después del vermú ya iba ___.",
-     "svar": "piripi",
-     "exSv": "Efter vermouthen var jag redan lite berusad."
+     "ex": "¿Cuándo me ___ el dinero?",
+     "svar": "devuelves",
+     "exSv": "När betalar du tillbaka pengarna till mig?",
+     "x": [
+      "ahorras",
+      "brindas"
+     ]
     },
     {
-     "ex": "Con una cerveza ya voy ___.",
-     "svar": "piripi",
-     "exSv": "Med en öl är jag redan lite berusad."
+     "ex": "He ___ el abrigo.",
+     "svar": "devuelto",
+     "exSv": "Jag har lämnat tillbaka kappan.",
+     "x": [
+      "recogido",
+      "cobrado"
+     ]
     },
     {
-     "ex": "Mi abuela se puso ___ con el cava en Nochevieja.",
-     "svar": "piripi",
-     "exSv": "Mormor blev lite glad av cavan på nyårsafton."
+     "ex": "Ayer ___ las llaves.",
+     "svar": "devolví",
+     "exSv": "I går lämnade jag tillbaka nycklarna.",
+     "x": [
+      "envolví",
+      "freí"
+     ]
     },
     {
-     "ex": "Iba un poco ___ y no paraba de reírse.",
-     "svar": "piripi",
-     "exSv": "Hon var lite på lyset och kunde inte sluta skratta."
+     "ex": "La tienda no ___ el dinero.",
+     "svar": "devuelve",
+     "exSv": "Butiken ger inte pengarna tillbaka.",
+     "x": [
+      "remueve",
+      "estrena"
+     ]
     },
     {
-     "ex": "No conduzcas, que vas ___.",
-     "svar": "piripi",
-     "exSv": "Kör inte, du är lite berusad."
+     "ex": "Mis amigos nunca ___ nada.",
+     "svar": "devuelven",
+     "exSv": "Mina vänner lämnar aldrig tillbaka något.",
+     "x": [
+      "fríen",
+      "envuelven"
+     ]
     },
     {
-     "ex": "Después de la cena todos ___ piripi.",
-     "svar": "íbamos",
-     "exSv": "Efter middagen var vi alla lite glada."
+     "ex": "Me ___ la llamada por la tarde.",
+     "svar": "devolvió",
+     "exSv": "Hon ringde tillbaka på eftermiddagen.",
+     "x": [
+      "ahorró",
+      "probó"
+     ]
     },
     {
-     "ex": "Estoy un poco ___, mejor pido agua.",
-     "svar": "piripi",
-     "exSv": "Jag är lite på lyset, bäst att jag beställer vatten."
+     "ex": "Estoy ___ un paquete.",
+     "svar": "devolviendo",
+     "exSv": "Jag håller på att skicka tillbaka ett paket.",
+     "x": [
+      "recogiendo",
+      "friendo"
+     ]
     },
     {
-     "ex": "Mi tío se pone ___ en todas las bodas.",
-     "svar": "piripi",
-     "exSv": "Min farbror blir lite berusad på alla bröllop."
+     "ex": "Quiero que me ___ la chaqueta.",
+     "svar": "devuelvas",
+     "exSv": "Jag vill att du lämnar tillbaka min jacka.",
+     "x": [
+      "cobres",
+      "barras"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "dar plantón",
-   "sv": "inte dyka upp, låta någon vänta förgäves",
-   "ton": "Negativ, vardaglig",
-   "reg": "'Me dio plantón' = han/hon dök aldrig upp.",
-   "anv": "Att inte komma till en bestämd träff så att den andra väntar förgäves: 'me dio plantón'. Mycket vanligt om dejter och vänner.",
-   "uttal": "[ˈdaɾ planˈton] · DAR plan-TON",
-   "bojning": "Dar är oregelbundet: doy, das, dais; di, dio, dimos; daba; que dé. Plantón: el plantón, los plantones.",
-   "ex": "Quedamos a las nueve y me ___ plantón.",
-   "svar": "dio",
-   "exSv": "Vi skulle ses klockan nio och han dök aldrig upp.",
+   "es": "la ganga",
+   "sv": "fynd",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Något bra till lågt pris. ¡Qué ganga! = vilket fynd! Vardagligt säger man också un chollo.",
+   "uttal": "[la ˈganga] · la GAN-ga",
+   "bojning": "Substantiv, femininum: la ganga, las gangas.",
+   "ex": "Estos zapatos son una ___.",
+   "svar": "ganga",
+   "exSv": "De här skorna är ett fynd.",
+   "x": [
+    "sartén",
+    "olla"
+   ],
    "acc": [
-    "dio",
-    "dar plantón",
-    "dar planton"
+    "ganga"
    ],
    "prov": [
     {
-     "sit": "Han dök aldrig upp.",
+     "sit": "Säg på spanska: ”Jag hittade ett fynd på nätet.”",
      "opts": [
-      "Me dio plantón.",
-      "Me dió plantón.",
-      "Me hizo plantón."
+      "Encontré una ganga en internet.",
+      "Encontré una gangas en internet.",
+      "Encontré una escoba en internet."
      ],
      "ratt": 0,
-     "why": "Dio utan accent; dar plantón."
+     "why": "la ganga = fynd. Rätt form är «ganga» (singular)."
     },
     {
-     "sit": "Du ber om ursäkt för att du inte kom.",
+     "sit": "Säg på spanska: ”Flyget till Madrid var ett fynd.”",
      "opts": [
-      "Perdona por darte plantón.",
-      "Perdona por darte un plantón a ti.",
-      "Perdona por dar plantón a te."
+      "El vuelo a Madrid era una ganga.",
+      "El vuelo a Madrid era una gangas.",
+      "El vuelo a Madrid era una sartén."
      ],
      "ratt": 0,
-     "why": "Pronomenet fästs vid infinitiven."
+     "why": "la ganga = fynd. Rätt form är «ganga» (singular)."
     },
     {
-     "sit": "Hon brukar inte utebli.",
+     "sit": "Säg på spanska: ”Min mamma letar alltid efter fynd.”",
      "opts": [
-      "Nunca da plantón a nadie.",
-      "Nunca da plantón nadie.",
-      "Nunca dé plantón a nadie."
+      "Mi madre siempre busca gangas.",
+      "Mi madre siempre busca ganga.",
+      "Mi madre siempre busca sartenes."
      ],
      "ratt": 0,
-     "why": "Dar plantón a alguien; indikativ."
+     "why": "la ganga = fynd. Rätt form är «gangas» (plural)."
     },
     {
-     "sit": "Ni hade bestämt träff och han uteblev.",
+     "sit": "Säg på spanska: ”För det priset är det ett fynd.”",
      "opts": [
-      "Habíamos quedado y me dio plantón.",
-      "Habíamos quedados y me dio plantón.",
-      "Nos habíamos quedado y me dio plantón."
+      "Por ese precio es una ganga.",
+      "Por ese precio es una gangas.",
+      "Por ese precio es una escoba."
      ],
      "ratt": 0,
-     "why": "Quedar (samma vecka), inte reflexivt."
+     "why": "la ganga = fynd. Rätt form är «ganga» (singular)."
     },
     {
-     "sit": "Han uteblev, alltså kom han inte.",
+     "sit": "Säg på spanska: ”Det var inget fynd, det var en förfalskning.”",
      "opts": [
-      "Me dio plantón, o sea, que no vino.",
-      "Me dio plantón, o sea, que no viniera.",
-      "Me dio plantón, osea que no vino."
+      "No era una ganga, era falso.",
+      "No era una gangas, era falso.",
+      "No era una sartén, era falso."
      ],
      "ratt": 0,
-     "why": "O sea = alltså, skrivs i två ord."
+     "why": "la ganga = fynd. Rätt form är «ganga» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Me han dado ___ otra vez.",
-     "svar": "plantón",
-     "exSv": "Jag har blivit ståndad igen."
+     "ex": "¡Qué ___!",
+     "svar": "ganga",
+     "exSv": "Vilket fynd!",
+     "x": [
+      "olla",
+      "escoba"
+     ]
     },
     {
-     "ex": "No me des ___, que te espero en la puerta.",
-     "svar": "plantón",
-     "exSv": "Låt mig inte vänta förgäves, jag väntar på dig vid porten."
+     "ex": "En el Rastro hay muchas ___.",
+     "svar": "gangas",
+     "exSv": "På Rastro-marknaden finns många fynd.",
+     "x": [
+      "ollas",
+      "escobas"
+     ]
     },
     {
-     "ex": "Mi cita me dio ___ y me quedé solo en el bar.",
-     "svar": "plantón",
-     "exSv": "Min dejt dök inte upp och jag satt ensam kvar i baren."
+     "ex": "El piso fue una ___.",
+     "svar": "ganga",
+     "exSv": "Lägenheten var ett fynd.",
+     "x": [
+      "olla",
+      "escoba"
+     ]
     },
     {
-     "ex": "Me han ___ plantón dos veces esta semana.",
-     "svar": "dado",
-     "exSv": "Jag har blivit ståndad två gånger den här veckan."
+     "ex": "Mi madre siempre busca ___.",
+     "svar": "gangas",
+     "exSv": "Min mamma letar alltid efter fynd.",
+     "x": [
+      "sartenes",
+      "escobas"
+     ]
     },
     {
-     "ex": "Si me ___ plantón otra vez, no quedo más contigo.",
-     "svar": "das",
-     "exSv": "Om du inte dyker upp igen träffar jag dig inte mer."
+     "ex": "Por ese precio es una ___.",
+     "svar": "ganga",
+     "exSv": "För det priset är det ett fynd.",
+     "x": [
+      "escoba",
+      "olla"
+     ]
     },
     {
-     "ex": "Le dio ___ a su jefe en la reunión.",
-     "svar": "plantón",
-     "exSv": "Han dök inte upp till mötet med sin chef."
+     "ex": "No era una ___, era falso.",
+     "svar": "ganga",
+     "exSv": "Det var inget fynd, det var en förfalskning.",
+     "x": [
+      "sartén",
+      "escoba"
+     ]
     },
     {
-     "ex": "No me gusta ___ plantón a nadie.",
-     "svar": "dar",
-     "exSv": "Jag gillar inte att låta någon vänta förgäves."
+     "ex": "Encontré una ___ en internet.",
+     "svar": "ganga",
+     "exSv": "Jag hittade ett fynd på nätet.",
+     "x": [
+      "escoba",
+      "sartén"
+     ]
     },
     {
-     "ex": "Esperé una hora; me ___ plantón.",
-     "svar": "dieron",
-     "exSv": "Jag väntade en timme; de dök aldrig upp."
+     "ex": "Las ___ vuelan en enero.",
+     "svar": "gangas",
+     "exSv": "Fynden går åt snabbt i januari.",
+     "x": [
+      "escobas",
+      "sartenes"
+     ]
     },
     {
-     "ex": "¿Te ha dado ___ otra vez?",
-     "svar": "plantón",
-     "exSv": "Har han ståndat dig igen?"
+     "ex": "El vuelo a Madrid era una ___.",
+     "svar": "ganga",
+     "exSv": "Flyget till Madrid var ett fynd.",
+     "x": [
+      "sartén",
+      "olla"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "pagar a escote",
-   "sv": "dela notan lika",
-   "ton": "Neutral, vardaglig",
-   "reg": "Spanien; även 'pagar a pachas' (vardagligt) eller 'dividir la cuenta'.",
-   "anv": "Att dela notan lika mellan alla: 'pagamos a escote'. Vardagligt finns också 'a pachas' (på hälften). 'Invitar' = bjuda.",
-   "uttal": "[paˈɣaɾ a esˈkote] · pa-GAR a es-KO-te",
-   "bojning": "Pagar: pago, pagas; pagué (pret. jag, g→gu); que pague; pagado.",
-   "ex": "Éramos seis y pagamos ___.",
-   "svar": "a escote",
-   "exSv": "Vi var sex och delade notan lika.",
+   "es": "envolver",
+   "sv": "slå in",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att slå in en present eller packa in något. Participet är envuelto. I butiken: ¿Me lo envuelve para regalo?",
+   "uttal": "[enbolˈβeɾ] · en-vol-VER",
+   "bojning": "Presens: envuelvo, envuelves, envuelve, envolvemos, envolvéis, envuelven. Preteritum: envolví, envolviste, envolvió, envolvimos, envolvisteis, envolvieron. Particip: envuelto. Konjunktiv: que envuelva.",
+   "ex": "¿Me ayudas a ___ el regalo?",
+   "svar": "envolver",
+   "exSv": "Hjälper du mig att slå in presenten?",
+   "x": [
+    "devolver",
+    "picar"
+   ],
    "acc": [
-    "a escote",
-    "pagar a escote"
+    "envolver"
    ],
    "prov": [
     {
-     "sit": "Ni delade notan.",
+     "sit": "Säg på spanska: ”I den butiken slår de in allt gratis.”",
      "opts": [
-      "Pagamos a escote.",
-      "Pagamos en escote.",
-      "Pagamos al escote."
+      "En esa tienda envuelven todo gratis.",
+      "En esa tienda envolvéis todo gratis.",
+      "En esa tienda barren todo gratis."
      ],
      "ratt": 0,
-     "why": "Fast uttryck: a escote."
+     "why": "envolver = slå in. Rätt form är «envuelven» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du föreslår att dela notan.",
+     "sit": "Säg på spanska: ”Slå inte in den, den är till mig.”",
      "opts": [
-      "¿Pagamos a escote?",
-      "¿Paguemos a escote?",
-      "¿Pagamos de escote?"
+      "No lo envuelvas, es para mí.",
+      "No lo envolváis, es para mí.",
+      "No lo ahorres, es para mí."
      ],
      "ratt": 0,
-     "why": "Pagamos, indikativ i fråga."
+     "why": "envolver = slå in. Rätt form är «envuelvas» (konjunktiv, tú)."
     },
     {
-     "sit": "Du betalade för alla.",
+     "sit": "Säg på spanska: ”Vi packar in glasen inför flytten.”",
      "opts": [
-      "Esta vez pagué yo.",
-      "Esta vez pagé yo.",
-      "Esta vez pago yo ayer."
+      "Estamos envolviendo los vasos para la mudanza.",
+      "Estamos envolver los vasos para la mudanza.",
+      "Estamos fregando los vasos para la mudanza."
      ],
      "ratt": 0,
-     "why": "g→gu: pagué."
+     "why": "envolver = slå in. Rätt form är «envolviendo» (gerundium)."
     },
     {
-     "sit": "Ni delar på två.",
+     "sit": "Säg på spanska: ”Hjälper du mig att slå in presenten?”",
      "opts": [
-      "Lo pagamos a pachas.",
-      "Lo pagamos a pachos.",
-      "Lo pagamos en pachas."
+      "¿Me ayudas a envolver el regalo?",
+      "¿Me ayudas a envuelve el regalo?",
+      "¿Me ayudas a devolver el regalo?"
      ],
      "ratt": 0,
-     "why": "A pachas = på hälften."
+     "why": "envolver = slå in. Rätt form är «envolver» (infinitiv)."
     },
     {
-     "sit": "Du bjuder.",
+     "sit": "Säg på spanska: ”Jag är urdålig på att slå in presenter.”",
      "opts": [
-      "Invito yo, que me ha tocado el Gordo.",
-      "Invito yo, que he tocado el Gordo.",
-      "Invitas tú, que me ha tocado el Gordo."
+      "Envuelvo fatal los regalos.",
+      "Envuelven fatal los regalos.",
+      "Trasnocho fatal los regalos."
      ],
      "ratt": 0,
-     "why": "El Gordo (vecka 2)."
+     "why": "envolver = slå in. Rätt form är «envuelvo» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Pagamos a ___ o invito yo?",
-     "svar": "escote",
-     "exSv": "Ska vi dela lika eller bjuder jag?"
+     "ex": "___ fatal los regalos.",
+     "svar": "Envuelvo",
+     "exSv": "Jag är urdålig på att slå in presenter.",
+     "x": [
+      "Trasnocho",
+      "Barro"
+     ]
     },
     {
-     "ex": "La cena la ___ a escote, salimos a veinte euros.",
-     "svar": "pagamos",
-     "exSv": "Vi delade middagen lika, det blev tjugo euro var."
+     "ex": "El libro ya está ___.",
+     "svar": "envuelto",
+     "exSv": "Boken är redan inslagen.",
+     "x": [
+      "cobrado",
+      "probado"
+     ]
     },
     {
-     "ex": "Siempre ___ a escote con mis amigos.",
-     "svar": "pagamos",
-     "exSv": "Jag och mina vänner delar alltid lika på notan."
+     "ex": "Ayer ___ diez regalos.",
+     "svar": "envolví",
+     "exSv": "I går slog jag in tio presenter.",
+     "x": [
+      "tendí",
+      "trasnoché"
+     ]
     },
     {
-     "ex": "Si pagamos a ___, son quince euros cada uno.",
-     "svar": "escote",
-     "exSv": "Om vi delar lika blir det femton euro var."
+     "ex": "La dependienta ___ muy bien.",
+     "svar": "envuelve",
+     "exSv": "Expediten slår in jättefint.",
+     "x": [
+      "trasnocha",
+      "brinda"
+     ]
     },
     {
-     "ex": "El regalo de la jefa lo ___ a escote.",
-     "svar": "pagamos",
-     "exSv": "Vi delade lika på chefens present."
+     "ex": "___ el bocadillo en papel.",
+     "svar": "Envuelve",
+     "exSv": "Slå in smörgåsen i papper.",
+     "x": [
+      "Friega",
+      "Trasnocha"
+     ]
     },
     {
-     "ex": "¿Cómo lo hacemos, ___ a escote?",
-     "svar": "pagamos",
-     "exSv": "Hur gör vi, delar vi lika?"
+     "ex": "Estamos ___ los vasos para la mudanza.",
+     "svar": "envolviendo",
+     "exSv": "Vi packar in glasen inför flytten.",
+     "x": [
+      "fregando",
+      "recogiendo"
+     ]
     },
     {
-     "ex": "En España es normal ___ a escote.",
-     "svar": "pagar",
-     "exSv": "I Spanien är det vanligt att dela lika på notan."
+     "ex": "En esa tienda ___ todo gratis.",
+     "svar": "envuelven",
+     "exSv": "I den butiken slår de in allt gratis.",
+     "x": [
+      "barren",
+      "brindan"
+     ]
     },
     {
-     "ex": "El piso de la playa lo alquilamos a ___.",
-     "svar": "escote",
-     "exSv": "Strandlägenheten hyrde vi och delade lika på."
+     "ex": "Mi abuela ___ los regalos con periódico.",
+     "svar": "envolvía",
+     "exSv": "Mormor slog in presenterna i tidningspapper.",
+     "x": [
+      "trasnochaba",
+      "fregaba"
+     ]
     },
     {
-     "ex": "No me parece justo ___ a escote si yo no he bebido.",
-     "svar": "pagar",
-     "exSv": "Jag tycker inte det är rättvist att dela lika om jag inte har druckit."
+     "ex": "No lo ___, es para mí.",
+     "svar": "envuelvas",
+     "exSv": "Slå inte in den, den är till mig.",
+     "x": [
+      "ahorres",
+      "devuelvas"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "o sea",
-   "sv": "alltså, dvs",
-   "ex": "Me dio plantón, ___, que no vino.",
-   "svar": "o sea",
-   "exSv": "Han dök aldrig upp, alltså kom han inte.",
+   "es": "sino",
+   "sv": "utan",
+   "ex": "No es sueco, ___ noruego.",
+   "svar": "sino",
+   "exSv": "Han är inte svensk utan norsk.",
    "acc": [
-    "o sea"
+    "sino"
    ]
   },
   {
-   "es": "de todas formas",
-   "sv": "i alla fall, hur som helst",
-   "ex": "Llueve, pero ___ salimos de marcha.",
-   "svar": "de todas formas",
-   "exSv": "Det regnar, men vi går ut ändå.",
+   "es": "enseguida",
+   "sv": "genast, strax",
+   "ex": "Espera, vuelvo ___.",
+   "svar": "enseguida",
+   "exSv": "Vänta, jag kommer strax tillbaka.",
    "acc": [
-    "de todas formas"
+    "enseguida"
    ]
   },
   {
-   "es": "en plan",
-   "sv": "typ, liksom (slang)",
-   "ex": "Estaba ___ súper piripi.",
-   "svar": "en plan",
-   "exSv": "Hon var typ superfnissig av vinet.",
+   "es": "casi",
+   "sv": "nästan",
+   "ex": "___ pierdo el tren.",
+   "svar": "Casi",
+   "exSv": "Jag höll nästan på att missa tåget.",
    "acc": [
-    "en plan"
+    "casi"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Ni går ut och festar på lördag.",
+   "sit": "Säg på spanska: ”Lägenheten var ett fynd.”",
    "opts": [
-    "El sábado salimos de marcha.",
-    "El sábado damos plantón.",
-    "El sábado pagamos a escote la marcha.",
-    "El sábado vamos piripi de garito."
+    "El piso fue una ganga.",
+    "El piso fue una gangas.",
+    "El piso fue una olla.",
+    "El piso fue una escoba."
    ],
    "ratt": 0,
-   "why": "Gå ut och festa = salir de marcha."
+   "why": "la ganga = fynd. Rätt form är «ganga» (singular)."
   },
   {
-   "sit": "Du frågar var ni ska ses.",
+   "sit": "Säg på spanska: ”Sjuksköterskorna är utmattade.”",
    "opts": [
-    "¿Dónde quedamos?",
-    "¿Dónde molamos?",
-    "¿Dónde damos plantón?",
-    "¿Dónde pagamos a escote?"
+    "Las enfermeras están agotadas.",
+    "Las enfermeras están agotada.",
+    "Las enfermeras están pegajosas.",
+    "Las enfermeras están agotado."
    ],
    "ratt": 0,
-   "why": "Träffas = quedar."
+   "why": "agotado = slutsåld; utmattad. Rätt form är «agotadas» (plural)."
   },
   {
-   "sit": "Du gillar hennes nya jacka.",
+   "sit": "Säg på spanska: ”Hon ringde tillbaka på eftermiddagen.”",
    "opts": [
-    "Me mola tu chaqueta.",
-    "Me queda tu chaqueta.",
-    "Me da plantón tu chaqueta.",
-    "Me paga a escote tu chaqueta."
+    "Me devolvió la llamada por la tarde.",
+    "Me devolviste la llamada por la tarde.",
+    "Me ahorró la llamada por la tarde.",
+    "Me devolvieron la llamada por la tarde."
    ],
    "ratt": 0,
-   "why": "Gilla = molar."
+   "why": "devolver = lämna tillbaka. Rätt form är «devolvió» (preteritum, él/ella)."
   },
   {
-   "sit": "Ni hittar en sjyst bar.",
+   "sit": "Säg på spanska: ”Kan jag få ett kvitto?”",
    "opts": [
-    "Encontramos un garito chulo.",
-    "Encontramos un plantón chulo.",
-    "Encontramos un escote chulo.",
-    "Encontramos una marcha chula de bar."
+    "¿Me da un recibo?",
+    "¿Me da un recibos?",
+    "¿Me da un deseo?",
+    "¿Me da un cepillo?"
    ],
    "ratt": 0,
-   "why": "Bar/ställe = garito."
+   "why": "el recibo = kvitto, räkning. Rätt form är «recibo» (singular)."
   },
   {
-   "sit": "Efter två glas är hon fnissig.",
+   "sit": "Säg på spanska: ”På Rastro-marknaden finns många fynd.”",
    "opts": [
-    "Va un poco piripi.",
-    "Va un poco de marcha.",
-    "Va un poco plantón.",
-    "Va un poco garito."
+    "En el Rastro hay muchas gangas.",
+    "En el Rastro hay muchas ganga.",
+    "En el Rastro hay muchas ollas.",
+    "En el Rastro hay muchas escobas."
    ],
    "ratt": 0,
-   "why": "Lätt berusad = piripi."
+   "why": "la ganga = fynd. Rätt form är «gangas» (plural)."
   },
   {
-   "sit": "Han kom aldrig till dejten.",
+   "sit": "Säg på spanska: ”Boken är slutsåld.”",
    "opts": [
-    "Me dio plantón.",
-    "Me dio marcha.",
-    "Me dio garito.",
-    "Me dio escote."
+    "El libro está agotado.",
+    "El libro está agotados.",
+    "El libro está ilusionado.",
+    "El libro está agotadas."
    ],
    "ratt": 0,
-   "why": "Utebli = dar plantón."
+   "why": "agotado = slutsåld; utmattad. Rätt form är «agotado» (singular)."
   },
   {
-   "sit": "Ni delar notan lika.",
+   "sit": "Säg på spanska: ”Jag vill lämna tillbaka de här skorna.”",
    "opts": [
-    "Pagamos a escote.",
-    "Pagamos a plantón.",
-    "Pagamos de marcha.",
-    "Pagamos piripi."
+    "Quiero devolver estos zapatos.",
+    "Quiero devolviendo estos zapatos.",
+    "Quiero cobrar estos zapatos.",
+    "Quiero devuelve estos zapatos."
    ],
    "ratt": 0,
-   "why": "Dela lika = a escote."
+   "why": "devolver = lämna tillbaka. Rätt form är «devolver» (infinitiv)."
   },
   {
-   "sit": "Hon dök inte upp, alltså var du ensam.",
+   "sit": "Säg på spanska: ”I går slog jag in tio presenter.”",
    "opts": [
-    "Me dio plantón, o sea, que estuve solo.",
-    "Me dio marcha, o sea, que estuve solo.",
-    "Me moló, o sea, que estuve solo.",
-    "Pagué a escote, o sea, que estuve solo."
+    "Ayer envolví diez regalos.",
+    "Ayer envolvisteis diez regalos.",
+    "Ayer tendí diez regalos.",
+    "Ayer envolvieron diez regalos."
    ],
    "ratt": 0,
-   "why": "O sea = alltså."
+   "why": "envolver = slå in. Rätt form är «envolví» (preteritum, yo)."
   },
   {
-   "sit": "Det regnar men ni går ut ändå.",
+   "sit": "Säg på spanska: ”Slå in smörgåsen i papper.”",
    "opts": [
-    "De todas formas salimos de marcha.",
-    "De todas formas damos plantón de marcha.",
-    "De todas formas nos mola el escote.",
-    "De todas formas pagamos piripi."
+    "Envuelve el bocadillo en papel.",
+    "Envolvemos el bocadillo en papel.",
+    "Friega el bocadillo en papel.",
+    "Envuelvo el bocadillo en papel."
    ],
    "ratt": 0,
-   "why": "De todas formas = ändå."
+   "why": "envolver = slå in. Rätt form är «envuelve» (presens, él/ella)."
   },
   {
-   "sit": "Hon var typ lullig hela kvällen.",
+   "sit": "Säg på spanska: ”Sparar du något?”",
    "opts": [
-    "Estaba en plan piripi toda la noche.",
-    "Estaba en plan plantón toda la noche.",
-    "Estaba en plan escote toda la noche.",
-    "Estaba en plan garito toda la noche."
+    "¿Tú ahorras algo?",
+    "¿Tú ahorra algo?",
+    "¿Tú pruebas algo?",
+    "¿Tú ahorran algo?"
    ],
    "ratt": 0,
-   "why": "En plan = typ."
+   "why": "ahorrar = spara. Rätt form är «ahorras» (presens, tú)."
   }
  ]
 }

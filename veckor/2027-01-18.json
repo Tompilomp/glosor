@@ -1,962 +1,1235 @@
 {
  "vecka_start": "2027-01-18",
- "tema": "Hemmet och hushållssysslor",
+ "tema": "I köket",
  "ord": [
   {
    "dag": 1,
-   "es": "poner una lavadora",
-   "sv": "köra en tvätt",
-   "ton": "Neutral, vardaglig",
-   "reg": "I Spanien säger man 'poner una lavadora' eller 'hacer la colada'.",
-   "anv": "Det vanligaste sättet i Spanien att säga att man kör en maskin tvätt: 'voy a poner una lavadora'. Mer allmänt om tvättsysslan: 'hacer la colada'. 'Poner el lavavajillas' = köra diskmaskinen.",
-   "uttal": "[poˈneɾ ˈuna laβaˈðoɾa] · po-NER U-na la-ba-DO-ra",
-   "bojning": "Poner är oregelbundet: pongo, pones, ponéis; puse, puso; ponía; que ponga; puesto. Imperativ: pon.",
-   "ex": "Si no tienes calcetines limpios, ___ una lavadora.",
-   "svar": "pon",
-   "exSv": "Om du inte har rena strumpor, kör en tvätt.",
+   "es": "freír",
+   "sv": "steka, fritera",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att steka i olja eller fritera. Participet är frito: huevos fritos, patatas fritas.",
+   "uttal": "[fɾeˈiɾ] · fre-ÍR",
+   "bojning": "Presens: frío, fríes, fríe, freímos, freís, fríen. Preteritum: freí, freíste, frio, freímos, freísteis, frieron. Particip: frito. Konjunktiv: que fría.",
+   "ex": "Voy a ___ unos huevos.",
+   "svar": "freír",
+   "exSv": "Jag ska steka några ägg.",
+   "x": [
+    "trasnochar",
+    "brindar"
+   ],
    "acc": [
-    "pon",
-    "poner una lavadora"
+    "freír"
    ],
    "prov": [
     {
-     "sit": "Du ska köra en tvätt.",
+     "sit": "Säg på spanska: ”Hur friterar du potatisen?”",
      "opts": [
-      "Voy a poner una lavadora.",
-      "Voy a hacer una lavadora.",
-      "Voy a poner un lavador."
+      "¿Cómo fríes las patatas?",
+      "¿Cómo frío las patatas?",
+      "¿Cómo picas las patatas?"
      ],
      "ratt": 0,
-     "why": "Poner una lavadora."
+     "why": "freír = steka, fritera. Rätt form är «fríes» (presens, tú)."
     },
     {
-     "sit": "Du körde en tvätt i går.",
+     "sit": "Säg på spanska: ”Jag har friterat några kroketter.”",
      "opts": [
-      "Ayer puse dos lavadoras.",
-      "Ayer poní dos lavadoras.",
-      "Ayer pusí dos lavadoras."
+      "He frito unas croquetas.",
+      "He freír unas croquetas.",
+      "He espabilado unas croquetas."
      ],
      "ratt": 0,
-     "why": "Preteritum av poner: puse."
+     "why": "freír = steka, fritera. Rätt form är «frito» (particip)."
     },
     {
-     "sit": "Du ber honom köra tvätten.",
+     "sit": "Säg på spanska: ”Stek inte köttet så länge.”",
      "opts": [
-      "Pon la lavadora antes de irte.",
-      "Pone la lavadora antes de irte.",
-      "Ponga la lavadora antes de irte, tío."
+      "No frías la carne tanto tiempo.",
+      "No fría la carne tanto tiempo.",
+      "No remuevas la carne tanto tiempo."
      ],
      "ratt": 0,
-     "why": "Imperativ tú: pon."
+     "why": "freír = steka, fritera. Rätt form är «frías» (konjunktiv, tú)."
     },
     {
-     "sit": "Du frågar om tvätten är klar.",
+     "sit": "Säg på spanska: ”Jag steker fisken med lite olja.”",
      "opts": [
-      "¿Ha terminado ya la lavadora?",
-      "¿Ha terminado ya el lavadora?",
-      "¿Ha terminada ya la lavadora?"
+      "Frío el pescado con poco aceite.",
+      "Fríe el pescado con poco aceite.",
+      "Barro el pescado con poco aceite."
      ],
      "ratt": 0,
-     "why": "La lavadora är femininum."
+     "why": "freír = steka, fritera. Rätt form är «frío» (presens, yo)."
     },
     {
-     "sit": "Diskmaskinen ska också köras.",
+     "sit": "Säg på spanska: ”På söndagarna friterade pappa churros.”",
      "opts": [
-      "Pon también el lavavajillas.",
-      "Pon también la lavavajillas.",
-      "Pone también el lavavajilla."
+      "Los domingos mi padre freía churros.",
+      "Los domingos mi padre freías churros.",
+      "Los domingos mi padre recogía churros."
      ],
      "ratt": 0,
-     "why": "El lavavajillas, maskulinum."
+     "why": "freír = steka, fritera. Rätt form är «freía» (imperfekt (yo) eller imperfekt (él/ella))."
     }
    ],
    "exempel": [
     {
-     "ex": "Voy a ___ una lavadora con las toallas.",
-     "svar": "poner",
-     "exSv": "Jag ska köra en tvätt med handdukarna."
+     "ex": "___ el pescado con poco aceite.",
+     "svar": "Frío",
+     "exSv": "Jag steker fisken med lite olja.",
+     "x": [
+      "Barro",
+      "Pico"
+     ]
     },
     {
-     "ex": "¿Has puesto la ___? No me queda ropa limpia.",
-     "svar": "lavadora",
-     "exSv": "Har du kört tvätten? Jag har inga rena kläder kvar."
+     "ex": "¿Cómo ___ las patatas?",
+     "svar": "fríes",
+     "exSv": "Hur friterar du potatisen?",
+     "x": [
+      "picas",
+      "madrugas"
+     ]
     },
     {
-     "ex": "Esta noche ___ una lavadora de ropa blanca.",
-     "svar": "pongo",
-     "exSv": "I kväll kör jag en tvätt med vittvätt."
+     "ex": "He ___ unas croquetas.",
+     "svar": "frito",
+     "exSv": "Jag har friterat några kroketter.",
+     "x": [
+      "espabilado",
+      "removido"
+     ]
     },
     {
-     "ex": "No pongas la ___ ahora, que es más cara la luz.",
-     "svar": "lavadora",
-     "exSv": "Kör inte tvätten nu, elen är dyrare."
+     "ex": "Mi abuela ___ todo con aceite de oliva.",
+     "svar": "fríe",
+     "exSv": "Mormor steker allt i olivolja.",
+     "x": [
+      "recoge",
+      "madruga"
+     ]
     },
     {
-     "ex": "¿Cuántas lavadoras ___ a la semana?",
-     "svar": "pones",
-     "exSv": "Hur många tvättar kör du i veckan?"
+     "ex": "Ayer ___ berenjenas.",
+     "svar": "freí",
+     "exSv": "I går stekte jag auberginer.",
+     "x": [
+      "removí",
+      "tendí"
+     ]
     },
     {
-     "ex": "He ___ una lavadora y se me ha olvidado tenderla.",
-     "svar": "puesto",
-     "exSv": "Jag har kört en tvätt och glömt att hänga den."
+     "ex": "Estoy ___ ajo.",
+     "svar": "friendo",
+     "exSv": "Jag håller på att steka vitlök.",
+     "x": [
+      "trasnochando",
+      "removiendo"
+     ]
     },
     {
-     "ex": "Mi compañero de piso nunca ___ la lavadora.",
-     "svar": "pone",
-     "exSv": "Min rumskamrat kör aldrig tvätten."
+     "ex": "En los bares ___ calamares.",
+     "svar": "fríen",
+     "exSv": "På barerna friterar de bläckfisk.",
+     "x": [
+      "brindan",
+      "prueban"
+     ]
     },
     {
-     "ex": "¿Me ___ una lavadora con mis vaqueros?",
-     "svar": "pones",
-     "exSv": "Kan du köra en tvätt med mina jeans?"
+     "ex": "Los domingos mi padre ___ churros.",
+     "svar": "freía",
+     "exSv": "På söndagarna friterade pappa churros.",
+     "x": [
+      "recogía",
+      "fregaba"
+     ]
     },
     {
-     "ex": "Voy a poner una ___ con las sábanas.",
-     "svar": "lavadora",
-     "exSv": "Jag ska köra en tvätt med lakanen."
+     "ex": "No ___ la carne tanto tiempo.",
+     "svar": "frías",
+     "exSv": "Stek inte köttet så länge.",
+     "x": [
+      "remuevas",
+      "estrenes"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "tender la ropa",
-   "sv": "hänga tvätt",
+   "es": "la sartén",
+   "sv": "stekpanna",
    "ton": "Neutral",
-   "reg": "I Spanien hänger många tvätten på 'el tendedero' eller utanför fönstret.",
-   "anv": "Att hänga upp tvätten på tork, på en torkställning (el tendedero) eller på linor utanför fönstret. Motsats: 'recoger la ropa' (ta in tvätten).",
-   "uttal": "[tenˈdeɾ la ˈropa] · ten-DER la RRO-pa",
-   "bojning": "Diftongerande e→ie: tiendo, tiendes, tiende, tendemos, tendéis, tienden; tendí; que tienda; tendido.",
-   "ex": "Hace sol, voy a ___ la ropa fuera.",
-   "svar": "tender",
-   "exSv": "Det är soligt, jag ska hänga tvätten ute.",
+   "reg": "",
+   "anv": "Femininum i Spanien: la sartén, las sartenes. Tener la sartén por el mango = ha övertaget.",
+   "uttal": "[la saɾˈten] · la sar-TÉN",
+   "bojning": "Substantiv, femininum: la sartén, las sartenes.",
+   "ex": "Calienta la ___ con un poco de aceite.",
+   "svar": "sartén",
+   "exSv": "Värm stekpannan med lite olja.",
+   "x": [
+    "escoba",
+    "olla"
+   ],
    "acc": [
-    "tender",
-    "tender la ropa"
+    "sartén"
    ],
    "prov": [
     {
-     "sit": "Du hänger tvätten.",
+     "sit": "Säg på spanska: ”Bra stekpannor är dyra.”",
      "opts": [
-      "Estoy tendiendo la ropa.",
-      "Estoy tiendiendo la ropa.",
-      "Estoy tendando la ropa."
+      "Las sartenes buenas son caras.",
+      "Las sartén buenas son caras.",
+      "Las ollas buenas son caras."
      ],
      "ratt": 0,
-     "why": "Gerundium: tendiendo."
+     "why": "la sartén = stekpanna. Rätt form är «sartenes» (plural)."
     },
     {
-     "sit": "Han hänger alltid tvätten.",
+     "sit": "Säg på spanska: ”Omeletten fastnar i stekpannan.”",
      "opts": [
-      "Él siempre tiende la ropa.",
-      "Él siempre tende la ropa.",
-      "Él siempre tiendes la ropa."
+      "La tortilla se pega a la sartén.",
+      "La tortilla se pega a la sartenes.",
+      "La tortilla se pega a la olla."
      ],
      "ratt": 0,
-     "why": "e→ie: tiende."
+     "why": "la sartén = stekpanna. Rätt form är «sartén» (singular)."
     },
     {
-     "sit": "Ni hängde tvätten och det regnade.",
+     "sit": "Säg på spanska: ”Ställ inte stekpannan i diskmaskinen.”",
      "opts": [
-      "Tendimos la ropa y se puso a llover.",
-      "Tiendimos la ropa y se puso a llover.",
-      "Tendemos la ropa y se puso a llover ayer."
+      "No metas la sartén en el lavavajillas.",
+      "No metas la sartenes en el lavavajillas.",
+      "No metas la escoba en el lavavajillas."
      ],
      "ratt": 0,
-     "why": "Preteritum: tendimos, ingen diftong."
+     "why": "la sartén = stekpanna. Rätt form är «sartén» (singular)."
     },
     {
-     "sit": "Du ber honom ta in tvätten.",
+     "sit": "Säg på spanska: ”Vem har bränt stekpannan?”",
      "opts": [
-      "Recoge la ropa, que va a llover.",
-      "Recoje la ropa, que va a llover.",
-      "Recoge la ropa, que va llover."
+      "¿Quién ha quemado la sartén?",
+      "¿Quién ha quemado la sartenes?",
+      "¿Quién ha quemado la olla?"
      ],
      "ratt": 0,
-     "why": "Recoger med g; ir a + infinitiv."
+     "why": "la sartén = stekpanna. Rätt form är «sartén» (singular)."
     },
     {
-     "sit": "Du hänger ute om det inte regnar.",
+     "sit": "Säg på spanska: ”Värm stekpannan med lite olja.”",
      "opts": [
-      "La tiendo fuera, a no ser que llueva.",
-      "La tiendo fuera, a no ser que llueve.",
-      "La tendo fuera, a no ser que llueva."
+      "Calienta la sartén con un poco de aceite.",
+      "Calienta la sartenes con un poco de aceite.",
+      "Calienta la escoba con un poco de aceite."
      ],
      "ratt": 0,
-     "why": "A no ser que + subjunktiv."
+     "why": "la sartén = stekpanna. Rätt form är «sartén» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Si llueve, no ___ la ropa en la terraza.",
-     "svar": "tiendas",
-     "exSv": "Om det regnar, häng inte tvätten på terrassen."
+     "ex": "La tortilla se pega a la ___.",
+     "svar": "sartén",
+     "exSv": "Omeletten fastnar i stekpannan.",
+     "x": [
+      "olla",
+      "escoba"
+     ]
     },
     {
-     "ex": "Ya he ___ la ropa, ahora te toca a ti recogerla.",
-     "svar": "tendido",
-     "exSv": "Jag har redan hängt tvätten, nu är det din tur att ta in den."
+     "ex": "Necesito una ___ más grande.",
+     "svar": "sartén",
+     "exSv": "Jag behöver en större stekpanna.",
+     "x": [
+      "olla",
+      "escoba"
+     ]
     },
     {
-     "ex": "En verano la ropa se seca muy rápido al ___.",
-     "svar": "tenderla",
-     "exSv": "På sommaren torkar tvätten jättefort när man hänger den."
+     "ex": "No metas la ___ en el lavavajillas.",
+     "svar": "sartén",
+     "exSv": "Ställ inte stekpannan i diskmaskinen.",
+     "x": [
+      "escoba",
+      "olla"
+     ]
     },
     {
-     "ex": "Mi vecina ___ la ropa en el patio.",
-     "svar": "tiende",
-     "exSv": "Min granne hänger tvätten på gården."
+     "ex": "Tenemos tres ___.",
+     "svar": "sartenes",
+     "exSv": "Vi har tre stekpannor.",
+     "x": [
+      "escobas",
+      "ollas"
+     ]
     },
     {
-     "ex": "¿Has ___ la ropa? Va a llover.",
-     "svar": "tendido",
-     "exSv": "Har du hängt tvätten? Det kommer att regna."
+     "ex": "Cuidado, la ___ quema.",
+     "svar": "sartén",
+     "exSv": "Akta, stekpannan är het.",
+     "x": [
+      "olla",
+      "escoba"
+     ]
     },
     {
-     "ex": "No me gusta ___ la ropa en el salón.",
-     "svar": "tender",
-     "exSv": "Jag gillar inte att hänga tvätten i vardagsrummet."
+     "ex": "Echa los ajos en la ___.",
+     "svar": "sartén",
+     "exSv": "Lägg vitlöken i stekpannan.",
+     "x": [
+      "olla",
+      "escoba"
+     ]
     },
     {
-     "ex": "Cuando termine la lavadora, ___ la ropa tú.",
-     "svar": "tiende",
-     "exSv": "När tvättmaskinen är klar får du hänga tvätten."
+     "ex": "Las ___ buenas son caras.",
+     "svar": "sartenes",
+     "exSv": "Bra stekpannor är dyra.",
+     "x": [
+      "ollas",
+      "escobas"
+     ]
     },
     {
-     "ex": "Ayer ___ la ropa y se me voló una camiseta.",
-     "svar": "tendí",
-     "exSv": "I går hängde jag tvätten och en t-shirt blåste iväg."
+     "ex": "¿Quién ha quemado la ___?",
+     "svar": "sartén",
+     "exSv": "Vem har bränt stekpannan?",
+     "x": [
+      "olla",
+      "escoba"
+     ]
     },
     {
-     "ex": "En Madrid mucha gente tiende la ___ en la ventana.",
-     "svar": "ropa",
-     "exSv": "I Madrid hänger många tvätten utanför fönstret."
+     "ex": "Mi suegra me regaló una ___.",
+     "svar": "sartén",
+     "exSv": "Min svärmor gav mig en stekpanna.",
+     "x": [
+      "escoba",
+      "olla"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "fregar",
-   "sv": "diska; skura (golvet)",
+   "es": "picar",
+   "sv": "hacka; småäta; klia",
    "ton": "Neutral",
-   "reg": "'Fregar los platos' = diska, 'fregar el suelo' = moppa golvet. La fregona = moppen.",
-   "anv": "Att diska (fregar los platos, eller bara fregar) eller moppa golvet (fregar el suelo, med la fregona). Ett klassiskt bråkämne: '¿a quién le toca fregar?'.",
-   "uttal": "[fɾeˈɣaɾ] · fre-GAR (mjukt g)",
-   "bojning": "Diftongerande e→ie och g→gu före e: friego, friegas, friega, fregamos, fregáis, friegan; fregué; que friegue; fregado.",
-   "ex": "Hoy te toca ___ a ti.",
-   "svar": "fregar",
-   "exSv": "I dag är det din tur att diska.",
+   "reg": "",
+   "anv": "Flera betydelser: hacka mat, äta lite smått, klia, och vara stark (om mat). Sammanhanget avgör.",
+   "uttal": "[piˈkaɾ] · pi-CAR",
+   "bojning": "Presens: pico, picas, pica, picamos, picáis, pican. Preteritum: piqué, picaste, picó, picamos, picasteis, picaron. Particip: picado. Konjunktiv: que pique.",
+   "ex": "___ la cebolla muy fina.",
+   "svar": "Pica",
+   "exSv": "Hacka löken jättefint.",
+   "x": [
+    "Madruga",
+    "Friega"
+   ],
    "acc": [
-    "fregar"
+    "pica"
    ],
    "prov": [
     {
-     "sit": "Du säger att det är hans tur att diska.",
+     "sit": "Säg på spanska: ”Hacka löken jättefint.”",
      "opts": [
-      "Hoy te toca fregar a ti.",
-      "Hoy tú tocas fregar.",
-      "Hoy te toca a fregar a ti."
+      "Pica la cebolla muy fina.",
+      "Pican la cebolla muy fina.",
+      "Madruga la cebolla muy fina."
      ],
      "ratt": 0,
-     "why": "Tocarle a alguien + infinitiv."
+     "why": "picar = hacka; småäta; klia. Rätt form är «pica» (presens, él/ella)."
     },
     {
-     "sit": "Du diskar varje dag.",
+     "sit": "Säg på spanska: ”I går åt vi lite tapas i centrum.”",
      "opts": [
-      "Yo friego todos los días.",
-      "Yo frego todos los días.",
-      "Yo friega todos los días."
+      "Ayer picamos unas tapas en el centro.",
+      "Ayer pico unas tapas en el centro.",
+      "Ayer trasnochamos unas tapas en el centro."
      ],
      "ratt": 0,
-     "why": "e→ie: friego."
+     "why": "picar = hacka; småäta; klia. Rätt form är «picamos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Du diskade i går.",
+     "sit": "Säg på spanska: ”Jag ska hacka lite vitlök.”",
      "opts": [
-      "Ayer fregué yo.",
-      "Ayer fregé yo.",
-      "Ayer friegué yo."
+      "Voy a picar un poco de ajo.",
+      "Voy a pica un poco de ajo.",
+      "Voy a remover un poco de ajo."
      ],
      "ratt": 0,
-     "why": "g→gu före é: fregué."
+     "why": "picar = hacka; småäta; klia. Rätt form är «picar» (infinitiv)."
     },
     {
-     "sit": "Han diskar inte och klagar dessutom.",
+     "sit": "Säg på spanska: ”En mygga har bitit mig.”",
      "opts": [
-      "No friega y encima se queja.",
-      "No frega y encima se queja.",
-      "No friega y encima queja."
+      "Me ha picado un mosquito.",
+      "Me ha picando un mosquito.",
+      "Me ha brindado un mosquito."
      ],
      "ratt": 0,
-     "why": "Friega; quejarse är reflexivt."
+     "why": "picar = hacka; småäta; klia. Rätt form är «picado» (particip)."
     },
     {
-     "sit": "Du moppar golvet.",
+     "sit": "Säg på spanska: ”Sluta småäta mellan måltiderna.”",
      "opts": [
-      "Voy a fregar el suelo con la fregona.",
-      "Voy a fregar el suelo con el fregón.",
-      "Voy a fregar la suela con la fregona."
+      "Deja de picar entre horas.",
+      "Deja de pica entre horas.",
+      "Deja de probar entre horas."
      ],
      "ratt": 0,
-     "why": "El suelo = golvet, la fregona = moppen."
+     "why": "picar = hacka; småäta; klia. Rätt form är «picar» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "Yo cocino y tú ___, ¿vale?",
-     "svar": "friegas",
-     "exSv": "Jag lagar mat och du diskar, okej?"
+     "ex": "Voy a ___ un poco de ajo.",
+     "svar": "picar",
+     "exSv": "Jag ska hacka lite vitlök.",
+     "x": [
+      "remover",
+      "trasnochar"
+     ]
     },
     {
-     "ex": "Acabo de ___ el suelo, no pises.",
-     "svar": "fregar",
-     "exSv": "Jag har precis skurat golvet, gå inte där."
+     "ex": "Siempre ___ algo antes de cenar.",
+     "svar": "pico",
+     "exSv": "Jag småäter alltid något före middagen.",
+     "x": [
+      "frío",
+      "remuevo"
+     ]
     },
     {
-     "ex": "Odio ___ las sartenes.",
-     "svar": "fregar",
-     "exSv": "Jag hatar att diska stekpannor."
+     "ex": "¿Queréis ___ algo?",
+     "svar": "picar",
+     "exSv": "Vill ni ha något litet att äta?",
+     "x": [
+      "madrugar",
+      "trasnochar"
+     ]
     },
     {
-     "ex": "¿Quién ___ hoy? Yo lo hice ayer.",
-     "svar": "friega",
-     "exSv": "Vem diskar idag? Jag gjorde det i går."
+     "ex": "Esta salsa ___ muchísimo.",
+     "svar": "pica",
+     "exSv": "Den här såsen är jättestark.",
+     "x": [
+      "brinda",
+      "fríe"
+     ]
     },
     {
-     "ex": "He ___ los platos, pero no los he secado.",
-     "svar": "fregado",
-     "exSv": "Jag har diskat tallrikarna men inte torkat dem."
+     "ex": "Me ___ la espalda.",
+     "svar": "pica",
+     "exSv": "Det kliar på ryggen.",
+     "x": [
+      "remueve",
+      "fríe"
+     ]
     },
     {
-     "ex": "Mi abuela ___ el suelo todos los días.",
-     "svar": "friega",
-     "exSv": "Mormor skurar golvet varje dag."
+     "ex": "He ___ el perejil.",
+     "svar": "picado",
+     "exSv": "Jag har hackat persiljan.",
+     "x": [
+      "recogido",
+      "arreglado"
+     ]
     },
     {
-     "ex": "Deja los vasos, que ahora los ___ yo.",
-     "svar": "friego",
-     "exSv": "Låt glasen stå, jag diskar dem nu."
+     "ex": "Ayer ___ unas tapas en el centro.",
+     "svar": "picamos",
+     "exSv": "I går åt vi lite tapas i centrum.",
+     "x": [
+      "trasnochamos",
+      "tendemos"
+     ]
     },
     {
-     "ex": "Tenemos lavavajillas, así que no hace falta ___.",
-     "svar": "fregar",
-     "exSv": "Vi har diskmaskin, så man behöver inte diska."
+     "ex": "Me ha ___ un mosquito.",
+     "svar": "picado",
+     "exSv": "En mygga har bitit mig.",
+     "x": [
+      "brindado",
+      "fregado"
+     ]
     },
     {
-     "ex": "Cuando vivía solo, ___ una vez a la semana.",
-     "svar": "fregaba",
-     "exSv": "När jag bodde ensam diskade jag en gång i veckan."
+     "ex": "Deja de ___ entre horas.",
+     "svar": "picar",
+     "exSv": "Sluta småäta mellan måltiderna.",
+     "x": [
+      "probar",
+      "recoger"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "el trastero",
-   "sv": "förråd (i källare/vind)",
+   "es": "crudo",
+   "sv": "rå",
    "ton": "Neutral",
-   "reg": "Vanligt i spanska lägenhetshus; 'cuarto trastero'.",
-   "anv": "Förrådsrum, ofta i källaren i lägenhetshuset. Bildligt om ett rum fullt av skräp: 'esta habitación es un trastero'. Trastos = prylar, skräp.",
-   "uttal": "[tɾasˈteɾo] · tras-TE-ro",
-   "bojning": "Substantiv, maskulinum: el trastero, los trasteros.",
-   "ex": "Las cajas de Navidad están en el ___.",
-   "svar": "trastero",
-   "exSv": "Julkartongerna står i förrådet.",
+   "reg": "",
+   "anv": "Om mat som inte är tillagad eller genomstekt. Motsatsen är hecho eller cocido.",
+   "uttal": "[ˈkɾuðo] · CRU-do",
+   "bojning": "Adjektiv: crudo, cruda, crudos, crudas.",
+   "ex": "El pollo está ___.",
+   "svar": "crudo",
+   "exSv": "Kycklingen är rå.",
+   "x": [
+    "pegajoso",
+    "ilusionado"
+   ],
    "acc": [
-    "trastero",
-    "el trastero"
+    "crudo"
    ],
    "prov": [
     {
-     "sit": "Du ställer julkrubban i förrådet.",
+     "sit": "Säg på spanska: ”Råa morötter är mycket nyttiga.”",
      "opts": [
-      "Guardo el belén en el trastero.",
-      "Guardo el belén a la trastera.",
-      "Guardo la belén en el trastero."
+      "Las zanahorias crudas son muy sanas.",
+      "Las zanahorias cruda son muy sanas.",
+      "Las zanahorias despeinadas son muy sanas."
      ],
      "ratt": 0,
-     "why": "Belén (vecka 2); el trastero."
+     "why": "crudo = rå. Rätt form är «crudas» (plural)."
     },
     {
-     "sit": "Lägenheten har ett förråd.",
+     "sit": "Säg på spanska: ”Riset har blivit hårt i mitten.”",
      "opts": [
-      "El piso tiene trastero.",
-      "El piso tiene trastera.",
-      "El piso está trastero."
+      "El arroz ha quedado crudo.",
+      "El arroz ha quedado crudas.",
+      "El arroz ha quedado ilusionado."
      ],
      "ratt": 0,
-     "why": "Maskulinum."
+     "why": "crudo = rå. Rätt form är «crudo» (singular)."
     },
     {
-     "sit": "Rummet är fullt av skräp.",
+     "sit": "Säg på spanska: ”Jag äter inte råa ägg.”",
      "opts": [
-      "Esta habitación es un trastero lleno de trastos.",
-      "Esta habitación es una trastero lleno de trastos.",
-      "Esta habitación está un trastero lleno de trastes."
+      "No como huevos crudos.",
+      "No como huevos crudo.",
+      "No como huevos pegajosos."
      ],
      "ratt": 0,
-     "why": "Ser un trastero; trastos."
+     "why": "crudo = rå. Rätt form är «crudos» (plural)."
     },
     {
-     "sit": "Du går ner till förrådet.",
+     "sit": "Säg på spanska: ”Jag mår dåligt av rå lök.”",
      "opts": [
-      "Bajo un momento al trastero.",
-      "Bajo un momento a el trastero.",
-      "Bajo un momento en el trastero."
+      "La cebolla cruda me sienta mal.",
+      "La cebolla crudas me sienta mal.",
+      "La cebolla ilusionada me sienta mal."
      ],
      "ratt": 0,
-     "why": "A + el = al."
+     "why": "crudo = rå. Rätt form är «cruda» (singular)."
     },
     {
-     "sit": "Ni bråkade om allt skräp i förrådet.",
+     "sit": "Säg på spanska: ”Kycklingen är rå.”",
      "opts": [
-      "Tuvimos una bronca por los trastos del trastero.",
-      "Tuvimos un bronca por los trastos del trastero.",
-      "Tuvimos una bronca para los trastos del trastero."
+      "El pollo está crudo.",
+      "El pollo está crudos.",
+      "El pollo está pegajoso."
      ],
      "ratt": 0,
-     "why": "Bronca (vecka 1); por = på grund av."
+     "why": "crudo = rå. Rätt form är «crudo» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Tenemos las bicis en el ___.",
-     "svar": "trastero",
-     "exSv": "Vi har cyklarna i förrådet."
+     "ex": "La carne está ___ por dentro.",
+     "svar": "cruda",
+     "exSv": "Köttet är rått inuti.",
+     "x": [
+      "ilusionada",
+      "pegajosa"
+     ]
     },
     {
-     "ex": "El piso viene con plaza de garaje y ___.",
-     "svar": "trastero",
-     "exSv": "Lägenheten har parkeringsplats och förråd."
+     "ex": "En Suecia comemos pescado ___.",
+     "svar": "crudo",
+     "exSv": "I Sverige äter vi rå fisk.",
+     "x": [
+      "pegajoso",
+      "despeinado"
+     ]
     },
     {
-     "ex": "Bajo al ___ a por las cajas de la mudanza.",
-     "svar": "trastero",
-     "exSv": "Jag går ner till förrådet och hämtar flyttkartongerna."
+     "ex": "Las patatas siguen ___.",
+     "svar": "crudas",
+     "exSv": "Potatisen är fortfarande rå.",
+     "x": [
+      "ilusionadas",
+      "pegajosas"
+     ]
     },
     {
-     "ex": "El ___ está lleno de cosas que no usamos.",
-     "svar": "trastero",
-     "exSv": "Förrådet är fullt av saker vi inte använder."
+     "ex": "Me gustan los tomates ___.",
+     "svar": "crudos",
+     "exSv": "Jag gillar råa tomater.",
+     "x": [
+      "ilusionados",
+      "despeinados"
+     ]
     },
     {
-     "ex": "Guarda la maleta en el ___.",
-     "svar": "trastero",
-     "exSv": "Lägg resväskan i förrådet."
+     "ex": "No como huevos ___.",
+     "svar": "crudos",
+     "exSv": "Jag äter inte råa ägg.",
+     "x": [
+      "pegajosos",
+      "ilusionados"
+     ]
     },
     {
-     "ex": "Alquilamos un ___ porque el piso es muy pequeño.",
-     "svar": "trastero",
-     "exSv": "Vi hyr ett förråd eftersom lägenheten är så liten."
+     "ex": "La cebolla ___ me sienta mal.",
+     "svar": "cruda",
+     "exSv": "Jag mår dåligt av rå lök.",
+     "x": [
+      "ilusionada",
+      "despeinada"
+     ]
     },
     {
-     "ex": "Tengo que ordenar el ___ este fin de semana.",
-     "svar": "trastero",
-     "exSv": "Jag måste städa förrådet i helgen."
+     "ex": "El arroz ha quedado ___.",
+     "svar": "crudo",
+     "exSv": "Riset har blivit hårt i mitten.",
+     "x": [
+      "ilusionado",
+      "pegajoso"
+     ]
     },
     {
-     "ex": "Las llaves del ___ están en el cajón.",
-     "svar": "trastero",
-     "exSv": "Nycklarna till förrådet ligger i lådan."
+     "ex": "Las zanahorias ___ son muy sanas.",
+     "svar": "crudas",
+     "exSv": "Råa morötter är mycket nyttiga.",
+     "x": [
+      "despeinadas",
+      "pegajosas"
+     ]
     },
     {
-     "ex": "Mi padre pasa horas en el ___ buscando herramientas.",
-     "svar": "trastero",
-     "exSv": "Pappa tillbringar timmar i förrådet och letar efter verktyg."
+     "ex": "El salmón estaba casi ___.",
+     "svar": "crudo",
+     "exSv": "Laxen var nästan rå.",
+     "x": [
+      "ilusionado",
+      "pegajoso"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "la chapuza",
-   "sv": "slarvjobb, fuskbygge",
-   "ton": "Negativ, vardaglig",
-   "reg": "Även 'chapucero' = klåpare; 'hacer chapuzas' = småfixa.",
-   "anv": "Ett dåligt utfört jobb, särskilt reparationer: 'menuda chapuza'. 'Hacer chapuzas' kan också betyda att fixa småjobb. En chapucero är någon som slarvar.",
-   "uttal": "[tʃaˈpuθa] · tja-PU-tha (läspljud)",
-   "bojning": "Substantiv, femininum: la chapuza, las chapuzas. Adjektiv: chapucero/chapucera.",
-   "ex": "El fontanero hizo una ___ y ahora gotea todo.",
-   "svar": "chapuza",
-   "exSv": "Rörmokaren gjorde ett slarvjobb och nu läcker allt.",
+   "es": "remover",
+   "sv": "röra om",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att röra om i en gryta eller kopp. Betyder inte ta bort: det är quitar.",
+   "uttal": "[remoˈβeɾ] · re-mo-VER",
+   "bojning": "Presens: remuevo, remueves, remueve, removemos, removéis, remueven. Preteritum: removí, removiste, removió, removimos, removisteis, removieron. Particip: removido. Konjunktiv: que remueva.",
+   "ex": "Hay que ___ la salsa.",
+   "svar": "remover",
+   "exSv": "Man måste röra om i såsen.",
+   "x": [
+    "picar",
+    "probar"
+   ],
    "acc": [
-    "chapuza",
-    "la chapuza"
+    "remover"
    ],
    "prov": [
     {
-     "sit": "Rörmokaren slarvade.",
+     "sit": "Säg på spanska: ”Om du inte rör om bränns det.”",
      "opts": [
-      "El fontanero hizo una chapuza.",
-      "El fontanero hizo un chapuzo.",
-      "El fontanero hació una chapuza."
+      "Si no lo remueves, se quema.",
+      "Si no lo removéis, se quema.",
+      "Si no lo trasnochas, se quema."
      ],
      "ratt": 0,
-     "why": "Hacer → hizo; la chapuza."
+     "why": "remover = röra om. Rätt form är «remueves» (presens, tú)."
     },
     {
-     "sit": "Du kommenterar en dålig reparation.",
+     "sit": "Säg på spanska: ”Kockarna rör sakta om i grytan.”",
      "opts": [
-      "¡Menuda chapuza!",
-      "¡Menudo chapuza!",
-      "¡Menuda chapuzas!"
+      "Los cocineros remueven el guiso despacio.",
+      "Los cocineros removemos el guiso despacio.",
+      "Los cocineros fríen el guiso despacio."
      ],
      "ratt": 0,
-     "why": "Menuda + femininum singular."
+     "why": "remover = röra om. Rätt form är «remueven» (presens, ellos/ellas)."
     },
     {
-     "sit": "Han är en klåpare.",
+     "sit": "Säg på spanska: ”Jag rör om i kaffet med teskeden.”",
      "opts": [
-      "Es un chapucero.",
-      "Es un chapuzo.",
-      "Es una chapucera (om honom)."
+      "Remuevo el café con la cucharilla.",
+      "Remueve el café con la cucharilla.",
+      "Brindo el café con la cucharilla."
      ],
      "ratt": 0,
-     "why": "Chapucero om person, kongruens."
+     "why": "remover = röra om. Rätt form är «remuevo» (presens, yo)."
     },
     {
-     "sit": "Du fixar småjobb hemma.",
+     "sit": "Säg på spanska: ”Man måste röra om i såsen.”",
      "opts": [
-      "Este finde hago unas chapucillas en casa.",
-      "Este finde hago unos chapucillos en casa.",
-      "Este finde hago unas chapucillas a casa."
+      "Hay que remover la salsa.",
+      "Hay que remueve la salsa.",
+      "Hay que picar la salsa."
      ],
      "ratt": 0,
-     "why": "Diminutiv chapucillas, femininum."
+     "why": "remover = röra om. Rätt form är «remover» (infinitiv)."
     },
     {
-     "sit": "Även om det är ett slarvjobb fungerar det.",
+     "sit": "Säg på spanska: ”Mamma rörde om i risgrynsgröten i en timme.”",
      "opts": [
-      "Aunque sea una chapuza, funciona.",
-      "Aunque es una chapuza, funcione.",
-      "Aunque sea un chapuza, funciona."
+      "Mi madre removía el arroz con leche una hora.",
+      "Mi madre removíamos el arroz con leche una hora.",
+      "Mi madre freía el arroz con leche una hora."
      ],
      "ratt": 0,
-     "why": "Aunque + subjunktiv; huvudsats i indikativ."
+     "why": "remover = röra om. Rätt form är «removía» (imperfekt (yo) eller imperfekt (él/ella))."
     }
    ],
    "exempel": [
     {
-     "ex": "Esa estantería es una ___, se va a caer.",
-     "svar": "chapuza",
-     "exSv": "Den där bokhyllan är ett fuskbygge, den kommer att ramla."
+     "ex": "___ el café con la cucharilla.",
+     "svar": "Remuevo",
+     "exSv": "Jag rör om i kaffet med teskeden.",
+     "x": [
+      "Brindo",
+      "Pico"
+     ]
     },
     {
-     "ex": "No me hagas una ___, que lo quiero bien hecho.",
-     "svar": "chapuza",
-     "exSv": "Gör inget slarvjobb, jag vill ha det ordentligt gjort."
+     "ex": "___ bien, que se pega.",
+     "svar": "Remueve",
+     "exSv": "Rör om ordentligt, det bränner fast.",
+     "x": [
+      "Barre",
+      "Brinda"
+     ]
     },
     {
-     "ex": "¡Vaya ___ de pintura! Se ven las manchas.",
-     "svar": "chapuza",
-     "exSv": "Vilket slarvigt målningsjobb! Fläckarna syns."
+     "ex": "¿Has ___ la sopa?",
+     "svar": "removido",
+     "exSv": "Har du rört om i soppan?",
+     "x": [
+      "frito",
+      "trasnochado"
+     ]
     },
     {
-     "ex": "El electricista hizo una ___ y ahora no funciona el enchufe.",
-     "svar": "chapuza",
-     "exSv": "Elektrikern gjorde ett fuskjobb och nu fungerar inte uttaget."
+     "ex": "No ___ la paella.",
+     "svar": "remuevas",
+     "exSv": "Rör inte om i paellan.",
+     "x": [
+      "barras",
+      "frías"
+     ]
     },
     {
-     "ex": "Esto es una ___, hay que hacerlo otra vez.",
-     "svar": "chapuza",
-     "exSv": "Det här är slarv, det måste göras om."
+     "ex": "Estoy ___ el chocolate.",
+     "svar": "removiendo",
+     "exSv": "Jag rör om i chokladen.",
+     "x": [
+      "picando",
+      "tendiendo"
+     ]
     },
     {
-     "ex": "Mi cuñado hace ___ los fines de semana para ganar algo.",
-     "svar": "chapuzas",
-     "exSv": "Min svåger gör småjobb på helgerna för att tjäna lite."
+     "ex": "Mi madre ___ el arroz con leche una hora.",
+     "svar": "removía",
+     "exSv": "Mamma rörde om i risgrynsgröten i en timme.",
+     "x": [
+      "freía",
+      "probaba"
+     ]
     },
     {
-     "ex": "No quiero ___ en mi casa nueva.",
-     "svar": "chapuzas",
-     "exSv": "Jag vill inte ha några fuskbyggen i mitt nya hus."
+     "ex": "___ el té y me quemé.",
+     "svar": "Removí",
+     "exSv": "Jag rörde om i teet och brände mig.",
+     "x": [
+      "Tendí",
+      "Piqué"
+     ]
     },
     {
-     "ex": "Lo arreglé con cinta adhesiva, una ___, lo sé.",
-     "svar": "chapuza",
-     "exSv": "Jag lagade det med tejp, ett fuskjobb, jag vet."
+     "ex": "Si no lo ___, se quema.",
+     "svar": "remueves",
+     "exSv": "Om du inte rör om bränns det.",
+     "x": [
+      "trasnochas",
+      "brindas"
+     ]
     },
     {
-     "ex": "La reforma del baño fue una ___ total.",
-     "svar": "chapuza",
-     "exSv": "Badrumsrenoveringen var ett totalt fuskjobb."
+     "ex": "Los cocineros ___ el guiso despacio.",
+     "svar": "remueven",
+     "exSv": "Kockarna rör sakta om i grytan.",
+     "x": [
+      "fríen",
+      "friegan"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "el casero",
-   "sv": "hyresvärd",
+   "es": "la olla",
+   "sv": "gryta, kastrull",
    "ton": "Neutral",
-   "reg": "Även 'la casera'. Formellt: el arrendador.",
-   "anv": "Den som hyr ut lägenheten, privatpersonen man betalar hyra till. Formellt heter det 'el arrendador'. 'Casero' som adjektiv betyder hemlagad (comida casera).",
-   "uttal": "[kaˈseɾo] · ka-SE-ro",
-   "bojning": "Substantiv: el casero, la casera, los caseros.",
-   "ex": "Le escribí al ___ porque no funciona la calefacción.",
-   "svar": "casero",
-   "exSv": "Jag skrev till hyresvärden för att värmen inte fungerar.",
+   "reg": "",
+   "anv": "En djup gryta. La olla exprés eller la olla rápida = tryckkokare.",
+   "uttal": "[la ˈoʎa] · la O-lla (ll som svenskt j)",
+   "bojning": "Substantiv, femininum: la olla, las ollas.",
+   "ex": "Pon la ___ al fuego.",
+   "svar": "olla",
+   "exSv": "Sätt grytan på spisen.",
+   "x": [
+    "sartén",
+    "escoba"
+   ],
    "acc": [
-    "casero",
-    "el casero"
+    "olla"
    ],
    "prov": [
     {
-     "sit": "Värmen fungerar inte.",
+     "sit": "Säg på spanska: ”Grytan är jättetung.”",
      "opts": [
-      "Voy a llamar al casero por la calefacción.",
-      "Voy a llamar el casero por la calefacción.",
-      "Voy a llamar al casero para la calefacción rota."
+      "La olla pesa muchísimo.",
+      "La ollas pesa muchísimo.",
+      "La sartén pesa muchísimo."
      ],
      "ratt": 0,
-     "why": "Llamar a + person."
+     "why": "la olla = gryta, kastrull. Rätt form är «olla» (singular)."
     },
     {
-     "sit": "Hyresvärden höjde hyran.",
+     "sit": "Säg på spanska: ”Man måste diska grytorna för hand.”",
      "opts": [
-      "El casero nos ha subido el alquiler.",
-      "El casero nos ha subido la alquiler.",
-      "El casero ha subido nos el alquiler."
+      "Hay que fregar las ollas a mano.",
+      "Hay que fregar las olla a mano.",
+      "Hay que fregar las sartenes a mano."
      ],
      "ratt": 0,
-     "why": "El alquiler, maskulinum."
+     "why": "la olla = gryta, kastrull. Rätt form är «ollas» (plural)."
     },
     {
-     "sit": "Din hyresvärd är en kvinna och trevlig.",
+     "sit": "Säg på spanska: ”Sätt grytan på spisen.”",
      "opts": [
-      "Mi casera es muy maja.",
-      "Mi casero es muy maja.",
-      "Mi casera está muy majo."
+      "Pon la olla al fuego.",
+      "Pon la ollas al fuego.",
+      "Pon la sartén al fuego."
      ],
      "ratt": 0,
-     "why": "Majo (vecka 5), kongruens."
+     "why": "la olla = gryta, kastrull. Rätt form är «olla» (singular)."
     },
     {
-     "sit": "Hyresvärden gjorde ett slarvjobb.",
+     "sit": "Säg på spanska: ”Mormor lagade mat i en enorm gryta.”",
      "opts": [
-      "El casero hizo una chapuza con el grifo.",
-      "El casero hizo un chapuza con el grifo.",
-      "El casero hacía una chapuza con el grifo ayer."
+      "Mi abuela cocinaba en una olla enorme.",
+      "Mi abuela cocinaba en una ollas enorme.",
+      "Mi abuela cocinaba en una sartén enorme."
      ],
      "ratt": 0,
-     "why": "Chapuza (samma vecka); preteritum."
+     "why": "la olla = gryta, kastrull. Rätt form är «olla» (singular)."
     },
     {
-     "sit": "Du pratar om hemlagad mat, inte hyresvärden.",
+     "sit": "Säg på spanska: ”Den här grytan är för liten.”",
      "opts": [
-      "Me encanta la comida casera.",
-      "Me encanta la comida del casero.",
-      "Me encanta la comida casero."
+      "Esta olla es demasiado pequeña.",
+      "Esta ollas es demasiado pequeña.",
+      "Esta sartén es demasiado pequeña."
      ],
      "ratt": 0,
-     "why": "Casera som adjektiv = hemlagad."
+     "why": "la olla = gryta, kastrull. Rätt form är «olla» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "El ___ quiere subirnos el alquiler.",
-     "svar": "casero",
-     "exSv": "Hyresvärden vill höja hyran."
+     "ex": "La ___ está llena de sopa.",
+     "svar": "olla",
+     "exSv": "Grytan är full av soppa.",
+     "x": [
+      "sartén",
+      "escoba"
+     ]
     },
     {
-     "ex": "Mi ___ es muy maja, siempre arregla todo rápido.",
-     "svar": "casera",
-     "exSv": "Min hyresvärd är väldigt trevlig, hon fixar alltid allt snabbt."
+     "ex": "Hago las lentejas en la ___ exprés.",
+     "svar": "olla",
+     "exSv": "Jag gör linserna i tryckkokaren.",
+     "x": [
+      "sartén",
+      "escoba"
+     ]
     },
     {
-     "ex": "El ___ no nos devuelve la fianza.",
-     "svar": "casero",
-     "exSv": "Hyresvärden ger inte tillbaka depositionen."
+     "ex": "¿Dónde guardas las ___?",
+     "svar": "ollas",
+     "exSv": "Var förvarar du grytorna?",
+     "x": [
+      "sartenes",
+      "escobas"
+     ]
     },
     {
-     "ex": "Mi ___ vive en el piso de abajo.",
-     "svar": "casero",
-     "exSv": "Min hyresvärd bor i lägenheten under."
+     "ex": "Esta ___ es demasiado pequeña.",
+     "svar": "olla",
+     "exSv": "Den här grytan är för liten.",
+     "x": [
+      "sartén",
+      "escoba"
+     ]
     },
     {
-     "ex": "Tengo que llamar al ___ porque se ha roto la caldera.",
-     "svar": "casero",
-     "exSv": "Jag måste ringa hyresvärden för pannan har gått sönder."
+     "ex": "Tapa la ___ para que hierva antes.",
+     "svar": "olla",
+     "exSv": "Lägg på locket på grytan så kokar det snabbare.",
+     "x": [
+      "sartén",
+      "escoba"
+     ]
     },
     {
-     "ex": "Los ___ de Madrid piden muchos requisitos.",
-     "svar": "caseros",
-     "exSv": "Hyresvärdarna i Madrid ställer många krav."
+     "ex": "Mi abuela cocinaba en una ___ enorme.",
+     "svar": "olla",
+     "exSv": "Mormor lagade mat i en enorm gryta.",
+     "x": [
+      "sartén",
+      "escoba"
+     ]
     },
     {
-     "ex": "La ___ nos ha dejado tener perro.",
-     "svar": "casera",
-     "exSv": "Hyresvärden har låtit oss ha hund."
+     "ex": "Hay que fregar las ___ a mano.",
+     "svar": "ollas",
+     "exSv": "Man måste diska grytorna för hand.",
+     "x": [
+      "sartenes",
+      "escobas"
+     ]
     },
     {
-     "ex": "Le pagamos el alquiler al ___ por transferencia.",
-     "svar": "casero",
-     "exSv": "Vi betalar hyran till hyresvärden via överföring."
+     "ex": "La ___ pesa muchísimo.",
+     "svar": "olla",
+     "exSv": "Grytan är jättetung.",
+     "x": [
+      "sartén",
+      "escoba"
+     ]
     },
     {
-     "ex": "El ___ quiere vender el piso.",
-     "svar": "casero",
-     "exSv": "Hyresvärden vill sälja lägenheten."
+     "ex": "He comprado una ___ nueva.",
+     "svar": "olla",
+     "exSv": "Jag har köpt en ny gryta.",
+     "x": [
+      "escoba",
+      "sartén"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "compartir piso",
-   "sv": "dela lägenhet",
+   "es": "probar",
+   "sv": "smaka, prova",
    "ton": "Neutral",
-   "reg": "Mycket vanligt i Madrid; 'el compi de piso' = rumskompisen.",
-   "anv": "Att bo i delad lägenhet, mycket vanligt i Madrid. Den man delar med kallas 'compañero de piso', vardagligt 'compi'. 'Buscar piso compartido' = söka rum i delad lägenhet.",
-   "uttal": "[kompaɾˈtiɾ ˈpiso] · kåm-par-TIR PI-so",
-   "bojning": "Regelbundet -ir-verb: comparto, compartes, compartís; compartí; compartía; que comparta; compartido.",
-   "ex": "Durante la carrera ___ piso con tres chicas.",
-   "svar": "compartí",
-   "exSv": "Under studietiden delade jag lägenhet med tre tjejer.",
+   "reg": "",
+   "anv": "Probar la comida = smaka på maten. Probarse la ropa = prova kläder.",
+   "uttal": "[pɾoˈβaɾ] · pro-BAR",
+   "bojning": "Presens: pruebo, pruebas, prueba, probamos, probáis, prueban. Preteritum: probé, probaste, probó, probamos, probasteis, probaron. Particip: probado. Konjunktiv: que pruebe.",
+   "ex": "¿Quieres ___ mi postre?",
+   "svar": "probar",
+   "exSv": "Vill du smaka på min efterrätt?",
+   "x": [
+    "brindar",
+    "freír"
+   ],
    "acc": [
-    "compartí",
-    "comparti",
-    "compartir piso"
+    "probar"
    ],
    "prov": [
     {
-     "sit": "Du delade lägenhet under studierna.",
+     "sit": "Säg på spanska: ”Varför provar ni inte med mindre salt?”",
      "opts": [
-      "Durante la carrera compartí piso.",
-      "Durante la carrera compartí un piso compartiendo.",
-      "Durante la carrera compartí apartamento piso."
+      "¿Por qué no probáis con menos sal?",
+      "¿Por qué no probamos con menos sal?",
+      "¿Por qué no estrenáis con menos sal?"
      ],
      "ratt": 0,
-     "why": "Compartir piso."
+     "why": "probar = smaka, prova. Rätt form är «probáis» (presens, vosotros)."
     },
     {
-     "sit": "Din rumskompis diskar aldrig.",
+     "sit": "Säg på spanska: ”Jag vill att du smakar på min tortilla.”",
      "opts": [
-      "Mi compi de piso nunca friega.",
-      "Mi compi de piso nunca frega.",
-      "Mi compi del piso nunca friegue."
+      "Quiero que pruebes mi tortilla.",
+      "Quiero que pruebe mi tortilla.",
+      "Quiero que brindes mi tortilla."
      ],
      "ratt": 0,
-     "why": "Fregar → friega."
+     "why": "probar = smaka, prova. Rätt form är «pruebes» (konjunktiv, tú)."
     },
     {
-     "sit": "Du letar rum i delad lägenhet.",
+     "sit": "Säg på spanska: ”Vill du smaka på min efterrätt?”",
      "opts": [
-      "Busco habitación en piso compartido.",
-      "Busco habitación en piso compartiendo.",
-      "Busco una habitación de piso compartida."
+      "¿Quieres probar mi postre?",
+      "¿Quieres probando mi postre?",
+      "¿Quieres brindar mi postre?"
      ],
      "ratt": 0,
-     "why": "Piso compartido, particip."
+     "why": "probar = smaka, prova. Rätt form är «probar» (infinitiv)."
     },
     {
-     "sit": "Ni delar lägenhet.",
+     "sit": "Säg på spanska: ”Barnen provar nya smaker.”",
      "opts": [
-      "Compartimos piso desde hace un año.",
-      "Compartimos piso desde un año.",
-      "Compartemos piso desde hace un año."
+      "Los niños prueban sabores nuevos.",
+      "Los niños probamos sabores nuevos.",
+      "Los niños madrugan sabores nuevos."
      ],
      "ratt": 0,
-     "why": "Desde hace + tid; compartimos."
+     "why": "probar = smaka, prova. Rätt form är «prueban» (presens, ellos/ellas)."
     },
     {
-     "sit": "Det är god stämning bland rumskompisarna.",
+     "sit": "Säg på spanska: ”Vi testar ett recept från min svärmor.”",
      "opts": [
-      "En el piso hay muy buen rollo.",
-      "En el piso está muy buen rollo.",
-      "En el piso hay muy buena rolla."
+      "Estamos probando una receta de mi suegra.",
+      "Estamos probado una receta de mi suegra.",
+      "Estamos fregando una receta de mi suegra."
      ],
      "ratt": 0,
-     "why": "Buen rollo (vecka 5)."
+     "why": "probar = smaka, prova. Rätt form är «probando» (gerundium)."
     }
    ],
    "exempel": [
     {
-     "ex": "En Madrid mucha gente comparte ___ hasta los treinta.",
-     "svar": "piso",
-     "exSv": "I Madrid delar många lägenhet tills de är trettio."
+     "ex": "Nunca he ___ el pulpo.",
+     "svar": "probado",
+     "exSv": "Jag har aldrig smakat bläckfisk.",
+     "x": [
+      "abrigado",
+      "tendido"
+     ]
     },
     {
-     "ex": "¿Te gustaría ___ piso con tu hermano?",
-     "svar": "compartir",
-     "exSv": "Skulle du vilja dela lägenhet med din bror?"
+     "ex": "___ esto, está buenísimo.",
+     "svar": "Prueba",
+     "exSv": "Smaka på det här, det är jättegott.",
+     "x": [
+      "Fríe",
+      "Madruga"
+     ]
     },
     {
-     "ex": "Comparto ___ con dos estudiantes italianos.",
-     "svar": "piso",
-     "exSv": "Jag delar lägenhet med två italienska studenter."
+     "ex": "Ayer ___ un restaurante nuevo.",
+     "svar": "probé",
+     "exSv": "I går provade jag en ny restaurang.",
+     "x": [
+      "barrí",
+      "estrené"
+     ]
     },
     {
-     "ex": "___ piso es más barato que vivir solo.",
-     "svar": "Compartir",
-     "exSv": "Att dela lägenhet är billigare än att bo ensam."
+     "ex": "Siempre ___ la salsa antes de servir.",
+     "svar": "pruebo",
+     "exSv": "Jag smakar alltid på såsen innan jag serverar.",
+     "x": [
+      "tiendo",
+      "brindo"
+     ]
     },
     {
-     "ex": "Mi hermana ___ piso con su mejor amiga.",
-     "svar": "comparte",
-     "exSv": "Min syster delar lägenhet med sin bästa vän."
+     "ex": "Mi hermano no ___ la verdura.",
+     "svar": "prueba",
+     "exSv": "Min bror rör inte grönsaker.",
+     "x": [
+      "estrena",
+      "barre"
+     ]
     },
     {
-     "ex": "Cuando ___ piso, siempre había peleas por la limpieza.",
-     "svar": "compartía",
-     "exSv": "När jag delade lägenhet var det alltid bråk om städningen."
+     "ex": "Los niños ___ sabores nuevos.",
+     "svar": "prueban",
+     "exSv": "Barnen provar nya smaker.",
+     "x": [
+      "madrugan",
+      "fríen"
+     ]
     },
     {
-     "ex": "No quiero volver a ___ piso nunca más.",
-     "svar": "compartir",
-     "exSv": "Jag vill aldrig dela lägenhet igen."
+     "ex": "Estamos ___ una receta de mi suegra.",
+     "svar": "probando",
+     "exSv": "Vi testar ett recept från min svärmor.",
+     "x": [
+      "fregando",
+      "estrenando"
+     ]
     },
     {
-     "ex": "Busco gente para compartir ___ en Lavapiés.",
-     "svar": "piso",
-     "exSv": "Jag söker folk att dela lägenhet med i Lavapiés."
+     "ex": "Quiero que ___ mi tortilla.",
+     "svar": "pruebes",
+     "exSv": "Jag vill att du smakar på min tortilla.",
+     "x": [
+      "brindes",
+      "piques"
+     ]
     },
     {
-     "ex": "Hemos ___ piso durante cinco años.",
-     "svar": "compartido",
-     "exSv": "Vi har delat lägenhet i fem år."
+     "ex": "¿Por qué no ___ con menos sal?",
+     "svar": "probáis",
+     "exSv": "Varför provar ni inte med mindre salt?",
+     "x": [
+      "estrenáis",
+      "picáis"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
+   "es": "apenas",
+   "sv": "knappt",
+   "ex": "___ he dormido esta noche.",
+   "svar": "Apenas",
+   "exSv": "Jag har knappt sovit i natt.",
+   "acc": [
+    "apenas"
+   ]
+  },
+  {
    "es": "encima",
-   "sv": "dessutom, och på köpet (irriterat)",
-   "ex": "No friega y ___ se queja.",
+   "sv": "dessutom (irriterat)",
+   "ex": "Llega tarde y ___ se enfada.",
    "svar": "encima",
-   "exSv": "Han diskar inte och klagar dessutom.",
+   "exSv": "Han kommer sent och blir dessutom arg.",
    "acc": [
     "encima"
    ]
   },
   {
-   "es": "a no ser que",
-   "sv": "om inte (+ subjunktiv)",
-   "ex": "Tiendo la ropa fuera, ___ llueva.",
-   "svar": "a no ser que",
-   "exSv": "Jag hänger tvätten ute, om det inte regnar.",
+   "es": "quizás",
+   "sv": "kanske",
+   "ex": "___ vaya a Madrid en mayo.",
+   "svar": "Quizás",
+   "exSv": "Kanske åker jag till Madrid i maj.",
    "acc": [
-    "a no ser que"
-   ]
-  },
-  {
-   "es": "total, que",
-   "sv": "kort sagt, så det slutade med att",
-   "ex": "Se rompió la lavadora, vino el técnico... ___ me quedé sin ropa limpia.",
-   "svar": "total, que",
-   "exSv": "Tvättmaskinen gick sönder, teknikern kom... kort sagt stod jag utan rena kläder.",
-   "acc": [
-    "total, que"
+    "quizás"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Du kör en maskin tvätt.",
+   "sit": "Säg på spanska: ”Lägg på locket på grytan så kokar det snabbare.”",
    "opts": [
-    "Pongo una lavadora.",
-    "Pongo un trastero.",
-    "Pongo una chapuza.",
-    "Pongo un casero."
+    "Tapa la olla para que hierva antes.",
+    "Tapa la ollas para que hierva antes.",
+    "Tapa la sartén para que hierva antes.",
+    "Tapa la escoba para que hierva antes."
    ],
    "ratt": 0,
-   "why": "Köra tvätt = poner una lavadora."
+   "why": "la olla = gryta, kastrull. Rätt form är «olla» (singular)."
   },
   {
-   "sit": "Du hänger tvätten på balkongen.",
+   "sit": "Säg på spanska: ”I Sverige äter vi rå fisk.”",
    "opts": [
-    "Tiendo la ropa en el balcón.",
-    "Friego la ropa en el balcón.",
-    "Comparto la ropa en el balcón.",
-    "Pongo la ropa en el trastero del balcón."
+    "En Suecia comemos pescado crudo.",
+    "En Suecia comemos pescado crudas.",
+    "En Suecia comemos pescado pegajoso.",
+    "En Suecia comemos pescado crudos."
    ],
    "ratt": 0,
-   "why": "Hänga tvätt = tender."
+   "why": "crudo = rå. Rätt form är «crudo» (singular)."
   },
   {
-   "sit": "Det är din tur att diska.",
+   "sit": "Säg på spanska: ”Har du rört om i soppan?”",
    "opts": [
-    "Te toca fregar.",
-    "Te toca tender.",
-    "Te toca el casero.",
-    "Te toca la chapuza."
+    "¿Has removido la sopa?",
+    "¿Has remover la sopa?",
+    "¿Has frito la sopa?",
+    "¿Has removiendo la sopa?"
    ],
    "ratt": 0,
-   "why": "Diska = fregar."
+   "why": "remover = röra om. Rätt form är «removido» (particip)."
   },
   {
-   "sit": "Julkartongerna står i källarförrådet.",
+   "sit": "Säg på spanska: ”I går stekte jag auberginer.”",
    "opts": [
-    "Las cajas están en el trastero.",
-    "Las cajas están en la chapuza.",
-    "Las cajas están en el casero.",
-    "Las cajas están en la lavadora."
+    "Ayer freí berenjenas.",
+    "Ayer freíste berenjenas.",
+    "Ayer removí berenjenas.",
+    "Ayer freísteis berenjenas."
    ],
    "ratt": 0,
-   "why": "Förråd = trastero."
+   "why": "freír = steka, fritera. Rätt form är «freí» (preteritum, yo)."
   },
   {
-   "sit": "Elektrikern gjorde ett uselt jobb.",
+   "sit": "Säg på spanska: ”Min svärmor gav mig en stekpanna.”",
    "opts": [
-    "Hizo una chapuza.",
-    "Hizo un trastero.",
-    "Hizo una colada.",
-    "Hizo un casero."
+    "Mi suegra me regaló una sartén.",
+    "Mi suegra me regaló una sartenes.",
+    "Mi suegra me regaló una escoba.",
+    "Mi suegra me regaló una olla."
    ],
    "ratt": 0,
-   "why": "Slarvjobb = chapuza."
+   "why": "la sartén = stekpanna. Rätt form är «sartén» (singular)."
   },
   {
-   "sit": "Du ringer den som hyr ut lägenheten.",
+   "sit": "Säg på spanska: ”Jag rör om i chokladen.”",
    "opts": [
-    "Llamo al casero.",
-    "Llamo al trastero.",
-    "Llamo a la chapuza.",
-    "Llamo a la fregona."
+    "Estoy removiendo el chocolate.",
+    "Estoy removido el chocolate.",
+    "Estoy picando el chocolate.",
+    "Estoy remover el chocolate."
    ],
    "ratt": 0,
-   "why": "Hyresvärd = casero."
+   "why": "remover = röra om. Rätt form är «removiendo» (gerundium)."
   },
   {
-   "sit": "Du bor med två andra i Madrid.",
+   "sit": "Säg på spanska: ”I går provade jag en ny restaurang.”",
    "opts": [
-    "Comparto piso en Madrid.",
-    "Friego piso en Madrid.",
-    "Tiendo piso en Madrid.",
-    "Pongo piso en Madrid."
+    "Ayer probé un restaurante nuevo.",
+    "Ayer probasteis un restaurante nuevo.",
+    "Ayer barrí un restaurante nuevo.",
+    "Ayer probaste un restaurante nuevo."
    ],
    "ratt": 0,
-   "why": "Dela lägenhet = compartir piso."
+   "why": "probar = smaka, prova. Rätt form är «probé» (preteritum, yo)."
   },
   {
-   "sit": "Han diskar inte och klagar dessutom.",
+   "sit": "Säg på spanska: ”Jag behöver en större stekpanna.”",
    "opts": [
-    "No friega y encima se queja.",
-    "No tiende y encima se queja de la lavadora.",
-    "No es casero y encima se queja.",
-    "No comparte trastero y encima se queja."
+    "Necesito una sartén más grande.",
+    "Necesito una sartenes más grande.",
+    "Necesito una olla más grande.",
+    "Necesito una escoba más grande."
    ],
    "ratt": 0,
-   "why": "Encima = dessutom; fregar."
+   "why": "la sartén = stekpanna. Rätt form är «sartén» (singular)."
   },
   {
-   "sit": "Du hänger ute om det inte regnar.",
+   "sit": "Säg på spanska: ”Vill ni ha något litet att äta?”",
    "opts": [
-    "Tiendo fuera, a no ser que llueva.",
-    "Friego fuera, a no ser que llueva.",
-    "Tiendo fuera, a no ser que llueve.",
-    "Pongo el trastero fuera, a no ser que llueva."
+    "¿Queréis picar algo?",
+    "¿Queréis picando algo?",
+    "¿Queréis madrugar algo?",
+    "¿Queréis pica algo?"
    ],
    "ratt": 0,
-   "why": "A no ser que + subjunktiv."
+   "why": "picar = hacka; småäta; klia. Rätt form är «picar» (infinitiv)."
   },
   {
-   "sit": "Maskinen gick sönder; kort sagt, inga rena kläder.",
+   "sit": "Säg på spanska: ”Jag smakar alltid på såsen innan jag serverar.”",
    "opts": [
-    "Total, que me quedé sin ropa limpia.",
-    "Total, que me quedé sin trastero limpio.",
-    "Total, que me quedé sin casero limpio.",
-    "Total, que me quedé sin chapuza limpia."
+    "Siempre pruebo la salsa antes de servir.",
+    "Siempre probáis la salsa antes de servir.",
+    "Siempre tiendo la salsa antes de servir.",
+    "Siempre prueba la salsa antes de servir."
    ],
    "ratt": 0,
-   "why": "Total, que = kort sagt."
+   "why": "probar = smaka, prova. Rätt form är «pruebo» (presens, yo)."
   }
  ]
 }

@@ -1,966 +1,1235 @@
 {
  "vecka_start": "2027-05-24",
- "tema": "Vänskap och umgänge",
+ "tema": "Träning och sport",
  "ord": [
   {
    "dag": 1,
-   "es": "el colega",
-   "sv": "kompis, polare",
-   "ton": "Vardaglig",
-   "reg": "Både man och kvinna: 'el/la colega'. Även kollega i formellt språk.",
-   "anv": "Vardagligt för kompis i Spanien: 'he quedado con unos colegas'. 'Tío/tía' används också. I formell text = kollega.",
-   "uttal": "[koˈleɣa] · ko-LE-ga",
-   "bojning": "Substantiv, samma form: el colega, la colega, los colegas.",
-   "ex": "Esta noche salgo con unos ___ del barrio.",
-   "svar": "colegas",
-   "exSv": "I kväll går jag ut med några polare från kvarteret.",
+   "es": "entrenar",
+   "sv": "träna",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Att träna för en sport eller på gym. Tränaren heter el entrenador.",
+   "uttal": "[entɾeˈnaɾ] · en-tre-NAR",
+   "bojning": "Presens: entreno, entrenas, entrena, entrenamos, entrenáis, entrenan. Preteritum: entrené, entrenaste, entrenó, entrenamos, entrenasteis, entrenaron. Particip: entrenado. Konjunktiv: que entrene.",
+   "ex": "___ tres veces por semana.",
+   "svar": "Entreno",
+   "exSv": "Jag tränar tre gånger i veckan.",
+   "x": [
+    "Miento",
+    "Perdono"
+   ],
    "acc": [
-    "colegas",
-    "el colega"
+    "entreno"
    ],
    "prov": [
     {
-     "sit": "Du ska träffa några polare.",
+     "sit": "Säg på spanska: ”Min bror tränar ett lag.”",
      "opts": [
-      "He quedado con unos colegas.",
-      "He quedado con unos colegos.",
-      "He quedado a unos colegas."
+      "Mi hermano entrena a un equipo.",
+      "Mi hermano entreno a un equipo.",
+      "Mi hermano aprueba a un equipo."
      ],
      "ratt": 0,
-     "why": "Colega i båda genus."
+     "why": "entrenar = träna. Rätt form är «entrena» (presens, él/ella)."
     },
     {
-     "sit": "Hon är en kompis.",
+     "sit": "Säg på spanska: ”Vill du träna med mig?”",
      "opts": [
-      "Es una colega.",
-      "Es una colegia.",
-      "Es un colega (hon)."
+      "¿Quieres entrenar conmigo?",
+      "¿Quieres entrenando conmigo?",
+      "¿Quieres opinar conmigo?"
      ],
      "ratt": 0,
-     "why": "La colega."
+     "why": "entrenar = träna. Rätt form är «entrenar» (infinitiv)."
     },
     {
-     "sit": "Polarna från kvarteret.",
+     "sit": "Säg på spanska: ”I går tränade jag ben.”",
      "opts": [
-      "Los colegas del barrio.",
-      "Los colegas de el barrio.",
-      "Las colegas del barrio (män)."
+      "Ayer entrené piernas.",
+      "Ayer entrenamos piernas.",
+      "Ayer suspendí piernas."
      ],
      "ratt": 0,
-     "why": "Del."
+     "why": "entrenar = träna. Rätt form är «entrené» (preteritum, yo)."
     },
     {
-     "sit": "Ni går ut med polarna.",
+     "sit": "Säg på spanska: ”Barnen tränar på tisdagar.”",
      "opts": [
-      "Salimos de marcha con los colegas.",
-      "Salimos a marcha con los colegas.",
-      "Salimos de marcha con las colegos."
+      "Los niños entrenan los martes.",
+      "Los niños entreno los martes.",
+      "Los niños estiran los martes."
      ],
      "ratt": 0,
-     "why": "Salir de marcha (vecka 7)."
+     "why": "entrenar = träna. Rätt form är «entrenan» (presens, ellos/ellas)."
     },
     {
-     "sit": "En kollega från jobbet (formellt).",
+     "sit": "Säg på spanska: ”I dag har jag inte tränat.”",
      "opts": [
-      "Un colega del trabajo me lo recomendó.",
-      "Un colega del trabajo me lo recomendé.",
-      "Un colega de trabajo me le recomendó a mí lo."
+      "Hoy no he entrenado.",
+      "Hoy no he entrenando.",
+      "Hoy no he estropeado."
      ],
      "ratt": 0,
-     "why": "Recomendó."
+     "why": "entrenar = träna. Rätt form är «entrenado» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Qué pasa, ___? ¿Cómo va todo?",
-     "svar": "colega",
-     "exSv": "Hur är läget, polarn? Hur går det?"
+     "ex": "¿Quieres ___ conmigo?",
+     "svar": "entrenar",
+     "exSv": "Vill du träna med mig?",
+     "x": [
+      "opinar",
+      "discutir"
+     ]
     },
     {
-     "ex": "Es un ___ del gimnasio.",
-     "svar": "colega",
-     "exSv": "Han är en kompis från gymmet."
+     "ex": "Mi hermano ___ a un equipo.",
+     "svar": "entrena",
+     "exSv": "Min bror tränar ett lag.",
+     "x": [
+      "aprueba",
+      "estira"
+     ]
     },
     {
-     "ex": "Mis ___ del cole siguen siendo mis mejores amigos.",
-     "svar": "colegas",
-     "exSv": "Mina kompisar från skolan är fortfarande mina bästa vänner."
+     "ex": "Hoy no he ___.",
+     "svar": "entrenado",
+     "exSv": "I dag har jag inte tränat.",
+     "x": [
+      "estropeado",
+      "esforzado"
+     ]
     },
     {
-     "ex": "Voy a ver el partido con unos ___.",
-     "svar": "colegas",
-     "exSv": "Jag ska se matchen med några polare."
+     "ex": "Ayer ___ piernas.",
+     "svar": "entrené",
+     "exSv": "I går tränade jag ben.",
+     "x": [
+      "suspendí",
+      "opiné"
+     ]
     },
     {
-     "ex": "¡Venga, ___, no te enfades!",
-     "svar": "colega",
-     "exSv": "Kom igen, polarn, bli inte sur!"
+     "ex": "¿Dónde ___?",
+     "svar": "entrenas",
+     "exSv": "Var tränar du?",
+     "x": [
+      "ganas",
+      "perdonas"
+     ]
     },
     {
-     "ex": "Un ___ me ha dejado su coche.",
-     "svar": "colega",
-     "exSv": "En kompis har lånat ut sin bil till mig."
+     "ex": "Están ___ para la maratón.",
+     "svar": "entrenando",
+     "exSv": "De tränar inför maratonloppet.",
+     "x": [
+      "aprobando",
+      "midiendo"
+     ]
     },
     {
-     "ex": "Somos ___ desde la universidad.",
-     "svar": "colegas",
-     "exSv": "Vi har varit polare sedan universitetet."
+     "ex": "Los niños ___ los martes.",
+     "svar": "entrenan",
+     "exSv": "Barnen tränar på tisdagar.",
+     "x": [
+      "estiran",
+      "suspenden"
+     ]
     },
     {
-     "ex": "Mis ___ de trabajo me regalaron una tarta.",
-     "svar": "colegas",
-     "exSv": "Mina jobbarkompisar gav mig en tårta."
+     "ex": "De joven ___ cada día.",
+     "svar": "entrenaba",
+     "exSv": "När jag var ung tränade jag varje dag.",
+     "x": [
+      "repasaba",
+      "montaba"
+     ]
     },
     {
-     "ex": "Mi ___ Javi siempre llega tarde.",
-     "svar": "colega",
-     "exSv": "Min polare Javi kommer alltid sent."
+     "ex": "Mañana ___ en el parque.",
+     "svar": "entrenaremos",
+     "exSv": "I morgon ska vi träna i parken.",
+     "x": [
+      "mentiremos",
+      "mediremos"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "ser uña y carne",
-   "sv": "vara som ler och långhalm",
-   "ton": "Positiv",
-   "reg": "Bokstavligt 'nagel och kött'.",
-   "anv": "Om två personer som är oskiljaktiga: 'mi hermana y su amiga son uña y carne'.",
-   "uttal": "[ˈuɲa i ˈkaɾne] · U-nja i KAR-ne",
-   "bojning": "Ser: son uña y carne; eran uña y carne. Oböjligt uttryck.",
-   "ex": "Desde el cole, Ana y Lucía son uña y ___.",
-   "svar": "carne",
-   "exSv": "Sedan skolan är Ana och Lucía som ler och långhalm.",
+   "es": "las agujetas",
+   "sv": "träningsvärk",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Används i plural i Spanien: tengo agujetas. Egentligen små nålar, som det sticker i musklerna.",
+   "uttal": "[las aɣuˈxetas] · las a-gu-JE-tas (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Substantiv, femininum: las agujetas. Används i plural.",
+   "ex": "Tengo ___ en las piernas.",
+   "svar": "agujetas",
+   "exSv": "Jag har träningsvärk i benen.",
+   "x": [
+    "infancias",
+    "copas"
+   ],
    "acc": [
-    "carne",
-    "ser uña y carne",
-    "ser una y carne"
+    "agujetas"
    ],
    "prov": [
     {
-     "sit": "De är oskiljaktiga.",
+     "sit": "Säg på spanska: ”Har du träningsvärk?”",
      "opts": [
-      "Son uña y carne.",
-      "Están uña y carne.",
-      "Son uñas y carnes."
+      "¿Tienes agujetas?",
+      "¿Tienes confianzas?",
+      "¿Tienes culpas?"
      ],
      "ratt": 0,
-     "why": "Ser; oböjligt."
+     "why": "las agujetas = träningsvärk. Rätt form är «agujetas» (plural)."
     },
     {
-     "sit": "Ni var oskiljaktiga som barn.",
+     "sit": "Säg på spanska: ”Jag skrattar och träningsvärken gör ont.”",
      "opts": [
-      "De pequeños éramos uña y carne.",
-      "De pequeños fuimos uña y carne (länge).",
-      "De pequeños estábamos uña y carne."
+      "Me río y me duelen las agujetas.",
+      "Me río y me duelen las copas.",
+      "Me río y me duelen las confianzas."
      ],
      "ratt": 0,
-     "why": "Imperfekt för bakgrund."
+     "why": "las agujetas = träningsvärk. Rätt form är «agujetas» (plural)."
     },
     {
-     "sit": "Sedan skolan.",
+     "sit": "Säg på spanska: ”Med den här träningsvärken kan jag inte gå nerför trappan.”",
      "opts": [
-      "Son uña y carne desde el cole.",
-      "Son uña y carne de el cole.",
-      "Son uña y carne desde la cole."
+      "Con estas agujetas no puedo bajar la escalera.",
+      "Con estas copas no puedo bajar la escalera.",
+      "Con estas dudas no puedo bajar la escalera."
      ],
      "ratt": 0,
-     "why": "El cole."
+     "why": "las agujetas = träningsvärk. Rätt form är «agujetas» (plural)."
     },
     {
-     "sit": "De var oskiljaktiga, men bråkade.",
+     "sit": "Säg på spanska: ”Pappa får aldrig träningsvärk.”",
      "opts": [
-      "Eran uña y carne, pero tuvieron una bronca.",
-      "Eran uña y carne, pero tenieron una bronca.",
-      "Eran uña y carne, pero tuvieron un bronco."
+      "Mi padre no tiene agujetas nunca.",
+      "Mi padre no tiene dudas nunca.",
+      "Mi padre no tiene culpas nunca."
      ],
      "ratt": 0,
-     "why": "Bronca (vecka 1)."
+     "why": "las agujetas = träningsvärk. Rätt form är «agujetas» (plural)."
     },
     {
-     "sit": "Egentligen är de inte så nära.",
+     "sit": "Säg på spanska: ”Träningsvärken sitter i två dagar.”",
      "opts": [
-      "En realidad no son tan uña y carne.",
-      "En realidad no están tan uña y carne.",
-      "En la realidad no son tan uña y carne."
+      "Las agujetas duran dos días.",
+      "Las culpas duran dos días.",
+      "Las copas duran dos días."
      ],
      "ratt": 0,
-     "why": "En realidad."
+     "why": "las agujetas = träningsvärk. Rätt form är «agujetas» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mis hijos son ___ y carne.",
-     "svar": "uña",
-     "exSv": "Mina barn är som ler och långhalm."
+     "ex": "Hoy tengo unas ___ horribles.",
+     "svar": "agujetas",
+     "exSv": "I dag har jag hemsk träningsvärk.",
+     "x": [
+      "copas",
+      "confianzas"
+     ]
     },
     {
-     "ex": "Antes eran uña y ___, pero ahora no se hablan.",
-     "svar": "carne",
-     "exSv": "Förr var de oskiljaktiga, men nu pratar de inte med varandra."
+     "ex": "Si estiras, tendrás menos ___.",
+     "svar": "agujetas",
+     "exSv": "Om du stretchar får du mindre träningsvärk.",
+     "x": [
+      "dudas",
+      "herramientas"
+     ]
     },
     {
-     "ex": "Las dos primas ___ uña y carne.",
-     "svar": "son",
-     "exSv": "De två kusinerna är som ler och långhalm."
+     "ex": "Las ___ duran dos días.",
+     "svar": "agujetas",
+     "exSv": "Träningsvärken sitter i två dagar.",
+     "x": [
+      "culpas",
+      "copas"
+     ]
     },
     {
-     "ex": "Mi perro y mi hijo son ___ y carne.",
-     "svar": "uña",
-     "exSv": "Min hund och min son är oskiljaktiga."
+     "ex": "¿Tienes ___?",
+     "svar": "agujetas",
+     "exSv": "Har du träningsvärk?",
+     "x": [
+      "confianzas",
+      "culpas"
+     ]
     },
     {
-     "ex": "Desde la mili, son uña y ___.",
-     "svar": "carne",
-     "exSv": "Sedan lumpen har de varit oskiljaktiga."
+     "ex": "Me río y me duelen las ___.",
+     "svar": "agujetas",
+     "exSv": "Jag skrattar och träningsvärken gör ont.",
+     "x": [
+      "copas",
+      "confianzas"
+     ]
     },
     {
-     "ex": "Eran ___ y carne hasta que se pelearon.",
-     "svar": "uña",
-     "exSv": "De var som ler och långhalm tills de blev osams."
+     "ex": "Con estas ___ no puedo bajar la escalera.",
+     "svar": "agujetas",
+     "exSv": "Med den här träningsvärken kan jag inte gå nerför trappan.",
+     "x": [
+      "copas",
+      "dudas"
+     ]
     },
     {
-     "ex": "Mi novia y su hermana son uña y ___.",
-     "svar": "carne",
-     "exSv": "Min flickvän och hennes syster är oskiljaktiga."
+     "ex": "Nunca había tenido tantas ___.",
+     "svar": "agujetas",
+     "exSv": "Jag hade aldrig haft så mycket träningsvärk.",
+     "x": [
+      "copas",
+      "resacas"
+     ]
     },
     {
-     "ex": "En el trabajo ___ uña y carne, siempre juntos.",
-     "svar": "somos",
-     "exSv": "På jobbet är vi som ler och långhalm, alltid tillsammans."
+     "ex": "Mi padre no tiene ___ nunca.",
+     "svar": "agujetas",
+     "exSv": "Pappa får aldrig träningsvärk.",
+     "x": [
+      "dudas",
+      "culpas"
+     ]
     },
     {
-     "ex": "Esos dos son uña y ___, no se separan nunca.",
-     "svar": "carne",
-     "exSv": "De två är oskiljaktiga, de skiljs aldrig åt."
+     "ex": "Bailé tanto que tengo ___.",
+     "svar": "agujetas",
+     "exSv": "Jag dansade så mycket att jag har träningsvärk.",
+     "x": [
+      "confianzas",
+      "resacas"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "echar una mano",
-   "sv": "hjälpa till, ge ett handtag",
+   "es": "estirar",
+   "sv": "stretcha, sträcka ut",
    "ton": "Neutral",
-   "reg": "'¿Me echas una mano?' = kan du hjälpa mig?",
-   "anv": "Att hjälpa någon praktiskt: '¿me echas una mano con la mudanza?'. Mycket vanligt i vardagen.",
-   "uttal": "[eˈtʃaɾ ˈuna ˈmano] · e-TJAR U-na MA-no",
-   "bojning": "Regelbundet -ar: echo, echas; eché; te echo una mano; ¡échame una mano!",
-   "ex": "¿Me echas una ___ con la mudanza?",
-   "svar": "mano",
-   "exSv": "Kan du hjälpa mig med flytten?",
+   "reg": "",
+   "anv": "Att stretcha musklerna eller sträcka ut något. Estirar las piernas = sträcka på benen.",
+   "uttal": "[estiˈɾaɾ] · es-ti-RAR",
+   "bojning": "Presens: estiro, estiras, estira, estiramos, estiráis, estiran. Preteritum: estiré, estiraste, estiró, estiramos, estirasteis, estiraron. Particip: estirado. Konjunktiv: que estire.",
+   "ex": "Hay que ___ después de correr.",
+   "svar": "estirar",
+   "exSv": "Man måste stretcha efter löpningen.",
+   "x": [
+    "mentir",
+    "convivir"
+   ],
    "acc": [
-    "mano",
-    "echar una mano"
+    "estirar"
    ],
    "prov": [
     {
-     "sit": "Kan du hjälpa mig med flytten?",
+     "sit": "Säg på spanska: ”Löparna stretchar på gräset.”",
      "opts": [
-      "¿Me echas una mano con la mudanza?",
-      "¿Me echas la mano con la mudanza?",
-      "¿Me echas una mano a la mudanza?"
+      "Los corredores estiran en el césped.",
+      "Los corredores estiras en el césped.",
+      "Los corredores averiguan en el césped."
      ],
      "ratt": 0,
-     "why": "Una mano; con."
+     "why": "estirar = stretcha, sträcka ut. Rätt form är «estiran» (presens, ellos/ellas)."
     },
     {
-     "sit": "Hjälp mig!",
+     "sit": "Säg på spanska: ”Jag ska sträcka på benen.”",
      "opts": [
-      "¡Échame una mano!",
-      "¡Echame una mano!",
-      "¡Me echa una mano tú!"
+      "Voy a estirar las piernas.",
+      "Voy a estirando las piernas.",
+      "Voy a flipar las piernas."
      ],
      "ratt": 0,
-     "why": "Accent: échame."
+     "why": "estirar = stretcha, sträcka ut. Rätt form är «estirar» (infinitiv)."
     },
     {
-     "sit": "Han hjälpte dig med pappren.",
+     "sit": "Säg på spanska: ”Katten sträcker på tassarna.”",
      "opts": [
-      "Me echó una mano con el papeleo.",
-      "Me echó una mano con la papeleo.",
-      "Me echó un mano con el papeleo."
+      "El gato estira las patas.",
+      "El gato estiro las patas.",
+      "El gato perdona las patas."
      ],
      "ratt": 0,
-     "why": "Papeleo (vecka 19)."
+     "why": "estirar = stretcha, sträcka ut. Rätt form är «estira» (presens, él/ella)."
     },
     {
-     "sit": "Du hjälper gärna till.",
+     "sit": "Säg på spanska: ”Om du inte stretchar får du träningsvärk.”",
      "opts": [
-      "Te echo una mano encantado.",
-      "Te echo una mano encantada (du man).",
-      "Te hecho una mano encantado."
+      "Si no estiras, tendrás agujetas.",
+      "Si no estira, tendrás agujetas.",
+      "Si no mides, tendrás agujetas."
      ],
      "ratt": 0,
-     "why": "Echo utan h."
+     "why": "estirar = stretcha, sträcka ut. Rätt form är «estiras» (presens, tú)."
     },
     {
-     "sit": "Hur mycket du än hjälper räcker det inte.",
+     "sit": "Säg på spanska: ”Har du stretchat ordentligt?”",
      "opts": [
-      "Por más que le eche una mano, no es suficiente.",
-      "Por más que le echo una mano, no es suficiente (allmänt).",
-      "Por más le eche una mano, no es suficiente."
+      "¿Has estirado bien?",
+      "¿Has estirar bien?",
+      "¿Has medido bien?"
      ],
      "ratt": 0,
-     "why": "Por más que + subjunktiv."
+     "why": "estirar = stretcha, sträcka ut. Rätt form är «estirado» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "Si necesitas algo, te echo una ___.",
-     "svar": "mano",
-     "exSv": "Om du behöver något hjälper jag dig."
+     "ex": "Nunca ___ y luego me duele todo.",
+     "svar": "estiro",
+     "exSv": "Jag stretchar aldrig och sen gör allt ont.",
+     "x": [
+      "perdono",
+      "repaso"
+     ]
     },
     {
-     "ex": "¿Me ___ una mano con la cena?",
-     "svar": "echas",
-     "exSv": "Kan du hjälpa mig med middagen?"
+     "ex": "¿Has ___ bien?",
+     "svar": "estirado",
+     "exSv": "Har du stretchat ordentligt?",
+     "x": [
+      "medido",
+      "montado"
+     ]
     },
     {
-     "ex": "Mi vecino me ___ una mano con la mudanza.",
-     "svar": "echó",
-     "exSv": "Min granne gav mig ett handtag med flytten."
+     "ex": "Voy a ___ las piernas.",
+     "svar": "estirar",
+     "exSv": "Jag ska sträcka på benen.",
+     "x": [
+      "flipar",
+      "entrenar"
+     ]
     },
     {
-     "ex": "¿Necesitas que te ___ una mano?",
-     "svar": "eche",
-     "exSv": "Behöver du hjälp?"
+     "ex": "El gato ___ las patas.",
+     "svar": "estira",
+     "exSv": "Katten sträcker på tassarna.",
+     "x": [
+      "perdona",
+      "flipa"
+     ]
     },
     {
-     "ex": "Siempre está dispuesto a echar una ___.",
-     "svar": "mano",
-     "exSv": "Han är alltid redo att hjälpa till."
+     "ex": "Ayer ___ diez minutos.",
+     "svar": "estiré",
+     "exSv": "I går stretchade jag i tio minuter.",
+     "x": [
+      "opiné",
+      "aprobé"
+     ]
     },
     {
-     "ex": "Échame una ___ con estas bolsas.",
-     "svar": "mano",
-     "exSv": "Hjälp mig med de här kassarna."
+     "ex": "Estamos ___ la espalda.",
+     "svar": "estirando",
+     "exSv": "Vi håller på att stretcha ryggen.",
+     "x": [
+      "repasando",
+      "conviviendo"
+     ]
     },
     {
-     "ex": "Mis padres nos ___ una mano con los niños.",
-     "svar": "echan",
-     "exSv": "Mina föräldrar hjälper oss med barnen."
+     "ex": "Si no ___, tendrás agujetas.",
+     "svar": "estiras",
+     "exSv": "Om du inte stretchar får du träningsvärk.",
+     "x": [
+      "mides",
+      "ganas"
+     ]
     },
     {
-     "ex": "Gracias por ___ una mano, sin ti no lo consigo.",
-     "svar": "echarme",
-     "exSv": "Tack för hjälpen, utan dig hade jag inte klarat det."
+     "ex": "Los corredores ___ en el césped.",
+     "svar": "estiran",
+     "exSv": "Löparna stretchar på gräset.",
+     "x": [
+      "averiguan",
+      "discuten"
+     ]
     },
     {
-     "ex": "Si quieres, te echo una ___ con los deberes.",
-     "svar": "mano",
-     "exSv": "Om du vill hjälper jag dig med läxorna."
+     "ex": "No ___ tanto el jersey.",
+     "svar": "estires",
+     "exSv": "Dra inte ut tröjan så mycket.",
+     "x": [
+      "discutas",
+      "mientas"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "contar con alguien",
-   "sv": "räkna med någon, kunna lita på någon",
-   "ton": "Positiv",
-   "reg": "'Cuenta conmigo' = du kan räkna med mig.",
-   "anv": "Att kunna lita på någons stöd: 'sabes que puedes contar conmigo'. Även 'räkna med någon i en plan'.",
-   "uttal": "[konˈtaɾ kon] · kon-TAR kon",
-   "bojning": "O→ue: cuento, cuentas, cuenta, contamos, contáis, cuentan; conté; que cuente.",
-   "ex": "Sabes que puedes ___ conmigo para lo que sea.",
-   "svar": "contar",
-   "exSv": "Du vet att du kan räkna med mig för vad som helst.",
+   "es": "torpe",
+   "sv": "klumpig",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Om någon som snubblar, tappar saker eller är tafatt. Samma form för han och hon, plural torpes.",
+   "uttal": "[ˈtoɾpe] · TOR-pe",
+   "bojning": "Adjektiv: torpe, torpes.",
+   "ex": "Mi hermano es muy ___.",
+   "svar": "torpe",
+   "exSv": "Min bror är väldigt klumpig.",
+   "x": [
+    "ruidoso",
+    "listo"
+   ],
    "acc": [
-    "contar",
-    "contar con alguien"
+    "torpe"
    ],
    "prov": [
     {
-     "sit": "Du kan räkna med mig.",
+     "sit": "Säg på spanska: ”Vad klumpig du är!”",
      "opts": [
-      "Puedes contar conmigo.",
-      "Puedes contar con mí.",
-      "Puedes contar a mí."
+      "¡Qué torpe eres!",
+      "¡Qué torpes eres!",
+      "¡Qué ruidoso eres!"
      ],
      "ratt": 0,
-     "why": "Conmigo."
+     "why": "torpe = klumpig. Rätt form är «torpe» (singular)."
     },
     {
-     "sit": "Räkna med mig!",
+     "sit": "Säg på spanska: ”Valpen är fortfarande klumpig.”",
      "opts": [
-      "¡Cuenta conmigo!",
-      "¡Conta conmigo!",
-      "¡Cuentas conmigo!"
+      "El cachorro todavía es torpe.",
+      "El cachorro todavía es torpes.",
+      "El cachorro todavía es cabezota."
      ],
      "ratt": 0,
-     "why": "Imperativ: cuenta."
+     "why": "torpe = klumpig. Rätt form är «torpe» (singular)."
     },
     {
-     "sit": "Du räknar med dem till festen.",
+     "sit": "Säg på spanska: ”Ana är klumpig med händerna.”",
      "opts": [
-      "Cuento con vosotros para la fiesta.",
-      "Conto con vosotros para la fiesta.",
-      "Cuento a vosotros para la fiesta."
+      "Ana es torpe con las manos.",
+      "Ana es torpes con las manos.",
+      "Ana es ruidoso con las manos."
      ],
      "ratt": 0,
-     "why": "O→ue; contar con."
+     "why": "torpe = klumpig. Rätt form är «torpe» (singular)."
     },
     {
-     "sit": "Du har alltid kunnat lita på henne.",
+     "sit": "Säg på spanska: ”Nyvaken är pappa väldigt klumpig.”",
      "opts": [
-      "Siempre he podido contar con ella.",
-      "Siempre he podido contar a ella.",
-      "Siempre he pudido contar con ella."
+      "Recién levantado, mi padre es muy torpe.",
+      "Recién levantado, mi padre es muy torpes.",
+      "Recién levantado, mi padre es muy flojo."
      ],
      "ratt": 0,
-     "why": "Podido."
+     "why": "torpe = klumpig. Rätt form är «torpe» (singular)."
     },
     {
-     "sit": "Han är förstående, man kan lita på honom.",
+     "sit": "Säg på spanska: ”Med handskar är jag klumpigare.”",
      "opts": [
-      "Es comprensivo y se puede contar con él.",
-      "Es comprensivo y se puede contar con le.",
-      "Es comprensible y se puede contar con él."
+      "Con guantes soy más torpe.",
+      "Con guantes soy más torpes.",
+      "Con guantes soy más flojo."
      ],
      "ratt": 0,
-     "why": "Comprensivo (vecka 23)."
+     "why": "torpe = klumpig. Rätt form är «torpe» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "___ conmigo para la fiesta.",
-     "svar": "Contad",
-     "exSv": "Räkna med mig till festen."
+     "ex": "¡Qué ___ eres!",
+     "svar": "torpe",
+     "exSv": "Vad klumpig du är!",
+     "x": [
+      "ruidoso",
+      "flojo"
+     ]
     },
     {
-     "ex": "No ___ con él, siempre llega tarde.",
-     "svar": "cuentes",
-     "exSv": "Räkna inte med honom, han kommer alltid sent."
+     "ex": "Mis pies son ___ para bailar.",
+     "svar": "torpes",
+     "exSv": "Mina fötter är klumpiga när jag dansar.",
+     "x": [
+      "flojos",
+      "sinceros"
+     ]
     },
     {
-     "ex": "Puedes ___ conmigo para todo.",
-     "svar": "contar",
-     "exSv": "Du kan räkna med mig för allt."
+     "ex": "El cachorro todavía es ___.",
+     "svar": "torpe",
+     "exSv": "Valpen är fortfarande klumpig.",
+     "x": [
+      "cabezota",
+      "listo"
+     ]
     },
     {
-     "ex": "___ con vosotros para la boda.",
-     "svar": "Contamos",
-     "exSv": "Vi räknar med er till bröllopet."
+     "ex": "Ana es ___ con las manos.",
+     "svar": "torpe",
+     "exSv": "Ana är klumpig med händerna.",
+     "x": [
+      "ruidoso",
+      "flojo"
+     ]
     },
     {
-     "ex": "No ___ con mi hermano, siempre falla.",
-     "svar": "cuentes",
-     "exSv": "Räkna inte med min bror, han sviker alltid."
+     "ex": "Los patos son ___ en tierra.",
+     "svar": "torpes",
+     "exSv": "Ankor är klumpiga på land.",
+     "x": [
+      "cabezotas",
+      "listos"
+     ]
     },
     {
-     "ex": "Siempre he ___ con mis amigos en los malos momentos.",
-     "svar": "contado",
-     "exSv": "Jag har alltid kunnat lita på mina vänner i svåra stunder."
+     "ex": "Con guantes soy más ___.",
+     "svar": "torpe",
+     "exSv": "Med handskar är jag klumpigare.",
+     "x": [
+      "flojo",
+      "ruidoso"
+     ]
     },
     {
-     "ex": "___ conmigo para la cena del sábado.",
-     "svar": "Cuenta",
-     "exSv": "Räkna med mig till middagen på lördag."
+     "ex": "Fue un intento ___ de ligar.",
+     "svar": "torpe",
+     "exSv": "Det var ett klumpigt försök att flörta.",
+     "x": [
+      "cabezota",
+      "ruidoso"
+     ]
     },
     {
-     "ex": "¿Puedo ___ contigo para la mudanza?",
-     "svar": "contar",
-     "exSv": "Kan jag räkna med dig till flytten?"
+     "ex": "Los principiantes siempre son ___.",
+     "svar": "torpes",
+     "exSv": "Nybörjare är alltid klumpiga.",
+     "x": [
+      "sinceros",
+      "ruidosos"
+     ]
     },
     {
-     "ex": "La empresa ___ con nosotros para el proyecto.",
-     "svar": "cuenta",
-     "exSv": "Företaget räknar med oss till projektet."
+     "ex": "Recién levantado, mi padre es muy ___.",
+     "svar": "torpe",
+     "exSv": "Nyvaken är pappa väldigt klumpig.",
+     "x": [
+      "flojo",
+      "ruidoso"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "ponerse al día",
-   "sv": "uppdatera sig, ta igen (prata ikapp)",
-   "ton": "Neutral",
-   "reg": "'Poner a alguien al día' = uppdatera någon.",
-   "anv": "Att prata ikapp med en vän man inte sett på länge: 'tenemos que quedar para ponernos al día'. Även att komma ikapp med jobb.",
-   "uttal": "[poˈneɾse al ˈdia] · po-NER-se al DI-a",
-   "bojning": "Poner oregelbundet: me pongo, te pones; me puse, se puso; puesto.",
-   "ex": "Tenemos que quedar para ponernos al ___.",
-   "svar": "día",
-   "exSv": "Vi måste ses och prata ikapp.",
+   "es": "ganar",
+   "sv": "vinna; tjäna",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Ganar un partido = vinna en match. Ganar dinero = tjäna pengar. Motsatsen är perder.",
+   "uttal": "[gaˈnaɾ] · ga-NAR",
+   "bojning": "Presens: gano, ganas, gana, ganamos, ganáis, ganan. Preteritum: gané, ganaste, ganó, ganamos, ganasteis, ganaron. Particip: ganado. Konjunktiv: que gane.",
+   "ex": "¿Quién va a ___ el partido?",
+   "svar": "ganar",
+   "exSv": "Vem kommer att vinna matchen?",
+   "x": [
+    "entrenar",
+    "averiguar"
+   ],
    "acc": [
-    "día",
-    "dia",
-    "ponerse al día",
-    "ponerse al dia"
+    "ganar"
    ],
    "prov": [
     {
-     "sit": "Ni måste ses och prata ikapp.",
+     "sit": "Säg på spanska: ”Vem kommer att vinna matchen?”",
      "opts": [
-      "Tenemos que quedar para ponernos al día.",
-      "Tenemos que quedar para ponernos a día.",
-      "Tenemos que quedar para ponerse al día (vi)."
+      "¿Quién va a ganar el partido?",
+      "¿Quién va a ganando el partido?",
+      "¿Quién va a entrenar el partido?"
      ],
      "ratt": 0,
-     "why": "Al día; ponernos."
+     "why": "ganar = vinna; tjäna. Rätt form är «ganar» (infinitiv)."
     },
     {
-     "sit": "Ni pratade ikapp i timmar.",
+     "sit": "Säg på spanska: ”Vi har vunnit med tre ett.”",
      "opts": [
-      "Nos pusimos al día durante horas.",
-      "Nos ponimos al día durante horas.",
-      "Nos pusimos al días durante horas."
+      "Hemos ganado tres a uno.",
+      "Hemos ganando tres a uno.",
+      "Hemos suspendido tres a uno."
      ],
      "ratt": 0,
-     "why": "Pusimos."
+     "why": "ganar = vinna; tjäna. Rätt form är «ganado» (particip)."
     },
     {
-     "sit": "Uppdatera mig!",
+     "sit": "Säg på spanska: ”Läkare tjänar bra.”",
      "opts": [
-      "¡Ponme al día!",
-      "¡Póneme al día!",
-      "¡Pon me al día!"
+      "Los médicos ganan bien.",
+      "Los médicos gana bien.",
+      "Los médicos discuten bien."
      ],
      "ratt": 0,
-     "why": "Ponme."
+     "why": "ganar = vinna; tjäna. Rätt form är «ganan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du måste komma ikapp med mejlen.",
+     "sit": "Säg på spanska: ”Vi leder med två mål.”",
      "opts": [
-      "Tengo que ponerme al día con los correos.",
-      "Tengo que ponerme en día con los correos.",
-      "Tengo que ponerme al día a los correos."
+      "Estamos ganando por dos goles.",
+      "Estamos ganado por dos goles.",
+      "Estamos flipando por dos goles."
      ],
      "ratt": 0,
-     "why": "Con."
+     "why": "ganar = vinna; tjäna. Rätt form är «ganando» (gerundium)."
     },
     {
-     "sit": "Ni pratade ikapp, även om det var sent.",
+     "sit": "Säg på spanska: ”I går vann jag på kort.”",
      "opts": [
-      "Nos pusimos al día aunque era tarde.",
-      "Nos pusimos al día aunque fuera tarde de.",
-      "Nos pusimos al día aunque estaba tarde."
+      "Ayer gané a las cartas.",
+      "Ayer ganaste a las cartas.",
+      "Ayer suspendí a las cartas."
      ],
      "ratt": 0,
-     "why": "Ser tarde."
+     "why": "ganar = vinna; tjäna. Rätt form är «gané» (preteritum, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Llamé a mi prima para ponerme al ___.",
-     "svar": "día",
-     "exSv": "Jag ringde min kusin för att prata ikapp."
+     "ex": "Hemos ___ tres a uno.",
+     "svar": "ganado",
+     "exSv": "Vi har vunnit med tre ett.",
+     "x": [
+      "suspendido",
+      "flipado"
+     ]
     },
     {
-     "ex": "Después de las vacaciones tengo que ___ al día con el correo.",
-     "svar": "ponerme",
-     "exSv": "Efter semestern måste jag komma ikapp med mejlen."
+     "ex": "Mi equipo nunca ___.",
+     "svar": "gana",
+     "exSv": "Mitt lag vinner aldrig.",
+     "x": [
+      "discute",
+      "repasa"
+     ]
     },
     {
-     "ex": "Quedamos para ___ al día después del verano.",
-     "svar": "ponernos",
-     "exSv": "Vi träffades för att prata ikapp efter sommaren."
+     "ex": "Ayer ___ a las cartas.",
+     "svar": "gané",
+     "exSv": "I går vann jag på kort.",
+     "x": [
+      "suspendí",
+      "monté"
+     ]
     },
     {
-     "ex": "Tengo que ponerme al ___ con la serie.",
-     "svar": "día",
-     "exSv": "Jag måste komma ikapp med serien."
+     "ex": "¿Cuánto ___ al mes?",
+     "svar": "ganas",
+     "exSv": "Hur mycket tjänar du i månaden?",
+     "x": [
+      "mientes",
+      "opinas"
+     ]
     },
     {
-     "ex": "Llamé a mi abuela para ___ al día.",
-     "svar": "ponerme",
-     "exSv": "Jag ringde mormor för att prata ikapp."
+     "ex": "España ___ el Mundial.",
+     "svar": "ganó",
+     "exSv": "Spanien vann VM.",
+     "x": [
+      "entrenó",
+      "suspendió"
+     ]
     },
     {
-     "ex": "Después de la baja tardé una semana en ponerme al ___.",
-     "svar": "día",
-     "exSv": "Efter sjukskrivningen tog det en vecka att komma ikapp."
+     "ex": "Yo siempre ___ a mi hermano.",
+     "svar": "gano",
+     "exSv": "Jag vinner alltid över min bror.",
+     "x": [
+      "miento",
+      "estiro"
+     ]
     },
     {
-     "ex": "___ al día con las noticias leyendo el periódico.",
-     "svar": "Me pongo",
-     "exSv": "Jag håller mig uppdaterad om nyheterna genom att läsa tidningen."
+     "ex": "Los médicos ___ bien.",
+     "svar": "ganan",
+     "exSv": "Läkare tjänar bra.",
+     "x": [
+      "discuten",
+      "averiguan"
+     ]
     },
     {
-     "ex": "Nos pusimos al ___ con un café.",
-     "svar": "día",
-     "exSv": "Vi pratade ikapp över en kaffe."
+     "ex": "Estamos ___ por dos goles.",
+     "svar": "ganando",
+     "exSv": "Vi leder med två mål.",
+     "x": [
+      "flipando",
+      "estirando"
+     ]
     },
     {
-     "ex": "Tienes que ___ al día con las cuotas del gimnasio.",
-     "svar": "ponerte",
-     "exSv": "Du måste komma ikapp med gymavgifterna."
+     "ex": "Espero que ___.",
+     "svar": "ganéis",
+     "exSv": "Jag hoppas att ni vinner.",
+     "x": [
+      "mintáis",
+      "discutáis"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "dejar tirado a alguien",
-   "sv": "lämna någon i sticket",
-   "ton": "Negativ",
-   "reg": "'Me dejó tirado' = han svek mig, lämnade mig i sticket.",
-   "anv": "Att svika någon i sista stund: 'me dejó tirada el día de la mudanza'. Kraftigare än dar plantón (vecka 7), som gäller en träff.",
-   "uttal": "[deˈxaɾ tiˈɾaðo] · de-CHAR ti-RA-do",
-   "bojning": "Dejar regelbundet; tirado kongruerar: me dejó tirado/tirada, nos dejó tirados.",
-   "ex": "Me dejó ___ justo el día de la mudanza.",
-   "svar": "tirado",
-   "exSv": "Han lämnade mig i sticket just på flyttdagen.",
+   "es": "el partido",
+   "sv": "match",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "En match i fotboll, tennis och så vidare. Kan också betyda politiskt parti. Una partida är ett parti schack eller kort.",
+   "uttal": "[el paɾˈtiðo] · el par-TI-do",
+   "bojning": "Substantiv, maskulinum: el partido, los partidos.",
+   "ex": "¿Vemos el ___ esta noche?",
+   "svar": "partido",
+   "exSv": "Ska vi se matchen i kväll?",
+   "x": [
+    "consejo",
+    "error"
+   ],
    "acc": [
-    "tirado",
-    "dejar tirado a alguien"
+    "partido"
    ],
    "prov": [
     {
-     "sit": "Han lämnade dig i sticket.",
+     "sit": "Säg på spanska: ”Real Madrids matcher är dyra.”",
      "opts": [
-      "Me dejó tirado.",
-      "Me dejó tirando.",
-      "Me dejé tirado (han)."
+      "Los partidos del Madrid son caros.",
+      "Los partido del Madrid son caros.",
+      "Los consejos del Madrid son caros."
      ],
      "ratt": 0,
-     "why": "Particip tirado."
+     "why": "el partido = match. Rätt form är «partidos» (plural)."
     },
     {
-     "sit": "Hon blev lämnad i sticket.",
+     "sit": "Säg på spanska: ”Min son har match på lördag.”",
      "opts": [
-      "La dejaron tirada.",
-      "La dejaron tirado (henne).",
-      "Le dejaron tirada a ella la."
+      "Mi hijo tiene partido el sábado.",
+      "Mi hijo tiene partidos el sábado.",
+      "Mi hijo tiene error el sábado."
      ],
      "ratt": 0,
-     "why": "Kongruens."
+     "why": "el partido = match. Rätt form är «partido» (singular)."
     },
     {
-     "sit": "Han kom inte till träffen, ett plantón.",
+     "sit": "Säg på spanska: ”De har skjutit upp matchen på grund av regnet.”",
      "opts": [
-      "Me dio plantón.",
-      "Me dio plantones.",
-      "Me dio un plantón tirado."
+      "Han aplazado el partido por la lluvia.",
+      "Han aplazado el partidos por la lluvia.",
+      "Han aplazado el tornillo por la lluvia."
      ],
      "ratt": 0,
-     "why": "Dar plantón (vecka 7)."
+     "why": "el partido = match. Rätt form är «partido» (singular)."
     },
     {
-     "sit": "Du skulle aldrig lämna en vän i sticket.",
+     "sit": "Säg på spanska: ”Det var en jättetråkig match.”",
      "opts": [
-      "Nunca dejaría tirado a un amigo.",
-      "Nunca dejaría tirado un amigo.",
-      "Nunca dejería tirado a un amigo."
+      "Fue un partido aburridísimo.",
+      "Fue un partidos aburridísimo.",
+      "Fue un consejo aburridísimo."
      ],
      "ratt": 0,
-     "why": "Personligt a."
+     "why": "el partido = match. Rätt form är «partido» (singular)."
     },
     {
-     "sit": "Bilen lämnade er strandsatta.",
+     "sit": "Säg på spanska: ”Ska vi se matchen i kväll?”",
      "opts": [
-      "El coche nos dejó tirados.",
-      "El coche nos dejó tirado (oss).",
-      "El coche nos dejamos tirados."
+      "¿Vemos el partido esta noche?",
+      "¿Vemos el partidos esta noche?",
+      "¿Vemos el consejo esta noche?"
      ],
      "ratt": 0,
-     "why": "Plural."
+     "why": "el partido = match. Rätt form är «partido» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "No me dejes ___, que te necesito.",
-     "svar": "tirado",
-     "exSv": "Lämna mig inte i sticket, jag behöver dig."
+     "ex": "El ___ empieza a las nueve.",
+     "svar": "partido",
+     "exSv": "Matchen börjar klockan nio.",
+     "x": [
+      "tornillo",
+      "error"
+     ]
     },
     {
-     "ex": "El coche nos dejó ___ en mitad de la autovía.",
-     "svar": "tirados",
-     "exSv": "Bilen lämnade oss strandsatta mitt på motorvägen."
+     "ex": "Perdimos el ___ en el último minuto.",
+     "svar": "partido",
+     "exSv": "Vi förlorade matchen i sista minuten.",
+     "x": [
+      "error",
+      "consejo"
+     ]
     },
     {
-     "ex": "Mi socio me ___ tirado con el negocio.",
-     "svar": "dejó",
-     "exSv": "Min kompanjon lämnade mig i sticket med företaget."
+     "ex": "Hoy hay dos ___.",
+     "svar": "partidos",
+     "exSv": "I dag är det två matcher.",
+     "x": [
+      "errores",
+      "tornillos"
+     ]
     },
     {
-     "ex": "No te voy a dejar ___, tranquilo.",
-     "svar": "tirado",
-     "exSv": "Jag kommer inte att lämna dig i sticket, lugn."
+     "ex": "Jugamos un ___ de tenis.",
+     "svar": "partido",
+     "exSv": "Vi spelade en tennismatch.",
+     "x": [
+      "tornillo",
+      "consejo"
+     ]
     },
     {
-     "ex": "El autobús nos ___ tirados en mitad de la nada.",
-     "svar": "dejó",
-     "exSv": "Bussen lämnade oss strandsatta mitt i ingenstans."
+     "ex": "Fue un ___ aburridísimo.",
+     "svar": "partido",
+     "exSv": "Det var en jättetråkig match.",
+     "x": [
+      "consejo",
+      "error"
+     ]
     },
     {
-     "ex": "Me has dejado ___ otra vez.",
-     "svar": "tirada",
-     "exSv": "Du har lämnat mig i sticket igen."
+     "ex": "Los ___ del Madrid son caros.",
+     "svar": "partidos",
+     "exSv": "Real Madrids matcher är dyra.",
+     "x": [
+      "consejos",
+      "tornillos"
+     ]
     },
     {
-     "ex": "Un amigo de verdad no te ___ tirado.",
-     "svar": "deja",
-     "exSv": "En riktig vän lämnar dig inte i sticket."
+     "ex": "Mi hijo tiene ___ el sábado.",
+     "svar": "partido",
+     "exSv": "Min son har match på lördag.",
+     "x": [
+      "error",
+      "consejo"
+     ]
     },
     {
-     "ex": "Nos dejaron ___ en el aeropuerto sin hotel.",
-     "svar": "tirados",
-     "exSv": "De lämnade oss strandsatta på flygplatsen utan hotell."
+     "ex": "Vi el ___ en un bar.",
+     "svar": "partido",
+     "exSv": "Jag såg matchen på en bar.",
+     "x": [
+      "tornillo",
+      "error"
+     ]
     },
     {
-     "ex": "No me ___ tirada el día del examen.",
-     "svar": "dejes",
-     "exSv": "Lämna mig inte i sticket dagen för provet."
+     "ex": "Han aplazado el ___ por la lluvia.",
+     "svar": "partido",
+     "exSv": "De har skjutit upp matchen på grund av regnet.",
+     "x": [
+      "tornillo",
+      "error"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "caer bien",
-   "sv": "gilla (en person), verka trevlig",
-   "ton": "Neutral",
-   "reg": "Byggs som gustar: 'me cae bien'. Motsats 'caer mal/fatal'.",
-   "anv": "Att tycka om en person: 'tu amiga me cae genial'. Personen är subjekt: 'me caen bien tus colegas'.",
-   "uttal": "[kaˈeɾ ˈβjen] · ka-ER BJEN",
-   "bojning": "Caer: caigo, caes, cae; cayó, cayeron; me cae/caen bien; que me caiga.",
-   "ex": "Tus amigos me ___ muy bien.",
-   "svar": "caen",
-   "exSv": "Jag gillar dina vänner.",
+   "es": "rendirse",
+   "sv": "ge upp",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Att ge upp. ¡No te rindas! = ge inte upp!",
+   "uttal": "[renˈdiɾse] · ren-DIR-se",
+   "bojning": "Presens: me rindo, te rindes, se rinde, nos rendimos, os rendís, se rinden. Preteritum: me rendí, te rendiste, se rindió, nos rendimos, os rendisteis, se rindieron. Particip: rendido. Konjunktiv: que me rinda.",
+   "ex": "¡No ___!",
+   "svar": "te rindas",
+   "exSv": "Ge inte upp!",
+   "x": [
+    "te acuerdes",
+    "te esfuerces"
+   ],
    "acc": [
-    "caen",
-    "caer bien"
+    "te rindas"
    ],
    "prov": [
     {
-     "sit": "Du gillar hennes vänner.",
+     "sit": "Säg på spanska: ”Hon ger aldrig upp.”",
      "opts": [
-      "Sus amigos me caen bien.",
-      "Sus amigos me cae bien.",
-      "Sus amigos caigo bien."
+      "Ella nunca se rinde.",
+      "Ella nunca nos rendimos.",
+      "Ella nunca se reconcilia."
      ],
      "ratt": 0,
-     "why": "Verbet följer personerna."
+     "why": "rendirse = ge upp. Rätt form är «se rinde» (presens, él/ella)."
     },
     {
-     "sit": "Svågern verkar otrevlig.",
+     "sit": "Säg på spanska: ”Laget gav upp i andra halvlek.”",
      "opts": [
-      "Mi cuñado me cae fatal.",
-      "Mi cuñado me cae fatalmente de.",
-      "Mi cuñado caigo fatal."
+      "El equipo se rindió en la segunda parte.",
+      "El equipo me rendí en la segunda parte.",
+      "El equipo se acordó en la segunda parte."
      ],
      "ratt": 0,
-     "why": "Me cae fatal."
+     "why": "rendirse = ge upp. Rätt form är «se rindió» (preteritum, él/ella)."
     },
     {
-     "sit": "Hon gillade dig direkt.",
+     "sit": "Säg på spanska: ”I går gav jag upp efter fem kilometer.”",
      "opts": [
-      "Le caíste bien enseguida.",
-      "Le caíste bueno enseguida.",
-      "Le caiste bien enseguida."
+      "Ayer me rendí a los cinco kilómetros.",
+      "Ayer se rindió a los cinco kilómetros.",
+      "Ayer me acordé a los cinco kilómetros."
      ],
      "ratt": 0,
-     "why": "Caíste med accent."
+     "why": "rendirse = ge upp. Rätt form är «me rendí» (preteritum, yo)."
     },
     {
-     "sit": "Du hoppas att svärföräldrarna gillar dig.",
+     "sit": "Säg på spanska: ”Det är för tidigt att ge upp.”",
      "opts": [
-      "Espero caerles bien a sus padres.",
-      "Espero caer bien sus padres.",
-      "Espero caerlos bien a sus padres."
+      "Es demasiado pronto para rendirse.",
+      "Es demasiado pronto para se rinde.",
+      "Es demasiado pronto para imaginarse."
      ],
      "ratt": 0,
-     "why": "Indirekt: les."
+     "why": "rendirse = ge upp. Rätt form är «rendirse» (infinitiv)."
     },
     {
-     "sit": "Han är trevlig, men lite tjatig.",
+     "sit": "Säg på spanska: ”Svenskar ger inte upp för kylan.”",
      "opts": [
-      "Me cae bien; ahora bien, es un poco pesado.",
-      "Me cae bien; ahora bien, está un poco pesado.",
-      "Me cae bueno; ahora bien, es un poco pesado."
+      "Los suecos no se rinden con el frío.",
+      "Los suecos no nos rendimos con el frío.",
+      "Los suecos no se divierten con el frío."
      ],
      "ratt": 0,
-     "why": "Ahora bien; pesado (vecka 5)."
+     "why": "rendirse = ge upp. Rätt form är «se rinden» (presens, ellos/ellas)."
     }
    ],
    "exempel": [
     {
-     "ex": "Tu jefe me ___ fatal.",
-     "svar": "cae",
-     "exSv": "Jag gillar inte alls din chef."
+     "ex": "___, has ganado.",
+     "svar": "Me rindo",
+     "exSv": "Jag ger upp, du har vunnit.",
+     "x": [
+      "Me apaño",
+      "Me río"
+     ]
     },
     {
-     "ex": "Creo que le he caído ___ a tu madre.",
-     "svar": "bien",
-     "exSv": "Jag tror att din mamma gillar mig."
+     "ex": "Ella nunca ___.",
+     "svar": "se rinde",
+     "exSv": "Hon ger aldrig upp.",
+     "x": [
+      "se reconcilia",
+      "se acuerda"
+     ]
     },
     {
-     "ex": "Tu novia me ___ genial.",
-     "svar": "cae",
-     "exSv": "Jag gillar din flickvän jättemycket."
+     "ex": "No pienso ___.",
+     "svar": "rendirme",
+     "exSv": "Jag tänker inte ge upp.",
+     "x": [
+      "acordarme",
+      "colarme"
+     ]
     },
     {
-     "ex": "Al principio no me caía ___, pero ahora sí.",
-     "svar": "bien",
-     "exSv": "I början gillade jag honom inte, men nu gör jag det."
+     "ex": "Se han ___ muy pronto.",
+     "svar": "rendido",
+     "exSv": "De har gett upp väldigt snabbt.",
+     "x": [
+      "ganado",
+      "repasado"
+     ]
     },
     {
-     "ex": "Los vecinos nuevos nos ___ muy bien.",
-     "svar": "caen",
-     "exSv": "Vi gillar de nya grannarna jättemycket."
+     "ex": "Ayer ___ a los cinco kilómetros.",
+     "svar": "me rendí",
+     "exSv": "I går gav jag upp efter fem kilometer.",
+     "x": [
+      "me acordé",
+      "me divertí"
+     ]
     },
     {
-     "ex": "Creo que no le ___ bien a tu padre.",
-     "svar": "caigo",
-     "exSv": "Jag tror inte att din pappa gillar mig."
+     "ex": "¿Ya ___?",
+     "svar": "te rindes",
+     "exSv": "Ger du upp redan?",
+     "x": [
+      "te diviertes",
+      "te imaginas"
+     ]
     },
     {
-     "ex": "Ese presentador me ___ fatal.",
-     "svar": "cae",
-     "exSv": "Jag tål inte den där programledaren."
+     "ex": "Los suecos no ___ con el frío.",
+     "svar": "se rinden",
+     "exSv": "Svenskar ger inte upp för kylan.",
+     "x": [
+      "se divierten",
+      "se cuelan"
+     ]
     },
     {
-     "ex": "Le ___ muy bien a mi abuela desde el primer día.",
-     "svar": "caíste",
-     "exSv": "Min mormor gillade dig från första dagen."
+     "ex": "Es demasiado pronto para ___.",
+     "svar": "rendirse",
+     "exSv": "Det är för tidigt att ge upp.",
+     "x": [
+      "imaginarse",
+      "esforzarse"
+     ]
     },
     {
-     "ex": "¿Qué tal te ___ tus compañeros nuevos?",
-     "svar": "caen",
-     "exSv": "Vad tycker du om dina nya kollegor?"
+     "ex": "El equipo ___ en la segunda parte.",
+     "svar": "se rindió",
+     "exSv": "Laget gav upp i andra halvlek.",
+     "x": [
+      "se acordó",
+      "se divirtió"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "por más que",
-   "sv": "hur mycket … än (+ subjunktiv)",
-   "ex": "___ lo intente, no consigo quedar con él.",
-   "svar": "Por más que",
-   "exSv": "Hur mycket jag än försöker lyckas jag inte träffa honom.",
+   "es": "sobre",
+   "sv": "om, angående",
+   "ex": "Hablamos ___ el viaje.",
+   "svar": "sobre",
+   "exSv": "Vi pratar om resan.",
    "acc": [
-    "por más que",
-    "por mas que"
+    "sobre"
    ]
   },
   {
-   "es": "ahora bien",
-   "sv": "men, dock",
-   "ex": "Es muy majo; ___, es un poco informal.",
-   "svar": "ahora bien",
-   "exSv": "Han är jättetrevlig; men han är lite opålitlig.",
+   "es": "durante",
+   "sv": "under (en tid)",
+   "ex": "No hables ___ la película.",
+   "svar": "durante",
+   "exSv": "Prata inte under filmen.",
    "acc": [
-    "ahora bien"
+    "durante"
    ]
   },
   {
-   "es": "en realidad",
-   "sv": "egentligen",
-   "ex": "___ no somos tan amigos.",
-   "svar": "En realidad",
-   "exSv": "Egentligen är vi inte så nära vänner.",
+   "es": "hasta",
+   "sv": "tills, ända till",
+   "ex": "Me quedo ___ el domingo.",
+   "svar": "hasta",
+   "exSv": "Jag stannar till söndag.",
    "acc": [
-    "en realidad"
+    "hasta"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Du ska träffa några polare.",
+   "sit": "Säg på spanska: ”Jag hoppas att ni vinner.”",
    "opts": [
-    "He quedado con unos colegas.",
-    "He quedado con unos tirados.",
-    "He quedado con unas manos.",
-    "He quedado con unos días."
+    "Espero que ganéis.",
+    "Espero que gane.",
+    "Espero que mintáis.",
+    "Espero que ganes."
    ],
    "ratt": 0,
-   "why": "Kompis = colega."
+   "why": "ganar = vinna; tjäna. Rätt form är «ganéis» (konjunktiv, vosotros)."
   },
   {
-   "sit": "De två är alltid tillsammans.",
+   "sit": "Säg på spanska: ”De tränar inför maratonloppet.”",
    "opts": [
-    "Son uña y carne.",
-    "Son mano y carne.",
-    "Son colega y día.",
-    "Son tirado y bien."
+    "Están entrenando para la maratón.",
+    "Están entrenar para la maratón.",
+    "Están aprobando para la maratón.",
+    "Están entrenado para la maratón."
    ],
    "ratt": 0,
-   "why": "Oskiljaktiga = uña y carne."
+   "why": "entrenar = träna. Rätt form är «entrenando» (gerundium)."
   },
   {
-   "sit": "Kan du hjälpa mig?",
+   "sit": "Säg på spanska: ”Dra inte ut tröjan så mycket.”",
    "opts": [
-    "¿Me echas una mano?",
-    "¿Me echas un día?",
-    "¿Me caes una mano?",
-    "¿Me dejas una mano tirada?"
+    "No estires tanto el jersey.",
+    "No estiren tanto el jersey.",
+    "No discutas tanto el jersey.",
+    "No estire tanto el jersey."
    ],
    "ratt": 0,
-   "why": "Hjälpa = echar una mano."
+   "why": "estirar = stretcha, sträcka ut. Rätt form är «estires» (konjunktiv, tú)."
   },
   {
-   "sit": "Du kan alltid lita på mig.",
+   "sit": "Säg på spanska: ”I går stretchade jag i tio minuter.”",
    "opts": [
-    "Puedes contar conmigo.",
-    "Puedes caer conmigo.",
-    "Puedes echar conmigo.",
-    "Puedes ponerte conmigo."
+    "Ayer estiré diez minutos.",
+    "Ayer estiró diez minutos.",
+    "Ayer opiné diez minutos.",
+    "Ayer estiramos diez minutos."
    ],
    "ratt": 0,
-   "why": "Räkna med = contar con."
+   "why": "estirar = stretcha, sträcka ut. Rätt form är «estiré» (preteritum, yo)."
   },
   {
-   "sit": "Ni har inte setts på månader och pratar ikapp.",
+   "sit": "Säg på spanska: ”Mitt lag vinner aldrig.”",
    "opts": [
-    "Nos ponemos al día.",
-    "Nos echamos al día.",
-    "Nos caemos al día.",
-    "Nos contamos al día."
+    "Mi equipo nunca gana.",
+    "Mi equipo nunca ganamos.",
+    "Mi equipo nunca discute.",
+    "Mi equipo nunca gano."
    ],
    "ratt": 0,
-   "why": "Prata ikapp = ponerse al día."
+   "why": "ganar = vinna; tjäna. Rätt form är «gana» (presens, él/ella)."
   },
   {
-   "sit": "Han svek dig i sista stund.",
+   "sit": "Säg på spanska: ”Nybörjare är alltid klumpiga.”",
    "opts": [
-    "Me dejó tirado.",
-    "Me cayó tirado.",
-    "Me echó tirado.",
-    "Me puso tirado."
+    "Los principiantes siempre son torpes.",
+    "Los principiantes siempre son torpe.",
+    "Los principiantes siempre son sinceros.",
+    "Los principiantes siempre son ruidosos."
    ],
    "ratt": 0,
-   "why": "Lämna i sticket = dejar tirado."
+   "why": "torpe = klumpig. Rätt form är «torpes» (plural)."
   },
   {
-   "sit": "Du tycker om hennes syster.",
+   "sit": "Säg på spanska: ”Min bror är väldigt klumpig.”",
    "opts": [
-    "Su hermana me cae bien.",
-    "Su hermana me echa bien.",
-    "Su hermana me pone bien.",
-    "Su hermana caigo bien."
+    "Mi hermano es muy torpe.",
+    "Mi hermano es muy torpes.",
+    "Mi hermano es muy ruidoso.",
+    "Mi hermano es muy listo."
    ],
    "ratt": 0,
-   "why": "Gilla = caer bien."
+   "why": "torpe = klumpig. Rätt form är «torpe» (singular)."
   },
   {
-   "sit": "Hur mycket du än ringer svarar han inte.",
+   "sit": "Säg på spanska: ”Jag såg matchen på en bar.”",
    "opts": [
-    "Por más que llame, no contesta.",
-    "Por más que llamo, no contesta (allmänt).",
-    "Ahora bien llame, no contesta.",
-    "Por más llame, no contesta."
+    "Vi el partido en un bar.",
+    "Vi el partidos en un bar.",
+    "Vi el tornillo en un bar.",
+    "Vi el error en un bar."
    ],
    "ratt": 0,
-   "why": "Por más que + subjunktiv."
+   "why": "el partido = match. Rätt form är «partido» (singular)."
   },
   {
-   "sit": "Han är rolig; men opålitlig.",
+   "sit": "Säg på spanska: ”Ger du upp redan?”",
    "opts": [
-    "Es gracioso; ahora bien, poco fiable.",
-    "Es gracioso; en realidad bien, poco fiable.",
-    "Es gracioso; ahora que bien, poco fiable.",
-    "Es gracioso; por más que, poco fiable."
+    "¿Ya te rindes?",
+    "¿Ya se rinde?",
+    "¿Ya te diviertes?",
+    "¿Ya os rendís?"
    ],
    "ratt": 0,
-   "why": "Ahora bien = men."
+   "why": "rendirse = ge upp. Rätt form är «te rindes» (presens, tú)."
   },
   {
-   "sit": "Egentligen gillar du honom.",
+   "sit": "Säg på spanska: ”Jag tränar tre gånger i veckan.”",
    "opts": [
-    "En realidad me cae bien.",
-    "En la realidad me cae bien.",
-    "Ahora bien me cae bien realmente.",
-    "En realidad me caigo bien."
+    "Entreno tres veces por semana.",
+    "Entrenáis tres veces por semana.",
+    "Miento tres veces por semana.",
+    "Entrena tres veces por semana."
    ],
    "ratt": 0,
-   "why": "En realidad = egentligen."
+   "why": "entrenar = träna. Rätt form är «entreno» (presens, yo)."
   }
  ]
 }
