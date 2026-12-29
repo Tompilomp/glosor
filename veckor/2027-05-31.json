@@ -1,964 +1,1235 @@
 {
  "vecka_start": "2027-05-31",
- "tema": "Sport, träning och fritid",
+ "tema": "Ärenden och papper",
  "ord": [
   {
    "dag": 1,
-   "es": "echar un partido",
-   "sv": "spela en match (för skojs skull)",
-   "ton": "Vardaglig",
-   "reg": "'Echar un partidillo de fútbol/pádel'.",
-   "anv": "Att spela en avslappnad match med kompisar: '¿echamos un partido de pádel el sábado?'. Pádel är jättepopulärt i Spanien.",
-   "uttal": "[eˈtʃaɾ um paɾˈtiðo] · e-TJAR um par-TI-do",
-   "bojning": "Echar regelbundet: echamos un partido; echamos uno ayer (preteritum samma form).",
-   "ex": "¿Echamos un ___ de pádel el sábado?",
-   "svar": "partido",
-   "exSv": "Ska vi spela en padelmatch på lördag?",
+   "es": "rellenar",
+   "sv": "fylla i",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Rellenar un formulario = fylla i en blankett. Om mat: fylla, till exempel fyllda paprikor.",
+   "uttal": "[reʎeˈnaɾ] · re-lle-NAR (ll som svenskt j)",
+   "bojning": "Presens: relleno, rellenas, rellena, rellenamos, rellenáis, rellenan. Preteritum: rellené, rellenaste, rellenó, rellenamos, rellenasteis, rellenaron. Particip: rellenado. Konjunktiv: que rellene.",
+   "ex": "Hay que ___ este formulario.",
+   "svar": "rellenar",
+   "exSv": "Man måste fylla i den här blanketten.",
+   "x": [
+    "aprobar",
+    "flipar"
+   ],
    "acc": [
-    "partido",
-    "echar un partido"
+    "rellenar"
    ],
    "prov": [
     {
-     "sit": "Ska ni spela padel på lördag?",
+     "sit": "Säg på spanska: ”Hon håller på att fylla i enkäten.”",
      "opts": [
-      "¿Echamos un partido de pádel el sábado?",
-      "¿Echamos un partido a pádel el sábado?",
-      "¿Echamos una partida de pádel el sábado?"
+      "Está rellenando la encuesta.",
+      "Está rellenar la encuesta.",
+      "Está estirando la encuesta."
      ],
      "ratt": 0,
-     "why": "Partido om sport; de."
+     "why": "rellenar = fylla i. Rätt form är «rellenando» (gerundium)."
     },
     {
-     "sit": "Ni spelade en liten fotbollsmatch.",
+     "sit": "Säg på spanska: ”Fyller du på mitt glas?”",
      "opts": [
-      "Echamos un partidillo de fútbol.",
-      "Echamos una partidilla de fútbol.",
-      "Echamos un partidillo a fútbol."
+      "¿Me rellenas el vaso?",
+      "¿Me rellenan el vaso?",
+      "¿Me averiguas el vaso?"
      ],
      "ratt": 0,
-     "why": "Diminutiv partidillo."
+     "why": "rellenar = fylla i. Rätt form är «rellenas» (presens, tú)."
     },
     {
-     "sit": "Kortspel heter annorlunda.",
+     "sit": "Säg på spanska: ”Turisterna fyller i ett kort på hotellet.”",
      "opts": [
-      "Echamos una partida de cartas.",
-      "Echamos un partido de cartas.",
-      "Echamos una partida a cartas."
+      "Los turistas rellenan una ficha en el hotel.",
+      "Los turistas rellenas una ficha en el hotel.",
+      "Los turistas flipan una ficha en el hotel."
      ],
      "ratt": 0,
-     "why": "Partida om spel."
+     "why": "rellenar = fylla i. Rätt form är «rellenan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du spelar med polarna.",
+     "sit": "Säg på spanska: ”I går fyllde jag i ansökan.”",
      "opts": [
-      "Echo un partido con los colegas.",
-      "Hecho un partido con los colegas.",
-      "Echo un partido con las colegos."
+      "Ayer rellené la solicitud.",
+      "Ayer rellenasteis la solicitud.",
+      "Ayer medí la solicitud."
      ],
      "ratt": 0,
-     "why": "Colega (vecka 24)."
+     "why": "rellenar = fylla i. Rätt form är «rellené» (preteritum, yo)."
     },
     {
-     "sit": "Kom, om så bara en stund.",
+     "sit": "Säg på spanska: ”Jag fyller i papperen och kommer tillbaka.”",
      "opts": [
-      "Vente a echar un partido, aunque sea un rato.",
-      "Vente a echar un partido, aunque es un rato.",
-      "Vente echar un partido, aunque sea un rato."
+      "Relleno los papeles y vuelvo.",
+      "Rellenamos los papeles y vuelvo.",
+      "Discuto los papeles y vuelvo."
      ],
      "ratt": 0,
-     "why": "Aunque sea; venir a."
+     "why": "rellenar = fylla i. Rätt form är «relleno» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Los domingos echamos un ___ de fútbol en el parque.",
-     "svar": "partido",
-     "exSv": "På söndagarna spelar vi en fotbollsmatch i parken."
+     "ex": "___ los papeles y vuelvo.",
+     "svar": "Relleno",
+     "exSv": "Jag fyller i papperen och kommer tillbaka.",
+     "x": [
+      "Discuto",
+      "Tardo"
+     ]
     },
     {
-     "ex": "¿Te apetece ___ un partido de tenis?",
-     "svar": "echar",
-     "exSv": "Har du lust att spela en tennismatch?"
+     "ex": "¿Has ___ todos los datos?",
+     "svar": "rellenado",
+     "exSv": "Har du fyllt i alla uppgifter?",
+     "x": [
+      "suspendido",
+      "ganado"
+     ]
     },
     {
-     "ex": "Esta tarde ___ un partido de baloncesto.",
-     "svar": "echamos",
-     "exSv": "I eftermiddag spelar vi en basketmatch."
+     "ex": "Ayer ___ la solicitud.",
+     "svar": "rellené",
+     "exSv": "I går fyllde jag i ansökan.",
+     "x": [
+      "medí",
+      "flipé"
+     ]
     },
     {
-     "ex": "¿Te apuntas a ___ un partido de pádel?",
-     "svar": "echar",
-     "exSv": "Hänger du på en padelmatch?"
+     "ex": "Mi madre ___ los pimientos con carne.",
+     "svar": "rellena",
+     "exSv": "Min mamma fyller paprikorna med kött.",
+     "x": [
+      "entrena",
+      "perdona"
+     ]
     },
     {
-     "ex": "Echamos un ___ en la playa con unos alemanes.",
-     "svar": "partido",
-     "exSv": "Vi spelade en match på stranden med några tyskar."
+     "ex": "___ la hoja con tu nombre.",
+     "svar": "Rellena",
+     "exSv": "Fyll i bladet med ditt namn.",
+     "x": [
+      "Estira",
+      "Flipa"
+     ]
     },
     {
-     "ex": "Cuando éramos pequeños ___ partidos en la calle.",
-     "svar": "echábamos",
-     "exSv": "När vi var små spelade vi matcher på gatan."
+     "ex": "Está ___ la encuesta.",
+     "svar": "rellenando",
+     "exSv": "Hon håller på att fylla i enkäten.",
+     "x": [
+      "estirando",
+      "aprobando"
+     ]
     },
     {
-     "ex": "Después del curro vamos a ___ un partido.",
-     "svar": "echar",
-     "exSv": "Efter jobbet ska vi spela en match."
+     "ex": "¿Me ___ el vaso?",
+     "svar": "rellenas",
+     "exSv": "Fyller du på mitt glas?",
+     "x": [
+      "averiguas",
+      "mides"
+     ]
     },
     {
-     "ex": "Mi padre y yo ___ un partido de tenis cada domingo.",
-     "svar": "echamos",
-     "exSv": "Pappa och jag spelar en tennismatch varje söndag."
+     "ex": "Los turistas ___ una ficha en el hotel.",
+     "svar": "rellenan",
+     "exSv": "Turisterna fyller i ett kort på hotellet.",
+     "x": [
+      "flipan",
+      "miden"
+     ]
     },
     {
-     "ex": "¿Echamos un ___ al mus?",
-     "svar": "partido",
-     "exSv": "Ska vi spela ett parti mus?"
+     "ex": "No ___ esta casilla.",
+     "svar": "rellenes",
+     "exSv": "Fyll inte i den här rutan.",
+     "x": [
+      "mientas",
+      "averigües"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "estar en forma",
-   "sv": "vara i form",
-   "ton": "Positiv",
-   "reg": "'Ponerse en forma' = komma i form.",
-   "anv": "Att ha bra kondition: 'quiero ponerme en forma para el verano'. 'Estar en baja forma' = vara i dålig form.",
-   "uttal": "[esˈtaɾ em ˈfoɾma] · es-TAR em FOR-ma",
-   "bojning": "Estar: estoy, estás, está; estuve. Ponerse: me pongo, me puse.",
-   "ex": "Quiero ponerme en ___ antes del verano.",
-   "svar": "forma",
-   "exSv": "Jag vill komma i form före sommaren.",
+   "es": "el trámite",
+   "sv": "ärende, formalitet",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Pappersärenden hos myndigheter: hacer un trámite. Allt pappersarbete tillsammans kallas el papeleo.",
+   "uttal": "[el ˈtɾamite] · el TRÁ-mi-te",
+   "bojning": "Substantiv, maskulinum: el trámite, los trámites.",
+   "ex": "Tengo que hacer un ___ en el ayuntamiento.",
+   "svar": "trámite",
+   "exSv": "Jag måste uträtta ett ärende i stadshuset.",
+   "x": [
+    "error",
+    "plazo"
+   ],
    "acc": [
-    "forma",
-    "estar en forma"
+    "trámite"
    ],
    "prov": [
     {
-     "sit": "Du vill komma i form.",
+     "sit": "Säg på spanska: ”Min syster hjälpte mig med pappersarbetet.”",
      "opts": [
-      "Quiero ponerme en forma.",
-      "Quiero ponerme a forma.",
-      "Quiero ponerme en la forma."
+      "Mi hermana me ayudó con los trámites.",
+      "Mi hermana me ayudó con los trámite.",
+      "Mi hermana me ayudó con los consejos."
      ],
      "ratt": 0,
-     "why": "En forma."
+     "why": "el trámite = ärende, formalitet. Rätt form är «trámites» (plural)."
     },
     {
-     "sit": "Hon är i toppform.",
+     "sit": "Säg på spanska: ”Är du klar med formaliteterna?”",
      "opts": [
-      "Está en plena forma.",
-      "Es en plena forma.",
-      "Está en pleno forma."
+      "¿Has terminado los trámites?",
+      "¿Has terminado los trámite?",
+      "¿Has terminado los partidos?"
      ],
      "ratt": 0,
-     "why": "Estar; plena."
+     "why": "el trámite = ärende, formalitet. Rätt form är «trámites» (plural)."
     },
     {
-     "sit": "Du är i dålig form.",
+     "sit": "Säg på spanska: ”Jag måste uträtta ett ärende i stadshuset.”",
      "opts": [
-      "Estoy en baja forma.",
-      "Estoy en bajo forma.",
-      "Soy en baja forma."
+      "Tengo que hacer un trámite en el ayuntamiento.",
+      "Tengo que hacer un trámites en el ayuntamiento.",
+      "Tengo que hacer un error en el ayuntamiento."
      ],
      "ratt": 0,
-     "why": "Baja forma."
+     "why": "el trámite = ärende, formalitet. Rätt form är «trámite» (singular)."
     },
     {
-     "sit": "Han är muskulös och i form.",
+     "sit": "Säg på spanska: ”Det här ärendet kostar tjugo euro.”",
      "opts": [
-      "Está cachas y en forma.",
-      "Es cachas y en forma.",
-      "Está cacha y en forma."
+      "Este trámite cuesta veinte euros.",
+      "Este trámites cuesta veinte euros.",
+      "Este partido cuesta veinte euros."
      ],
      "ratt": 0,
-     "why": "Cachas (vecka 11)."
+     "why": "el trámite = ärende, formalitet. Rätt form är «trámite» (singular)."
     },
     {
-     "sit": "Allteftersom du tränar kommer du i form.",
+     "sit": "Säg på spanska: ”Ärendena tar veckor.”",
      "opts": [
-      "Conforme entreno, me pongo en forma.",
-      "Conforme entreno, me pongo a forma.",
-      "Conforme entrene, me pongo en forma (vana)."
+      "Los trámites tardan semanas.",
+      "Los trámite tardan semanas.",
+      "Los tornillos tardan semanas."
      ],
      "ratt": 0,
-     "why": "Conforme + indikativ för vana."
+     "why": "el trámite = ärende, formalitet. Rätt form är «trámites» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi abuelo está en ___, corre cinco kilómetros.",
-     "svar": "forma",
-     "exSv": "Farfar är i form, han springer fem kilometer."
+     "ex": "Es un ___ muy sencillo.",
+     "svar": "trámite",
+     "exSv": "Det är ett väldigt enkelt ärende.",
+     "x": [
+      "tornillo",
+      "partido"
+     ]
     },
     {
-     "ex": "Para subir la montaña hay que ___ en forma.",
-     "svar": "estar",
-     "exSv": "För att ta sig upp på berget måste man vara i form."
+     "ex": "Los ___ tardan semanas.",
+     "svar": "trámites",
+     "exSv": "Ärendena tar veckor.",
+     "x": [
+      "tornillos",
+      "plazos"
+     ]
     },
     {
-     "ex": "Para su edad, mi abuela ___ muy en forma.",
-     "svar": "está",
-     "exSv": "För sin ålder är mormor i väldigt bra form."
+     "ex": "Se puede hacer el ___ por internet.",
+     "svar": "trámite",
+     "exSv": "Man kan göra ärendet på nätet.",
+     "x": [
+      "tornillo",
+      "partido"
+     ]
     },
     {
-     "ex": "Después del invierno no estoy en ___.",
-     "svar": "forma",
-     "exSv": "Efter vintern är jag inte i form."
+     "ex": "¿Has terminado los ___?",
+     "svar": "trámites",
+     "exSv": "Är du klar med formaliteterna?",
+     "x": [
+      "partidos",
+      "consejos"
+     ]
     },
     {
-     "ex": "Corro tres días a la semana para ___ en forma.",
-     "svar": "estar",
-     "exSv": "Jag springer tre dagar i veckan för att hålla mig i form."
+     "ex": "Para casarse hay muchos ___.",
+     "svar": "trámites",
+     "exSv": "För att gifta sig krävs många formaliteter.",
+     "x": [
+      "consejos",
+      "partidos"
+     ]
     },
     {
-     "ex": "El equipo está en ___ para la final.",
-     "svar": "forma",
-     "exSv": "Laget är i form inför finalen."
+     "ex": "Este ___ cuesta veinte euros.",
+     "svar": "trámite",
+     "exSv": "Det här ärendet kostar tjugo euro.",
+     "x": [
+      "partido",
+      "error"
+     ]
     },
     {
-     "ex": "Me apunté al gimnasio para ponerme en ___.",
-     "svar": "forma",
-     "exSv": "Jag skrev in mig på gymmet för att komma i form."
+     "ex": "Mi hermana me ayudó con los ___.",
+     "svar": "trámites",
+     "exSv": "Min syster hjälpte mig med pappersarbetet.",
+     "x": [
+      "consejos",
+      "tornillos"
+     ]
     },
     {
-     "ex": "Mi novio ___ en forma porque juega al fútbol.",
-     "svar": "está",
-     "exSv": "Min pojkvän är i form eftersom han spelar fotboll."
+     "ex": "Es solo un ___, no te preocupes.",
+     "svar": "trámite",
+     "exSv": "Det är bara en formalitet, oroa dig inte.",
+     "x": [
+      "tornillo",
+      "error"
+     ]
     },
     {
-     "ex": "No hace falta ser atleta para ___ en forma.",
-     "svar": "estar",
-     "exSv": "Man behöver inte vara idrottare för att vara i form."
+     "ex": "Empecé el ___ en enero.",
+     "svar": "trámite",
+     "exSv": "Jag påbörjade ärendet i januari.",
+     "x": [
+      "partido",
+      "tornillo"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "el pique",
-   "sv": "rivalitet, tävlingsanda (mellan vänner)",
-   "ton": "Vardaglig",
-   "reg": "'Picarse' = bli sporrad/sur; 'hay pique entre ellos'.",
-   "anv": "En lekfull eller verklig rivalitet: 'entre el Madrid y el Atleti hay mucho pique'. 'Picarse' = ta illa vid sig, bli tävlingsinriktad.",
-   "uttal": "[ˈpike] · PI-ke",
-   "bojning": "Substantiv, maskulinum. Picarse c→qu: me pico; me piqué; que se pique.",
-   "ex": "Entre los dos hermanos hay mucho ___.",
-   "svar": "pique",
-   "exSv": "Det är mycket rivalitet mellan de två bröderna.",
+   "es": "firmar",
+   "sv": "skriva under",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att skriva under. Namnteckningen heter la firma.",
+   "uttal": "[fiɾˈmaɾ] · fir-MAR",
+   "bojning": "Presens: firmo, firmas, firma, firmamos, firmáis, firman. Preteritum: firmé, firmaste, firmó, firmamos, firmasteis, firmaron. Particip: firmado. Konjunktiv: que firme.",
+   "ex": "Tiene que ___ aquí.",
+   "svar": "firmar",
+   "exSv": "Ni måste skriva under här.",
+   "x": [
+    "solicitar",
+    "rellenar"
+   ],
    "acc": [
-    "pique",
-    "el pique"
+    "firmar"
    ],
    "prov": [
     {
-     "sit": "Det är rivalitet mellan dem.",
+     "sit": "Säg på spanska: ”Har du redan skrivit under?”",
      "opts": [
-      "Hay mucho pique entre ellos.",
-      "Hay mucha pique entre ellos.",
-      "Está mucho pique entre ellos."
+      "¿Has firmado ya?",
+      "¿Has firmar ya?",
+      "¿Has averiguado ya?"
      ],
      "ratt": 0,
-     "why": "Maskulinum; hay."
+     "why": "firmar = skriva under. Rätt form är «firmado» (particip)."
     },
     {
-     "sit": "Han blev sur när han förlorade.",
+     "sit": "Säg på spanska: ”Jag skrev under och fick nycklarna.”",
      "opts": [
-      "Se picó cuando perdió.",
-      "Picó cuando perdió.",
-      "Se piqué cuando perdió (han)."
+      "Firmé y me dieron las llaves.",
+      "Firmaron y me dieron las llaves.",
+      "Rellené y me dieron las llaves."
      ],
      "ratt": 0,
-     "why": "Picarse reflexivt."
+     "why": "firmar = skriva under. Rätt form är «firmé» (preteritum, yo)."
     },
     {
-     "sit": "Bli inte sur!",
+     "sit": "Säg på spanska: ”Ni måste skriva under här.”",
      "opts": [
-      "¡No te piques!",
-      "¡No te picas!",
-      "¡No te pices!"
+      "Tiene que firmar aquí.",
+      "Tiene que firma aquí.",
+      "Tiene que solicitar aquí."
      ],
      "ratt": 0,
-     "why": "C→qu: piques."
+     "why": "firmar = skriva under. Rätt form är «firmar» (infinitiv)."
     },
     {
-     "sit": "Derbyt har mycket rivalitet.",
+     "sit": "Säg på spanska: ”Direktören skriver under alla brev.”",
      "opts": [
-      "En el derbi hay mucho pique.",
-      "En el derbi hay mucho picado.",
-      "En el derbi está mucho pique."
+      "El director firma todas las cartas.",
+      "El director firmáis todas las cartas.",
+      "El director opina todas las cartas."
      ],
      "ratt": 0,
-     "why": "Pique."
+     "why": "firmar = skriva under. Rätt form är «firma» (presens, él/ella)."
     },
     {
-     "sit": "De har en sund rivalitet, bra stämning.",
+     "sit": "Säg på spanska: ”Skriv inte under något utan att läsa det.”",
      "opts": [
-      "Tienen un pique sano y buen rollo.",
-      "Tienen una pique sana y buen rollo.",
-      "Tienen un pique sano y bueno rollo."
+      "No firmes nada sin leerlo.",
+      "No firme nada sin leerlo.",
+      "No rellenes nada sin leerlo."
      ],
      "ratt": 0,
-     "why": "Buen rollo (vecka 5)."
+     "why": "firmar = skriva under. Rätt form är «firmes» (konjunktiv, tú)."
     }
    ],
    "exempel": [
     {
-     "ex": "Entre el Madrid y el Barça siempre hay ___.",
-     "svar": "pique",
-     "exSv": "Mellan Madrid och Barça finns det alltid rivalitet."
+     "ex": "Mañana ___ el contrato.",
+     "svar": "firmo",
+     "exSv": "I morgon skriver jag under kontraktet.",
+     "x": [
+      "tardo",
+      "apruebo"
+     ]
     },
     {
-     "ex": "Tengo un ___ sano con mi hermano jugando al pádel.",
-     "svar": "pique",
-     "exSv": "Jag har en sund tävlingsanda med min bror när vi spelar padel."
+     "ex": "¿Has ___ ya?",
+     "svar": "firmado",
+     "exSv": "Har du redan skrivit under?",
+     "x": [
+      "averiguado",
+      "rendido"
+     ]
     },
     {
-     "ex": "Hay mucho ___ entre Madrid y Barcelona.",
-     "svar": "pique",
-     "exSv": "Det är mycket rivalitet mellan Madrid och Barcelona."
+     "ex": "Ayer ___ la hipoteca.",
+     "svar": "firmamos",
+     "exSv": "I går skrev vi under bolånet.",
+     "x": [
+      "rellenamos",
+      "entrenamos"
+     ]
     },
     {
-     "ex": "Mi hermano y yo tenemos ___ con el Mario Kart.",
-     "svar": "pique",
-     "exSv": "Min bror och jag tävlar hårt i Mario Kart."
+     "ex": "No ___ nada sin leerlo.",
+     "svar": "firmes",
+     "exSv": "Skriv inte under något utan att läsa det.",
+     "x": [
+      "rellenes",
+      "repases"
+     ]
     },
     {
-     "ex": "El ___ entre los dos jugadores es famoso.",
-     "svar": "pique",
-     "exSv": "Rivaliteten mellan de två spelarna är känd."
+     "ex": "El director ___ todas las cartas.",
+     "svar": "firma",
+     "exSv": "Direktören skriver under alla brev.",
+     "x": [
+      "opina",
+      "estira"
+     ]
     },
     {
-     "ex": "Un poco de ___ sano motiva.",
-     "svar": "pique",
-     "exSv": "Lite sund tävlingsanda motiverar."
+     "ex": "___ y me dieron las llaves.",
+     "svar": "Firmé",
+     "exSv": "Jag skrev under och fick nycklarna.",
+     "x": [
+      "Rellené",
+      "Estiré"
+     ]
     },
     {
-     "ex": "Se ___ por cualquier tontería.",
-     "svar": "pican",
-     "exSv": "De tävlar om minsta struntsak."
+     "ex": "El autor está ___ libros.",
+     "svar": "firmando",
+     "exSv": "Författaren signerar böcker.",
+     "x": [
+      "tardando",
+      "suspendiendo"
+     ]
     },
     {
-     "ex": "El ___ entre vecinos por el jardín más bonito es divertido.",
-     "svar": "pique",
-     "exSv": "Rivaliteten mellan grannarna om den finaste trädgården är rolig."
+     "ex": "Los dos ___ el divorcio.",
+     "svar": "firmaron",
+     "exSv": "Båda skrev under skilsmässan.",
+     "x": [
+      "opinaron",
+      "solicitaron"
+     ]
     },
     {
-     "ex": "Entre los dos cuñados hay un ___ constante.",
-     "svar": "pique",
-     "exSv": "Mellan de två svågrarna finns en ständig rivalitet."
+     "ex": "¿Dónde ___ tú?",
+     "svar": "firmas",
+     "exSv": "Var skriver du under?",
+     "x": [
+      "mientes",
+      "entrenas"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "pitar",
-   "sv": "blåsa (i visselpipan); tuta",
-   "ton": "Neutral",
-   "reg": "Även 'tuta' med bilen och 'bua ut' publikt.",
-   "anv": "Domaren 'pita' en straff; bilister 'pitan' i köer; publiken 'pita' (visslar ut) någon. 'El árbitro pitó penalti'.",
-   "uttal": "[piˈtaɾ] · pi-TAR",
-   "bojning": "Regelbundet -ar: pito, pitas; pité, pitó; pitando.",
-   "ex": "El árbitro ___ penalti en el último minuto.",
-   "svar": "pitó",
-   "exSv": "Domaren blåste straff i sista minuten.",
+   "es": "caducado",
+   "sv": "utgången (för gammal)",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Om mat, pass och kort som gått ut. Verbet är caducar. Bäst före-datumet heter la fecha de caducidad.",
+   "uttal": "[kaðuˈkaðo] · ca-du-CA-do",
+   "bojning": "Adjektiv: caducado, caducada, caducados, caducadas.",
+   "ex": "El yogur está ___.",
+   "svar": "caducado",
+   "exSv": "Yoghurten har gått ut.",
+   "x": [
+    "ruidoso",
+    "torpe"
+   ],
    "acc": [
-    "pitó",
-    "pito",
-    "pitar"
+    "caducado"
    ],
    "prov": [
     {
-     "sit": "Domaren blåste straff.",
+     "sit": "Säg på spanska: ”Mjölken har gått ut.”",
      "opts": [
-      "El árbitro pitó penalti.",
-      "El árbitro pitó un penaltis.",
-      "El árbitro pité penalti."
+      "La leche está caducada.",
+      "La leche está caducados.",
+      "La leche está ruidosa."
      ],
      "ratt": 0,
-     "why": "Pitó."
+     "why": "caducado = utgången (för gammal). Rätt form är «caducada» (singular)."
     },
     {
-     "sit": "Bilarna tutade i bilkön.",
+     "sit": "Säg på spanska: ”Erbjudandet gick ut i går.”",
      "opts": [
-      "Los coches pitaban en el atasco.",
-      "Los coches pitaban a el atasco.",
-      "Los coches pitaron en el atasco (hela tiden)."
+      "La oferta está caducada desde ayer.",
+      "La oferta está caducadas desde ayer.",
+      "La oferta está lista desde ayer."
      ],
      "ratt": 0,
-     "why": "Atasco (vecka 8)."
+     "why": "caducado = utgången (för gammal). Rätt form är «caducada» (singular)."
     },
     {
-     "sit": "Publiken buade ut spelaren.",
+     "sit": "Säg på spanska: ”Mitt kort har gått ut.”",
      "opts": [
-      "El público pitó al jugador.",
-      "El público pitó el jugador.",
-      "El público pitaron al jugador."
+      "Mi tarjeta está caducada.",
+      "Mi tarjeta está caducados.",
+      "Mi tarjeta está torpe."
      ],
      "ratt": 0,
-     "why": "Personligt a."
+     "why": "caducado = utgången (för gammal). Rätt form är «caducada» (singular)."
     },
     {
-     "sit": "Tuta inte!",
+     "sit": "Säg på spanska: ”Kupongen har redan gått ut.”",
      "opts": [
-      "¡No pites!",
-      "¡No pitas!",
-      "¡No pite tú!"
+      "El cupón ya está caducado.",
+      "El cupón ya está caducados.",
+      "El cupón ya está ruidoso."
      ],
      "ratt": 0,
-     "why": "No pites."
+     "why": "caducado = utgången (för gammal). Rätt form är «caducado» (singular)."
     },
     {
-     "sit": "Domaren blåste av matchen.",
+     "sit": "Säg på spanska: ”De här tabletterna har gått ut.”",
      "opts": [
-      "El árbitro pitó el final.",
-      "El árbitro pitó la final del partido.",
-      "El árbitro pitó al final el."
+      "Estas pastillas están caducadas.",
+      "Estas pastillas están caducado.",
+      "Estas pastillas están ruidosas."
      ],
      "ratt": 0,
-     "why": "El final = slutet."
+     "why": "caducado = utgången (för gammal). Rätt form är «caducadas» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "El árbitro no ___ la falta.",
-     "svar": "pitó",
-     "exSv": "Domaren blåste inte för frisparken."
+     "ex": "Tengo el pasaporte ___.",
+     "svar": "caducado",
+     "exSv": "Mitt pass har gått ut.",
+     "x": [
+      "cabezota",
+      "sincero"
+     ]
     },
     {
-     "ex": "¡Deja de ___, que no podemos movernos!",
-     "svar": "pitar",
-     "exSv": "Sluta tuta, vi kan inte röra oss!"
+     "ex": "La leche está ___.",
+     "svar": "caducada",
+     "exSv": "Mjölken har gått ut.",
+     "x": [
+      "ruidosa",
+      "cabezota"
+     ]
     },
     {
-     "ex": "El árbitro ___ el final del partido.",
-     "svar": "pitó",
-     "exSv": "Domaren blåste av matchen."
+     "ex": "Los huevos están ___.",
+     "svar": "caducados",
+     "exSv": "Äggen har gått ut.",
+     "x": [
+      "torpes",
+      "cabezotas"
+     ]
     },
     {
-     "ex": "Los coches no paraban de ___ en el atasco.",
-     "svar": "pitar",
-     "exSv": "Bilarna slutade inte tuta i kön."
+     "ex": "Mi tarjeta está ___.",
+     "svar": "caducada",
+     "exSv": "Mitt kort har gått ut.",
+     "x": [
+      "torpe",
+      "cabezota"
+     ]
     },
     {
-     "ex": "¡Ha ___ fuera de juego!",
-     "svar": "pitado",
-     "exSv": "Han har blåst för offside!"
+     "ex": "Estas pastillas están ___.",
+     "svar": "caducadas",
+     "exSv": "De här tabletterna har gått ut.",
+     "x": [
+      "ruidosas",
+      "sinceras"
+     ]
     },
     {
-     "ex": "El público ___ al jugador por su falta.",
-     "svar": "pitó",
-     "exSv": "Publiken buade åt spelaren för hans foul."
+     "ex": "No comas ese jamón, está ___.",
+     "svar": "caducado",
+     "exSv": "Ät inte den där skinkan, den är för gammal.",
+     "x": [
+      "cabezota",
+      "ruidoso"
+     ]
     },
     {
-     "ex": "Me ___ los oídos después del concierto.",
-     "svar": "pitan",
-     "exSv": "Det tjuter i öronen efter konserten."
+     "ex": "El cupón ya está ___.",
+     "svar": "caducado",
+     "exSv": "Kupongen har redan gått ut.",
+     "x": [
+      "ruidoso",
+      "torpe"
+     ]
     },
     {
-     "ex": "No ___, que es un hospital.",
-     "svar": "pites",
-     "exSv": "Tuta inte, det är ett sjukhus."
+     "ex": "En la nevera hay dos quesos ___.",
+     "svar": "caducados",
+     "exSv": "I kylen ligger två utgångna ostar.",
+     "x": [
+      "torpes",
+      "listos"
+     ]
     },
     {
-     "ex": "El taxista me ___ para que me apartara.",
-     "svar": "pitó",
-     "exSv": "Taxichauffören tutade åt mig för att jag skulle flytta mig."
+     "ex": "La oferta está ___ desde ayer.",
+     "svar": "caducada",
+     "exSv": "Erbjudandet gick ut i går.",
+     "x": [
+      "lista",
+      "cabezota"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "la quiniela",
-   "sv": "tipset (fotbollstips)",
-   "ton": "Neutral",
-   "reg": "Statligt fotbollstips i Spanien; '1X2'.",
-   "anv": "Fotbollstipset där man gissar 1, X eller 2 på femton matcher. 'Echar la quiniela' varje vecka är en tradition för många.",
-   "uttal": "[kiˈnjela] · ki-NJE-la",
-   "bojning": "Substantiv, femininum: la quiniela, las quinielas.",
-   "ex": "Mi padre echa la ___ todas las semanas.",
-   "svar": "quiniela",
-   "exSv": "Min pappa tippar varje vecka.",
+   "es": "solicitar",
+   "sv": "ansöka om",
+   "ton": "Neutral, formell",
+   "reg": "",
+   "anv": "Formellare än pedir. Vanligt på myndighetspapper. En ansökan är una solicitud.",
+   "uttal": "[soliθiˈtaɾ] · so-li-ci-TAR (z och mjukt c som engelskt th)",
+   "bojning": "Presens: solicito, solicitas, solicita, solicitamos, solicitáis, solicitan. Preteritum: solicité, solicitaste, solicitó, solicitamos, solicitasteis, solicitaron. Particip: solicitado. Konjunktiv: que solicite.",
+   "ex": "Quiero ___ una beca.",
+   "svar": "solicitar",
+   "exSv": "Jag vill ansöka om ett stipendium.",
+   "x": [
+    "suspender",
+    "perdonar"
+   ],
    "acc": [
-    "quiniela",
-    "la quiniela"
+    "solicitar"
    ],
    "prov": [
     {
-     "sit": "Pappa tippar varje vecka.",
+     "sit": "Säg på spanska: ”I morgon ska vi ansöka om tillståndet.”",
      "opts": [
-      "Mi padre echa la quiniela cada semana.",
-      "Mi padre echa el quiniela cada semana.",
-      "Mi padre hecha la quiniela cada semana."
+      "Mañana solicitaremos el permiso.",
+      "Mañana solicitarán el permiso.",
+      "Mañana perdonaremos el permiso."
      ],
      "ratt": 0,
-     "why": "Echar la quiniela."
+     "why": "solicitar = ansöka om. Rätt form är «solicitaremos» (futurum, nosotros)."
     },
     {
-     "sit": "Han vann på tipset.",
+     "sit": "Säg på spanska: ”Min syster ansöker om semester i mars.”",
      "opts": [
-      "Le tocó la quiniela.",
-      "Le tocó a la quiniela.",
-      "Tocó la quiniela le."
+      "Mi hermana solicita vacaciones en marzo.",
+      "Mi hermana solicitáis vacaciones en marzo.",
+      "Mi hermana rellena vacaciones en marzo."
      ],
      "ratt": 0,
-     "why": "Tocar = vinna."
+     "why": "solicitar = ansöka om. Rätt form är «solicita» (presens, él/ella)."
     },
     {
-     "sit": "Ni gör en gemensam tipsrad.",
+     "sit": "Säg på spanska: ”Var ansöker man om visum?”",
      "opts": [
-      "Hacemos una quiniela entre todos.",
-      "Hacemos un quiniela entre todos.",
-      "Hacemos una quiniela entre todo."
+      "¿Dónde se solicita el visado?",
+      "¿Dónde se solicito el visado?",
+      "¿Dónde se rellena el visado?"
      ],
      "ratt": 0,
-     "why": "Femininum."
+     "why": "solicitar = ansöka om. Rätt form är «solicita» (presens, él/ella)."
     },
     {
-     "sit": "Om ni vinner delar ni.",
+     "sit": "Säg på spanska: ”I går ansökte jag om en tid.”",
      "opts": [
-      "Si nos toca la quiniela, lo repartimos.",
-      "Si nos toque la quiniela, lo repartimos.",
-      "Si nos toca la quiniela, lo repartiremos ayer."
+      "Ayer solicité una cita.",
+      "Ayer solicitaste una cita.",
+      "Ayer estiré una cita."
      ],
      "ratt": 0,
-     "why": "Si + presens."
+     "why": "solicitar = ansöka om. Rätt form är «solicité» (preteritum, yo)."
     },
     {
-     "sit": "Han tippar som med julklotteriet.",
+     "sit": "Säg på spanska: ”Jag har ansökt om intyget på nätet.”",
      "opts": [
-      "Echa la quiniela como juega al Gordo.",
-      "Echa la quiniela como juega el Gordo a.",
-      "Echa la quiniela como jugar al Gordo."
+      "He solicitado el certificado por internet.",
+      "He solicitando el certificado por internet.",
+      "He reído el certificado por internet."
      ],
      "ratt": 0,
-     "why": "El Gordo (vecka 2)."
+     "why": "solicitar = ansöka om. Rätt form är «solicitado» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "Si acertamos la ___, nos vamos de viaje.",
-     "svar": "quiniela",
-     "exSv": "Om vi får rätt på tipset åker vi på resa."
+     "ex": "He ___ el certificado por internet.",
+     "svar": "solicitado",
+     "exSv": "Jag har ansökt om intyget på nätet.",
+     "x": [
+      "reído",
+      "perdonado"
+     ]
     },
     {
-     "ex": "Mi tío rellena la ___ cada jueves.",
-     "svar": "quiniela",
-     "exSv": "Min farbror fyller i tipset varje torsdag."
+     "ex": "¿Dónde se ___ el visado?",
+     "svar": "solicita",
+     "exSv": "Var ansöker man om visum?",
+     "x": [
+      "rellena",
+      "suspende"
+     ]
     },
     {
-     "ex": "Mi abuelo nunca ha acertado la ___.",
-     "svar": "quiniela",
-     "exSv": "Morfar har aldrig fått rätt på tipset."
+     "ex": "Ayer ___ una cita.",
+     "svar": "solicité",
+     "exSv": "I går ansökte jag om en tid.",
+     "x": [
+      "estiré",
+      "suspendí"
+     ]
     },
     {
-     "ex": "Hacemos una ___ entre los compañeros de trabajo.",
-     "svar": "quiniela",
-     "exSv": "Vi har ett tips bland jobbarkompisarna."
+     "ex": "Mi hermana ___ vacaciones en marzo.",
+     "svar": "solicita",
+     "exSv": "Min syster ansöker om semester i mars.",
+     "x": [
+      "rellena",
+      "estira"
+     ]
     },
     {
-     "ex": "¿Has echado la ___ esta semana?",
-     "svar": "quiniela",
-     "exSv": "Har du lämnat in tipset den här veckan?"
+     "ex": "Muchos jóvenes ___ ayudas.",
+     "svar": "solicitan",
+     "exSv": "Många unga ansöker om bidrag.",
+     "x": [
+      "averiguan",
+      "suspenden"
+     ]
     },
     {
-     "ex": "Con la ___ ganó cien euros.",
-     "svar": "quiniela",
-     "exSv": "Han vann hundra euro på tipset."
+     "ex": "Está ___ la nacionalidad.",
+     "svar": "solicitando",
+     "exSv": "Hon håller på att ansöka om medborgarskap.",
+     "x": [
+      "opinando",
+      "aprobando"
+     ]
     },
     {
-     "ex": "La ___ se rellena con unos, equis y doses.",
-     "svar": "quiniela",
-     "exSv": "Tipset fylls i med ettor, kryss och tvåor."
+     "ex": "___ un préstamo al banco.",
+     "svar": "Solicitaron",
+     "exSv": "De ansökte om ett lån hos banken.",
+     "x": [
+      "Entrenaron",
+      "Perdonaron"
+     ]
     },
     {
-     "ex": "Mi padre echa la ___ en el bar de abajo.",
-     "svar": "quiniela",
-     "exSv": "Pappa lämnar in tipset i baren på nedervåningen."
+     "ex": "Si lo ___ hoy, llega el viernes.",
+     "svar": "solicitas",
+     "exSv": "Om du ansöker om det i dag kommer det på fredag.",
+     "x": [
+      "perdonas",
+      "suspendes"
+     ]
     },
     {
-     "ex": "Esta semana la ___ tiene un bote enorme.",
-     "svar": "quiniela",
-     "exSv": "Den här veckan har tipset en enorm jackpot."
+     "ex": "Mañana ___ el permiso.",
+     "svar": "solicitaremos",
+     "exSv": "I morgon ska vi ansöka om tillståndet.",
+     "x": [
+      "perdonaremos",
+      "tardaremos"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "hacer senderismo",
-   "sv": "vandra (fritidsvandring)",
+   "es": "el plazo",
+   "sv": "tidsfrist",
    "ton": "Neutral",
-   "reg": "'Una ruta de senderismo'; 'ir de ruta'.",
-   "anv": "Att vandra i naturen: 'los domingos hacemos senderismo en la sierra'. Madrilenos åker gärna till Guadarrama.",
-   "uttal": "[aˈθeɾ sendeˈɾismo] · a-THER sen-de-RIS-mo",
-   "bojning": "Hacer: hago, haces; hice, hizo; hecho.",
-   "ex": "Los domingos hacemos ___ en la sierra.",
-   "svar": "senderismo",
-   "exSv": "På söndagar vandrar vi i bergen.",
+   "reg": "",
+   "anv": "El plazo termina hoy = tiden går ut i dag. Pagar a plazos = betala på avbetalning. A corto plazo = på kort sikt.",
+   "uttal": "[el ˈplaθo] · el PLA-zo (z och mjukt c som engelskt th)",
+   "bojning": "Substantiv, maskulinum: el plazo, los plazos.",
+   "ex": "El ___ termina mañana.",
+   "svar": "plazo",
+   "exSv": "Tidsfristen går ut i morgon.",
+   "x": [
+    "trámite",
+    "error"
+   ],
    "acc": [
-    "senderismo",
-    "hacer senderismo"
+    "plazo"
    ],
    "prov": [
     {
-     "sit": "Ni vandrar i bergen på söndagar.",
+     "sit": "Säg på spanska: ”Jag har köpt soffan på avbetalning.”",
      "opts": [
-      "Los domingos hacemos senderismo en la sierra.",
-      "Los domingos hacemos senderismo a la sierra.",
-      "Los domingos hacemos el senderismo en sierra la."
+      "He comprado el sofá a plazos.",
+      "He comprado el sofá a plazo.",
+      "He comprado el sofá a consejos."
      ],
      "ratt": 0,
-     "why": "Sierra (vecka 17); en."
+     "why": "el plazo = tidsfrist. Rätt form är «plazos» (plural)."
     },
     {
-     "sit": "En vandringsled.",
+     "sit": "Säg på spanska: ”Tidsfristen har gått ut för oss.”",
      "opts": [
-      "Una ruta de senderismo.",
-      "Una ruta del senderismo de.",
-      "Un ruta de senderismo."
+      "Estamos fuera de plazo.",
+      "Estamos fuera de plazos.",
+      "Estamos fuera de partido."
      ],
      "ratt": 0,
-     "why": "La ruta."
+     "why": "el plazo = tidsfrist. Rätt form är «plazo» (singular)."
     },
     {
-     "sit": "Hon vandrade i Picos de Europa.",
+     "sit": "Säg på spanska: ”Vad är tidsfristen för att betala?”",
      "opts": [
-      "Hizo senderismo en los Picos de Europa.",
-      "Hació senderismo en los Picos de Europa.",
-      "Hizo senderismo a los Picos de Europa."
+      "¿Cuál es el plazo para pagar?",
+      "¿Cuál es el plazos para pagar?",
+      "¿Cuál es el trámite para pagar?"
      ],
      "ratt": 0,
-     "why": "Hizo."
+     "why": "el plazo = tidsfrist. Rätt form är «plazo» (singular)."
     },
     {
-     "sit": "Du anmälde dig till en vandring.",
+     "sit": "Säg på spanska: ”Jag missade tidsfristen.”",
      "opts": [
-      "Me apunté a una ruta de senderismo.",
-      "Me apunté en una ruta de senderismo.",
-      "Apunté a una ruta de senderismo."
+      "Se me pasó el plazo.",
+      "Se me pasó el plazos.",
+      "Se me pasó el consejo."
      ],
      "ratt": 0,
-     "why": "Apuntarse a."
+     "why": "el plazo = tidsfrist. Rätt form är «plazo» (singular)."
     },
     {
-     "sit": "Ni vandrade trots kylan.",
+     "sit": "Säg på spanska: ”Man måste hålla tidsfristerna.”",
      "opts": [
-      "Hicimos senderismo aunque hacía un frío que pelaba.",
-      "Hicimos senderismo aunque hizo un frío que pela siempre.",
-      "Hacimos senderismo aunque hacía un frío que pelaba."
+      "Hay que cumplir los plazos.",
+      "Hay que cumplir los plazo.",
+      "Hay que cumplir los consejos."
      ],
      "ratt": 0,
-     "why": "Hacer un frío que pela (vecka 17)."
+     "why": "el plazo = tidsfrist. Rätt form är «plazos» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Me encanta hacer ___ en Asturias.",
-     "svar": "senderismo",
-     "exSv": "Jag älskar att vandra i Asturien."
+     "ex": "¿Cuál es el ___ para pagar?",
+     "svar": "plazo",
+     "exSv": "Vad är tidsfristen för att betala?",
+     "x": [
+      "trámite",
+      "consejo"
+     ]
     },
     {
-     "ex": "¿Vamos a ___ senderismo el sábado?",
-     "svar": "hacer",
-     "exSv": "Ska vi gå och vandra på lördag?"
+     "ex": "Estamos fuera de ___.",
+     "svar": "plazo",
+     "exSv": "Tidsfristen har gått ut för oss.",
+     "x": [
+      "partido",
+      "trámite"
+     ]
     },
     {
-     "ex": "En vacaciones ___ senderismo en los Picos de Europa.",
-     "svar": "hicimos",
-     "exSv": "På semestern vandrade vi i Picos de Europa."
+     "ex": "Han ampliado el ___ una semana.",
+     "svar": "plazo",
+     "exSv": "De har förlängt tidsfristen med en vecka.",
+     "x": [
+      "partido",
+      "trámite"
+     ]
     },
     {
-     "ex": "Me gusta hacer ___ con mis amigos.",
-     "svar": "senderismo",
-     "exSv": "Jag gillar att vandra med mina vänner."
+     "ex": "He comprado el sofá a ___.",
+     "svar": "plazos",
+     "exSv": "Jag har köpt soffan på avbetalning.",
+     "x": [
+      "consejos",
+      "trámites"
+     ]
     },
     {
-     "ex": "Mi padre ___ senderismo todos los fines de semana.",
-     "svar": "hace",
-     "exSv": "Pappa vandrar varje helg."
+     "ex": "Hay que cumplir los ___.",
+     "svar": "plazos",
+     "exSv": "Man måste hålla tidsfristerna.",
+     "x": [
+      "consejos",
+      "partidos"
+     ]
     },
     {
-     "ex": "Para hacer ___ necesitas buenas botas.",
-     "svar": "senderismo",
-     "exSv": "För att vandra behöver du bra kängor."
+     "ex": "Nos dieron un ___ de diez días.",
+     "svar": "plazo",
+     "exSv": "Vi fick en frist på tio dagar.",
+     "x": [
+      "error",
+      "trámite"
+     ]
     },
     {
-     "ex": "¿Has hecho ___ alguna vez en Perú?",
-     "svar": "senderismo",
-     "exSv": "Har du någonsin vandrat i Peru?"
+     "ex": "El ___ es muy corto.",
+     "svar": "plazo",
+     "exSv": "Tidsfristen är väldigt kort.",
+     "x": [
+      "consejo",
+      "partido"
+     ]
     },
     {
-     "ex": "Este club organiza rutas de ___.",
-     "svar": "senderismo",
-     "exSv": "Den här klubben ordnar vandringsturer."
+     "ex": "A corto ___ no cambiará nada.",
+     "svar": "plazo",
+     "exSv": "På kort sikt kommer inget att ändras.",
+     "x": [
+      "consejo",
+      "trámite"
+     ]
     },
     {
-     "ex": "Si hace buen tiempo, vamos a ___ senderismo.",
-     "svar": "hacer",
-     "exSv": "Om det är fint väder ska vi ut och vandra."
+     "ex": "Se me pasó el ___.",
+     "svar": "plazo",
+     "exSv": "Jag missade tidsfristen.",
+     "x": [
+      "consejo",
+      "partido"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "apuntarse a algo",
-   "sv": "anmäla sig till, hänga på",
-   "ton": "Vardaglig",
-   "reg": "'¡Me apunto!' = jag hänger på!",
-   "anv": "Att anmäla sig till en kurs eller hänga med på en plan: 'me he apuntado al gimnasio'; '¿cañas? ¡me apunto!'.",
-   "uttal": "[apunˈtaɾse] · a-pun-TAR-se",
-   "bojning": "Regelbundet reflexivt: me apunto, te apuntas; me apunté; ¡apúntate!",
-   "ex": "Me he ___ al gimnasio, por fin.",
-   "svar": "apuntado",
-   "exSv": "Jag har äntligen gått med i gymmet.",
+   "es": "tardar",
+   "sv": "dröja, ta tid",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Tardar en hacer algo = ta tid på sig att göra något. ¿Cuánto tardas? = hur lång tid tar det för dig?",
+   "uttal": "[taɾˈðaɾ] · tar-DAR",
+   "bojning": "Presens: tardo, tardas, tarda, tardamos, tardáis, tardan. Preteritum: tardé, tardaste, tardó, tardamos, tardasteis, tardaron. Particip: tardado. Konjunktiv: que tarde.",
+   "ex": "¿Cuánto ___ en llegar?",
+   "svar": "tardas",
+   "exSv": "Hur lång tid tar det för dig att komma?",
+   "x": [
+    "solicitas",
+    "ganas"
+   ],
    "acc": [
-    "apuntado",
-    "apuntarse a algo"
+    "tardas"
    ],
    "prov": [
     {
-     "sit": "Du har gått med i gymmet.",
+     "sit": "Säg på spanska: ”Hon dröjer för länge.”",
      "opts": [
-      "Me he apuntado al gimnasio.",
-      "He apuntado al gimnasio.",
-      "Me he apuntado en el gimnasio."
+      "Está tardando demasiado.",
+      "Está tardar demasiado.",
+      "Está firmando demasiado."
      ],
      "ratt": 0,
-     "why": "Reflexivt; apuntarse a."
+     "why": "tardar = dröja, ta tid. Rätt form är «tardando» (gerundium)."
     },
     {
-     "sit": "Jag hänger på!",
+     "sit": "Säg på spanska: ”I går tog det mig två timmar att komma hem.”",
      "opts": [
-      "¡Me apunto!",
-      "¡Apunto!",
-      "¡Me apuntó! (jag nu)"
+      "Ayer tardé dos horas en volver.",
+      "Ayer tardaste dos horas en volver.",
+      "Ayer firmé dos horas en volver."
      ],
      "ratt": 0,
-     "why": "Presens: me apunto."
+     "why": "tardar = dröja, ta tid. Rätt form är «tardé» (preteritum, yo)."
     },
     {
-     "sit": "Häng med!",
+     "sit": "Säg på spanska: ”Maten tar en halvtimme.”",
      "opts": [
-      "¡Apúntate!",
-      "¡Apuntate!",
-      "¡Te apunta!"
+      "La comida tarda media hora.",
+      "La comida tardo media hora.",
+      "La comida discute media hora."
      ],
      "ratt": 0,
-     "why": "Accent: apúntate."
+     "why": "tardar = dröja, ta tid. Rätt form är «tarda» (presens, él/ella)."
     },
     {
-     "sit": "Hon anmälde sig till en pilateskurs.",
+     "sit": "Säg på spanska: ”Jag är strax där.”",
      "opts": [
-      "Se apuntó a un curso de pilates.",
-      "Se apuntó en un curso de pilates.",
-      "Apuntó a un curso de pilates."
+      "No tardo nada.",
+      "No tardamos nada.",
+      "No estiro nada."
      ],
      "ratt": 0,
-     "why": "A."
+     "why": "tardar = dröja, ta tid. Rätt form är «tardo» (presens, yo)."
     },
     {
-     "sit": "Gymmet är dyrt; fast bra.",
+     "sit": "Säg på spanska: ”Mina vänner dröjer alltid.”",
      "opts": [
-      "El gimnasio es caro; eso sí, me he apuntado.",
-      "El gimnasio es caro; eso sí, he apuntado.",
-      "El gimnasio está caro; eso sí, me he apuntado."
+      "Mis amigos siempre tardan.",
+      "Mis amigos siempre tardas.",
+      "Mis amigos siempre solicitan."
      ],
      "ratt": 0,
-     "why": "Eso sí."
+     "why": "tardar = dröja, ta tid. Rätt form är «tardan» (presens, ellos/ellas)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Te ___ a la cena del viernes?",
-     "svar": "apuntas",
-     "exSv": "Hänger du på middagen på fredag?"
+     "ex": "No ___ nada.",
+     "svar": "tardo",
+     "exSv": "Jag är strax där.",
+     "x": [
+      "estiro",
+      "relleno"
+     ]
     },
     {
-     "ex": "Me he ___ a clases de baile.",
-     "svar": "apuntado",
-     "exSv": "Jag har anmält mig till danslektioner."
+     "ex": "El autobús va a ___ mucho.",
+     "svar": "tardar",
+     "exSv": "Bussen kommer att dröja länge.",
+     "x": [
+      "firmar",
+      "ganar"
+     ]
     },
     {
-     "ex": "Me ___ a clases de flamenco.",
-     "svar": "apunté",
-     "exSv": "Jag anmälde mig till flamencolektioner."
+     "ex": "Ayer ___ dos horas en volver.",
+     "svar": "tardé",
+     "exSv": "I går tog det mig två timmar att komma hem.",
+     "x": [
+      "firmé",
+      "mentí"
+     ]
     },
     {
-     "ex": "¿Quién se ___ a la excursión del domingo?",
-     "svar": "apunta",
-     "exSv": "Vem hänger på utflykten på söndag?"
+     "ex": "¿Por qué has ___ tanto?",
+     "svar": "tardado",
+     "exSv": "Varför har du dröjt så länge?",
+     "x": [
+      "estirado",
+      "colado"
+     ]
     },
     {
-     "ex": "Yo me ___ a todo lo que sea gratis.",
-     "svar": "apunto",
-     "exSv": "Jag hänger på allt som är gratis."
+     "ex": "La comida ___ media hora.",
+     "svar": "tarda",
+     "exSv": "Maten tar en halvtimme.",
+     "x": [
+      "discute",
+      "solicita"
+     ]
     },
     {
-     "ex": "Mi hija se ha ___ al equipo de baloncesto.",
-     "svar": "apuntado",
-     "exSv": "Min dotter har gått med i basketlaget."
+     "ex": "Mis amigos siempre ___.",
+     "svar": "tardan",
+     "exSv": "Mina vänner dröjer alltid.",
+     "x": [
+      "solicitan",
+      "suspenden"
+     ]
     },
     {
-     "ex": "¿Te ___ a cenar con nosotros?",
-     "svar": "apuntas",
-     "exSv": "Hänger du med och äter middag med oss?"
+     "ex": "Está ___ demasiado.",
+     "svar": "tardando",
+     "exSv": "Hon dröjer för länge.",
+     "x": [
+      "firmando",
+      "ganando"
+     ]
     },
     {
-     "ex": "Me voy a ___ a un curso de cocina.",
-     "svar": "apuntar",
-     "exSv": "Jag ska anmäla mig till en matlagningskurs."
+     "ex": "No ___, te echo de menos.",
+     "svar": "tardes",
+     "exSv": "Dröj inte, jag saknar dig.",
+     "x": [
+      "apruebes",
+      "solicites"
+     ]
     },
     {
-     "ex": "Si vais al cine, me ___.",
-     "svar": "apunto",
-     "exSv": "Om ni går på bio hänger jag på."
+     "ex": "Antes las cartas ___ semanas.",
+     "svar": "tardaban",
+     "exSv": "Förr tog breven flera veckor.",
+     "x": [
+      "estiraban",
+      "firmaban"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "conforme",
-   "sv": "allteftersom",
-   "ex": "___ entrenas, te cansas menos.",
-   "svar": "Conforme",
-   "exSv": "Allteftersom du tränar blir du mindre trött.",
+   "es": "desde",
+   "sv": "sedan, från",
+   "ex": "Vivo aquí ___ enero.",
+   "svar": "desde",
+   "exSv": "Jag bor här sedan januari.",
    "acc": [
-    "conforme"
+    "desde"
    ]
   },
   {
-   "es": "aunque sea",
-   "sv": "om så bara, åtminstone",
-   "ex": "Ven al partido, ___ media hora.",
-   "svar": "aunque sea",
-   "exSv": "Kom till matchen, om så bara en halvtimme.",
+   "es": "salvo",
+   "sv": "utom, förutom",
+   "ex": "Vinieron todos, ___ Pablo.",
+   "svar": "salvo",
+   "exSv": "Alla kom utom Pablo.",
    "acc": [
-    "aunque sea"
+    "salvo"
    ]
   },
   {
-   "es": "eso sí",
-   "sv": "fast, men det ska sägas",
-   "ex": "El gimnasio es caro; ___, está muy bien.",
-   "svar": "eso sí",
-   "exSv": "Gymmet är dyrt; fast det är väldigt bra.",
+   "es": "así",
+   "sv": "så, på det sättet",
+   "ex": "Si lo haces ___, es más fácil.",
+   "svar": "así",
+   "exSv": "Om du gör det så är det lättare.",
    "acc": [
-    "eso sí",
-    "eso si"
+    "así"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Ni spelar fotboll med polarna.",
+   "sit": "Säg på spanska: ”På kort sikt kommer inget att ändras.”",
    "opts": [
-    "Echamos un partido.",
-    "Echamos un pique.",
-    "Echamos senderismo.",
-    "Echamos una forma."
+    "A corto plazo no cambiará nada.",
+    "A corto plazos no cambiará nada.",
+    "A corto consejo no cambiará nada.",
+    "A corto trámite no cambiará nada."
    ],
    "ratt": 0,
-   "why": "Spela match = echar un partido."
+   "why": "el plazo = tidsfrist. Rätt form är «plazo» (singular)."
   },
   {
-   "sit": "Hon har bra kondition.",
+   "sit": "Säg på spanska: ”Hur lång tid tar det för dig att komma?”",
    "opts": [
-    "Está en forma.",
-    "Está en pique.",
-    "Está en quiniela.",
-    "Está apuntada forma."
+    "¿Cuánto tardas en llegar?",
+    "¿Cuánto tardáis en llegar?",
+    "¿Cuánto solicitas en llegar?",
+    "¿Cuánto tarda en llegar?"
    ],
    "ratt": 0,
-   "why": "Vara i form = estar en forma."
+   "why": "tardar = dröja, ta tid. Rätt form är «tardas» (presens, tú)."
   },
   {
-   "sit": "Det är rivalitet mellan lagen.",
+   "sit": "Säg på spanska: ”Båda skrev under skilsmässan.”",
    "opts": [
-    "Hay mucho pique.",
-    "Hay mucha forma.",
-    "Hay mucho pito.",
-    "Hay mucho senderismo."
+    "Los dos firmaron el divorcio.",
+    "Los dos firmaste el divorcio.",
+    "Los dos opinaron el divorcio.",
+    "Los dos firmó el divorcio."
    ],
    "ratt": 0,
-   "why": "Rivalitet = el pique."
+   "why": "firmar = skriva under. Rätt form är «firmaron» (preteritum, ellos/ellas)."
   },
   {
-   "sit": "Domaren blåste frispark.",
+   "sit": "Säg på spanska: ”I går skrev vi under bolånet.”",
    "opts": [
-    "El árbitro pitó falta.",
-    "El árbitro picó falta.",
-    "El árbitro apuntó falta.",
-    "El árbitro echó falta."
+    "Ayer firmamos la hipoteca.",
+    "Ayer firmas la hipoteca.",
+    "Ayer rellenamos la hipoteca.",
+    "Ayer firma la hipoteca."
    ],
    "ratt": 0,
-   "why": "Blåsa = pitar."
+   "why": "firmar = skriva under. Rätt form är «firmamos» (presens (nosotros) eller preteritum (nosotros))."
   },
   {
-   "sit": "Pappa fyller i tipsraden.",
+   "sit": "Säg på spanska: ”Jag påbörjade ärendet i januari.”",
    "opts": [
-    "Echa la quiniela.",
-    "Echa el pique.",
-    "Echa la forma.",
-    "Echa el senderismo."
+    "Empecé el trámite en enero.",
+    "Empecé el trámites en enero.",
+    "Empecé el partido en enero.",
+    "Empecé el tornillo en enero."
    ],
    "ratt": 0,
-   "why": "Tipset = la quiniela."
+   "why": "el trámite = ärende, formalitet. Rätt form är «trámite» (singular)."
   },
   {
-   "sit": "Ni går en lång tur i bergen.",
+   "sit": "Säg på spanska: ”Bussen kommer att dröja länge.”",
    "opts": [
-    "Hacemos senderismo.",
-    "Hacemos quiniela.",
-    "Hacemos pique.",
-    "Hacemos un pito."
+    "El autobús va a tardar mucho.",
+    "El autobús va a tarda mucho.",
+    "El autobús va a firmar mucho.",
+    "El autobús va a tardando mucho."
    ],
    "ratt": 0,
-   "why": "Vandra = hacer senderismo."
+   "why": "tardar = dröja, ta tid. Rätt form är «tardar» (infinitiv)."
   },
   {
-   "sit": "Kompisen föreslår tapas och du hänger på.",
+   "sit": "Säg på spanska: ”Man måste fylla i den här blanketten.”",
    "opts": [
-    "¡Me apunto!",
-    "¡Me pito!",
-    "¡Me pico!",
-    "¡Me formo!"
+    "Hay que rellenar este formulario.",
+    "Hay que rellenando este formulario.",
+    "Hay que aprobar este formulario.",
+    "Hay que rellena este formulario."
    ],
    "ratt": 0,
-   "why": "Hänga på = apuntarse."
+   "why": "rellenar = fylla i. Rätt form är «rellenar» (infinitiv)."
   },
   {
-   "sit": "Allteftersom veckorna går blir du bättre.",
+   "sit": "Säg på spanska: ”Fyll i bladet med ditt namn.”",
    "opts": [
-    "Conforme pasan las semanas, mejoro.",
-    "Aunque sea pasan las semanas, mejoro.",
-    "Eso sí pasan las semanas, mejoro.",
-    "Conforme pasen las semanas, mejoro (vana)."
+    "Rellena la hoja con tu nombre.",
+    "Rellenan la hoja con tu nombre.",
+    "Estira la hoja con tu nombre.",
+    "Rellenamos la hoja con tu nombre."
    ],
    "ratt": 0,
-   "why": "Conforme = allteftersom."
+   "why": "rellenar = fylla i. Rätt form är «rellena» (presens, él/ella)."
   },
   {
-   "sit": "Kom, om så bara en stund.",
+   "sit": "Säg på spanska: ”Det är ett väldigt enkelt ärende.”",
    "opts": [
-    "Ven, aunque sea un rato.",
-    "Ven, conforme un rato.",
-    "Ven, eso sí un rato.",
-    "Ven, aunque es un rato."
+    "Es un trámite muy sencillo.",
+    "Es un trámites muy sencillo.",
+    "Es un tornillo muy sencillo.",
+    "Es un partido muy sencillo."
    ],
    "ratt": 0,
-   "why": "Aunque sea."
+   "why": "el trámite = ärende, formalitet. Rätt form är «trámite» (singular)."
   },
   {
-   "sit": "Det är långt; fast vackert.",
+   "sit": "Säg på spanska: ”I kylen ligger två utgångna ostar.”",
    "opts": [
-    "Está lejos; eso sí, es precioso.",
-    "Está lejos; conforme, es precioso.",
-    "Está lejos; aunque sea, es precioso.",
-    "Está lejos; eso no sí, es precioso."
+    "En la nevera hay dos quesos caducados.",
+    "En la nevera hay dos quesos caducado.",
+    "En la nevera hay dos quesos torpes.",
+    "En la nevera hay dos quesos caducada."
    ],
    "ratt": 0,
-   "why": "Eso sí."
+   "why": "caducado = utgången (för gammal). Rätt form är «caducados» (plural)."
   }
  ]
 }

@@ -1,966 +1,1235 @@
 {
  "vecka_start": "2027-04-12",
- "tema": "Familj och svärfamilj",
+ "tema": "Familj och hem",
  "ord": [
   {
    "dag": 1,
-   "es": "los suegros",
-   "sv": "svärföräldrarna",
+   "es": "crecer",
+   "sv": "växa (upp)",
    "ton": "Neutral",
-   "reg": "El suegro, la suegra; 'la familia política' = ingifta släktingar.",
-   "anv": "Svärföräldrarna (även om man inte är gift kallas partnerns föräldrar ofta så). 'La familia política' = den ingifta familjen. Klassiskt skämtämne.",
-   "uttal": "[ˈsweɣɾos] · SUE-gros",
-   "bojning": "Substantiv: el suegro, la suegra, los suegros (båda).",
-   "ex": "Este domingo comemos en casa de mis ___.",
-   "svar": "suegros",
-   "exSv": "På söndag äter vi hos mina svärföräldrar.",
+   "reg": "",
+   "anv": "Om barn, växter och städer. Crecí en Suecia = jag växte upp i Sverige.",
+   "uttal": "[kɾeˈθeɾ] · cre-CER (z och mjukt c som engelskt th)",
+   "bojning": "Presens: crezco, creces, crece, crecemos, crecéis, crecen. Preteritum: crecí, creciste, creció, crecimos, crecisteis, crecieron. Particip: crecido. Konjunktiv: que crezca.",
+   "ex": "___ en un pueblo pequeño.",
+   "svar": "Crecí",
+   "exSv": "Jag växte upp i en liten by.",
+   "x": [
+    "Reservé",
+    "Colgué"
+   ],
    "acc": [
-    "suegros",
-    "los suegros"
+    "crecí"
    ],
    "prov": [
     {
-     "sit": "Ni äter hos svärföräldrarna.",
+     "sit": "Säg på spanska: ”Jag växer inte mer nu.”",
      "opts": [
-      "Comemos en casa de mis suegros.",
-      "Comemos en casa de mis suegras (båda).",
-      "Comemos a casa de mis suegros."
+      "Yo ya no crezco más.",
+      "Yo ya no creces más.",
+      "Yo ya no apago más."
      ],
      "ratt": 0,
-     "why": "Los suegros = båda; en casa de."
+     "why": "crecer = växa (upp). Rätt form är «crezco» (presens, yo)."
     },
     {
-     "sit": "Din svärmor är trevlig.",
+     "sit": "Säg på spanska: ”Växterna behöver ljus för att växa.”",
      "opts": [
-      "Mi suegra es majísima.",
-      "Mi suegra está majísima.",
-      "Mi suegro es majísima."
+      "Las plantas necesitan luz para crecer.",
+      "Las plantas necesitan luz para crece.",
+      "Las plantas necesitan luz para borrar."
      ],
      "ratt": 0,
-     "why": "Majo (vecka 5)."
+     "why": "crecer = växa (upp). Rätt form är «crecer» (infinitiv)."
     },
     {
-     "sit": "Den ingifta familjen.",
+     "sit": "Säg på spanska: ”Mina föräldrar växte upp utan internet.”",
      "opts": [
-      "La familia política es enorme.",
-      "La familia política son enorme.",
-      "El familia política es enorme."
+      "Mis padres crecieron sin internet.",
+      "Mis padres crecimos sin internet.",
+      "Mis padres borraron sin internet."
      ],
      "ratt": 0,
-     "why": "Singular."
+     "why": "crecer = växa (upp). Rätt form är «crecieron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "Svärmor skickar hem mat.",
+     "sit": "Säg på spanska: ”Vad din brorson har vuxit!”",
      "opts": [
-      "Mi suegra siempre me da tápers.",
-      "Mi suegra siempre me da táperes.",
-      "Mi suegra siempre me dé tápers."
+      "¡Cómo ha crecido tu sobrino!",
+      "¡Cómo ha crecer tu sobrino!",
+      "¡Cómo ha frenado tu sobrino!"
      ],
      "ratt": 0,
-     "why": "Táper (vecka 4)."
+     "why": "crecer = växa (upp). Rätt form är «crecido» (particip)."
     },
     {
-     "sit": "Svärmor pratar som om du vore hennes son.",
+     "sit": "Säg på spanska: ”Staden växer.”",
      "opts": [
-      "Me habla como si fuera su hijo.",
-      "Me habla como si soy su hijo.",
-      "Me habla como si sea su hijo."
+      "La ciudad está creciendo.",
+      "La ciudad está crecido.",
+      "La ciudad está descansando."
      ],
      "ratt": 0,
-     "why": "Como si + imperfekt subjunktiv."
+     "why": "crecer = växa (upp). Rätt form är «creciendo» (gerundium)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mis ___ viven en Toledo.",
-     "svar": "suegros",
-     "exSv": "Mina svärföräldrar bor i Toledo."
+     "ex": "¡Cómo ha ___ tu sobrino!",
+     "svar": "crecido",
+     "exSv": "Vad din brorson har vuxit!",
+     "x": [
+      "frenado",
+      "parecido"
+     ]
     },
     {
-     "ex": "Mi ___ cocina mejor que nadie.",
-     "svar": "suegra",
-     "exSv": "Min svärmor lagar mat bättre än någon annan."
+     "ex": "Los niños ___ muy rápido.",
+     "svar": "crecen",
+     "exSv": "Barnen växer jättefort.",
+     "x": [
+      "cuelgan",
+      "duelen"
+     ]
     },
     {
-     "ex": "Pasamos la Navidad con mis ___.",
-     "svar": "suegros",
-     "exSv": "Vi firar jul med mina svärföräldrar."
+     "ex": "¿Dónde ___?",
+     "svar": "creciste",
+     "exSv": "Var växte du upp?",
+     "x": [
+      "refrescaste",
+      "descansaste"
+     ]
     },
     {
-     "ex": "Mi ___ me regala siempre colonia.",
-     "svar": "suegro",
-     "exSv": "Min svärfar ger mig alltid parfym."
+     "ex": "Mi pelo ___ despacio.",
+     "svar": "crece",
+     "exSv": "Mitt hår växer långsamt.",
+     "x": [
+      "factura",
+      "aterriza"
+     ]
     },
     {
-     "ex": "Me llevo muy bien con mis ___.",
-     "svar": "suegros",
-     "exSv": "Jag kommer väldigt bra överens med mina svärföräldrar."
+     "ex": "Las plantas necesitan luz para ___.",
+     "svar": "crecer",
+     "exSv": "Växterna behöver ljus för att växa.",
+     "x": [
+      "borrar",
+      "enchufar"
+     ]
     },
     {
-     "ex": "Mis ___ viven en Lima.",
-     "svar": "suegros",
-     "exSv": "Mina svärföräldrar bor i Lima."
+     "ex": "La ciudad está ___.",
+     "svar": "creciendo",
+     "exSv": "Staden växer.",
+     "x": [
+      "descansando",
+      "tosiendo"
+     ]
     },
     {
-     "ex": "Conocer a los ___ da nervios.",
-     "svar": "suegros",
-     "exSv": "Att träffa svärföräldrarna gör en nervös."
+     "ex": "Mis padres ___ sin internet.",
+     "svar": "crecieron",
+     "exSv": "Mina föräldrar växte upp utan internet.",
+     "x": [
+      "borraron",
+      "convivieron"
+     ]
     },
     {
-     "ex": "Mi ___ dice que como poco.",
-     "svar": "suegra",
-     "exSv": "Min svärmor säger att jag äter för lite."
+     "ex": "Yo ya no ___ más.",
+     "svar": "crezco",
+     "exSv": "Jag växer inte mer nu.",
+     "x": [
+      "apago",
+      "entrego"
+     ]
     },
     {
-     "ex": "Los ___ vienen a cenar el sábado.",
-     "svar": "suegros",
-     "exSv": "Svärföräldrarna kommer på middag på lördag."
+     "ex": "Cuando ___, lo entenderás.",
+     "svar": "crezcas",
+     "exSv": "När du blir stor kommer du att förstå.",
+     "x": [
+      "refresques",
+      "cuelgues"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "el cuñado",
-   "sv": "svåger; besserwisser (skämt)",
-   "ton": "Neutral / ironisk",
-   "reg": "I Spanien har 'cuñado' fått betydelsen besserwisser; 'cuñadismo'.",
-   "anv": "Svåger. I Spanien har ordet också blivit ett skämt om typen som vet allt bäst vid julbordet: 'no seas cuñado', 'eso es puro cuñadismo'.",
-   "uttal": "[kuˈɲaðo] · ku-NJA-do",
-   "bojning": "Substantiv: el cuñado, la cuñada, los cuñados. Cuñadismo, maskulinum.",
-   "ex": "Mi ___ siempre sabe más que nadie de todo.",
-   "svar": "cuñado",
-   "exSv": "Min svåger vet alltid mer än alla om allt.",
+   "es": "el sobrino",
+   "sv": "brorson, systerson",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "El sobrino = brorson eller systerson, la sobrina = brorsdotter eller systerdotter. Los sobrinos = syskonbarnen.",
+   "uttal": "[el soˈβɾino] · el so-BRI-no",
+   "bojning": "Substantiv, maskulinum: el sobrino, los sobrinos.",
+   "ex": "Mi ___ tiene cuatro años.",
+   "svar": "sobrino",
+   "exSv": "Min systerson är fyra år.",
+   "x": [
+    "equipaje",
+    "horario"
+   ],
    "acc": [
-    "cuñado",
-    "cunado",
-    "el cuñado",
-    "el cunado"
+    "sobrino"
    ],
    "prov": [
     {
-     "sit": "Din svåger vet allt bäst.",
+     "sit": "Säg på spanska: ”Min systerson och jag spelar fotboll.”",
      "opts": [
-      "Mi cuñado siempre lo sabe todo.",
-      "Mi cuñado siempre sabe lo todo.",
-      "Mi cuñada siempre lo sabe todo (om honom)."
+      "Mi sobrino y yo jugamos al fútbol.",
+      "Mi sobrinos y yo jugamos al fútbol.",
+      "Mi equipaje y yo jugamos al fútbol."
      ],
      "ratt": 0,
-     "why": "Lo sabe todo."
+     "why": "el sobrino = brorson, systerson. Rätt form är «sobrino» (singular)."
     },
     {
-     "sit": "Var inte en besserwisser.",
+     "sit": "Säg på spanska: ”Det är min systersons födelsedag.”",
      "opts": [
-      "No seas cuñado.",
-      "No eres cuñado.",
-      "No estés cuñado."
+      "Es el cumpleaños de mi sobrino.",
+      "Es el cumpleaños de mi sobrinos.",
+      "Es el cumpleaños de mi horario."
      ],
      "ratt": 0,
-     "why": "Negativ imperativ: no seas."
+     "why": "el sobrino = brorson, systerson. Rätt form är «sobrino» (singular)."
     },
     {
-     "sit": "Det där är typisk besserwisser-attityd.",
+     "sit": "Säg på spanska: ”Jag ska passa min systerson.”",
      "opts": [
-      "Eso es puro cuñadismo.",
-      "Eso es pura cuñadismo.",
-      "Eso está puro cuñadismo."
+      "Voy a cuidar a mi sobrino.",
+      "Voy a cuidar a mi sobrinos.",
+      "Voy a cuidar a mi billete."
      ],
      "ratt": 0,
-     "why": "Puro + maskulinum."
+     "why": "el sobrino = brorson, systerson. Rätt form är «sobrino» (singular)."
     },
     {
-     "sit": "Din svägerska.",
+     "sit": "Säg på spanska: ”Min systerson kan redan läsa.”",
      "opts": [
-      "Mi cuñada vive en Sevilla.",
-      "Mi cuñado vive en Sevilla (om henne).",
-      "Mi cuñada vive a Sevilla."
+      "Mi sobrino ya sabe leer.",
+      "Mi sobrinos ya sabe leer.",
+      "Mi atasco ya sabe leer."
      ],
      "ratt": 0,
-     "why": "Kongruens; vivir en."
+     "why": "el sobrino = brorson, systerson. Rätt form är «sobrino» (singular)."
     },
     {
-     "sit": "Svågern går som botgörare.",
+     "sit": "Säg på spanska: ”Jag köper presenter till mina syskonbarn.”",
      "opts": [
-      "Mi cuñado sale de nazareno.",
-      "Mi cuñado sale como nazareno de.",
-      "Mi cuñado sale de nazarena."
+      "Compro regalos para mis sobrinos.",
+      "Compro regalos para mis sobrino.",
+      "Compro regalos para mis atascos."
      ],
      "ratt": 0,
-     "why": "Nazareno (vecka 15)."
+     "why": "el sobrino = brorson, systerson. Rätt form är «sobrinos» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "No te pongas en plan ___, que no sabes de economía.",
-     "svar": "cuñado",
-     "exSv": "Spela inte besserwisser, du kan inget om ekonomi."
+     "ex": "Tengo tres ___.",
+     "svar": "sobrinos",
+     "exSv": "Jag har tre syskonbarn.",
+     "x": [
+      "equipajes",
+      "atascos"
+     ]
     },
     {
-     "ex": "Mi ___ está casada con mi hermano.",
-     "svar": "cuñada",
-     "exSv": "Min svägerska är gift med min bror."
+     "ex": "Voy a cuidar a mi ___.",
+     "svar": "sobrino",
+     "exSv": "Jag ska passa min systerson.",
+     "x": [
+      "billete",
+      "equipaje"
+     ]
     },
     {
-     "ex": "Mi ___ es fontanero y nos arregló el baño.",
-     "svar": "cuñado",
-     "exSv": "Min svåger är rörmokare och fixade vårt badrum."
+     "ex": "Mi ___ ya sabe leer.",
+     "svar": "sobrino",
+     "exSv": "Min systerson kan redan läsa.",
+     "x": [
+      "atasco",
+      "billete"
+     ]
     },
     {
-     "ex": "En las cenas de Navidad siempre hay un ___ que lo sabe todo.",
-     "svar": "cuñado",
-     "exSv": "På julmiddagar finns det alltid en besserwisser som vet allt."
+     "ex": "¿Cómo se llama tu ___?",
+     "svar": "sobrino",
+     "exSv": "Vad heter din systerson?",
+     "x": [
+      "billete",
+      "horario"
+     ]
     },
     {
-     "ex": "Mis ___ vienen a pasar el verano.",
-     "svar": "cuñados",
-     "exSv": "Mina svågrar kommer och tillbringar sommaren här."
+     "ex": "Compro regalos para mis ___.",
+     "svar": "sobrinos",
+     "exSv": "Jag köper presenter till mina syskonbarn.",
+     "x": [
+      "atascos",
+      "equipajes"
+     ]
     },
     {
-     "ex": "¡No seas ___! Tú no sabes de medicina.",
-     "svar": "cuñado",
-     "exSv": "Spela inte besserwisser! Du kan inget om medicin."
+     "ex": "Es el cumpleaños de mi ___.",
+     "svar": "sobrino",
+     "exSv": "Det är min systersons födelsedag.",
+     "x": [
+      "horario",
+      "atasco"
+     ]
     },
     {
-     "ex": "Mi ___ y yo vamos juntas de compras.",
-     "svar": "cuñada",
-     "exSv": "Min svägerska och jag går och shoppar tillsammans."
+     "ex": "Mi ___ y yo jugamos al fútbol.",
+     "svar": "sobrino",
+     "exSv": "Min systerson och jag spelar fotboll.",
+     "x": [
+      "equipaje",
+      "horario"
+     ]
     },
     {
-     "ex": "Tu ___ es muy majo.",
-     "svar": "cuñado",
-     "exSv": "Din svåger är väldigt trevlig."
+     "ex": "Tus ___ son muy graciosos.",
+     "svar": "sobrinos",
+     "exSv": "Dina syskonbarn är väldigt roliga.",
+     "x": [
+      "atascos",
+      "equipajes"
+     ]
     },
     {
-     "ex": "Ese comentario es muy de ___.",
-     "svar": "cuñado",
-     "exSv": "Den kommentaren är typisk besserwisser."
+     "ex": "El ___ de Ana vive en Sevilla.",
+     "svar": "sobrino",
+     "exSv": "Anas systerson bor i Sevilla.",
+     "x": [
+      "horario",
+      "atasco"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "llevarse bien con alguien",
-   "sv": "komma bra överens med någon",
-   "ton": "Positiv",
-   "reg": "Motsats: 'llevarse mal'; 'llevarse fatal'.",
-   "anv": "Att ha en bra relation till någon: 'me llevo muy bien con mi suegro'. Motsats: 'llevarse mal/fatal'. Alltid reflexivt.",
-   "uttal": "[ʎeˈβaɾse ˈβjen] · je-BAR-se BJEN",
-   "bojning": "Regelbundet reflexivt: me llevo, te llevas, se lleva, nos llevamos, os lleváis; me llevé; me llevaba.",
-   "ex": "Me ___ genial con tu hermano.",
-   "svar": "llevo",
-   "exSv": "Jag kommer jättebra överens med din bror.",
+   "es": "parecerse",
+   "sv": "likna",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Parecerse a alguien = likna någon. Obs att det alltid behövs ett a: me parezco a mi madre.",
+   "uttal": "[paɾeˈθeɾse] · pa-re-CER-se (z och mjukt c som engelskt th)",
+   "bojning": "Presens: me parezco, te pareces, se parece, nos parecemos, os parecéis, se parecen. Preteritum: me parecí, te pareciste, se pareció, nos parecimos, os parecisteis, se parecieron. Particip: parecido. Konjunktiv: que me parezca.",
+   "ex": "___ a mi padre.",
+   "svar": "Me parezco",
+   "exSv": "Jag liknar min pappa.",
+   "x": [
+    "Me nublo",
+    "Me mareo"
+   ],
    "acc": [
-    "llevo",
-    "llevarse bien con alguien"
+    "me parezco"
    ],
    "prov": [
     {
-     "sit": "Du kommer bra överens med svärfar.",
+     "sit": "Säg på spanska: ”Barnet kommer att likna sin mamma.”",
      "opts": [
-      "Me llevo muy bien con mi suegro.",
-      "Llevo muy bien con mi suegro.",
-      "Me llevo muy bueno con mi suegro."
+      "El niño va a parecerse a su madre.",
+      "El niño va a me parezco a su madre.",
+      "El niño va a mudarse a su madre."
      ],
      "ratt": 0,
-     "why": "Reflexivt; bien."
+     "why": "parecerse = likna. Rätt form är «parecerse» (infinitiv)."
     },
     {
-     "sit": "De kommer dåligt överens.",
+     "sit": "Säg på spanska: ”Tvillingarna är väldigt lika varandra.”",
      "opts": [
-      "Se llevan fatal.",
-      "Llevan fatal.",
-      "Se lleva fatal (de två)."
+      "Los gemelos se parecen mucho.",
+      "Los gemelos me parezco mucho.",
+      "Los gemelos se marean mucho."
      ],
      "ratt": 0,
-     "why": "Reflexivt plural."
+     "why": "parecerse = likna. Rätt form är «se parecen» (presens, ellos/ellas)."
     },
     {
-     "sit": "Ni kom alltid bra överens.",
+     "sit": "Säg på spanska: ”Jag liknar min pappa.”",
      "opts": [
-      "Siempre nos hemos llevado bien.",
-      "Siempre hemos llevado bien.",
-      "Siempre nos hemos llevados bien."
+      "Me parezco a mi padre.",
+      "Nos parecemos a mi padre.",
+      "Me nublo a mi padre."
      ],
      "ratt": 0,
-     "why": "Particip oböjligt."
+     "why": "parecerse = likna. Rätt form är «me parezco» (presens, yo)."
     },
     {
-     "sit": "Förutom svågern kommer du överens med alla.",
+     "sit": "Säg på spanska: ”Det här huset liknar vårt.”",
      "opts": [
-      "Aparte de mi cuñado, me llevo bien con todos.",
-      "Aparte mi cuñado, me llevo bien con todos.",
-      "Aparte de mi cuñado, llevo bien con todos."
+      "Esta casa se parece a la nuestra.",
+      "Esta casa me parezco a la nuestra.",
+      "Esta casa se muda a la nuestra."
      ],
      "ratt": 0,
-     "why": "Aparte de."
+     "why": "parecerse = likna. Rätt form är «se parece» (presens, él/ella)."
     },
     {
-     "sit": "Du hoppas att de kommer överens.",
+     "sit": "Säg på spanska: ”Min syster och jag liknar inte varandra.”",
      "opts": [
-      "Espero que se lleven bien.",
-      "Espero que se llevan bien.",
-      "Espero que lleven bien."
+      "Mi hermana y yo no nos parecemos.",
+      "Mi hermana y yo no se parece.",
+      "Mi hermana y yo no nos mudamos."
      ],
      "ratt": 0,
-     "why": "Esperar que + subjunktiv."
+     "why": "parecerse = likna. Rätt form är «nos parecemos» (presens, nosotros)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Te ___ bien con tus suegros?",
-     "svar": "llevas",
-     "exSv": "Kommer du bra överens med dina svärföräldrar?"
+     "ex": "¿A quién ___?",
+     "svar": "te pareces",
+     "exSv": "Vem är du lik?",
+     "x": [
+      "te nublas",
+      "te pierdes"
+     ]
     },
     {
-     "ex": "Mis hermanos se llevan fatal, pero yo me llevo ___ con los dos.",
-     "svar": "bien",
-     "exSv": "Mina syskon kommer inte alls överens, men jag kommer bra överens med båda."
+     "ex": "Mi hermana y yo no ___.",
+     "svar": "nos parecemos",
+     "exSv": "Min syster och jag liknar inte varandra.",
+     "x": [
+      "nos mudamos",
+      "nos nublamos"
+     ]
     },
     {
-     "ex": "Me ___ bien con todos mis compañeros.",
-     "svar": "llevo",
-     "exSv": "Jag kommer bra överens med alla mina kollegor."
+     "ex": "El bebé ___ a ti.",
+     "svar": "se parece",
+     "exSv": "Bebisen liknar dig.",
+     "x": [
+      "se nubla",
+      "se moja"
+     ]
     },
     {
-     "ex": "Mi madre y mi novia se ___ muy bien.",
-     "svar": "llevan",
-     "exSv": "Min mamma och min flickvän kommer väldigt bra överens."
+     "ex": "Los gemelos ___ mucho.",
+     "svar": "se parecen",
+     "exSv": "Tvillingarna är väldigt lika varandra.",
+     "x": [
+      "se marean",
+      "se mudan"
+     ]
     },
     {
-     "ex": "De pequeños nos ___ fatal, pero ahora somos amigos.",
-     "svar": "llevábamos",
-     "exSv": "Som små kom vi inte alls överens, men nu är vi vänner."
+     "ex": "De pequeño ___ a mi abuelo.",
+     "svar": "me parecía",
+     "exSv": "Som liten liknade jag min morfar.",
+     "x": [
+      "me nublaba",
+      "me encargaba"
+     ]
     },
     {
-     "ex": "Es importante ___ bien con los vecinos.",
-     "svar": "llevarse",
-     "exSv": "Det är viktigt att komma bra överens med grannarna."
+     "ex": "El niño va a ___ a su madre.",
+     "svar": "parecerse",
+     "exSv": "Barnet kommer att likna sin mamma.",
+     "x": [
+      "mudarse",
+      "marearse"
+     ]
     },
     {
-     "ex": "¿Os lleváis ___ con vuestros suegros?",
-     "svar": "bien",
-     "exSv": "Kommer ni bra överens med era svärföräldrar?"
+     "ex": "Siempre se han ___.",
+     "svar": "parecido",
+     "exSv": "De har alltid liknat varandra.",
+     "x": [
+      "nevado",
+      "apagado"
+     ]
     },
     {
-     "ex": "El perro y el gato se ___ genial.",
-     "svar": "llevan",
-     "exSv": "Hunden och katten kommer jättebra överens."
+     "ex": "Esta casa ___ a la nuestra.",
+     "svar": "se parece",
+     "exSv": "Det här huset liknar vårt.",
+     "x": [
+      "se muda",
+      "se nubla"
+     ]
     },
     {
-     "ex": "Me ___ bien con él desde el primer día.",
-     "svar": "llevé",
-     "exSv": "Jag kom bra överens med honom från första dagen."
+     "ex": "No quiero ___ a él.",
+     "svar": "parecerme",
+     "exSv": "Jag vill inte likna honom.",
+     "x": [
+      "mudarme",
+      "perderme"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "parecerse a alguien",
-   "sv": "likna någon",
-   "ton": "Neutral",
-   "reg": "'Se parece a su madre' = hon liknar sin mamma.",
-   "anv": "Att vara lik någon till utseende eller sätt: 'te pareces a tu padre'. Utan 'se' betyder parecer 'verka'.",
-   "uttal": "[paɾeˈθeɾse] · pa-re-THER-se",
-   "bojning": "c→zc i första person: me parezco, te pareces, se parece; me parecí; que me parezca.",
-   "ex": "Cada día te ___ más a tu madre.",
-   "svar": "pareces",
-   "exSv": "För varje dag liknar du din mamma mer.",
+   "es": "mimado",
+   "sv": "bortskämd",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Om barn, husdjur och vuxna som är vana att få som de vill. Verbet mimar kan också vara positivt: skämma bort med kärlek.",
+   "uttal": "[miˈmaðo] · mi-MA-do",
+   "bojning": "Adjektiv: mimado, mimada, mimados, mimadas.",
+   "ex": "Mi primo es un niño ___.",
+   "svar": "mimado",
+   "exSv": "Min kusin är ett bortskämt barn.",
+   "x": [
+    "resfriado",
+    "acogedor"
+   ],
    "acc": [
-    "pareces",
-    "parecerse a alguien"
+    "mimado"
    ],
    "prov": [
     {
-     "sit": "Du liknar din pappa.",
+     "sit": "Säg på spanska: ”Tvillingflickorna var väldigt bortskämda.”",
      "opts": [
-      "Me parezco a mi padre.",
-      "Me parezo a mi padre.",
-      "Parezco a mi padre."
+      "Las gemelas estaban muy mimadas.",
+      "Las gemelas estaban muy mimada.",
+      "Las gemelas estaban muy estrechas."
      ],
      "ratt": 0,
-     "why": "Me parezco, reflexivt."
+     "why": "mimado = bortskämd. Rätt form är «mimadas» (plural)."
     },
     {
-     "sit": "Hon liknar sin mamma.",
+     "sit": "Säg på spanska: ”Pablo beter sig som en bortskämd unge.”",
      "opts": [
-      "Se parece a su madre.",
-      "Parece a su madre.",
-      "Se parece con su madre."
+      "Pablo se porta como un crío mimado.",
+      "Pablo se porta como un crío mimados.",
+      "Pablo se porta como un crío estrecho."
      ],
      "ratt": 0,
-     "why": "Parecerse a."
+     "why": "mimado = bortskämd. Rätt form är «mimado» (singular)."
     },
     {
-     "sit": "Syskonen liknar varandra.",
+     "sit": "Säg på spanska: ”Deras dotter är ganska bortskämd.”",
      "opts": [
-      "Los hermanos se parecen mucho.",
-      "Los hermanos parecen mucho.",
-      "Los hermanos se parece mucho."
+      "Su hija es bastante mimada.",
+      "Su hija es bastante mimados.",
+      "Su hija es bastante inalámbrica."
      ],
      "ratt": 0,
-     "why": "Reflexivt plural."
+     "why": "mimado = bortskämd. Rätt form är «mimada» (singular)."
     },
     {
-     "sit": "Han verkar trött (annan betydelse).",
+     "sit": "Säg på spanska: ”Barnbarnen är bortskämda.”",
      "opts": [
-      "Parece cansado.",
-      "Se parece cansado.",
-      "Parece a cansado."
+      "Los nietos están mimados.",
+      "Los nietos están mimada.",
+      "Los nietos están soleados."
      ],
      "ratt": 0,
-     "why": "Parecer utan se = verka."
+     "why": "mimado = bortskämd. Rätt form är «mimados» (plural)."
     },
     {
-     "sit": "Du hoppas att barnet liknar henne.",
+     "sit": "Säg på spanska: ”Den yngste är alltid mest bortskämd.”",
      "opts": [
-      "Ojalá se parezca a ti.",
-      "Ojalá se parece a ti.",
-      "Ojalá parezca a ti."
+      "El pequeño siempre es el más mimado.",
+      "El pequeño siempre es el más mimadas.",
+      "El pequeño siempre es el más inalámbrico."
      ],
      "ratt": 0,
-     "why": "Ojalá + subjunktiv."
+     "why": "mimado = bortskämd. Rätt form är «mimado» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Te ___ mucho a tu padre.",
-     "svar": "pareces",
-     "exSv": "Du är väldigt lik din pappa."
+     "ex": "La gata está muy ___.",
+     "svar": "mimada",
+     "exSv": "Katten är väldigt bortskämd.",
+     "x": [
+      "resfriada",
+      "acogedora"
+     ]
     },
     {
-     "ex": "Las dos hermanas no se ___ en nada.",
-     "svar": "parecen",
-     "exSv": "De två systrarna är inte alls lika."
+     "ex": "Los nietos están ___.",
+     "svar": "mimados",
+     "exSv": "Barnbarnen är bortskämda.",
+     "x": [
+      "soleados",
+      "estrechos"
+     ]
     },
     {
-     "ex": "Mi hijo se ___ a mi padre.",
-     "svar": "parece",
-     "exSv": "Min son är lik min pappa."
+     "ex": "Su hija es bastante ___.",
+     "svar": "mimada",
+     "exSv": "Deras dotter är ganska bortskämd.",
+     "x": [
+      "inalámbrica",
+      "estrecha"
+     ]
     },
     {
-     "ex": "Las gemelas se ___ muchísimo.",
-     "svar": "parecen",
-     "exSv": "Tvillingarna är jättelika."
+     "ex": "El perro de mi tía está ___.",
+     "svar": "mimado",
+     "exSv": "Min mosters hund är bortskämd.",
+     "x": [
+      "acogedor",
+      "inalámbrico"
+     ]
     },
     {
-     "ex": "No me ___ nada a mi hermano.",
-     "svar": "parezco",
-     "exSv": "Jag är inte alls lik min bror."
+     "ex": "No soporto a los niños ___.",
+     "svar": "mimados",
+     "exSv": "Jag står inte ut med bortskämda barn.",
+     "x": [
+      "soleados",
+      "acogedores"
+     ]
     },
     {
-     "ex": "Te ___ a un actor famoso.",
-     "svar": "pareces",
-     "exSv": "Du är lik en känd skådespelare."
+     "ex": "El pequeño siempre es el más ___.",
+     "svar": "mimado",
+     "exSv": "Den yngste är alltid mest bortskämd.",
+     "x": [
+      "inalámbrico",
+      "estrecho"
+     ]
     },
     {
-     "ex": "Cada día se ___ más a su madre.",
-     "svar": "parece",
-     "exSv": "För varje dag blir hon mer lik sin mamma."
+     "ex": "Las gemelas estaban muy ___.",
+     "svar": "mimadas",
+     "exSv": "Tvillingflickorna var väldigt bortskämda.",
+     "x": [
+      "estrechas",
+      "acogedoras"
+     ]
     },
     {
-     "ex": "¿A quién te ___, a tu padre o a tu madre?",
-     "svar": "pareces",
-     "exSv": "Vem är du lik, din pappa eller din mamma?"
+     "ex": "Pablo se porta como un crío ___.",
+     "svar": "mimado",
+     "exSv": "Pablo beter sig som en bortskämd unge.",
+     "x": [
+      "estrecho",
+      "inalámbrico"
+     ]
     },
     {
-     "ex": "De pequeño me ___ mucho a mi abuelo.",
-     "svar": "parecía",
-     "exSv": "Som liten var jag väldigt lik min farfar."
+     "ex": "Ana fue una niña ___.",
+     "svar": "mimada",
+     "exSv": "Ana var ett bortskämt barn.",
+     "x": [
+      "inalámbrica",
+      "acogedora"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "malcriar",
-   "sv": "skämma bort (barn)",
-   "ton": "Negativ",
-   "reg": "'Un niño malcriado'. Starkare än mimar.",
-   "anv": "Att uppfostra dåligt genom att ge efter för allt: 'los abuelos lo malcrían'. Mer negativt än mimar (vecka 1), som är ömt.",
-   "uttal": "[malkɾiˈaɾ] · mal-kri-AR",
-   "bojning": "Betonat í: malcrío, malcrías, malcría, malcriamos, malcriáis, malcrían; malcrié; que malcríe; malcriado.",
-   "ex": "Los abuelos lo ___ todo el día.",
-   "svar": "malcrían",
-   "exSv": "Morföräldrarna skämmer bort honom hela dagen.",
+   "es": "mudarse",
+   "sv": "flytta (bostad)",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att byta bostad. En flytt är una mudanza.",
+   "uttal": "[muˈðaɾse] · mu-DAR-se",
+   "bojning": "Presens: me mudo, te mudas, se muda, nos mudamos, os mudáis, se mudan. Preteritum: me mudé, te mudaste, se mudó, nos mudamos, os mudasteis, se mudaron. Particip: mudado. Konjunktiv: que me mude.",
+   "ex": "Quiero ___ a Madrid.",
+   "svar": "mudarme",
+   "exSv": "Jag vill flytta till Madrid.",
+   "x": [
+    "marearme",
+    "nublarme"
+   ],
    "acc": [
-    "malcrían",
-    "malcrian",
-    "malcriar"
+    "mudarme"
    ],
    "prov": [
     {
-     "sit": "Farföräldrarna skämmer bort barnet.",
+     "sit": "Säg på spanska: ”De håller på att flytta i dag.”",
      "opts": [
-      "Los abuelos lo malcrían.",
-      "Los abuelos lo malcrian.",
-      "Los abuelos le malcrían a él lo."
+      "Se están mudando hoy.",
+      "Se están mudarse hoy.",
+      "Se están pareciendo hoy."
      ],
      "ratt": 0,
-     "why": "Accent: malcrían."
+     "why": "mudarse = flytta (bostad). Rätt form är «mudando» (gerundium)."
     },
     {
-     "sit": "Han är bortskämd.",
+     "sit": "Säg på spanska: ”Grannarna flyttar i juli.”",
      "opts": [
-      "Es un niño malcriado.",
-      "Es un niño malcriando.",
-      "Está un niño malcriado."
+      "Los vecinos se mudan en julio.",
+      "Los vecinos os mudáis en julio.",
+      "Los vecinos se parecen en julio."
      ],
      "ratt": 0,
-     "why": "Particip."
+     "why": "mudarse = flytta (bostad). Rätt form är «se mudan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Skillnaden mot mimar.",
+     "sit": "Säg på spanska: ”Det är dyrt att flytta.”",
      "opts": [
-      "Mimar es con cariño; malcriar es pasarse.",
-      "Mimar es con cariño; malcriar es pasar.",
-      "Mimar es con cariño; malcriar está pasarse."
+      "Es caro mudarse.",
+      "Es caro me mudo.",
+      "Es caro mojarse."
      ],
      "ratt": 0,
-     "why": "Mimar (vecka 1) är ömt."
+     "why": "mudarse = flytta (bostad). Rätt form är «mudarse» (infinitiv)."
     },
     {
-     "sit": "Du ber henne inte skämma bort honom.",
+     "sit": "Säg på spanska: ”När flyttar du?”",
      "opts": [
-      "No lo malcríes.",
-      "No lo malcrías.",
-      "No lo malcrees."
+      "¿Cuándo te mudas?",
+      "¿Cuándo se mudan?",
+      "¿Cuándo te pierdes?"
      ],
      "ratt": 0,
-     "why": "Negativ imperativ: no malcríes."
+     "why": "mudarse = flytta (bostad). Rätt form är «te mudas» (presens, tú)."
     },
     {
-     "sit": "Ni har skämt bort hunden.",
+     "sit": "Säg på spanska: ”När vi flyttar ska vi ha fest.”",
      "opts": [
-      "Hemos malcriado al perro.",
-      "Hemos malcriados al perro.",
-      "Hemos malcriado el perro a."
+      "Cuando nos mudemos, haremos una fiesta.",
+      "Cuando os mudéis, haremos una fiesta.",
+      "Cuando nos nublemos, haremos una fiesta."
      ],
      "ratt": 0,
-     "why": "Personligt a till djur man är fäst vid."
+     "why": "mudarse = flytta (bostad). Rätt form är «nos mudemos» (konjunktiv, nosotros)."
     }
    ],
    "exempel": [
     {
-     "ex": "Si le das todo lo que pide, lo vas a ___.",
-     "svar": "malcriar",
-     "exSv": "Om du ger honom allt han ber om kommer du att skämma bort honom."
+     "ex": "___ el sábado.",
+     "svar": "Nos mudamos",
+     "exSv": "Vi flyttar på lördag.",
+     "x": [
+      "Nos parecemos",
+      "Nos nublamos"
+     ]
     },
     {
-     "ex": "Es un niño muy ___.",
-     "svar": "malcriado",
-     "exSv": "Han är ett väldigt bortskämt barn."
+     "ex": "¿Cuándo ___?",
+     "svar": "te mudas",
+     "exSv": "När flyttar du?",
+     "x": [
+      "te pierdes",
+      "te pareces"
+     ]
     },
     {
-     "ex": "No ___ al niño con tantos regalos.",
-     "svar": "malcríes",
-     "exSv": "Skäm inte bort pojken med så många presenter."
+     "ex": "Mi hermana se ha ___ otra vez.",
+     "svar": "mudado",
+     "exSv": "Min syster har flyttat igen.",
+     "x": [
+      "enchufado",
+      "reservado"
+     ]
     },
     {
-     "ex": "Mis padres me ___ un poco.",
-     "svar": "malcriaron",
-     "exSv": "Mina föräldrar skämde bort mig lite."
+     "ex": "___ hace dos años.",
+     "svar": "Me mudé",
+     "exSv": "Jag flyttade för två år sedan.",
+     "x": [
+      "Me nublé",
+      "Me parecí"
+     ]
     },
     {
-     "ex": "Ese perro está muy ___.",
-     "svar": "malcriado",
-     "exSv": "Den där hunden är väldigt bortskämd."
+     "ex": "Los vecinos ___ en julio.",
+     "svar": "se mudan",
+     "exSv": "Grannarna flyttar i juli.",
+     "x": [
+      "se parecen",
+      "se nublan"
+     ]
     },
     {
-     "ex": "Los abuelos siempre ___ a los nietos.",
-     "svar": "malcrían",
-     "exSv": "Far- och morföräldrar skämmer alltid bort barnbarnen."
+     "ex": "Es caro ___.",
+     "svar": "mudarse",
+     "exSv": "Det är dyrt att flytta.",
+     "x": [
+      "mojarse",
+      "nublarse"
+     ]
     },
     {
-     "ex": "Si le das todo, lo vas a ___.",
-     "svar": "malcriar",
-     "exSv": "Om du ger honom allt kommer du att skämma bort honom."
+     "ex": "Mi mejor amigo ___ a Málaga.",
+     "svar": "se mudó",
+     "exSv": "Min bästa vän flyttade till Málaga.",
+     "x": [
+      "se pareció",
+      "se mojó"
+     ]
     },
     {
-     "ex": "Es una niña ___ que no comparte nada.",
-     "svar": "malcriada",
-     "exSv": "Hon är en bortskämd flicka som inte delar med sig av något."
+     "ex": "Se están ___ hoy.",
+     "svar": "mudando",
+     "exSv": "De håller på att flytta i dag.",
+     "x": [
+      "pareciendo",
+      "mojando"
+     ]
     },
     {
-     "ex": "No quiero ___ a mis hijos.",
-     "svar": "malcriar",
-     "exSv": "Jag vill inte skämma bort mina barn."
+     "ex": "Cuando ___, haremos una fiesta.",
+     "svar": "nos mudemos",
+     "exSv": "När vi flyttar ska vi ha fest.",
+     "x": [
+      "nos nublemos",
+      "nos parezcamos"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "el benjamín",
-   "sv": "yngsta barnet i familjen",
-   "ton": "Positiv",
-   "reg": "Även 'la benjamina'.",
-   "anv": "Det yngsta barnet eller den yngsta i en grupp: 'soy el benjamín de la familia'. Ofta med lite skämt om att vara bortskämd.",
-   "uttal": "[beŋxaˈmin] · beng-cha-MIN",
-   "bojning": "Substantiv: el benjamín, la benjamina, los benjamines.",
-   "ex": "Como es la ___, todos la miman.",
-   "svar": "benjamina",
-   "exSv": "Eftersom hon är yngst skämmer alla bort henne.",
+   "es": "la infancia",
+   "sv": "barndom",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "De infancia = från barndomen: un amigo de la infancia. Un niño är ett barn.",
+   "uttal": "[la inˈfanθja] · la in-FAN-cia (z och mjukt c som engelskt th)",
+   "bojning": "Substantiv, femininum: la infancia, las infancias.",
+   "ex": "Tuve una ___ feliz.",
+   "svar": "infancia",
+   "exSv": "Jag hade en lycklig barndom.",
+   "x": [
+    "tormenta",
+    "contraseña"
+   ],
    "acc": [
-    "benjamina",
-    "el benjamín",
-    "el benjamin"
+    "infancia"
    ],
    "prov": [
     {
-     "sit": "Du är yngst.",
+     "sit": "Säg på spanska: ”Hennes barndom var svår.”",
      "opts": [
-      "Soy el benjamín de la familia.",
-      "Estoy el benjamín de la familia.",
-      "Soy la benjamín de la familia."
+      "Su infancia fue difícil.",
+      "Su infancias fue difícil.",
+      "Su pantalla fue difícil."
      ],
      "ratt": 0,
-     "why": "Ser; maskulinum om man."
+     "why": "la infancia = barndom. Rätt form är «infancia» (singular)."
     },
     {
-     "sit": "Hon är yngst.",
+     "sit": "Säg på spanska: ”Hon är en barndomsvän.”",
      "opts": [
-      "Es la benjamina.",
-      "Es el benjamín (om henne).",
-      "Es la benjamín."
+      "Es una amiga de la infancia.",
+      "Es una amiga de la infancias.",
+      "Es una amiga de la acera."
      ],
      "ratt": 0,
-     "why": "Femininform benjamina."
+     "why": "la infancia = barndom. Rätt form är «infancia» (singular)."
     },
     {
-     "sit": "Eftersom hon är yngst skäms hon bort.",
+     "sit": "Säg på spanska: ”Jag läste den sagan i min barndom.”",
      "opts": [
-      "Como es la benjamina, todos la miman.",
-      "Como es la benjamina, todos le miman a ella la.",
-      "Como sea la benjamina, todos la miman."
+      "Leía ese cuento en mi infancia.",
+      "Leía ese cuento en mi infancias.",
+      "Leía ese cuento en mi acera."
      ],
      "ratt": 0,
-     "why": "Como (vecka 5) + indikativ."
+     "why": "la infancia = barndom. Rätt form är «infancia» (singular)."
     },
     {
-     "sit": "Yngst i laget.",
+     "sit": "Säg på spanska: ”Berätta något om din barndom.”",
      "opts": [
-      "Es el benjamín del equipo.",
-      "Es el benjamín de la equipo.",
-      "Es benjamín del equipo el."
+      "Cuéntame algo de tu infancia.",
+      "Cuéntame algo de tu infancias.",
+      "Cuéntame algo de tu niebla."
      ],
      "ratt": 0,
-     "why": "El equipo."
+     "why": "la infancia = barndom. Rätt form är «infancia» (singular)."
     },
     {
-     "sit": "Plural.",
+     "sit": "Säg på spanska: ”Jag hade en lycklig barndom.”",
      "opts": [
-      "Los benjamines siempre se salen con la suya.",
-      "Los benjamínes siempre se salen con la suya.",
-      "Los benjamines siempre salen con la suya se."
+      "Tuve una infancia feliz.",
+      "Tuve una infancias feliz.",
+      "Tuve una tormenta feliz."
      ],
      "ratt": 0,
-     "why": "Pluralen saknar accent."
+     "why": "la infancia = barndom. Rätt form är «infancia» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Soy el ___ de cinco hermanos.",
-     "svar": "benjamín",
-     "exSv": "Jag är yngst av fem syskon."
+     "ex": "Es una amiga de la ___.",
+     "svar": "infancia",
+     "exSv": "Hon är en barndomsvän.",
+     "x": [
+      "acera",
+      "herida"
+     ]
     },
     {
-     "ex": "El ___ de la familia siempre se libra de todo.",
-     "svar": "benjamín",
-     "exSv": "Den yngste i familjen kommer alltid undan med allt."
+     "ex": "Pasé mi ___ en el campo.",
+     "svar": "infancia",
+     "exSv": "Jag tillbringade min barndom på landet.",
+     "x": [
+      "contraseña",
+      "herida"
+     ]
     },
     {
-     "ex": "Es el ___ del equipo, solo tiene dieciocho años.",
-     "svar": "benjamín",
-     "exSv": "Han är lagets yngsta, han är bara arton år."
+     "ex": "Este olor me recuerda a mi ___.",
+     "svar": "infancia",
+     "exSv": "Den här doften påminner mig om min barndom.",
+     "x": [
+      "herida",
+      "niebla"
+     ]
     },
     {
-     "ex": "Mi sobrina es la ___ de la familia.",
-     "svar": "benjamina",
-     "exSv": "Min brorsdotter är den yngsta i familjen."
+     "ex": "Cuéntame algo de tu ___.",
+     "svar": "infancia",
+     "exSv": "Berätta något om din barndom.",
+     "x": [
+      "niebla",
+      "tormenta"
+     ]
     },
     {
-     "ex": "Como ___, siempre me han protegido.",
-     "svar": "benjamín",
-     "exSv": "Som den yngste har jag alltid blivit beskyddad."
+     "ex": "No recuerdo mucho de mi ___.",
+     "svar": "infancia",
+     "exSv": "Jag minns inte mycket av min barndom.",
+     "x": [
+      "niebla",
+      "pastilla"
+     ]
     },
     {
-     "ex": "El ___ de la casa se va a estudiar fuera.",
-     "svar": "benjamín",
-     "exSv": "Familjens yngsta flyttar iväg för att studera."
+     "ex": "La ___ pasa muy rápido.",
+     "svar": "infancia",
+     "exSv": "Barndomen går väldigt fort.",
+     "x": [
+      "niebla",
+      "pantalla"
+     ]
     },
     {
-     "ex": "Todos miman al ___.",
-     "svar": "benjamín",
-     "exSv": "Alla skämmer bort den yngste."
+     "ex": "Guardo fotos de la ___.",
+     "svar": "infancia",
+     "exSv": "Jag sparar bilder från barndomen.",
+     "x": [
+      "herida",
+      "pantalla"
+     ]
     },
     {
-     "ex": "Soy la ___ de cuatro hermanas.",
-     "svar": "benjamina",
-     "exSv": "Jag är yngst av fyra systrar."
+     "ex": "Su ___ fue difícil.",
+     "svar": "infancia",
+     "exSv": "Hennes barndom var svår.",
+     "x": [
+      "pantalla",
+      "tormenta"
+     ]
     },
     {
-     "ex": "El ___ de la clase es muy listo.",
-     "svar": "benjamín",
-     "exSv": "Den yngste i klassen är väldigt smart."
+     "ex": "Leía ese cuento en mi ___.",
+     "svar": "infancia",
+     "exSv": "Jag läste den sagan i min barndom.",
+     "x": [
+      "acera",
+      "pastilla"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "la oveja negra",
-   "sv": "det svarta fåret",
-   "ton": "Negativ, skämtsam",
-   "reg": "Samma bild som på svenska.",
-   "anv": "Den i familjen som avviker eller anses ha misslyckats: 'soy la oveja negra de la familia'. Alltid femininum, även om en man.",
-   "uttal": "[oˈβexa ˈneɣɾa] · o-BE-cha NE-gra",
-   "bojning": "Substantiv, femininum: la oveja negra (även om man).",
-   "ex": "Mi primo es la ___ de la familia.",
-   "svar": "oveja negra",
-   "exSv": "Min kusin är familjens svarta får.",
+   "es": "convivir",
+   "sv": "bo ihop, leva tillsammans",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att dela hem och vardag, med partner, vänner eller familj. La convivencia = samlivet.",
+   "uttal": "[konbiˈβiɾ] · con-vi-VIR",
+   "bojning": "Presens: convivo, convives, convive, convivimos, convivís, conviven. Preteritum: conviví, conviviste, convivió, convivimos, convivisteis, convivieron. Particip: convivido. Konjunktiv: que conviva.",
+   "ex": "Es bonito ___ contigo.",
+   "svar": "convivir",
+   "exSv": "Det är fint att bo ihop med dig.",
+   "x": [
+    "facturar",
+    "apagar"
+   ],
    "acc": [
-    "oveja negra",
-    "la oveja negra"
+    "convivir"
    ],
    "prov": [
     {
-     "sit": "Din kusin är det svarta fåret.",
+     "sit": "Säg på spanska: ”Som student bodde jag ihop med fem personer.”",
      "opts": [
-      "Mi primo es la oveja negra.",
-      "Mi primo es el oveja negro.",
-      "Mi primo está la oveja negra."
+      "De estudiante convivía con cinco personas.",
+      "De estudiante convivíais con cinco personas.",
+      "De estudiante borraba con cinco personas."
      ],
      "ratt": 0,
-     "why": "Alltid femininum."
+     "why": "convivir = bo ihop, leva tillsammans. Rätt form är «convivía» (imperfekt (yo) eller imperfekt (él/ella))."
     },
     {
-     "sit": "Du skämtar om dig själv.",
+     "sit": "Säg på spanska: ”Hundarna och katterna lever bra ihop.”",
      "opts": [
-      "Yo siempre he sido la oveja negra.",
-      "Yo siempre he estado la oveja negra.",
-      "Yo siempre he sido el oveja negra."
+      "Los perros y los gatos conviven bien.",
+      "Los perros y los gatos convive bien.",
+      "Los perros y los gatos aparcan bien."
      ],
      "ratt": 0,
-     "why": "Ser; femininum."
+     "why": "convivir = bo ihop, leva tillsammans. Rätt form är «conviven» (presens, ellos/ellas)."
     },
     {
-     "sit": "Han slutade vara det svarta fåret.",
+     "sit": "Säg på spanska: ”Vi har aldrig bott ihop.”",
      "opts": [
-      "Dejó de ser la oveja negra.",
-      "Dejó ser la oveja negra.",
-      "Dejó de estar la oveja negra."
+      "Nunca hemos convivido.",
+      "Nunca hemos convivir.",
+      "Nunca hemos colgado."
      ],
      "ratt": 0,
-     "why": "Dejar de + ser."
+     "why": "convivir = bo ihop, leva tillsammans. Rätt form är «convivido» (particip)."
     },
     {
-     "sit": "Han är arbetslös och det svarta fåret.",
+     "sit": "Säg på spanska: ”Mina föräldrar bodde ihop i tio år innan de gifte sig.”",
      "opts": [
-      "Está en paro y es la oveja negra.",
-      "Es en paro y es la oveja negra.",
-      "Está en paro y está la oveja negra."
+      "Mis padres convivieron diez años antes de casarse.",
+      "Mis padres convivió diez años antes de casarse.",
+      "Mis padres colgaron diez años antes de casarse."
      ],
      "ratt": 0,
-     "why": "En paro (vecka 12)."
+     "why": "convivir = bo ihop, leva tillsammans. Rätt form är «convivieron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "När allt kommer omkring är han familj.",
+     "sit": "Säg på spanska: ”Det är fint att bo ihop med dig.”",
      "opts": [
-      "Al fin y al cabo, la oveja negra también es familia.",
-      "Al fin y al cabo, el oveja negro también es familia.",
-      "Al fin al cabo, la oveja negra también es familia."
+      "Es bonito convivir contigo.",
+      "Es bonito convive contigo.",
+      "Es bonito facturar contigo."
      ],
      "ratt": 0,
-     "why": "Al fin y al cabo."
+     "why": "convivir = bo ihop, leva tillsammans. Rätt form är «convivir» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "Siempre he sido la oveja ___ de la familia.",
-     "svar": "negra",
-     "exSv": "Jag har alltid varit familjens svarta får."
+     "ex": "___ con dos estudiantes.",
+     "svar": "Convivo",
+     "exSv": "Jag bor ihop med två studenter.",
+     "x": [
+      "Facturo",
+      "Enchufo"
+     ]
     },
     {
-     "ex": "Todas las familias tienen una ___ negra.",
-     "svar": "oveja",
-     "exSv": "Alla familjer har ett svart får."
+     "ex": "¿Desde cuándo ___?",
+     "svar": "convivís",
+     "exSv": "Hur länge har ni bott ihop?",
+     "x": [
+      "enchufáis",
+      "toséis"
+     ]
     },
     {
-     "ex": "Era la oveja ___ porque no quería estudiar.",
-     "svar": "negra",
-     "exSv": "Han var det svarta fåret för att han inte ville plugga."
+     "ex": "Nunca hemos ___.",
+     "svar": "convivido",
+     "exSv": "Vi har aldrig bott ihop.",
+     "x": [
+      "colgado",
+      "facturado"
+     ]
     },
     {
-     "ex": "Mi tío es la ___ negra, nadie habla de él.",
-     "svar": "oveja",
-     "exSv": "Min farbror är det svarta fåret, ingen pratar om honom."
+     "ex": "Mis padres ___ diez años antes de casarse.",
+     "svar": "convivieron",
+     "exSv": "Mina föräldrar bodde ihop i tio år innan de gifte sig.",
+     "x": [
+      "colgaron",
+      "nevaron"
+     ]
     },
     {
-     "ex": "En el equipo, yo era la oveja ___.",
-     "svar": "negra",
-     "exSv": "I laget var jag det svarta fåret."
+     "ex": "Mi hermano ___ con su novia.",
+     "svar": "convive",
+     "exSv": "Min bror bor ihop med sin flickvän.",
+     "x": [
+      "descansa",
+      "cruza"
+     ]
     },
     {
-     "ex": "Siempre hay una oveja ___ en cada grupo.",
-     "svar": "negra",
-     "exSv": "Det finns alltid ett svart får i varje grupp."
+     "ex": "Los perros y los gatos ___ bien.",
+     "svar": "conviven",
+     "exSv": "Hundarna och katterna lever bra ihop.",
+     "x": [
+      "aparcan",
+      "enchufan"
+     ]
     },
     {
-     "ex": "No quiero ser la ___ negra de la familia.",
-     "svar": "oveja",
-     "exSv": "Jag vill inte vara familjens svarta får."
+     "ex": "De estudiante ___ con cinco personas.",
+     "svar": "convivía",
+     "exSv": "Som student bodde jag ihop med fem personer.",
+     "x": [
+      "borraba",
+      "descansaba"
+     ]
     },
     {
-     "ex": "Me llaman la oveja ___ porque soy artista.",
-     "svar": "negra",
-     "exSv": "De kallar mig det svarta fåret för att jag är konstnär."
+     "ex": "Estamos ___ con mis suegros.",
+     "svar": "conviviendo",
+     "exSv": "Vi bor ihop med mina svärföräldrar just nu.",
+     "x": [
+      "enchufando",
+      "aparcando"
+     ]
     },
     {
-     "ex": "La ___ negra de la familia ahora es millonaria.",
-     "svar": "oveja",
-     "exSv": "Familjens svarta får är nu miljonär."
+     "ex": "Cuando ___, tendremos un perro.",
+     "svar": "convivamos",
+     "exSv": "När vi bor ihop ska vi ha en hund.",
+     "x": [
+      "colguemos",
+      "tosamos"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "al fin y al cabo",
-   "sv": "när allt kommer omkring",
-   "ex": "Discutimos mucho, pero ___ somos familia.",
-   "svar": "al fin y al cabo",
-   "exSv": "Vi bråkar mycket, men när allt kommer omkring är vi familj.",
+   "es": "pues",
+   "sv": "tja, då så",
+   "ex": "___ no lo sé, la verdad.",
+   "svar": "Pues",
+   "exSv": "Tja, jag vet faktiskt inte.",
    "acc": [
-    "al fin y al cabo"
+    "pues"
    ]
   },
   {
-   "es": "aparte de",
-   "sv": "förutom",
-   "ex": "___ mi cuñado, todos son majos.",
-   "svar": "Aparte de",
-   "exSv": "Förutom min svåger är alla trevliga.",
+   "es": "porque",
+   "sv": "eftersom, därför att",
+   "ex": "No salgo ___ estoy malo.",
+   "svar": "porque",
+   "exSv": "Jag går inte ut därför att jag är sjuk.",
    "acc": [
-    "aparte de"
+    "porque"
    ]
   },
   {
-   "es": "como si",
-   "sv": "som om (+ imperfekt subjunktiv)",
-   "ex": "Mi suegra me habla ___ fuera su hijo.",
-   "svar": "como si",
-   "exSv": "Min svärmor pratar med mig som om jag vore hennes son.",
+   "es": "cuando",
+   "sv": "när",
+   "ex": "Llámame ___ llegues.",
+   "svar": "cuando",
+   "exSv": "Ring mig när du kommer fram.",
    "acc": [
-    "como si"
+    "cuando"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Ni äter hos hennes föräldrar.",
+   "sit": "Säg på spanska: ”Dina syskonbarn är väldigt roliga.”",
    "opts": [
-    "Comemos con mis suegros.",
-    "Comemos con mis cuñados de suegra.",
-    "Comemos con la oveja negra suegra.",
-    "Comemos con el benjamín suegro."
+    "Tus sobrinos son muy graciosos.",
+    "Tus sobrino son muy graciosos.",
+    "Tus atascos son muy graciosos.",
+    "Tus equipajes son muy graciosos."
    ],
    "ratt": 0,
-   "why": "Svärföräldrar = suegros."
+   "why": "el sobrino = brorson, systerson. Rätt form är «sobrinos» (plural)."
   },
   {
-   "sit": "Hennes bror vet alltid bäst.",
+   "sit": "Säg på spanska: ”Som liten liknade jag min morfar.”",
    "opts": [
-    "Mi cuñado lo sabe todo.",
-    "Mi benjamín lo sabe todo de cuñado.",
-    "Mi suegra lo sabe todo cuñadismo.",
-    "Mi oveja lo sabe todo."
+    "De pequeño me parecía a mi abuelo.",
+    "De pequeño nos parecíamos a mi abuelo.",
+    "De pequeño me nublaba a mi abuelo.",
+    "De pequeño os parecíais a mi abuelo."
    ],
    "ratt": 0,
-   "why": "Svåger = cuñado."
+   "why": "parecerse = likna. Rätt form är «me parecía» (imperfekt, yo)."
   },
   {
-   "sit": "Du och svärfar har det bra ihop.",
+   "sit": "Säg på spanska: ”Min kusin är ett bortskämt barn.”",
    "opts": [
-    "Me llevo bien con mi suegro.",
-    "Me parezco bien con mi suegro.",
-    "Me malcrío bien con mi suegro.",
-    "Me benjamín bien con mi suegro."
+    "Mi primo es un niño mimado.",
+    "Mi primo es un niño mimados.",
+    "Mi primo es un niño resfriado.",
+    "Mi primo es un niño mimadas."
    ],
    "ratt": 0,
-   "why": "Komma överens = llevarse bien."
+   "why": "mimado = bortskämd. Rätt form är «mimado» (singular)."
   },
   {
-   "sit": "Hon är lik sin mamma.",
+   "sit": "Säg på spanska: ”Den här doften påminner mig om min barndom.”",
    "opts": [
-    "Se parece a su madre.",
-    "Se lleva a su madre.",
-    "Se malcría a su madre.",
-    "Se cuñada a su madre."
+    "Este olor me recuerda a mi infancia.",
+    "Este olor me recuerda a mi infancias.",
+    "Este olor me recuerda a mi herida.",
+    "Este olor me recuerda a mi niebla."
    ],
    "ratt": 0,
-   "why": "Likna = parecerse a."
+   "why": "la infancia = barndom. Rätt form är «infancia» (singular)."
   },
   {
-   "sit": "Morföräldrarna ger barnet allt.",
+   "sit": "Säg på spanska: ”Var växte du upp?”",
    "opts": [
-    "Lo malcrían.",
-    "Lo parecen.",
-    "Lo llevan bien.",
-    "Lo benjamín."
+    "¿Dónde creciste?",
+    "¿Dónde crecisteis?",
+    "¿Dónde refrescaste?",
+    "¿Dónde crecí?"
    ],
    "ratt": 0,
-   "why": "Skämma bort = malcriar."
+   "why": "crecer = växa (upp). Rätt form är «creciste» (preteritum, tú)."
   },
   {
-   "sit": "Hon är yngst av syskonen.",
+   "sit": "Säg på spanska: ”Jag flyttade för två år sedan.”",
    "opts": [
-    "Es la benjamina.",
-    "Es la oveja negra de edad.",
-    "Es la suegra.",
-    "Es la cuñada pequeña de malcriar."
+    "Me mudé hace dos años.",
+    "Se mudaron hace dos años.",
+    "Me nublé hace dos años.",
+    "Te mudaste hace dos años."
    ],
    "ratt": 0,
-   "why": "Yngst = benjamín/benjamina."
+   "why": "mudarse = flytta (bostad). Rätt form är «me mudé» (preteritum, yo)."
   },
   {
-   "sit": "Kusinen som alltid ställer till det.",
+   "sit": "Säg på spanska: ”Ana var ett bortskämt barn.”",
    "opts": [
-    "Es la oveja negra.",
-    "Es el benjamín negro.",
-    "Es el cuñado negro.",
-    "Es la suegra negra."
+    "Ana fue una niña mimada.",
+    "Ana fue una niña mimadas.",
+    "Ana fue una niña inalámbrica.",
+    "Ana fue una niña mimados."
    ],
    "ratt": 0,
-   "why": "Svarta fåret = la oveja negra."
+   "why": "mimado = bortskämd. Rätt form är «mimada» (singular)."
   },
   {
-   "sit": "Ni bråkar men är familj.",
+   "sit": "Säg på spanska: ”Bebisen liknar dig.”",
    "opts": [
-    "Al fin y al cabo, somos familia.",
-    "Aparte de, somos familia.",
-    "Como si somos familia.",
-    "Al fin y cabo, somos familia."
+    "El bebé se parece a ti.",
+    "El bebé os parecéis a ti.",
+    "El bebé se nubla a ti.",
+    "El bebé me parezco a ti."
    ],
    "ratt": 0,
-   "why": "Al fin y al cabo."
+   "why": "parecerse = likna. Rätt form är «se parece» (presens, él/ella)."
   },
   {
-   "sit": "Förutom svågern är alla trevliga.",
+   "sit": "Säg på spanska: ”Vi bor ihop med mina svärföräldrar just nu.”",
    "opts": [
-    "Aparte de mi cuñado, todos son majos.",
-    "Al fin y al cabo mi cuñado, todos son majos.",
-    "Como si mi cuñado, todos son majos.",
-    "Aparte mi cuñado de, todos son majos."
+    "Estamos conviviendo con mis suegros.",
+    "Estamos convivir con mis suegros.",
+    "Estamos enchufando con mis suegros.",
+    "Estamos convivido con mis suegros."
    ],
    "ratt": 0,
-   "why": "Aparte de = förutom."
+   "why": "convivir = bo ihop, leva tillsammans. Rätt form är «conviviendo» (gerundium)."
   },
   {
-   "sit": "Hon pratar som om hon vore din mamma.",
+   "sit": "Säg på spanska: ”Vad heter din systerson?”",
    "opts": [
-    "Me habla como si fuera mi madre.",
-    "Me habla como si es mi madre.",
-    "Me habla como si sea mi madre.",
-    "Me habla como si fuese mi suegra madre de."
+    "¿Cómo se llama tu sobrino?",
+    "¿Cómo se llama tu sobrinos?",
+    "¿Cómo se llama tu billete?",
+    "¿Cómo se llama tu horario?"
    ],
    "ratt": 0,
-   "why": "Como si + imperfekt subjunktiv."
+   "why": "el sobrino = brorson, systerson. Rätt form är «sobrino» (singular)."
   }
  ]
 }

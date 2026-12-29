@@ -1,962 +1,1235 @@
 {
  "vecka_start": "2027-05-10",
- "tema": "Lärande, studier och språk",
+ "tema": "Plugga och lära sig",
  "ord": [
   {
    "dag": 1,
-   "es": "empollar",
-   "sv": "plugga hårt, korvplugga",
-   "ton": "Vardaglig",
-   "reg": "Bokstavligt 'ruva ägg'. 'Un empollón' = plugghäst.",
-   "anv": "Att plugga intensivt, ofta inför prov: 'me pasé el finde empollando'. 'Empollón/empollona' = plugghäst (lite retsamt).",
-   "uttal": "[empoˈʎaɾ] · em-po-JAR",
-   "bojning": "Regelbundet -ar: empollo, empollas; empollé; estoy empollando.",
-   "ex": "Me pasé todo el finde ___ para el examen.",
-   "svar": "empollando",
-   "exSv": "Jag pluggade hela helgen inför provet.",
+   "es": "aprobar",
+   "sv": "bli godkänd",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Aprobar un examen = klara ett prov. Motsatsen är suspender. Kan också betyda godkänna ett förslag.",
+   "uttal": "[apɾoˈβaɾ] · a-pro-BAR",
+   "bojning": "Presens: apruebo, apruebas, aprueba, aprobamos, aprobáis, aprueban. Preteritum: aprobé, aprobaste, aprobó, aprobamos, aprobasteis, aprobaron. Particip: aprobado. Konjunktiv: que apruebe.",
+   "ex": "¡He ___ el examen!",
+   "svar": "aprobado",
+   "exSv": "Jag har klarat provet!",
+   "x": [
+    "averiguado",
+    "imaginado"
+   ],
    "acc": [
-    "empollando",
-    "empollar"
+    "aprobado"
    ],
    "prov": [
     {
-     "sit": "Du pluggade hela helgen.",
+     "sit": "Säg på spanska: ”Nästan alla klarar det ämnet.”",
      "opts": [
-      "Me pasé el finde empollando.",
-      "Me pasé el finde empollado.",
-      "Me pasé el finde a empollar de."
+      "Casi todos aprueban esa asignatura.",
+      "Casi todos apruebas esa asignatura.",
+      "Casi todos suspenden esa asignatura."
      ],
      "ratt": 0,
-     "why": "Pasarse + gerundium."
+     "why": "aprobar = bli godkänd. Rätt form är «aprueban» (presens, ellos/ellas)."
     },
     {
-     "sit": "Hon är en plugghäst.",
+     "sit": "Säg på spanska: ”Min syster klarade körkortet.”",
      "opts": [
-      "Es una empollona.",
-      "Es una empollón.",
-      "Está una empollona."
+      "Mi hermana aprobó el carné de conducir.",
+      "Mi hermana aprobaste el carné de conducir.",
+      "Mi hermana nevó el carné de conducir."
      ],
      "ratt": 0,
-     "why": "Femininum: empollona."
+     "why": "aprobar = bli godkänd. Rätt form är «aprobó» (preteritum, él/ella)."
     },
     {
-     "sit": "Du har pluggat in allt.",
+     "sit": "Säg på spanska: ”Om du pluggar blir du godkänd.”",
      "opts": [
-      "Me lo he empollado todo.",
-      "Me lo he empollando todo.",
-      "Lo me he empollado todo."
+      "Si estudias, apruebas.",
+      "Si estudias, aprobamos.",
+      "Si estudias, montas."
      ],
      "ratt": 0,
-     "why": "Particip; pronomenordning."
+     "why": "aprobar = bli godkänd. Rätt form är «apruebas» (presens, tú)."
     },
     {
-     "sit": "Du kom upp tidigt för att plugga.",
+     "sit": "Säg på spanska: ”Som liten klarade jag allt.”",
      "opts": [
-      "Madrugué para empollar.",
-      "Madrugé para empollar.",
-      "Madrugué por empollar."
+      "De pequeño aprobaba todo.",
+      "De pequeño aprobabais todo.",
+      "De pequeño suspendía todo."
      ],
      "ratt": 0,
-     "why": "Madrugar (vecka 10): madrugué."
+     "why": "aprobar = bli godkänd. Rätt form är «aprobaba» (imperfekt (yo) eller imperfekt (él/ella))."
     },
     {
-     "sit": "Han pluggar i sista minuten.",
+     "sit": "Säg på spanska: ”Jag blir aldrig godkänd i matte.”",
      "opts": [
-      "Siempre empolla a última hora.",
-      "Siempre empolla en última hora.",
-      "Siempre empollas a última hora (han)."
+      "Nunca apruebo matemáticas.",
+      "Nunca apruebas matemáticas.",
+      "Nunca convivo matemáticas."
      ],
      "ratt": 0,
-     "why": "A última hora (vecka 10)."
+     "why": "aprobar = bli godkänd. Rätt form är «apruebo» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Si no ___, no vas a aprobar.",
-     "svar": "empollas",
-     "exSv": "Om du inte pluggar kommer du inte att klara det."
+     "ex": "Quiero ___ a la primera.",
+     "svar": "aprobar",
+     "exSv": "Jag vill klara det på första försöket.",
+     "x": [
+      "suspender",
+      "averiguar"
+     ]
     },
     {
-     "ex": "Mi hermana siempre ha sido muy ___.",
-     "svar": "empollona",
-     "exSv": "Min syster har alltid varit väldigt plugghäst."
+     "ex": "Si estudias, ___.",
+     "svar": "apruebas",
+     "exSv": "Om du pluggar blir du godkänd.",
+     "x": [
+      "montas",
+      "mides"
+     ]
     },
     {
-     "ex": "Esta semana me toca ___ para las oposiciones.",
-     "svar": "empollar",
-     "exSv": "Den här veckan måste jag plugga till uttagningsproven."
+     "ex": "Mi hermana ___ el carné de conducir.",
+     "svar": "aprobó",
+     "exSv": "Min syster klarade körkortet.",
+     "x": [
+      "nevó",
+      "refrescó"
+     ]
     },
     {
-     "ex": "Mi hermano ___ todo el día en la biblioteca.",
-     "svar": "empolla",
-     "exSv": "Min bror pluggar hela dagen på biblioteket."
+     "ex": "Nunca ___ matemáticas.",
+     "svar": "apruebo",
+     "exSv": "Jag blir aldrig godkänd i matte.",
+     "x": [
+      "convivo",
+      "apago"
+     ]
     },
     {
-     "ex": "Si hubiera ___ más, habría aprobado.",
-     "svar": "empollado",
-     "exSv": "Om jag hade pluggat mer hade jag klarat det."
+     "ex": "Casi todos ___ esa asignatura.",
+     "svar": "aprueban",
+     "exSv": "Nästan alla klarar det ämnet.",
+     "x": [
+      "suspenden",
+      "enchufan"
+     ]
     },
     {
-     "ex": "No me gusta ___ la noche antes del examen.",
-     "svar": "empollar",
-     "exSv": "Jag gillar inte att korvplugga kvällen före provet."
+     "ex": "Ayer ___ inglés.",
+     "svar": "aprobé",
+     "exSv": "I går blev jag godkänd i engelska.",
+     "x": [
+      "crecí",
+      "suspendí"
+     ]
     },
     {
-     "ex": "Mi compañera de clase era una ___.",
-     "svar": "empollona",
-     "exSv": "Min klasskompis var en plugghäst."
+     "ex": "De pequeño ___ todo.",
+     "svar": "aprobaba",
+     "exSv": "Som liten klarade jag allt.",
+     "x": [
+      "suspendía",
+      "averiguaba"
+     ]
     },
     {
-     "ex": "___ vocabulario cada mañana en el metro.",
-     "svar": "Empollo",
-     "exSv": "Jag pluggar glosor varje morgon på tunnelbanan."
+     "ex": "Espero que ___.",
+     "svar": "apruebes",
+     "exSv": "Jag hoppas att du blir godkänd.",
+     "x": [
+      "suspendas",
+      "flipes"
+     ]
     },
     {
-     "ex": "Estuvimos ___ hasta las tres de la mañana.",
-     "svar": "empollando",
-     "exSv": "Vi pluggade till tre på natten."
+     "ex": "El Congreso ___ la ley hoy.",
+     "svar": "aprueba",
+     "exSv": "Kongressen godkänner lagen i dag.",
+     "x": [
+      "repasa",
+      "enchufa"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "chapurrear",
-   "sv": "bryta på (ett språk), prata knaggligt",
-   "ton": "Neutral, ödmjuk",
-   "reg": "Används gärna om sig själv av blygsamhet.",
-   "anv": "Att tala ett språk dåligt men göra sig förstådd: 'chapurreo un poco de alemán'. Ödmjukt sätt att beskriva sin nivå.",
-   "uttal": "[tʃapuˈreaɾ] · tja-pu-rre-AR",
-   "bojning": "Regelbundet -ear: chapurreo, chapurreas, chapurrea; chapurreé; chapurreando.",
-   "ex": "Hablo inglés y ___ un poco de francés.",
-   "svar": "chapurreo",
-   "exSv": "Jag talar engelska och bryter lite på franska.",
+   "es": "la asignatura",
+   "sv": "skolämne",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Ett ämne i skolan eller på universitetet. Asignatura pendiente = något man ännu inte klarat av.",
+   "uttal": "[la asiɣnaˈtuɾa] · la a-sig-na-TU-ra",
+   "bojning": "Substantiv, femininum: la asignatura, las asignaturas.",
+   "ex": "¿Cuál es tu ___ favorita?",
+   "svar": "asignatura",
+   "exSv": "Vilket är ditt favoritämne?",
+   "x": [
+    "resaca",
+    "copa"
+   ],
    "acc": [
-    "chapurreo",
-    "chapurrear"
+    "asignatura"
    ],
    "prov": [
     {
-     "sit": "Du kan lite tyska, knaggligt.",
+     "sit": "Säg på spanska: ”Läraren i det ämnet är jättebra.”",
      "opts": [
-      "Chapurreo un poco de alemán.",
-      "Chapurro un poco de alemán.",
-      "Chapurreo un poco alemán de."
+      "El profesor de esa asignatura es buenísimo.",
+      "El profesor de esa asignaturas es buenísimo.",
+      "El profesor de esa niebla es buenísimo."
      ],
      "ratt": 0,
-     "why": "Chapurreo."
+     "why": "la asignatura = skolämne. Rätt form är «asignatura» (singular)."
     },
     {
-     "sit": "Han bröt på spanska när de träffades.",
+     "sit": "Säg på spanska: ”Jag har ett ämne kvar innan jag är klar.”",
      "opts": [
-      "Cuando nos conocimos chapurreaba español.",
-      "Cuando nos conocimos chapurreó español (länge).",
-      "Cuando nos conocimos chapurreaba el español de."
+      "Me falta una asignatura para terminar.",
+      "Me falta una asignaturas para terminar.",
+      "Me falta una tormenta para terminar."
      ],
      "ratt": 0,
-     "why": "Imperfekt för bakgrund."
+     "why": "la asignatura = skolämne. Rätt form är «asignatura» (singular)."
     },
     {
-     "sit": "Hon pratar flytande, bryter inte alls.",
+     "sit": "Säg på spanska: ”Vilket är ditt favoritämne?”",
      "opts": [
-      "No chapurrea, lo habla perfectamente.",
-      "No chapurrea, lo habla perfecto mente.",
-      "No chapurra, lo habla perfectamente."
+      "¿Cuál es tu asignatura favorita?",
+      "¿Cuál es tu asignaturas favorita?",
+      "¿Cuál es tu resaca favorita?"
      ],
      "ratt": 0,
-     "why": "Chapurrea."
+     "why": "la asignatura = skolämne. Rätt form är «asignatura» (singular)."
     },
     {
-     "sit": "Du bröt på italienska på resan.",
+     "sit": "Säg på spanska: ”Historia var mitt sämsta ämne.”",
      "opts": [
-      "Chapurreé italiano en el viaje.",
-      "Chapurré italiano en el viaje.",
-      "Chapurreí italiano en el viaje."
+      "La historia era mi peor asignatura.",
+      "La historia era mi peor asignaturas.",
+      "La historia era mi peor niebla."
      ],
      "ratt": 0,
-     "why": "Preteritum: chapurreé."
+     "why": "la asignatura = skolämne. Rätt form är «asignatura» (singular)."
     },
     {
-     "sit": "Genom att öva slutade du bryta.",
+     "sit": "Säg på spanska: ”Det är ett väldigt svårt ämne.”",
      "opts": [
-      "A fuerza de practicar, dejé de chapurrear.",
-      "A fuerza practicar, dejé de chapurrear.",
-      "A fuerza de practicar, dejé chapurrear."
+      "Es una asignatura muy difícil.",
+      "Es una asignaturas muy difícil.",
+      "Es una niebla muy difícil."
      ],
      "ratt": 0,
-     "why": "A fuerza de; dejar de."
+     "why": "la asignatura = skolämne. Rätt form är «asignatura» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi padre ___ un poco de alemán.",
-     "svar": "chapurrea",
-     "exSv": "Pappa pratar lite knagglig tyska."
+     "ex": "Este año tengo seis ___.",
+     "svar": "asignaturas",
+     "exSv": "I år har jag sex ämnen.",
+     "x": [
+      "resacas",
+      "nieblas"
+     ]
     },
     {
-     "ex": "Solo sé ___ el italiano.",
-     "svar": "chapurrear",
-     "exSv": "Jag kan bara bryta på italienska."
+     "ex": "He suspendido una ___.",
+     "svar": "asignatura",
+     "exSv": "Jag har kuggat i ett ämne.",
+     "x": [
+      "niebla",
+      "tormenta"
+     ]
     },
     {
-     "ex": "___ un poco de catalán, pero no lo hablo bien.",
-     "svar": "Chapurreo",
-     "exSv": "Jag bryter lite på katalanska, men jag pratar det inte bra."
+     "ex": "Es una ___ muy difícil.",
+     "svar": "asignatura",
+     "exSv": "Det är ett väldigt svårt ämne.",
+     "x": [
+      "niebla",
+      "herramienta"
+     ]
     },
     {
-     "ex": "Los turistas ___ español en el bar.",
-     "svar": "chapurrean",
-     "exSv": "Turisterna pratar knagglig spanska i baren."
+     "ex": "La historia era mi peor ___.",
+     "svar": "asignatura",
+     "exSv": "Historia var mitt sämsta ämne.",
+     "x": [
+      "niebla",
+      "duda"
+     ]
     },
     {
-     "ex": "Mi abuela ___ francés de cuando vivió en París.",
-     "svar": "chapurrea",
-     "exSv": "Mormor pratar lite knagglig franska från när hon bodde i Paris."
+     "ex": "Me falta una ___ para terminar.",
+     "svar": "asignatura",
+     "exSv": "Jag har ett ämne kvar innan jag är klar.",
+     "x": [
+      "tormenta",
+      "infancia"
+     ]
     },
     {
-     "ex": "Al principio solo ___ algunas palabras.",
-     "svar": "chapurreaba",
-     "exSv": "I början kunde jag bara stappla fram några ord."
+     "ex": "Puedes elegir dos ___.",
+     "svar": "asignaturas",
+     "exSv": "Du kan välja två ämnen.",
+     "x": [
+      "contraseñas",
+      "dudas"
+     ]
     },
     {
-     "ex": "Me da vergüenza ___ delante de nativos.",
-     "svar": "chapurrear",
-     "exSv": "Jag skäms för att prata knaggligt inför infödda."
+     "ex": "Bailar es mi ___ pendiente.",
+     "svar": "asignatura",
+     "exSv": "Att dansa är något jag ännu inte lärt mig.",
+     "x": [
+      "niebla",
+      "resaca"
+     ]
     },
     {
-     "ex": "En Lisboa nos entendimos ___ portugués.",
-     "svar": "chapurreando",
-     "exSv": "I Lissabon förstod vi varandra på knagglig portugisiska."
+     "ex": "El profesor de esa ___ es buenísimo.",
+     "svar": "asignatura",
+     "exSv": "Läraren i det ämnet är jättebra.",
+     "x": [
+      "niebla",
+      "infancia"
+     ]
     },
     {
-     "ex": "Mi novio ___ algo de quechua.",
-     "svar": "chapurrea",
-     "exSv": "Min pojkvän pratar lite knagglig quechua."
+     "ex": "Las ___ de ciencias me aburren.",
+     "svar": "asignaturas",
+     "exSv": "Naturvetenskapliga ämnen tråkar ut mig.",
+     "x": [
+      "dudas",
+      "tormentas"
+     ]
     }
    ]
   },
   {
    "dag": 3,
    "es": "suspender",
-   "sv": "kugga, bli underkänd",
-   "ton": "Neutral",
-   "reg": "Motsats: 'aprobar'. 'Me han suspendido' = de kuggade mig.",
-   "anv": "Att inte klara ett prov: 'he suspendido mates'. Kan också vara läraren som kuggar: 'el profe me suspendió'. Även 'ställa in'.",
+   "sv": "bli underkänd, kugga",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "I Spanien: suspender un examen = kugga på ett prov. Ett underkänt är un suspenso.",
    "uttal": "[suspenˈdeɾ] · sus-pen-DER",
-   "bojning": "Regelbundet -er: suspendo, suspendes; suspendí; he suspendido; que suspenda.",
-   "ex": "He ___ el examen de conducir otra vez.",
-   "svar": "suspendido",
-   "exSv": "Jag har kuggat uppkörningen igen.",
+   "bojning": "Presens: suspendo, suspendes, suspende, suspendemos, suspendéis, suspenden. Preteritum: suspendí, suspendiste, suspendió, suspendimos, suspendisteis, suspendieron. Particip: suspendido. Konjunktiv: que suspenda.",
+   "ex": "No quiero ___.",
+   "svar": "suspender",
+   "exSv": "Jag vill inte bli underkänd.",
+   "x": [
+    "montar",
+    "aprobar"
+   ],
    "acc": [
-    "suspendido",
     "suspender"
    ],
    "prov": [
     {
-     "sit": "Du kuggade uppkörningen.",
+     "sit": "Säg på spanska: ”Jag hoppas att de inte underkänner mig.”",
      "opts": [
-      "He suspendido el examen de conducir.",
-      "He suspendido en el examen de conducir.",
-      "He suspendo el examen de conducir."
+      "Espero que no me suspendan.",
+      "Espero que no me suspendáis.",
+      "Espero que no me averigüen."
      ],
      "ratt": 0,
-     "why": "Suspender + objekt."
+     "why": "suspender = bli underkänd, kugga. Rätt form är «suspendan» (konjunktiv, ellos/ellas)."
     },
     {
-     "sit": "Läraren kuggade dig.",
+     "sit": "Säg på spanska: ”Min kusin blev underkänd i fysik.”",
      "opts": [
-      "El profe me suspendió.",
-      "El profe me suspendí.",
-      "El profe me suspendía (en gång)."
+      "Mi primo suspendió física.",
+      "Mi primo suspendisteis física.",
+      "Mi primo midió física."
      ],
      "ratt": 0,
-     "why": "Preteritum tredje person."
+     "why": "suspender = bli underkänd, kugga. Rätt form är «suspendió» (preteritum, él/ella)."
     },
     {
-     "sit": "Du klarade allt.",
+     "sit": "Säg på spanska: ”Jag vill inte bli underkänd.”",
      "opts": [
-      "Lo he aprobado todo.",
-      "Lo he aprobado toda.",
-      "Lo he probado todo."
+      "No quiero suspender.",
+      "No quiero suspendiendo.",
+      "No quiero montar."
      ],
      "ratt": 0,
-     "why": "Aprobar, inte probar."
+     "why": "suspender = bli underkänd, kugga. Rätt form är «suspender» (infinitiv)."
     },
     {
-     "sit": "Matchen ställdes in pga regn.",
+     "sit": "Säg på spanska: ”Jag blev alltid underkänd i gympa.”",
      "opts": [
-      "Suspendieron el partido por la lluvia.",
-      "Suspendieron el partido para la lluvia.",
-      "Suspendiero el partido por la lluvia."
+      "Siempre suspendía gimnasia.",
+      "Siempre suspendíais gimnasia.",
+      "Siempre medía gimnasia."
      ],
      "ratt": 0,
-     "why": "Por = orsak."
+     "why": "suspender = bli underkänd, kugga. Rätt form är «suspendía» (imperfekt (yo) eller imperfekt (él/ella))."
     },
     {
-     "sit": "Du är rädd att kugga.",
+     "sit": "Säg på spanska: ”Den läraren kuggar alla.”",
      "opts": [
-      "Tengo miedo de suspender.",
-      "Tengo miedo a suspendo.",
-      "Tengo miedo de que suspender."
+      "Ese profesor suspende a todos.",
+      "Ese profesor suspendéis a todos.",
+      "Ese profesor aprueba a todos."
      ],
      "ratt": 0,
-     "why": "Miedo de + infinitiv."
+     "why": "suspender = bli underkänd, kugga. Rätt form är «suspende» (presens, él/ella)."
     }
    ],
    "exempel": [
     {
-     "ex": "Si ___ mates, no hay vacaciones.",
+     "ex": "He ___ dos asignaturas.",
+     "svar": "suspendido",
+     "exSv": "Jag har kuggat i två ämnen.",
+     "x": [
+      "acordado",
+      "mojado"
+     ]
+    },
+    {
+     "ex": "Ayer ___ el examen teórico.",
+     "svar": "suspendí",
+     "exSv": "I går kuggade jag på teoriprovet.",
+     "x": [
+      "repasé",
+      "crecí"
+     ]
+    },
+    {
+     "ex": "Si no estudias, ___.",
      "svar": "suspendes",
-     "exSv": "Om du kuggar matten blir det ingen semester."
+     "exSv": "Om du inte pluggar blir du underkänd.",
+     "x": [
+      "repasas",
+      "averiguas"
+     ]
     },
     {
-     "ex": "Este año no he ___ ninguna.",
-     "svar": "suspendido",
-     "exSv": "I år har jag inte blivit underkänd i något ämne."
+     "ex": "Ese profesor ___ a todos.",
+     "svar": "suspende",
+     "exSv": "Den läraren kuggar alla.",
+     "x": [
+      "aprueba",
+      "refresca"
+     ]
     },
     {
-     "ex": "Si ___ otra vez, no podré seguir.",
-     "svar": "suspendo",
-     "exSv": "Om jag kuggar igen kan jag inte fortsätta."
+     "ex": "Muchos ___ a la primera.",
+     "svar": "suspenden",
+     "exSv": "Många kuggar första gången.",
+     "x": [
+      "aprueban",
+      "repasan"
+     ]
     },
     {
-     "ex": "Mi hermano ha ___ tres asignaturas.",
-     "svar": "suspendido",
-     "exSv": "Min bror har kuggat tre ämnen."
-    },
-    {
-     "ex": "El profesor ___ a media clase.",
+     "ex": "Mi primo ___ física.",
      "svar": "suspendió",
-     "exSv": "Läraren underkände halva klassen."
+     "exSv": "Min kusin blev underkänd i fysik.",
+     "x": [
+      "midió",
+      "enchufó"
+     ]
     },
     {
-     "ex": "Tengo miedo de ___ el carnet de conducir.",
-     "svar": "suspender",
-     "exSv": "Jag är rädd att kugga körkortsprovet."
-    },
-    {
-     "ex": "Han ___ el partido por la lluvia.",
-     "svar": "suspendido",
-     "exSv": "De har ställt in matchen på grund av regnet."
-    },
-    {
-     "ex": "No pasa nada por ___, se puede repetir.",
-     "svar": "suspender",
-     "exSv": "Det gör inget om man kuggar, man kan göra om det."
-    },
-    {
-     "ex": "En el cole ___ mates todos los años.",
+     "ex": "Siempre ___ gimnasia.",
      "svar": "suspendía",
-     "exSv": "I skolan kuggade jag matte varje år."
+     "exSv": "Jag blev alltid underkänd i gympa.",
+     "x": [
+      "medía",
+      "crecía"
+     ]
+    },
+    {
+     "ex": "Espero que no me ___.",
+     "svar": "suspendan",
+     "exSv": "Jag hoppas att de inte underkänner mig.",
+     "x": [
+      "averigüen",
+      "aprueben"
+     ]
+    },
+    {
+     "ex": "Yo nunca ___ lengua.",
+     "svar": "suspendo",
+     "exSv": "Jag blir aldrig underkänd i spanska.",
+     "x": [
+      "refresco",
+      "apruebo"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "quedarse en blanco",
-   "sv": "få blackout, bli helt tom",
-   "ton": "Neutral",
-   "reg": "Om att plötsligt inte minnas något.",
-   "anv": "Att plötsligt bli tom i huvudet, t.ex. på ett prov eller mitt i en mening: 'me quedé en blanco'.",
-   "uttal": "[keˈðaɾse em ˈblaŋko] · ke-DAR-se em BLANG-ko",
-   "bojning": "Regelbundet reflexivt: me quedo, te quedas; me quedé; se quedó.",
-   "ex": "En el examen me quedé en ___.",
-   "svar": "blanco",
-   "exSv": "På provet blev jag helt tom.",
+   "es": "listo",
+   "sv": "smart; klar, redo",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Ser listo = vara smart. Estar listo = vara klar eller redo. Ett klassiskt ord där ser och estar ändrar betydelsen.",
+   "uttal": "[ˈlisto] · LIS-to",
+   "bojning": "Adjektiv: listo, lista, listos, listas.",
+   "ex": "Tu hija es muy ___.",
+   "svar": "lista",
+   "exSv": "Din dotter är väldigt smart.",
+   "x": [
+    "mimada",
+    "ruidosa"
+   ],
    "acc": [
-    "blanco",
-    "quedarse en blanco"
+    "lista"
    ],
    "prov": [
     {
-     "sit": "Du blev helt tom på provet.",
+     "sit": "Säg på spanska: ”Min hund är väldigt smart.”",
      "opts": [
-      "Me quedé en blanco en el examen.",
-      "Quedé en blanco en el examen.",
-      "Me quedé a blanco en el examen."
+      "Mi perro es muy listo.",
+      "Mi perro es muy listas.",
+      "Mi perro es muy ruidoso."
      ],
      "ratt": 0,
-     "why": "Reflexivt; en blanco."
+     "why": "listo = smart; klar, redo. Rätt form är «listo» (singular)."
     },
     {
-     "sit": "Hon blev tom mitt i talet.",
+     "sit": "Säg på spanska: ”Din dotter är väldigt smart.”",
      "opts": [
-      "Se quedó en blanco en mitad del discurso.",
-      "Se quedó en blanca en mitad del discurso.",
-      "Se quedó en blanco en mitad de discurso el."
+      "Tu hija es muy lista.",
+      "Tu hija es muy listos.",
+      "Tu hija es muy mimada."
      ],
      "ratt": 0,
-     "why": "Oböjligt: en blanco."
+     "why": "listo = smart; klar, redo. Rätt form är «lista» (singular)."
     },
     {
-     "sit": "Du hoppas att du inte blir tom.",
+     "sit": "Säg på spanska: ”Väskorna är klara.”",
      "opts": [
-      "Ojalá no me quede en blanco.",
-      "Ojalá no me quedo en blanco.",
-      "Ojalá no quede en blanco me."
+      "Las maletas están listas.",
+      "Las maletas están lista.",
+      "Las maletas están cabezotas."
      ],
      "ratt": 0,
-     "why": "Ojalá + subjunktiv."
+     "why": "listo = smart; klar, redo. Rätt form är «listas» (plural)."
     },
     {
-     "sit": "Du kommer inte på ordet, det ligger på tungan.",
+     "sit": "Säg på spanska: ”Pojken är smartare än jag.”",
      "opts": [
-      "Me he quedado en blanco, lo tengo en la punta de la lengua.",
-      "Me he quedado en blanco, lo tengo a la punta de la lengua.",
-      "Me he quedado en blanco, lo tengo en la punta del lengua."
+      "El niño es más listo que yo.",
+      "El niño es más listos que yo.",
+      "El niño es más ruidoso que yo."
      ],
      "ratt": 0,
-     "why": "En la punta de la lengua."
+     "why": "listo = smart; klar, redo. Rätt form är «listo» (singular)."
     },
     {
-     "sit": "Du var trött och blev tom.",
+     "sit": "Säg på spanska: ”Middagen är klar.”",
      "opts": [
-      "Estaba agotado y me quedé en blanco.",
-      "Era agotado y me quedé en blanco.",
-      "Estaba agotado y me quedaba en blanco (en gång)."
+      "La cena está lista.",
+      "La cena está listos.",
+      "La cena está ruidosa."
      ],
      "ratt": 0,
-     "why": "Agotado (vecka 21)."
+     "why": "listo = smart; klar, redo. Rätt form är «lista» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Cuando me preguntó el nombre, me quedé en ___.",
-     "svar": "blanco",
-     "exSv": "När hon frågade efter namnet blev jag helt tom."
+     "ex": "La cena está ___.",
+     "svar": "lista",
+     "exSv": "Middagen är klar.",
+     "x": [
+      "ruidosa",
+      "cabezota"
+     ]
     },
     {
-     "ex": "Tranquilo, es normal ___ en blanco con los nervios.",
-     "svar": "quedarse",
-     "exSv": "Lugn, det är normalt att få blackout när man är nervös."
+     "ex": "El niño es más ___ que yo.",
+     "svar": "listo",
+     "exSv": "Pojken är smartare än jag.",
+     "x": [
+      "ruidoso",
+      "cabezota"
+     ]
     },
     {
-     "ex": "En la presentación me ___ en blanco.",
-     "svar": "quedé",
-     "exSv": "Under presentationen fick jag blackout."
+     "ex": "Los papeles están ___.",
+     "svar": "listos",
+     "exSv": "Papperen är klara.",
+     "x": [
+      "flojos",
+      "mimados"
+     ]
     },
     {
-     "ex": "Cuando me pongo nervioso, me ___ en blanco.",
-     "svar": "quedo",
-     "exSv": "När jag blir nervös blir jag helt tom i huvudet."
+     "ex": "Mi hermano ya está ___ para salir.",
+     "svar": "listo",
+     "exSv": "Min bror är redo att gå ut.",
+     "x": [
+      "flojo",
+      "ruidoso"
+     ]
     },
     {
-     "ex": "Se quedó en ___ en la entrevista.",
-     "svar": "blanco",
-     "exSv": "Hon fick blackout under intervjun."
+     "ex": "Las maletas están ___.",
+     "svar": "listas",
+     "exSv": "Väskorna är klara.",
+     "x": [
+      "cabezotas",
+      "soleadas"
+     ]
     },
     {
-     "ex": "Tranquilo, si te ___ en blanco, respira.",
-     "svar": "quedas",
-     "exSv": "Lugn, om du får blackout, andas."
+     "ex": "Mi perro es muy ___.",
+     "svar": "listo",
+     "exSv": "Min hund är väldigt smart.",
+     "x": [
+      "ruidoso",
+      "flojo"
+     ]
     },
     {
-     "ex": "Me he quedado en ___, ¿qué te iba a decir?",
-     "svar": "blanco",
-     "exSv": "Jag har helt tappat bort mig, vad skulle jag säga?"
+     "ex": "El café estará ___ en un minuto.",
+     "svar": "listo",
+     "exSv": "Kaffet är klart om en minut.",
+     "x": [
+      "soleado",
+      "mimado"
+     ]
     },
     {
-     "ex": "El actor se ___ en blanco en el escenario.",
-     "svar": "quedó",
-     "exSv": "Skådespelaren fick blackout på scenen."
+     "ex": "Los alumnos ___ no siempre estudian.",
+     "svar": "listos",
+     "exSv": "Smarta elever pluggar inte alltid.",
+     "x": [
+      "flojos",
+      "soleados"
+     ]
     },
     {
-     "ex": "No quiero ___ en blanco cuando hable con tus padres.",
-     "svar": "quedarme",
-     "exSv": "Jag vill inte bli helt tom när jag pratar med dina föräldrar."
+     "ex": "Marta es ___ y trabajadora.",
+     "svar": "lista",
+     "exSv": "Marta är smart och arbetsam.",
+     "x": [
+      "ruidosa",
+      "cabezota"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "la chuleta",
-   "sv": "fusklapp",
-   "ton": "Vardaglig",
-   "reg": "Också 'kotlett'. 'Copiar' = fuska på prov.",
-   "anv": "En lapp med anteckningar för att fuska på prov: 'le pillaron con una chuleta'. Samma ord som kotlett.",
-   "uttal": "[tʃuˈleta] · tju-LE-ta",
-   "bojning": "Substantiv, femininum: la chuleta, las chuletas.",
-   "ex": "Lo pillaron con una ___ en el estuche.",
-   "svar": "chuleta",
-   "exSv": "De tog honom med en fusklapp i pennskrinet.",
+   "es": "repasar",
+   "sv": "repetera, gå igenom",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att gå igenom något en gång till, till exempel före ett prov. En repetition är un repaso.",
+   "uttal": "[repaˈsaɾ] · re-pa-SAR",
+   "bojning": "Presens: repaso, repasas, repasa, repasamos, repasáis, repasan. Preteritum: repasé, repasaste, repasó, repasamos, repasasteis, repasaron. Particip: repasado. Konjunktiv: que repase.",
+   "ex": "Tengo que ___ los verbos.",
+   "svar": "repasar",
+   "exSv": "Jag måste repetera verben.",
+   "x": [
+    "suspender",
+    "opinar"
+   ],
    "acc": [
-    "chuleta",
-    "la chuleta"
+    "repasar"
    ],
    "prov": [
     {
-     "sit": "Han åkte fast med fusklapp.",
+     "sit": "Säg på spanska: ”Jag vill att du går igenom texten.”",
      "opts": [
-      "Lo pillaron con una chuleta.",
-      "Lo pillaron con un chuleto.",
-      "Lo pillaron para una chuleta."
+      "Quiero que repases el texto.",
+      "Quiero que repasemos el texto.",
+      "Quiero que opines el texto."
      ],
      "ratt": 0,
-     "why": "Femininum; con."
+     "why": "repasar = repetera, gå igenom. Rätt form är «repases» (konjunktiv, tú)."
     },
     {
-     "sit": "Du fuskade aldrig.",
+     "sit": "Säg på spanska: ”Eleverna repeterar före provet.”",
      "opts": [
-      "Nunca copié en un examen.",
-      "Nunca copiaba en un examen (en gång).",
-      "Nunca copié a un examen."
+      "Los alumnos repasan antes del examen.",
+      "Los alumnos repasamos antes del examen.",
+      "Los alumnos aprueban antes del examen."
      ],
      "ratt": 0,
-     "why": "Copiar = fuska."
+     "why": "repasar = repetera, gå igenom. Rätt form är «repasan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Hon skrev fusklappar.",
+     "sit": "Säg på spanska: ”Jag repeterar inför i morgon.”",
      "opts": [
-      "Hacía chuletas para todo.",
-      "Hacía chuletos para todo.",
-      "Hacía chuletas por todo."
+      "Estoy repasando para mañana.",
+      "Estoy repasar para mañana.",
+      "Estoy flipando para mañana."
      ],
      "ratt": 0,
-     "why": "Plural femininum."
+     "why": "repasar = repetera, gå igenom. Rätt form är «repasando» (gerundium)."
     },
     {
-     "sit": "Lammkotletter till middag.",
+     "sit": "Säg på spanska: ”Jag gick igenom räkningen och det finns ett fel.”",
      "opts": [
-      "Chuletas de cordero para cenar.",
-      "Chuletas del cordero para cenar.",
-      "Chuletas de cordero por cenar."
+      "Repasé la factura y hay un error.",
+      "Repasó la factura y hay un error.",
+      "Averigüé la factura y hay un error."
      ],
      "ratt": 0,
-     "why": "Chuleta = kotlett."
+     "why": "repasar = repetera, gå igenom. Rätt form är «repasé» (preteritum, yo)."
     },
     {
-     "sit": "Han är en plugghäst, behöver ingen fusklapp.",
+     "sit": "Säg på spanska: ”Jag repeterar orden varje kväll.”",
      "opts": [
-      "Es un empollón, no necesita chuletas.",
-      "Es un empollón, no necesita chuletos.",
-      "Es un empollón, no necesite chuletas."
+      "Repaso las palabras cada noche.",
+      "Repasa las palabras cada noche.",
+      "Monto las palabras cada noche."
      ],
      "ratt": 0,
-     "why": "Empollón."
+     "why": "repasar = repetera, gå igenom. Rätt form är «repaso» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Hizo una ___ en la mano.",
-     "svar": "chuleta",
-     "exSv": "Han skrev en fusklapp i handen."
+     "ex": "___ las palabras cada noche.",
+     "svar": "Repaso",
+     "exSv": "Jag repeterar orden varje kväll.",
+     "x": [
+      "Monto",
+      "Nievo"
+     ]
     },
     {
-     "ex": "Me pillaron copiando de una ___.",
-     "svar": "chuleta",
-     "exSv": "De tog mig när jag fuskade från en fusklapp."
+     "ex": "¿Has ___ la lección?",
+     "svar": "repasado",
+     "exSv": "Har du repeterat läxan?",
+     "x": [
+      "averiguado",
+      "montado"
+     ]
     },
     {
-     "ex": "Escribió la ___ en el brazo.",
-     "svar": "chuleta",
-     "exSv": "Han skrev fusklappen på armen."
+     "ex": "Ayer ___ el pasado.",
+     "svar": "repasamos",
+     "exSv": "I går repeterade vi dåtid.",
+     "x": [
+      "refrescamos",
+      "crecemos"
+     ]
     },
     {
-     "ex": "Si te pillan con una ___, suspendes.",
-     "svar": "chuleta",
-     "exSv": "Om de tar dig med en fusklapp blir du underkänd."
+     "ex": "Mi hija ___ en el autobús.",
+     "svar": "repasa",
+     "exSv": "Min dotter repeterar på bussen.",
+     "x": [
+      "flipa",
+      "suspende"
+     ]
     },
     {
-     "ex": "Hice ___ pero al final no las usé.",
-     "svar": "chuletas",
-     "exSv": "Jag gjorde fusklappar men använde dem inte till slut."
+     "ex": "Estoy ___ para mañana.",
+     "svar": "repasando",
+     "exSv": "Jag repeterar inför i morgon.",
+     "x": [
+      "flipando",
+      "suspendiendo"
+     ]
     },
     {
-     "ex": "El profesor encontró la ___ debajo del estuche.",
-     "svar": "chuleta",
-     "exSv": "Läraren hittade fusklappen under pennskrinet."
+     "ex": "¿Por qué no ___ conmigo?",
+     "svar": "repasas",
+     "exSv": "Varför repeterar du inte med mig?",
+     "x": [
+      "suspendes",
+      "creces"
+     ]
     },
     {
-     "ex": "Me preparé una ___ para el discurso.",
-     "svar": "chuleta",
-     "exSv": "Jag förberedde en lapp med stödord till talet."
+     "ex": "___ la factura y hay un error.",
+     "svar": "Repasé",
+     "exSv": "Jag gick igenom räkningen och det finns ett fel.",
+     "x": [
+      "Averigüé",
+      "Suspendí"
+     ]
     },
     {
-     "ex": "Hacer la ___ ya es una forma de estudiar.",
-     "svar": "chuleta",
-     "exSv": "Att göra fusklappen är redan ett sätt att plugga."
+     "ex": "Los alumnos ___ antes del examen.",
+     "svar": "repasan",
+     "exSv": "Eleverna repeterar före provet.",
+     "x": [
+      "aprueban",
+      "flipan"
+     ]
     },
     {
-     "ex": "Hoy las ___ se esconden en el móvil.",
-     "svar": "chuletas",
-     "exSv": "Nuförtiden göms fusklapparna i mobilen."
+     "ex": "Quiero que ___ el texto.",
+     "svar": "repases",
+     "exSv": "Jag vill att du går igenom texten.",
+     "x": [
+      "opines",
+      "refresques"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "meter la pata",
-   "sv": "trampa i klaveret, göra bort sig",
-   "ton": "Vardaglig",
-   "reg": "'¡Qué metedura de pata!' = vilken blunder.",
-   "anv": "Att säga eller göra något pinsamt eller fel: 'metí la pata con su madre'. Mycket vanligt.",
-   "uttal": "[meˈteɾ la ˈpata] · me-TER la PA-ta",
-   "bojning": "Regelbundet -er: meto la pata; metí la pata; he metido la pata.",
-   "ex": "Creo que he ___ la pata con su madre.",
-   "svar": "metido",
-   "exSv": "Jag tror att jag har trampat i klaveret med hennes mamma.",
+   "es": "el error",
+   "sv": "fel, misstag",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Cometer un error = göra ett misstag. Por error = av misstag.",
+   "uttal": "[el eˈroɾ] · el e-RROR",
+   "bojning": "Substantiv, maskulinum: el error, los errores.",
+   "ex": "He cometido un ___.",
+   "svar": "error",
+   "exSv": "Jag har gjort ett misstag.",
+   "x": [
+    "sobrino",
+    "consejo"
+   ],
    "acc": [
-    "metido",
-    "meter la pata"
+    "error"
    ],
    "prov": [
     {
-     "sit": "Du trampade i klaveret.",
+     "sit": "Säg på spanska: ”Jag skrev till dig av misstag.”",
      "opts": [
-      "Metí la pata.",
-      "Metí el pie.",
-      "Me metí la pata."
+      "Te escribí por error.",
+      "Te escribí por errores.",
+      "Te escribí por consejo."
      ],
      "ratt": 0,
-     "why": "Fast uttryck."
+     "why": "el error = fel, misstag. Rätt form är «error» (singular)."
     },
     {
-     "sit": "Vilken blunder!",
+     "sit": "Säg på spanska: ”Det är ett fel på räkningen.”",
      "opts": [
-      "¡Qué metedura de pata!",
-      "¡Qué metida de pata!",
-      "¡Qué meter la pata!"
+      "Hay un error en la factura.",
+      "Hay un errores en la factura.",
+      "Hay un tornillo en la factura."
      ],
      "ratt": 0,
-     "why": "Metedura de pata."
+     "why": "el error = fel, misstag. Rätt form är «error» (singular)."
     },
     {
-     "sit": "Du hoppas att du inte gör bort dig.",
+     "sit": "Säg på spanska: ”Din text har få fel.”",
      "opts": [
-      "Espero no meter la pata.",
-      "Espero no meto la pata.",
-      "Espero que no meter la pata."
+      "Tu texto tiene pocos errores.",
+      "Tu texto tiene pocos error.",
+      "Tu texto tiene pocos sobrinos."
      ],
      "ratt": 0,
-     "why": "Esperar + infinitiv."
+     "why": "el error = fel, misstag. Rätt form är «errores» (plural)."
     },
     {
-     "sit": "Du sa fel ord på spanska.",
+     "sit": "Säg på spanska: ”Det var ett misstag att sälja bilen.”",
      "opts": [
-      "Metí la pata con una palabra.",
-      "Metí la pata a una palabra.",
-      "Metí las patas con una palabra."
+      "Fue un error vender el coche.",
+      "Fue un errores vender el coche.",
+      "Fue un sobrino vender el coche."
      ],
      "ratt": 0,
-     "why": "Singular pata."
+     "why": "el error = fel, misstag. Rätt form är «error» (singular)."
     },
     {
-     "sit": "Du ber om ursäkt, ni blir sams.",
+     "sit": "Säg på spanska: ”Vi gör alla misstag.”",
      "opts": [
-      "Metí la pata, pero hicimos las paces.",
-      "Metí la pata, pero hacimos las paces.",
-      "Metí la pata, pero hicimos la paz."
+      "Todos cometemos errores.",
+      "Todos cometemos error.",
+      "Todos cometemos tornillos."
      ],
      "ratt": 0,
-     "why": "Hacer las paces (vecka 1)."
+     "why": "el error = fel, misstag. Rätt form är «errores» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "No digas nada de la fiesta, no ___ la pata.",
-     "svar": "metas",
-     "exSv": "Säg inget om festen, gör inte bort dig."
+     "ex": "Hay un ___ en la factura.",
+     "svar": "error",
+     "exSv": "Det är ett fel på räkningen.",
+     "x": [
+      "tornillo",
+      "consejo"
+     ]
     },
     {
-     "ex": "¡Qué metedura de ___! Le pregunté si estaba embarazada.",
-     "svar": "pata",
-     "exSv": "Vilken tabbe! Jag frågade om hon var gravid."
+     "ex": "Aprendo de mis ___.",
+     "svar": "errores",
+     "exSv": "Jag lär mig av mina misstag.",
+     "x": [
+      "sobrinos",
+      "consejos"
+     ]
     },
     {
-     "ex": "He ___ la pata con el regalo, no le ha gustado.",
-     "svar": "metido",
-     "exSv": "Jag har klantat till det med presenten, hon gillade den inte."
+     "ex": "Fue un ___ vender el coche.",
+     "svar": "error",
+     "exSv": "Det var ett misstag att sälja bilen.",
+     "x": [
+      "sobrino",
+      "tornillo"
+     ]
     },
     {
-     "ex": "Siempre ___ la pata cuando hablo de política.",
-     "svar": "meto",
-     "exSv": "Jag trampar alltid i klaveret när jag pratar politik."
+     "ex": "¿Dónde está el ___?",
+     "svar": "error",
+     "exSv": "Var är felet?",
+     "x": [
+      "consejo",
+      "tornillo"
+     ]
     },
     {
-     "ex": "___ la pata y le conté la sorpresa.",
-     "svar": "Metí",
-     "exSv": "Jag gjorde bort mig och berättade om överraskningen."
+     "ex": "Tu texto tiene pocos ___.",
+     "svar": "errores",
+     "exSv": "Din text har få fel.",
+     "x": [
+      "sobrinos",
+      "consejos"
+     ]
     },
     {
-     "ex": "No ___ la pata delante de mis suegros, por favor.",
-     "svar": "metas",
-     "exSv": "Gör inte bort dig inför mina svärföräldrar, snälla."
+     "ex": "Te escribí por ___.",
+     "svar": "error",
+     "exSv": "Jag skrev till dig av misstag.",
+     "x": [
+      "consejo",
+      "tornillo"
+     ]
     },
     {
-     "ex": "Todos metemos la ___ alguna vez.",
-     "svar": "pata",
-     "exSv": "Alla trampar i klaveret någon gång."
+     "ex": "Siempre hago el mismo ___.",
+     "svar": "error",
+     "exSv": "Jag gör alltid samma fel.",
+     "x": [
+      "tornillo",
+      "consejo"
+     ]
     },
     {
-     "ex": "Mi amigo ___ la pata y llamó a mi novia por el nombre de mi ex.",
-     "svar": "metió",
-     "exSv": "Min kompis klantade till det och kallade min flickvän vid mitt ex namn."
+     "ex": "Todos cometemos ___.",
+     "svar": "errores",
+     "exSv": "Vi gör alla misstag.",
+     "x": [
+      "tornillos",
+      "sobrinos"
+     ]
     },
     {
-     "ex": "Lo siento, he metido la ___.",
-     "svar": "pata",
-     "exSv": "Förlåt, jag har gjort bort mig."
+     "ex": "El ___ fue mío.",
+     "svar": "error",
+     "exSv": "Misstaget var mitt.",
+     "x": [
+      "tornillo",
+      "sobrino"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "hablar por los codos",
-   "sv": "prata hål i huvudet på folk",
-   "ton": "Vardaglig",
-   "reg": "Bokstavligt 'prata med armbågarna'.",
-   "anv": "Om någon som pratar oavbrutet: 'mi abuela habla por los codos'. Skämtsamt, ibland lite kritiskt.",
-   "uttal": "[aˈβlaɾ poɾ los ˈkoðos] · a-BLAR por los KO-dos",
-   "bojning": "Regelbundet: habla por los codos; hablaba por los codos.",
-   "ex": "Tu prima habla por los ___.",
-   "svar": "codos",
-   "exSv": "Din kusin pratar oavbrutet.",
+   "es": "esforzarse",
+   "sv": "anstränga sig",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Esforzarse por eller en algo = anstränga sig för något. En ansträngning är un esfuerzo.",
+   "uttal": "[esfoɾˈθaɾse] · es-for-ZAR-se (z och mjukt c som engelskt th)",
+   "bojning": "Presens: me esfuerzo, te esfuerzas, se esfuerza, nos esforzamos, os esforzáis, se esfuerzan. Preteritum: me esforcé, te esforzaste, se esforzó, nos esforzamos, os esforzasteis, se esforzaron. Particip: esforzado. Konjunktiv: que me esfuerce.",
+   "ex": "Tienes que ___ más.",
+   "svar": "esforzarte",
+   "exSv": "Du måste anstränga dig mer.",
+   "x": [
+    "mudarte",
+    "divertirte"
+   ],
    "acc": [
-    "codos",
-    "hablar por los codos"
+    "esforzarte"
    ],
    "prov": [
     {
-     "sit": "Mormor pratar oavbrutet.",
+     "sit": "Säg på spanska: ”Eleverna anstränger sig för lite.”",
      "opts": [
-      "Mi abuela habla por los codos.",
-      "Mi abuela habla con los codos.",
-      "Mi abuela habla por las codas."
+      "Los alumnos se esfuerzan poco.",
+      "Los alumnos os esforzáis poco.",
+      "Los alumnos se nublan poco."
      ],
      "ratt": 0,
-     "why": "Por los codos."
+     "why": "esforzarse = anstränga sig. Rätt form är «se esfuerzan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Han är en riktig pratkvarn.",
+     "sit": "Säg på spanska: ”I går ansträngde jag mig till max.”",
      "opts": [
-      "Habla por los codos.",
-      "Habla por el codo.",
-      "Hablan por los codos (han)."
+      "Ayer me esforcé al máximo.",
+      "Ayer se esforzaron al máximo.",
+      "Ayer me apañé al máximo."
      ],
      "ratt": 0,
-     "why": "Plural codos."
+     "why": "esforzarse = anstränga sig. Rätt form är «me esforcé» (preteritum, yo)."
     },
     {
-     "sit": "Du kommer inte till tals.",
+     "sit": "Säg på spanska: ”Hon ansträngde sig alltid för att hjälpa till.”",
      "opts": [
-      "Habla por los codos y no me deja hablar.",
-      "Habla por los codos y no me deja a hablar.",
-      "Habla por los codos y no me deje hablar."
+      "Ella siempre se esforzaba por ayudar.",
+      "Ella siempre os esforzabais por ayudar.",
+      "Ella siempre se nublaba por ayudar."
      ],
      "ratt": 0,
-     "why": "Dejar + infinitiv."
+     "why": "esforzarse = anstränga sig. Rätt form är «se esforzaba» (imperfekt, él/ella)."
     },
     {
-     "sit": "Han är en pratkvarn och tjatig.",
+     "sit": "Säg på spanska: ”Jag anstränger mig för att prata bra.”",
      "opts": [
-      "Habla por los codos y es un pesado.",
-      "Habla por los codos y está un pesado.",
-      "Habla por los codos y es una pesada (han)."
+      "Me esfuerzo por hablar bien.",
+      "Te esfuerzas por hablar bien.",
+      "Me divierto por hablar bien."
      ],
      "ratt": 0,
-     "why": "Ser un pesado (vecka 5)."
+     "why": "esforzarse = anstränga sig. Rätt form är «me esfuerzo» (presens, yo)."
     },
     {
-     "sit": "Som barn pratade du jättemycket.",
+     "sit": "Säg på spanska: ”Jag vill att ni anstränger er.”",
      "opts": [
-      "De pequeño hablaba por los codos.",
-      "De pequeño hablé por los codos (länge).",
-      "De pequeño hablaba para los codos."
+      "Quiero que os esforcéis.",
+      "Quiero que se esfuercen.",
+      "Quiero que os imaginéis."
      ],
      "ratt": 0,
-     "why": "Imperfekt för vana."
+     "why": "esforzarse = anstränga sig. Rätt form är «os esforcéis» (konjunktiv, vosotros)."
     }
    ],
    "exempel": [
     {
-     "ex": "En clase siempre hablaba por los ___.",
-     "svar": "codos",
-     "exSv": "I skolan pratade jag alltid hål i huvudet på folk."
+     "ex": "___ por hablar bien.",
+     "svar": "Me esfuerzo",
+     "exSv": "Jag anstränger mig för att prata bra.",
+     "x": [
+      "Me divierto",
+      "Me parezco"
+     ]
     },
     {
-     "ex": "Tu abuelo ___ por los codos.",
-     "svar": "habla",
-     "exSv": "Din farfar pratar oavbrutet."
+     "ex": "Mi hijo ___ mucho.",
+     "svar": "se esfuerza",
+     "exSv": "Min son anstränger sig mycket.",
+     "x": [
+      "se moja",
+      "se estropea"
+     ]
     },
     {
-     "ex": "Mi abuela ___ por los codos por teléfono.",
-     "svar": "habla",
-     "exSv": "Mormor pratar oavbrutet i telefon."
+     "ex": "Se han ___ para ganar.",
+     "svar": "esforzado",
+     "exSv": "De har ansträngt sig för att vinna.",
+     "x": [
+      "acordado",
+      "convivido"
+     ]
     },
     {
-     "ex": "En el viaje, el taxista hablaba por los ___.",
-     "svar": "codos",
-     "exSv": "Under resan pratade taxichauffören oavbrutet."
+     "ex": "Ayer ___ al máximo.",
+     "svar": "me esforcé",
+     "exSv": "I går ansträngde jag mig till max.",
+     "x": [
+      "me apañé",
+      "me mojé"
+     ]
     },
     {
-     "ex": "Mi sobrina ___ por los codos desde los dos años.",
-     "svar": "habla",
-     "exSv": "Min brorsdotter har pratat i ett sedan hon var två år."
+     "ex": "Si ___, lo consigues.",
+     "svar": "te esfuerzas",
+     "exSv": "Om du anstränger dig klarar du det.",
+     "x": [
+      "te imaginas",
+      "te apañas"
+     ]
     },
     {
-     "ex": "Cuando bebo, ___ por los codos.",
-     "svar": "hablo",
-     "exSv": "När jag dricker pratar jag hål i huvudet på folk."
+     "ex": "Los alumnos ___ poco.",
+     "svar": "se esfuerzan",
+     "exSv": "Eleverna anstränger sig för lite.",
+     "x": [
+      "se nublan",
+      "se mudan"
+     ]
     },
     {
-     "ex": "Las dos se pasaron la tarde ___ por los codos.",
-     "svar": "hablando",
-     "exSv": "De båda satt och pratade oavbrutet hela eftermiddagen."
+     "ex": "Vale la pena ___.",
+     "svar": "esforzarse",
+     "exSv": "Det är värt att anstränga sig.",
+     "x": [
+      "apañarse",
+      "parecerse"
+     ]
     },
     {
-     "ex": "No es tímido, al contrario, habla por los ___.",
-     "svar": "codos",
-     "exSv": "Han är inte blyg, tvärtom, han pratar i ett."
+     "ex": "Ella siempre ___ por ayudar.",
+     "svar": "se esforzaba",
+     "exSv": "Hon ansträngde sig alltid för att hjälpa till.",
+     "x": [
+      "se nublaba",
+      "se apañaba"
+     ]
     },
     {
-     "ex": "Mi compañero de piso ___ por los codos por las mañanas.",
-     "svar": "habla",
-     "exSv": "Min rumskamrat pratar oavbrutet på morgnarna."
+     "ex": "Quiero que ___.",
+     "svar": "os esforcéis",
+     "exSv": "Jag vill att ni anstränger er.",
+     "x": [
+      "os imaginéis",
+      "os mojéis"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "a fuerza de",
-   "sv": "genom att (hela tiden)",
-   "ex": "___ practicar, ya hablo sin pensar.",
-   "svar": "A fuerza de",
-   "exSv": "Genom att öva hela tiden pratar jag nu utan att tänka.",
+   "es": "apenas",
+   "sv": "knappt",
+   "ex": "___ he dormido esta noche.",
+   "svar": "Apenas",
+   "exSv": "Jag har knappt sovit i natt.",
    "acc": [
-    "a fuerza de"
+    "apenas"
    ]
   },
   {
-   "es": "puesto que",
-   "sv": "eftersom (formellt)",
-   "ex": "No hubo clase, ___ el profe estaba enfermo.",
-   "svar": "puesto que",
-   "exSv": "Det blev ingen lektion, eftersom läraren var sjuk.",
+   "es": "encima",
+   "sv": "dessutom (irriterat)",
+   "ex": "Llega tarde y ___ se enfada.",
+   "svar": "encima",
+   "exSv": "Han kommer sent och blir dessutom arg.",
    "acc": [
-    "puesto que"
+    "encima"
    ]
   },
   {
-   "es": "con lo que",
-   "sv": "vilket gör att",
-   "ex": "Me quedé dormido, ___ llegué tarde al examen.",
-   "svar": "con lo que",
-   "exSv": "Jag försov mig, vilket gjorde att jag kom sent till provet.",
+   "es": "quizás",
+   "sv": "kanske",
+   "ex": "___ vaya a Madrid en mayo.",
+   "svar": "Quizás",
+   "exSv": "Kanske åker jag till Madrid i maj.",
    "acc": [
-    "con lo que"
+    "quizás"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Du pluggar hela natten inför provet.",
+   "sit": "Säg på spanska: ”Jag hoppas att du blir godkänd.”",
    "opts": [
-    "Estoy empollando.",
-    "Estoy chapurreando.",
-    "Estoy suspendiendo.",
-    "Estoy metiendo la chuleta."
+    "Espero que apruebes.",
+    "Espero que aprobéis.",
+    "Espero que suspendas.",
+    "Espero que aprueben."
    ],
    "ratt": 0,
-   "why": "Plugga hårt = empollar."
+   "why": "aprobar = bli godkänd. Rätt form är «apruebes» (konjunktiv, tú)."
   },
   {
-   "sit": "Du kan lite portugisiska, knaggligt.",
+   "sit": "Säg på spanska: ”Har du repeterat läxan?”",
    "opts": [
-    "Chapurreo portugués.",
-    "Empollo portugués de oído.",
-    "Suspendo portugués.",
-    "Hablo portugués por los codos."
+    "¿Has repasado la lección?",
+    "¿Has repasando la lección?",
+    "¿Has averiguado la lección?",
+    "¿Has repasar la lección?"
    ],
    "ratt": 0,
-   "why": "Bryta = chapurrear."
+   "why": "repasar = repetera, gå igenom. Rätt form är «repasado» (particip)."
   },
   {
-   "sit": "Du blev underkänd i fysik.",
+   "sit": "Säg på spanska: ”Jag har klarat provet!”",
    "opts": [
-    "Suspendí física.",
-    "Empollé física.",
-    "Chapurreé física.",
-    "Me quedé física en blanco."
+    "¡He aprobado el examen!",
+    "¡He aprobando el examen!",
+    "¡He averiguado el examen!",
+    "¡He aprobar el examen!"
    ],
    "ratt": 0,
-   "why": "Kugga = suspender."
+   "why": "aprobar = bli godkänd. Rätt form är «aprobado» (particip)."
   },
   {
-   "sit": "Du minns plötsligt ingenting.",
+   "sit": "Säg på spanska: ”Om du anstränger dig klarar du det.”",
    "opts": [
-    "Me quedé en blanco.",
-    "Me quedé en chuleta.",
-    "Me quedé por los codos.",
-    "Me quedé en pata."
+    "Si te esfuerzas, lo consigues.",
+    "Si os esforzáis, lo consigues.",
+    "Si te imaginas, lo consigues.",
+    "Si me esfuerzo, lo consigues."
    ],
    "ratt": 0,
-   "why": "Bli tom = quedarse en blanco."
+   "why": "esforzarse = anstränga sig. Rätt form är «te esfuerzas» (presens, tú)."
   },
   {
-   "sit": "Han hade fusklapp i fickan.",
+   "sit": "Säg på spanska: ”Många kuggar första gången.”",
    "opts": [
-    "Llevaba una chuleta.",
-    "Llevaba un empollón.",
-    "Llevaba una pata.",
-    "Llevaba un codo."
+    "Muchos suspenden a la primera.",
+    "Muchos suspendes a la primera.",
+    "Muchos aprueban a la primera.",
+    "Muchos suspendo a la primera."
    ],
    "ratt": 0,
-   "why": "Fusklapp = la chuleta."
+   "why": "suspender = bli underkänd, kugga. Rätt form är «suspenden» (presens, ellos/ellas)."
   },
   {
-   "sit": "Du sa något dumt till svärmor.",
+   "sit": "Säg på spanska: ”Misstaget var mitt.”",
    "opts": [
-    "Metí la pata.",
-    "Metí los codos.",
-    "Metí la chuleta.",
-    "Metí el blanco."
+    "El error fue mío.",
+    "El errores fue mío.",
+    "El tornillo fue mío.",
+    "El sobrino fue mío."
    ],
    "ratt": 0,
-   "why": "Göra bort sig = meter la pata."
+   "why": "el error = fel, misstag. Rätt form är «error» (singular)."
   },
   {
-   "sit": "Kusinen pratar oavbrutet.",
+   "sit": "Säg på spanska: ”Jag har kuggat i två ämnen.”",
    "opts": [
-    "Habla por los codos.",
-    "Habla por la pata.",
-    "Habla en blanco.",
-    "Habla chapurreando los codos."
+    "He suspendido dos asignaturas.",
+    "He suspendiendo dos asignaturas.",
+    "He acordado dos asignaturas.",
+    "He suspender dos asignaturas."
    ],
    "ratt": 0,
-   "why": "Prata mycket = por los codos."
+   "why": "suspender = bli underkänd, kugga. Rätt form är «suspendido» (particip)."
   },
   {
-   "sit": "Genom att läsa mycket lärde du dig.",
+   "sit": "Säg på spanska: ”Var är felet?”",
    "opts": [
-    "A fuerza de leer, aprendí.",
-    "Puesto que de leer, aprendí.",
-    "Con lo que leer, aprendí.",
-    "A fuerza leer, aprendí."
+    "¿Dónde está el error?",
+    "¿Dónde está el errores?",
+    "¿Dónde está el consejo?",
+    "¿Dónde está el tornillo?"
    ],
    "ratt": 0,
-   "why": "A fuerza de + infinitiv."
+   "why": "el error = fel, misstag. Rätt form är «error» (singular)."
   },
   {
-   "sit": "Ingen lektion, eftersom det var helgdag.",
+   "sit": "Säg på spanska: ”Smarta elever pluggar inte alltid.”",
    "opts": [
-    "No hubo clase, puesto que era festivo.",
-    "No hubo clase, a fuerza de era festivo.",
-    "No hubo clase, puesto de que era festivo.",
-    "No hubo clase, con lo que de festivo."
+    "Los alumnos listos no siempre estudian.",
+    "Los alumnos listo no siempre estudian.",
+    "Los alumnos flojos no siempre estudian.",
+    "Los alumnos lista no siempre estudian."
    ],
    "ratt": 0,
-   "why": "Puesto que = eftersom."
+   "why": "listo = smart; klar, redo. Rätt form är «listos» (plural)."
   },
   {
-   "sit": "Du missade bussen, vilket gjorde att du kom sent.",
+   "sit": "Säg på spanska: ”Att dansa är något jag ännu inte lärt mig.”",
    "opts": [
-    "Perdí el bus, con lo que llegué tarde.",
-    "Perdí el bus, a fuerza de llegué tarde.",
-    "Perdí el bus, puesto llegué tarde.",
-    "Perdí el bus, con que lo llegué tarde."
+    "Bailar es mi asignatura pendiente.",
+    "Bailar es mi asignaturas pendiente.",
+    "Bailar es mi niebla pendiente.",
+    "Bailar es mi resaca pendiente."
    ],
    "ratt": 0,
-   "why": "Con lo que = vilket gör att."
+   "why": "la asignatura = skolämne. Rätt form är «asignatura» (singular)."
   }
  ]
 }

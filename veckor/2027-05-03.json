@@ -1,964 +1,1235 @@
 {
  "vecka_start": "2027-05-03",
- "tema": "Film, musik och kultur",
+ "tema": "Skoj och utekvällar",
  "ord": [
   {
    "dag": 1,
-   "es": "el estreno",
-   "sv": "premiär",
-   "ton": "Neutral",
-   "reg": "Verbet 'estrenar' = ha premiär; även 'använda något för första gången'.",
-   "anv": "Premiären för en film, pjäs eller serie: 'el estreno es el viernes'. 'Estrenar' används också om nya kläder: 'hoy estreno zapatos'.",
-   "uttal": "[esˈtɾeno] · es-TRE-no",
-   "bojning": "Substantiv, maskulinum. Estrenar regelbundet: estreno, estrenas; estrené; se estrena.",
-   "ex": "El ___ de la peli es el viernes.",
-   "svar": "estreno",
-   "exSv": "Filmens premiär är på fredag.",
+   "es": "divertirse",
+   "sv": "ha kul",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Att ha roligt. ¡Que te diviertas! = ha så kul!",
+   "uttal": "[diβeɾˈtiɾse] · di-ver-TIR-se",
+   "bojning": "Presens: me divierto, te diviertes, se divierte, nos divertimos, os divertís, se divierten. Preteritum: me divertí, te divertiste, se divirtió, nos divertimos, os divertisteis, se divirtieron. Particip: divertido. Konjunktiv: que me divierta.",
+   "ex": "¡Que ___!",
+   "svar": "te diviertas",
+   "exSv": "Ha så kul!",
+   "x": [
+    "te estropees",
+    "te mudes"
+   ],
    "acc": [
-    "estreno",
-    "el estreno"
+    "te diviertas"
    ],
    "prov": [
     {
-     "sit": "Premiären är på fredag.",
+     "sit": "Säg på spanska: ”I går hade jag kul på festen.”",
      "opts": [
-      "El estreno es el viernes.",
-      "La estrena es el viernes.",
-      "El estreno está el viernes."
+      "Ayer me divertí en la fiesta.",
+      "Ayer se divirtieron en la fiesta.",
+      "Ayer me nublé en la fiesta."
      ],
      "ratt": 0,
-     "why": "Ser för händelser."
+     "why": "divertirse = ha kul. Rätt form är «me divertí» (preteritum, yo)."
     },
     {
-     "sit": "Filmen har premiär i maj.",
+     "sit": "Säg på spanska: ”Vi har jättekul.”",
      "opts": [
-      "La peli se estrena en mayo.",
-      "La peli estrena en mayo.",
-      "La peli se estrena a mayo."
+      "Estamos divirtiéndonos mucho.",
+      "Estamos divertido mucho.",
+      "Estamos acordándonos mucho."
      ],
      "ratt": 0,
-     "why": "Reflexivt: se estrena."
+     "why": "divertirse = ha kul. Rätt form är «divirtiéndonos» (gerundium)."
     },
     {
-     "sit": "Du har nya skor på dig för första gången.",
+     "sit": "Säg på spanska: ”När vi var unga hade vi kul utan pengar.”",
      "opts": [
-      "Hoy estreno zapatos.",
-      "Hoy me estreno zapatos.",
-      "Hoy estrenaré zapatos ayer."
+      "De jóvenes nos divertíamos sin dinero.",
+      "De jóvenes te divertías sin dinero.",
+      "De jóvenes nos mojábamos sin dinero."
      ],
      "ratt": 0,
-     "why": "Estrenar = använda första gången."
+     "why": "divertirse = ha kul. Rätt form är «nos divertíamos» (imperfekt, nosotros)."
     },
     {
-     "sit": "Ni gick på premiären.",
+     "sit": "Säg på spanska: ”Ha så kul!”",
      "opts": [
-      "Fuimos al estreno.",
-      "Fuimos a el estreno.",
-      "Fuimos en el estreno."
+      "¡Que te diviertas!",
+      "¡Que me divierta!",
+      "¡Que te estropees!"
      ],
      "ratt": 0,
-     "why": "Al."
+     "why": "divertirse = ha kul. Rätt form är «te diviertas» (konjunktiv, tú)."
     },
     {
-     "sit": "Han var snyggt klädd för premiären.",
+     "sit": "Säg på spanska: ”Barnen har kul i vattnet.”",
      "opts": [
-      "Iba hecho un pincel para el estreno.",
-      "Iba hecho una pincel para el estreno.",
-      "Era hecho un pincel para el estreno."
+      "Los niños se divierten en el agua.",
+      "Los niños nos divertimos en el agua.",
+      "Los niños se imaginan en el agua."
      ],
      "ratt": 0,
-     "why": "Ir hecho un pincel (vecka 11)."
+     "why": "divertirse = ha kul. Rätt form är «se divierten» (presens, ellos/ellas)."
     }
    ],
    "exempel": [
     {
-     "ex": "Fuimos al ___ de la obra en la Gran Vía.",
-     "svar": "estreno",
-     "exSv": "Vi gick på premiären av pjäsen på Gran Vía."
+     "ex": "___ mucho contigo.",
+     "svar": "Me divierto",
+     "exSv": "Jag har jättekul med dig.",
+     "x": [
+      "Me imagino",
+      "Me apaño"
+     ]
     },
     {
-     "ex": "Esta semana hay tres ___ en el cine.",
-     "svar": "estrenos",
-     "exSv": "Den här veckan har tre filmer premiär på bio."
+     "ex": "Hemos salido para ___.",
+     "svar": "divertirnos",
+     "exSv": "Vi har gått ut för att ha kul.",
+     "x": [
+      "parecernos",
+      "imaginarnos"
+     ]
     },
     {
-     "ex": "El ___ de la serie es el próximo viernes.",
-     "svar": "estreno",
-     "exSv": "Seriens premiär är nästa fredag."
+     "ex": "Los niños ___ en el agua.",
+     "svar": "se divierten",
+     "exSv": "Barnen har kul i vattnet.",
+     "x": [
+      "se imaginan",
+      "se apañan"
+     ]
     },
     {
-     "ex": "Fuimos al ___ y vimos a los actores.",
-     "svar": "estreno",
-     "exSv": "Vi gick på premiären och såg skådespelarna."
+     "ex": "Ayer ___ en la fiesta.",
+     "svar": "me divertí",
+     "exSv": "I går hade jag kul på festen.",
+     "x": [
+      "me nublé",
+      "me colé"
+     ]
     },
     {
-     "ex": "Esta semana hay muchos ___ en el cine.",
-     "svar": "estrenos",
-     "exSv": "Den här veckan har många filmer premiär."
+     "ex": "¿Os habéis ___?",
+     "svar": "divertido",
+     "exSv": "Har ni haft kul?",
+     "x": [
+      "nevado",
+      "apagado"
+     ]
     },
     {
-     "ex": "La película se ___ en marzo.",
-     "svar": "estrena",
-     "exSv": "Filmen har premiär i mars."
+     "ex": "Mi hermano ___ con cualquier cosa.",
+     "svar": "se divierte",
+     "exSv": "Min bror har kul åt vad som helst.",
+     "x": [
+      "se acuerda",
+      "se nubla"
+     ]
     },
     {
-     "ex": "¿Vamos al cine? Hay ___ de Almodóvar.",
-     "svar": "estreno",
-     "exSv": "Ska vi gå på bio? Almodóvar har premiär."
+     "ex": "___ toda la noche.",
+     "svar": "Se divirtieron",
+     "exSv": "De hade kul hela natten.",
+     "x": [
+      "Se mojaron",
+      "Se apañaron"
+     ]
     },
     {
-     "ex": "Me he comprado zapatos y hoy los ___.",
-     "svar": "estreno",
-     "exSv": "Jag har köpt skor och idag använder jag dem för första gången."
+     "ex": "De jóvenes ___ sin dinero.",
+     "svar": "nos divertíamos",
+     "exSv": "När vi var unga hade vi kul utan pengar.",
+     "x": [
+      "nos mojábamos",
+      "nos parecíamos"
+     ]
     },
     {
-     "ex": "El ___ fue un éxito total.",
-     "svar": "estreno",
-     "exSv": "Premiären var en total succé."
+     "ex": "Estamos ___ mucho.",
+     "svar": "divirtiéndonos",
+     "exSv": "Vi har jättekul.",
+     "x": [
+      "acordándonos",
+      "colándonos"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "destripar",
-   "sv": "spoila",
-   "ton": "Vardaglig",
-   "reg": "Bokstavligt 'ta ur inälvorna'. Även 'hacer spoiler'.",
-   "anv": "Att avslöja slutet på en film eller serie: '¡no me la destripes!'. Det spanska ordet för att spoila.",
-   "uttal": "[destɾiˈpaɾ] · des-tri-PAR",
-   "bojning": "Regelbundet -ar: destripo, destripas; destripé; no me la destripes.",
-   "ex": "¡No me ___ el final!",
-   "svar": "destripes",
-   "exSv": "Spoila inte slutet för mig!",
+   "es": "la resaca",
+   "sv": "baksmälla",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Tener resaca = vara bakis. Kan också betyda underström i havet.",
+   "uttal": "[la reˈsaka] · la re-SA-ca",
+   "bojning": "Substantiv, femininum: la resaca, las resacas.",
+   "ex": "Tengo una ___ horrible.",
+   "svar": "resaca",
+   "exSv": "Jag har en hemsk baksmälla.",
+   "x": [
+    "contraseña",
+    "acera"
+   ],
    "acc": [
-    "destripes",
-    "destripar"
+    "resaca"
    ],
    "prov": [
     {
-     "sit": "Spoila inte!",
+     "sit": "Säg på spanska: ”Jag blir bakis av vitt vin.”",
      "opts": [
-      "¡No me la destripes!",
-      "¡No me la destripas!",
-      "¡No me destripes la la!"
+      "El vino blanco me da resaca.",
+      "El vino blanco me da resacas.",
+      "El vino blanco me da infancia."
      ],
      "ratt": 0,
-     "why": "Negativ imperativ: no destripes."
+     "why": "la resaca = baksmälla. Rätt form är «resaca» (singular)."
     },
     {
-     "sit": "Hon spoilade slutet.",
+     "sit": "Säg på spanska: ”Vatten är bra mot baksmälla.”",
      "opts": [
-      "Me destripó el final.",
-      "Me destripé el final (hon).",
-      "Me destripaba el final una vez."
+      "El agua es buena para la resaca.",
+      "El agua es buena para la resacas.",
+      "El agua es buena para la niebla."
      ],
      "ratt": 0,
-     "why": "Preteritum tredje person."
+     "why": "la resaca = baksmälla. Rätt form är «resaca» (singular)."
     },
     {
-     "sit": "Svågern spoilar alltid.",
+     "sit": "Säg på spanska: ”Jag har aldrig haft baksmälla.”",
      "opts": [
-      "Mi cuñado siempre destripa las series.",
-      "Mi cuñado siempre destripan las series.",
-      "Mi cuñado siempre se destripa las series."
+      "Nunca he tenido resaca.",
+      "Nunca he tenido resacas.",
+      "Nunca he tenido infancia."
      ],
      "ratt": 0,
-     "why": "Cuñado (vecka 18)."
+     "why": "la resaca = baksmälla. Rätt form är «resaca» (singular)."
     },
     {
-     "sit": "Du har inte ens sett första avsnittet.",
+     "sit": "Säg på spanska: ”Är du bakis?”",
      "opts": [
-      "Ni siquiera he visto el primer capítulo, no me lo destripes.",
-      "Ni siquiera he visto el primero capítulo, no me lo destripes.",
-      "Ni siquiera he visto el primer capítulo, no me lo destripas."
+      "¿Tienes resaca?",
+      "¿Tienes resacas?",
+      "¿Tienes duda?"
      ],
      "ratt": 0,
-     "why": "Primer före substantiv."
+     "why": "la resaca = baksmälla. Rätt form är «resaca» (singular)."
     },
     {
-     "sit": "Du såg ett spoiler-meddelande på mobilen.",
+     "sit": "Säg på spanska: ”Med åren blir baksmällorna värre.”",
      "opts": [
-      "Me han destripado la serie por wasap.",
-      "Me han destripados la serie por wasap.",
-      "Me han destripado la serie para wasap."
+      "Con los años, las resacas son peores.",
+      "Con los años, las resaca son peores.",
+      "Con los años, las infancias son peores."
      ],
      "ratt": 0,
-     "why": "Wasap (vecka 16)."
+     "why": "la resaca = baksmälla. Rätt form är «resacas» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi hermano me ha ___ la serie.",
-     "svar": "destripado",
-     "exSv": "Min bror har spoilat serien för mig."
+     "ex": "Hoy no salgo, tengo ___.",
+     "svar": "resaca",
+     "exSv": "I dag går jag inte ut, jag är bakis.",
+     "x": [
+      "infancia",
+      "herramienta"
+     ]
     },
     {
-     "ex": "Sin ___ nada, el final es increíble.",
-     "svar": "destripar",
-     "exSv": "Utan att spoila något, slutet är otroligt."
+     "ex": "El agua es buena para la ___.",
+     "svar": "resaca",
+     "exSv": "Vatten är bra mot baksmälla.",
+     "x": [
+      "niebla",
+      "copa"
+     ]
     },
     {
-     "ex": "No me ___ la serie, que voy por el capítulo dos.",
-     "svar": "destripes",
-     "exSv": "Spoila inte serien för mig, jag är på avsnitt två."
+     "ex": "Con los años, las ___ son peores.",
+     "svar": "resacas",
+     "exSv": "Med åren blir baksmällorna värre.",
+     "x": [
+      "infancias",
+      "aceras"
+     ]
     },
     {
-     "ex": "En internet te ___ todas las películas.",
-     "svar": "destripan",
-     "exSv": "På internet spoilar de alla filmer för en."
+     "ex": "El vino blanco me da ___.",
+     "svar": "resaca",
+     "exSv": "Jag blir bakis av vitt vin.",
+     "x": [
+      "infancia",
+      "duda"
+     ]
     },
     {
-     "ex": "Mi amigo me ___ el final del libro.",
-     "svar": "destripó",
-     "exSv": "Min kompis spoilade slutet på boken för mig."
+     "ex": "Pasé la ___ en el sofá.",
+     "svar": "resaca",
+     "exSv": "Jag tillbringade baksmällan på soffan.",
+     "x": [
+      "acera",
+      "copa"
+     ]
     },
     {
-     "ex": "Odio que me ___ las sorpresas.",
-     "svar": "destripen",
-     "exSv": "Jag hatar när de förstör överraskningarna för mig."
+     "ex": "¿Tienes ___?",
+     "svar": "resaca",
+     "exSv": "Är du bakis?",
+     "x": [
+      "duda",
+      "tormenta"
+     ]
     },
     {
-     "ex": "Cuidado, que este artículo ___ la trama.",
-     "svar": "destripa",
-     "exSv": "Se upp, den här artikeln avslöjar handlingen."
+     "ex": "Nunca he tenido ___.",
+     "svar": "resaca",
+     "exSv": "Jag har aldrig haft baksmälla.",
+     "x": [
+      "infancia",
+      "duda"
+     ]
     },
     {
-     "ex": "No voy a ___ nada, solo diré que es buenísima.",
-     "svar": "destripar",
-     "exSv": "Jag tänker inte spoila något, jag säger bara att den är jättebra."
+     "ex": "Se le nota la ___.",
+     "svar": "resaca",
+     "exSv": "Det syns att han är bakis.",
+     "x": [
+      "copa",
+      "infancia"
+     ]
     },
     {
-     "ex": "Ya me han ___ quién es el asesino.",
-     "svar": "destripado",
-     "exSv": "Någon har redan spoilat vem mördaren är för mig."
+     "ex": "La ___ me duró dos días.",
+     "svar": "resaca",
+     "exSv": "Baksmällan höll i sig i två dagar.",
+     "x": [
+      "herramienta",
+      "tormenta"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "el taquillazo",
-   "sv": "kassasuccé",
+   "es": "reírse",
+   "sv": "skratta",
    "ton": "Positiv",
-   "reg": "Från 'la taquilla' = biljettluckan, biljettintäkterna.",
-   "anv": "En film som drar enorma intäkter: 'fue el taquillazo del verano'. 'Arrasar en taquilla' = slå rekord.",
-   "uttal": "[takiˈʎaθo] · ta-ki-JA-tho",
-   "bojning": "Substantiv, maskulinum: el taquillazo, los taquillazos.",
-   "ex": "Esa película fue el ___ del año.",
-   "svar": "taquillazo",
-   "exSv": "Den filmen var årets kassasuccé.",
+   "reg": "",
+   "anv": "Reírse de algo = skratta åt något. Reírse de alguien kan betyda göra narr av. Ett skratt är una risa.",
+   "uttal": "[reˈiɾse] · re-ÍR-se",
+   "bojning": "Presens: me río, te ríes, se ríe, nos reímos, os reís, se ríen. Preteritum: me reí, te reíste, se rio, nos reímos, os reísteis, se rieron. Particip: reído. Konjunktiv: que me ría.",
+   "ex": "___ mucho contigo.",
+   "svar": "Me río",
+   "exSv": "Jag skrattar mycket med dig.",
+   "x": [
+    "Me apaño",
+    "Me acuerdo"
+   ],
    "acc": [
-    "taquillazo",
-    "el taquillazo"
+    "me río"
    ],
    "prov": [
     {
-     "sit": "Årets kassasuccé.",
+     "sit": "Säg på spanska: ”Alla skrattade åt skämtet.”",
      "opts": [
-      "Fue el taquillazo del año.",
-      "Fue la taquillaza del año.",
-      "Estuvo el taquillazo del año."
+      "Todos se rieron del chiste.",
+      "Todos me reí del chiste.",
+      "Todos se imaginaron del chiste."
      ],
      "ratt": 0,
-     "why": "Maskulinum; ser."
+     "why": "reírse = skratta. Rätt form är «se rieron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "Filmen slog rekord på bio.",
+     "sit": "Säg på spanska: ”I går skrattade vi jättemycket.”",
      "opts": [
-      "La película arrasó en taquilla.",
-      "La película arrasó a taquilla.",
-      "La película arrasó en taquillazo."
+      "Ayer nos reímos un montón.",
+      "Ayer se ríe un montón.",
+      "Ayer nos parecemos un montón."
      ],
      "ratt": 0,
-     "why": "Arrasar en taquilla."
+     "why": "reírse = skratta. Rätt form är «nos reímos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Det blev en enorm succé, inte en flopp.",
+     "sit": "Säg på spanska: ”Jag har skrattat tills jag grät.”",
      "opts": [
-      "Fue un taquillazo, no un fracaso.",
-      "Fue un taquillazo, no una fracaso.",
-      "Fue un taquillazo, no un fracasa."
+      "Me he reído hasta llorar.",
+      "Me he reírse hasta llorar.",
+      "Me he opinado hasta llorar."
      ],
      "ratt": 0,
-     "why": "El fracaso."
+     "why": "reírse = skratta. Rätt form är «reído» (particip)."
     },
     {
-     "sit": "Den var en succé, men tråkig.",
+     "sit": "Säg på spanska: ”De skrattar i köket.”",
      "opts": [
-      "Fue un taquillazo, pero un rollo.",
-      "Fue un taquillazo, pero una rollo.",
-      "Fue un taquillazo, pero un rolla."
+      "Se están riendo en la cocina.",
+      "Se están reírse en la cocina.",
+      "Se están mudando en la cocina."
      ],
      "ratt": 0,
-     "why": "Ser un rollo."
+     "why": "reírse = skratta. Rätt form är «riendo» (gerundium)."
     },
     {
-     "sit": "Kassasuccén tjänade en förmögenhet.",
+     "sit": "Säg på spanska: ”Mormor skrattar åt allt.”",
      "opts": [
-      "El taquillazo ganó un pastón.",
-      "El taquillazo ganó una pastón.",
-      "El taquillazo ganó un pastona."
+      "Mi abuela se ríe de todo.",
+      "Mi abuela te ríes de todo.",
+      "Mi abuela se estropea de todo."
      ],
      "ratt": 0,
-     "why": "Pastón (vecka 14)."
+     "why": "reírse = skratta. Rätt form är «se ríe» (presens, él/ella)."
     }
    ],
    "exempel": [
     {
-     "ex": "La nueva peli de Almodóvar ha sido un ___.",
-     "svar": "taquillazo",
-     "exSv": "Almodóvars nya film har blivit en kassasuccé."
+     "ex": "¿De qué ___?",
+     "svar": "te ríes",
+     "exSv": "Vad skrattar du åt?",
+     "x": [
+      "te apañas",
+      "te nublas"
+     ]
     },
     {
-     "ex": "Los ___ de verano suelen ser de superhéroes.",
-     "svar": "taquillazos",
-     "exSv": "Sommarens kassasuccéer brukar handla om superhjältar."
+     "ex": "No puedo dejar de ___.",
+     "svar": "reírme",
+     "exSv": "Jag kan inte sluta skratta.",
+     "x": [
+      "mudarme",
+      "imaginarme"
+     ]
     },
     {
-     "ex": "Ha sido el ___ del verano.",
-     "svar": "taquillazo",
-     "exSv": "Den har blivit sommarens kassasuccé."
+     "ex": "Mi abuela ___ de todo.",
+     "svar": "se ríe",
+     "exSv": "Mormor skrattar åt allt.",
+     "x": [
+      "se estropea",
+      "se apaña"
+     ]
     },
     {
-     "ex": "Nadie esperaba que fuera un ___.",
-     "svar": "taquillazo",
-     "exSv": "Ingen väntade sig att den skulle bli en kassasuccé."
+     "ex": "Ayer ___ un montón.",
+     "svar": "nos reímos",
+     "exSv": "I går skrattade vi jättemycket.",
+     "x": [
+      "nos parecemos",
+      "nos acordamos"
+     ]
     },
     {
-     "ex": "Las comedias españolas a veces son ___.",
-     "svar": "taquillazos",
-     "exSv": "Spanska komedier blir ibland kassasuccéer."
+     "ex": "Todos ___ del chiste.",
+     "svar": "se rieron",
+     "exSv": "Alla skrattade åt skämtet.",
+     "x": [
+      "se imaginaron",
+      "se colaron"
+     ]
     },
     {
-     "ex": "Ese ___ recaudó millones el primer fin de semana.",
-     "svar": "taquillazo",
-     "exSv": "Den kassasuccén drog in miljoner första helgen."
+     "ex": "Me he ___ hasta llorar.",
+     "svar": "reído",
+     "exSv": "Jag har skrattat tills jag grät.",
+     "x": [
+      "opinado",
+      "estropeado"
+     ]
     },
     {
-     "ex": "Ocho apellidos vascos fue un ___ enorme.",
-     "svar": "taquillazo",
-     "exSv": "Ocho apellidos vascos blev en enorm kassasuccé."
+     "ex": "No ___ de mí.",
+     "svar": "te rías",
+     "exSv": "Skratta inte åt mig.",
+     "x": [
+      "te imagines",
+      "te cueles"
+     ]
     },
     {
-     "ex": "Los ___ no siempre son buenas películas.",
-     "svar": "taquillazos",
-     "exSv": "Kassasuccéer är inte alltid bra filmer."
+     "ex": "Se están ___ en la cocina.",
+     "svar": "riendo",
+     "exSv": "De skrattar i köket.",
+     "x": [
+      "mudando",
+      "nublando"
+     ]
     },
     {
-     "ex": "Este musical es el ___ de la temporada.",
-     "svar": "taquillazo",
-     "exSv": "Den här musikalen är säsongens publikmagnet."
+     "ex": "Mi padre ___ muy alto.",
+     "svar": "se reía",
+     "exSv": "Pappa skrattade väldigt högt.",
+     "x": [
+      "se parecía",
+      "se imaginaba"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "ser un rollo",
-   "sv": "vara tråkig, segt",
-   "ton": "Vardaglig, negativ",
-   "reg": "'¡Qué rollo!' = vad tråkigt. Skilj från 'buen rollo' (vecka 5).",
-   "anv": "Om något tråkigt eller segt: 'la peli es un rollo'. '¡Qué rollo!' = vad trist/jobbigt. 'Buen rollo' (vecka 5) betyder bra stämning.",
-   "uttal": "[ˈseɾ un ˈroʎo] · SER un RRO-jo",
-   "bojning": "Ser: es, era, fue; 'es un rollo' (oböjligt substantiv).",
-   "ex": "La obra de teatro fue un ___.",
-   "svar": "rollo",
-   "exSv": "Teaterpjäsen var tråkig.",
+   "es": "ruidoso",
+   "sv": "högljudd, bullrig",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Om platser, grannar och apparater. Ljud eller buller heter el ruido. Motsatsen är tranquilo eller silencioso.",
+   "uttal": "[rwiˈðoso] · rui-DO-so",
+   "bojning": "Adjektiv: ruidoso, ruidosa, ruidosos, ruidosas.",
+   "ex": "El bar es demasiado ___.",
+   "svar": "ruidoso",
+   "exSv": "Baren är för högljudd.",
+   "x": [
+    "inalámbrico",
+    "mimado"
+   ],
    "acc": [
-    "rollo",
-    "ser un rollo"
+    "ruidoso"
    ],
    "prov": [
     {
-     "sit": "Filmen var tråkig.",
+     "sit": "Säg på spanska: ”Jag bor på en bullrig gata.”",
      "opts": [
-      "La peli fue un rollo.",
-      "La peli fue una rolla.",
-      "La peli estuvo un rollo."
+      "Vivo en una calle ruidosa.",
+      "Vivo en una calle ruidosas.",
+      "Vivo en una calle soleada."
      ],
      "ratt": 0,
-     "why": "Fast: ser un rollo."
+     "why": "ruidoso = högljudd, bullrig. Rätt form är «ruidosa» (singular)."
     },
     {
-     "sit": "Vad trist!",
+     "sit": "Säg på spanska: ”Madrid är en bullrig stad.”",
      "opts": [
-      "¡Qué rollo!",
-      "¡Qué rolla!",
-      "¡Qué un rollo!"
+      "Madrid es una ciudad ruidosa.",
+      "Madrid es una ciudad ruidosos.",
+      "Madrid es una ciudad soleada."
      ],
      "ratt": 0,
-     "why": "¡Qué rollo!"
+     "why": "ruidoso = högljudd, bullrig. Rätt form är «ruidosa» (singular)."
     },
     {
-     "sit": "Bra stämning (annan sak).",
+     "sit": "Säg på spanska: ”Högljudda barn gör mig trött.”",
      "opts": [
-      "Había muy buen rollo.",
-      "Había muy buena rolla.",
-      "Era muy buen rollo de gente."
+      "Los niños ruidosos me cansan.",
+      "Los niños ruidoso me cansan.",
+      "Los niños inalámbricos me cansan."
      ],
      "ratt": 0,
-     "why": "Buen rollo (vecka 5)."
+     "why": "ruidoso = högljudd, bullrig. Rätt form är «ruidosos» (plural)."
     },
     {
-     "sit": "Föreläsningen var seg, men kort åtminstone.",
+     "sit": "Säg på spanska: ”Kvartersfesterna är högljudda.”",
      "opts": [
-      "Fue un rollo, pero por lo menos fue corta.",
-      "Fue un rollo, pero por lo menos fue corto (föreläsningen).",
-      "Fue un rollo, pero por menos fue corta."
+      "Las fiestas del barrio son ruidosas.",
+      "Las fiestas del barrio son ruidosa.",
+      "Las fiestas del barrio son cabezotas."
      ],
      "ratt": 0,
-     "why": "Por lo menos; la conferencia = corta."
+     "why": "ruidoso = högljudd, bullrig. Rätt form är «ruidosas» (plural)."
     },
     {
-     "sit": "Det är så tråkigt att köa.",
+     "sit": "Säg på spanska: ”Luftkonditioneringen är bullrig.”",
      "opts": [
-      "Hacer cola es un rollo.",
-      "Hacer cola está un rollo.",
-      "Hacer cola es una rollo."
+      "El aire acondicionado es ruidoso.",
+      "El aire acondicionado es ruidosas.",
+      "El aire acondicionado es cabezota."
      ],
      "ratt": 0,
-     "why": "Hacer cola (vecka 19)."
+     "why": "ruidoso = högljudd, bullrig. Rätt form är «ruidoso» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "La clase de hoy ha sido un ___.",
-     "svar": "rollo",
-     "exSv": "Dagens lektion var jättetråkig."
+     "ex": "Mis vecinos son muy ___.",
+     "svar": "ruidosos",
+     "exSv": "Mina grannar är väldigt högljudda.",
+     "x": [
+      "inalámbricos",
+      "cabezotas"
+     ]
     },
     {
-     "ex": "¡Qué ___! Otra vez reunión.",
-     "svar": "rollo",
-     "exSv": "Vad segt! Möte igen."
+     "ex": "Vivo en una calle ___.",
+     "svar": "ruidosa",
+     "exSv": "Jag bor på en bullrig gata.",
+     "x": [
+      "soleada",
+      "floja"
+     ]
     },
     {
-     "ex": "Esa película fue un ___, me dormí.",
-     "svar": "rollo",
-     "exSv": "Den filmen var jättetråkig, jag somnade."
+     "ex": "La nevera es vieja y ___.",
+     "svar": "ruidosa",
+     "exSv": "Kylen är gammal och bullrig.",
+     "x": [
+      "cabezota",
+      "mimada"
+     ]
     },
     {
-     "ex": "Rellenar estos papeles ___ un rollo.",
-     "svar": "es",
-     "exSv": "Att fylla i de här papperen är så segt."
+     "ex": "Madrid es una ciudad ___.",
+     "svar": "ruidosa",
+     "exSv": "Madrid är en bullrig stad.",
+     "x": [
+      "soleada",
+      "mimada"
+     ]
     },
     {
-     "ex": "¡Qué ___ de reunión!",
-     "svar": "rollo",
-     "exSv": "Vilket segt möte!"
+     "ex": "Las fiestas del barrio son ___.",
+     "svar": "ruidosas",
+     "exSv": "Kvartersfesterna är högljudda.",
+     "x": [
+      "cabezotas",
+      "mimadas"
+     ]
     },
     {
-     "ex": "La conferencia ___ un rollo, nadie prestaba atención.",
-     "svar": "fue",
-     "exSv": "Föreläsningen var tråkig, ingen lyssnade."
+     "ex": "El aire acondicionado es ___.",
+     "svar": "ruidoso",
+     "exSv": "Luftkonditioneringen är bullrig.",
+     "x": [
+      "cabezota",
+      "inalámbrico"
+     ]
     },
     {
-     "ex": "Madrugar el sábado es un ___.",
-     "svar": "rollo",
-     "exSv": "Att gå upp tidigt på lördagen är tråkigt."
+     "ex": "Había un grupo ___ en la terraza.",
+     "svar": "ruidoso",
+     "exSv": "Det satt ett högljutt gäng på uteserveringen.",
+     "x": [
+      "cabezota",
+      "inalámbrico"
+     ]
     },
     {
-     "ex": "Las clases de historia ___ un rollo.",
-     "svar": "eran",
-     "exSv": "Historielektionerna var tråkiga."
+     "ex": "Las motos son muy ___.",
+     "svar": "ruidosas",
+     "exSv": "Motorcyklar är väldigt högljudda.",
+     "x": [
+      "mimadas",
+      "flojas"
+     ]
     },
     {
-     "ex": "No seas ___, ven con nosotros.",
-     "svar": "rollo",
-     "exSv": "Var inte tråkig, kom med oss."
+     "ex": "Los niños ___ me cansan.",
+     "svar": "ruidosos",
+     "exSv": "Högljudda barn gör mig trött.",
+     "x": [
+      "inalámbricos",
+      "mimados"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "flipar",
-   "sv": "bli helt paff, älska (slang)",
-   "ton": "Vardaglig",
-   "reg": "'¡Flipo!' = jag är helt paff; 'flipar con algo' = älska något.",
-   "anv": "Att bli imponerad eller chockad: 'flipé con el concierto'. 'Estás flipando' = du yrar/fantiserar. Typisk Madridslang.",
-   "uttal": "[fliˈpaɾ] · fli-PAR",
-   "bojning": "Regelbundet -ar: flipo, flipas; flipé; estoy flipando; flipante.",
-   "ex": "___ con el concierto de anoche.",
-   "svar": "Flipé",
-   "exSv": "Jag blev helt tagen av konserten i går.",
+   "es": "colarse",
+   "sv": "tränga sig före; planka",
+   "ton": "Negativ, vardaglig",
+   "reg": "",
+   "anv": "Colarse en la cola = tränga sig före i kön. Colarse en el metro = planka. Vardagligt också colarse por alguien = bli kär.",
+   "uttal": "[koˈlaɾse] · co-LAR-se",
+   "bojning": "Presens: me cuelo, te cuelas, se cuela, nos colamos, os coláis, se cuelan. Preteritum: me colé, te colaste, se coló, nos colamos, os colasteis, se colaron. Particip: colado. Konjunktiv: que me cuele.",
+   "ex": "Ese señor ___ en la cola.",
+   "svar": "se cuela",
+   "exSv": "Den där mannen tränger sig före i kön.",
+   "x": [
+    "se divierte",
+    "se imagina"
+   ],
    "acc": [
-    "flipé",
-    "flipe",
-    "flipar"
+    "se cuela"
    ],
    "prov": [
     {
-     "sit": "Du blev helt tagen av konserten.",
+     "sit": "Säg på spanska: ”Träng dig inte före, tack.”",
      "opts": [
-      "Flipé con el concierto.",
-      "Flipé del concierto con.",
-      "Flipaba con el concierto (en gång)."
+      "No te cueles, por favor.",
+      "No nos colemos, por favor.",
+      "No te estropees, por favor."
      ],
      "ratt": 0,
-     "why": "Flipar con."
+     "why": "colarse = tränga sig före; planka. Rätt form är «te cueles» (konjunktiv, tú)."
     },
     {
-     "sit": "Du är helt paff.",
+     "sit": "Säg på spanska: ”Jag tränger mig aldrig före.”",
      "opts": [
-      "¡Flipo!",
-      "¡Flipe!",
-      "¡Me flipa yo!"
+      "Yo nunca me cuelo.",
+      "Yo nunca se cuela.",
+      "Yo nunca me mojo."
      ],
      "ratt": 0,
-     "why": "Presens: flipo."
+     "why": "colarse = tränga sig före; planka. Rätt form är «me cuelo» (presens, yo)."
     },
     {
-     "sit": "Du yrar!",
+     "sit": "Säg på spanska: ”Katten smet in i mitt rum.”",
      "opts": [
-      "¡Estás flipando!",
-      "¡Eres flipando!",
-      "¡Estás flipado de!"
+      "El gato se coló en mi cuarto.",
+      "El gato te colaste en mi cuarto.",
+      "El gato se pareció en mi cuarto."
      ],
      "ratt": 0,
-     "why": "Estar + gerundium."
+     "why": "colarse = tränga sig före; planka. Rätt form är «se coló» (preteritum, él/ella)."
     },
     {
-     "sit": "En fantastisk film.",
+     "sit": "Säg på spanska: ”Det är alltid samma personer som tränger sig före.”",
      "opts": [
-      "Una peli flipante.",
-      "Una peli flipanta.",
-      "Un peli flipante."
+      "Siempre se cuelan los mismos.",
+      "Siempre nos colamos los mismos.",
+      "Siempre se parecen los mismos."
      ],
      "ratt": 0,
-     "why": "Flipante, en form."
+     "why": "colarse = tränga sig före; planka. Rätt form är «se cuelan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Han älskar serien.",
+     "sit": "Säg på spanska: ”De har plankat i tunnelbanan.”",
      "opts": [
-      "Flipa con la serie, está enganchado.",
-      "Flipa a la serie, está enganchado.",
-      "Flipa con la serie, es enganchado."
+      "Se han colado en el metro.",
+      "Se han colando en el metro.",
+      "Se han reído en el metro."
      ],
      "ratt": 0,
-     "why": "Enganchado (vecka 16)."
+     "why": "colarse = tränga sig före; planka. Rätt form är «colado» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "Vas a ___ con las vistas desde la terraza.",
-     "svar": "flipar",
-     "exSv": "Du kommer att bli helt paff av utsikten från terrassen."
+     "ex": "No ___, por favor.",
+     "svar": "te cueles",
+     "exSv": "Träng dig inte före, tack.",
+     "x": [
+      "te estropees",
+      "te rías"
+     ]
     },
     {
-     "ex": "Mi madre ___ con el regalo.",
-     "svar": "flipó",
-     "exSv": "Mamma blev helt till sig av presenten."
+     "ex": "Se han ___ en el metro.",
+     "svar": "colado",
+     "exSv": "De har plankat i tunnelbanan.",
+     "x": [
+      "reído",
+      "apañado"
+     ]
     },
     {
-     "ex": "¡Estoy ___ con tu nuevo piso!",
-     "svar": "flipando",
-     "exSv": "Jag är helt paff över din nya lägenhet!"
+     "ex": "Ayer ___ en una fiesta.",
+     "svar": "nos colamos",
+     "exSv": "I går smög vi oss in på en fest.",
+     "x": [
+      "nos reímos",
+      "nos mojamos"
+     ]
     },
     {
-     "ex": "Los niños ___ con los fuegos artificiales.",
-     "svar": "fliparon",
-     "exSv": "Barnen blev helt till sig av fyrverkerierna."
+     "ex": "Está muy mal ___.",
+     "svar": "colarse",
+     "exSv": "Det är väldigt fult att tränga sig före.",
+     "x": [
+      "reírse",
+      "imaginarse"
+     ]
     },
     {
-     "ex": "Vas a ___ cuando veas el regalo.",
-     "svar": "flipar",
-     "exSv": "Du kommer att bli helt paff när du ser presenten."
+     "ex": "De joven ___ en los conciertos.",
+     "svar": "me colaba",
+     "exSv": "När jag var ung plankade jag in på konserter.",
+     "x": [
+      "me reía",
+      "me mudaba"
+     ]
     },
     {
-     "ex": "¡Tú ___! ¿Cómo vas a dejar el trabajo?",
-     "svar": "flipas",
-     "exSv": "Du är inte klok! Hur kan du sluta jobbet?"
+     "ex": "Siempre ___ los mismos.",
+     "svar": "se cuelan",
+     "exSv": "Det är alltid samma personer som tränger sig före.",
+     "x": [
+      "se parecen",
+      "se ríen"
+     ]
     },
     {
-     "ex": "Me ___ la comida peruana.",
-     "svar": "flipa",
-     "exSv": "Jag älskar peruansk mat."
+     "ex": "El gato ___ en mi cuarto.",
+     "svar": "se coló",
+     "exSv": "Katten smet in i mitt rum.",
+     "x": [
+      "se pareció",
+      "se mojó"
+     ]
     },
     {
-     "ex": "Mi madre ___ con el precio de los pisos.",
-     "svar": "flipó",
-     "exSv": "Mamma blev chockad av lägenhetspriserna."
+     "ex": "Perdona, ¿___?",
+     "svar": "te cuelas",
+     "exSv": "Ursäkta, tränger du dig före?",
+     "x": [
+      "te ríes",
+      "te mudas"
+     ]
     },
     {
-     "ex": "No ___, que no es para tanto.",
-     "svar": "flipes",
-     "exSv": "Överdriv inte, det är inte så farligt."
+     "ex": "Yo nunca ___.",
+     "svar": "me cuelo",
+     "exSv": "Jag tränger mig aldrig före.",
+     "x": [
+      "me mojo",
+      "me parezco"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "la versión original",
-   "sv": "originalversion (otextad/textad, ej dubbad)",
+   "es": "la copa",
+   "sv": "glas (på fot); drink",
    "ton": "Neutral",
-   "reg": "'En VO' eller 'VOSE' = originalspråk med spanska undertexter.",
-   "anv": "I Spanien dubbas nästan allt, så 'ver una peli en versión original (VO)' är ett aktivt val. 'Cines de VO' finns i storstäderna.",
-   "uttal": "[beɾˈsjon oɾixiˈnal] · ber-SJON o-ri-chi-NAL",
-   "bojning": "Substantiv, femininum: la versión original; förkortning VO, VOSE.",
-   "ex": "Prefiero ver las series en versión ___.",
-   "svar": "original",
-   "exSv": "Jag föredrar att se serier i originalversion.",
+   "reg": "",
+   "anv": "Una copa de vino = ett glas vin. Ir de copas = gå ut och ta drinkar. Un vaso är ett vanligt glas.",
+   "uttal": "[la ˈkopa] · la CO-pa",
+   "bojning": "Substantiv, femininum: la copa, las copas.",
+   "ex": "¿Tomamos una ___?",
+   "svar": "copa",
+   "exSv": "Ska vi ta en drink?",
+   "x": [
+    "resaca",
+    "tormenta"
+   ],
    "acc": [
-    "original",
-    "la versión original",
-    "la version original"
+    "copa"
    ],
    "prov": [
     {
-     "sit": "Du föredrar originalversion.",
+     "sit": "Säg på spanska: ”Jag tappade glaset.”",
      "opts": [
-      "Prefiero verla en versión original.",
-      "Prefiero verla a versión original.",
-      "Prefiero verla en el versión original."
+      "Se me cayó la copa.",
+      "Se me cayó la copas.",
+      "Se me cayó la herramienta."
      ],
      "ratt": 0,
-     "why": "En versión original."
+     "why": "la copa = glas (på fot); drink. Rätt form är «copa» (singular)."
     },
     {
-     "sit": "Med spanska undertexter.",
+     "sit": "Säg på spanska: ”Hon höjde glaset och skålade.”",
      "opts": [
-      "En VO con subtítulos en español.",
-      "En VO con subtítulos de español en.",
-      "En VO con subtitulados en español."
+      "Levantó la copa y brindó.",
+      "Levantó la copas y brindó.",
+      "Levantó la tormenta y brindó."
      ],
      "ratt": 0,
-     "why": "Subtítulos."
+     "why": "la copa = glas (på fot); drink. Rätt form är «copa» (singular)."
     },
     {
-     "sit": "Nästan allt dubbas.",
+     "sit": "Säg på spanska: ”På den baren kostar en drink tolv euro.”",
      "opts": [
-      "Casi todo está doblado.",
-      "Casi todo es doblado.",
-      "Casi todo está doblando."
+      "En ese bar la copa cuesta doce euros.",
+      "En ese bar la copas cuesta doce euros.",
+      "En ese bar la infancia cuesta doce euros."
      ],
      "ratt": 0,
-     "why": "Estar doblado (resultat)."
+     "why": "la copa = glas (på fot); drink. Rätt form är «copa» (singular)."
     },
     {
-     "sit": "Det finns en bio med originalversioner.",
+     "sit": "Säg på spanska: ”Det här glaset är smutsigt.”",
      "opts": [
-      "Hay un cine de VO en el centro.",
-      "Está un cine de VO en el centro.",
-      "Hay un cine en VO del centro de."
+      "Esta copa está sucia.",
+      "Esta copas está sucia.",
+      "Esta infancia está sucia."
      ],
      "ratt": 0,
-     "why": "Hay för existens."
+     "why": "la copa = glas (på fot); drink. Rätt form är «copa» (singular)."
     },
     {
-     "sit": "Kanske ser vi den i original.",
+     "sit": "Säg på spanska: ”Efter middagen gick vi ut och tog drinkar.”",
      "opts": [
-      "A lo mejor la vemos en versión original.",
-      "A lo mejor la veamos en versión original.",
-      "A mejor la vemos en versión original."
+      "Después de cenar fuimos de copas.",
+      "Después de cenar fuimos de copa.",
+      "Después de cenar fuimos de dudas."
      ],
      "ratt": 0,
-     "why": "A lo mejor + indikativ."
+     "why": "la copa = glas (på fot); drink. Rätt form är «copas» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Este cine solo pone pelis en versión ___.",
-     "svar": "original",
-     "exSv": "Den här bion visar bara filmer på originalspråk."
+     "ex": "Una ___ de vino tinto, por favor.",
+     "svar": "copa",
+     "exSv": "Ett glas rödvin, tack.",
+     "x": [
+      "duda",
+      "contraseña"
+     ]
     },
     {
-     "ex": "¿La vemos en ___ original con subtítulos?",
-     "svar": "versión",
-     "exSv": "Ska vi se den på originalspråk med undertexter?"
+     "ex": "Después de cenar fuimos de ___.",
+     "svar": "copas",
+     "exSv": "Efter middagen gick vi ut och tog drinkar.",
+     "x": [
+      "dudas",
+      "tormentas"
+     ]
     },
     {
-     "ex": "Veo las series en versión ___ para aprender.",
-     "svar": "original",
-     "exSv": "Jag ser serierna på originalspråk för att lära mig."
+     "ex": "Se me cayó la ___.",
+     "svar": "copa",
+     "exSv": "Jag tappade glaset.",
+     "x": [
+      "herramienta",
+      "duda"
+     ]
     },
     {
-     "ex": "En Madrid hay cines de ___ original.",
-     "svar": "versión",
-     "exSv": "I Madrid finns det biografer som visar filmer på originalspråk."
+     "ex": "Te invito a una ___.",
+     "svar": "copa",
+     "exSv": "Jag bjuder dig på en drink.",
+     "x": [
+      "contraseña",
+      "infancia"
+     ]
     },
     {
-     "ex": "La versión ___ es mucho mejor que la doblada.",
-     "svar": "original",
-     "exSv": "Originalversionen är mycket bättre än den dubbade."
+     "ex": "Las ___ están en el armario.",
+     "svar": "copas",
+     "exSv": "Vinglasen står i skåpet.",
+     "x": [
+      "pantallas",
+      "resacas"
+     ]
     },
     {
-     "ex": "¿La ponen en versión ___ o doblada?",
-     "svar": "original",
-     "exSv": "Visar de den på originalspråk eller dubbad?"
+     "ex": "Esta ___ está sucia.",
+     "svar": "copa",
+     "exSv": "Det här glaset är smutsigt.",
+     "x": [
+      "infancia",
+      "contraseña"
+     ]
     },
     {
-     "ex": "En España casi todo se dobla, poca gente ve la ___ original.",
-     "svar": "versión",
-     "exSv": "I Spanien dubbas nästan allt, få ser originalversionen."
+     "ex": "Con dos ___ ya está contento.",
+     "svar": "copas",
+     "exSv": "Efter två glas är han redan glad.",
+     "x": [
+      "dudas",
+      "resacas"
+     ]
     },
     {
-     "ex": "Me gusta la versión ___ con subtítulos en español.",
-     "svar": "original",
-     "exSv": "Jag gillar originalversionen med spanska undertexter."
+     "ex": "En ese bar la ___ cuesta doce euros.",
+     "svar": "copa",
+     "exSv": "På den baren kostar en drink tolv euro.",
+     "x": [
+      "infancia",
+      "herramienta"
+     ]
     },
     {
-     "ex": "En versión ___ se oyen las voces reales.",
-     "svar": "original",
-     "exSv": "I originalversionen hör man de riktiga rösterna."
+     "ex": "Levantó la ___ y brindó.",
+     "svar": "copa",
+     "exSv": "Hon höjde glaset och skålade.",
+     "x": [
+      "tormenta",
+      "resaca"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "agotar las entradas",
-   "sv": "sälja slut biljetterna",
-   "ton": "Neutral",
-   "reg": "'Entradas agotadas' = slutsålt. 'La entrada' = biljett till evenemang.",
-   "anv": "När biljetterna tar slut: 'se agotaron las entradas en diez minutos'. 'Colgar el cartel de no hay billetes' = vara slutsålt.",
-   "uttal": "[aɣoˈtaɾ las enˈtɾaðas] · a-go-TAR las en-TRA-das",
-   "bojning": "Regelbundet: se agotan, se agotaron; están agotadas.",
-   "ex": "Las entradas se ___ en una hora.",
-   "svar": "agotaron",
-   "exSv": "Biljetterna tog slut på en timme.",
+   "es": "flipar",
+   "sv": "bli helt paff, häpna",
+   "ton": "Neutral, vardaglig",
+   "reg": "",
+   "anv": "Vanlig slang i Spanien. ¡Yo flipo! = jag blir helt paff! Me flipa = jag älskar det.",
+   "uttal": "[fliˈpaɾ] · fli-PAR",
+   "bojning": "Presens: flipo, flipas, flipa, flipamos, flipáis, flipan. Preteritum: flipé, flipaste, flipó, flipamos, flipasteis, fliparon. Particip: flipado. Konjunktiv: que flipe.",
+   "ex": "¡Yo ___!",
+   "svar": "flipo",
+   "exSv": "Jag blir helt paff!",
+   "x": [
+    "apago",
+    "refresco"
+   ],
    "acc": [
-    "agotaron",
-    "agotar las entradas"
+    "flipo"
    ],
    "prov": [
     {
-     "sit": "Biljetterna tog slut på tio minuter.",
+     "sit": "Säg på spanska: ”Jag är helt paff.”",
      "opts": [
-      "Las entradas se agotaron en diez minutos.",
-      "Las entradas agotaron en diez minutos.",
-      "Las entradas se agotó en diez minutos."
+      "Estoy flipando.",
+      "Estoy flipar.",
+      "Estoy refrescando."
      ],
      "ratt": 0,
-     "why": "Reflexivt plural."
+     "why": "flipar = bli helt paff, häpna. Rätt form är «flipando» (gerundium)."
     },
     {
-     "sit": "Det är slutsålt.",
+     "sit": "Säg på spanska: ”Jag blir helt paff!”",
      "opts": [
-      "Las entradas están agotadas.",
-      "Las entradas son agotadas.",
-      "Las entradas están agotados."
+      "¡Yo flipo!",
+      "¡Yo flipáis!",
+      "¡Yo apago!"
      ],
      "ratt": 0,
-     "why": "Estar + particip femininum."
+     "why": "flipar = bli helt paff, häpna. Rätt form är «flipo» (presens, yo)."
     },
     {
-     "sit": "Biljett till konserten.",
+     "sit": "Säg på spanska: ”Mina vänner är helt sålda på Sverige.”",
      "opts": [
-      "Una entrada para el concierto.",
-      "Un billete para el concierto (konsert).",
-      "Una entrada por el concierto."
+      "Mis amigos flipan con Suecia.",
+      "Mis amigos flipamos con Suecia.",
+      "Mis amigos apagan con Suecia."
      ],
      "ratt": 0,
-     "why": "Entrada till evenemang."
+     "why": "flipar = bli helt paff, häpna. Rätt form är «flipan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du var helt slut efter jobbet (annan betydelse).",
+     "sit": "Säg på spanska: ”I går blev jag helt paff över priset.”",
      "opts": [
-      "Estoy agotado después del curro.",
-      "Soy agotado después del curro.",
-      "Estoy agotando después del curro."
+      "Ayer flipé con el precio.",
+      "Ayer fliparon con el precio.",
+      "Ayer colgué con el precio."
      ],
      "ratt": 0,
-     "why": "Curro (vecka 12)."
+     "why": "flipar = bli helt paff, häpna. Rätt form är «flipé» (preteritum, yo)."
     },
     {
-     "sit": "Ni köpte biljetterna i sista stund.",
+     "sit": "Säg på spanska: ”De häpnade när jag berättade historien.”",
      "opts": [
-      "Compramos las entradas a última hora.",
-      "Compramos las entradas en última hora.",
-      "Compramos los entradas a última hora."
+      "Fliparon cuando les conté la historia.",
+      "Flipasteis cuando les conté la historia.",
+      "Crecieron cuando les conté la historia."
      ],
      "ratt": 0,
-     "why": "A última hora (vecka 10)."
+     "why": "flipar = bli helt paff, häpna. Rätt form är «fliparon» (preteritum, ellos/ellas)."
     }
    ],
    "exempel": [
     {
-     "ex": "Las entradas para el concierto están ___.",
-     "svar": "agotadas",
-     "exSv": "Biljetterna till konserten är slutsålda."
+     "ex": "Vas a ___ con esto.",
+     "svar": "flipar",
+     "exSv": "Du kommer att häpna över det här.",
+     "x": [
+      "averiguar",
+      "montar"
+     ]
     },
     {
-     "ex": "Compra ya, que se van a ___ las entradas.",
-     "svar": "agotar",
-     "exSv": "Köp nu, annars tar biljetterna slut."
+     "ex": "Me ___ esta canción.",
+     "svar": "flipa",
+     "exSv": "Jag älskar den här låten.",
+     "x": [
+      "mide",
+      "crece"
+     ]
     },
     {
-     "ex": "Las entradas del partido se ___ en minutos.",
-     "svar": "agotaron",
-     "exSv": "Biljetterna till matchen tog slut på några minuter."
+     "ex": "Ayer ___ con el precio.",
+     "svar": "flipé",
+     "exSv": "I går blev jag helt paff över priset.",
+     "x": [
+      "colgué",
+      "opiné"
+     ]
     },
     {
-     "ex": "El concierto tiene las entradas ___.",
-     "svar": "agotadas",
-     "exSv": "Konserten är slutsåld."
+     "ex": "¿Tú ___ o qué?",
+     "svar": "flipas",
+     "exSv": "Är du knäpp eller?",
+     "x": [
+      "mides",
+      "enchufas"
+     ]
     },
     {
-     "ex": "Compra ya, antes de que se ___ las entradas.",
-     "svar": "agoten",
-     "exSv": "Köp nu, innan biljetterna tar slut."
+     "ex": "Hemos ___ con las vistas.",
+     "svar": "flipado",
+     "exSv": "Vi blev helt tagna av utsikten.",
+     "x": [
+      "refrescado",
+      "mudado"
+     ]
     },
     {
-     "ex": "Han ___ las entradas para las tres funciones.",
-     "svar": "agotado",
-     "exSv": "De har sålt slut på biljetterna till alla tre föreställningarna."
+     "ex": "Mis amigos ___ con Suecia.",
+     "svar": "flipan",
+     "exSv": "Mina vänner är helt sålda på Sverige.",
+     "x": [
+      "apagan",
+      "miden"
+     ]
     },
     {
-     "ex": "Se agotaron las ___ el primer día.",
-     "svar": "entradas",
-     "exSv": "Biljetterna tog slut första dagen."
+     "ex": "Estoy ___.",
+     "svar": "flipando",
+     "exSv": "Jag är helt paff.",
+     "x": [
+      "refrescando",
+      "conviviendo"
+     ]
     },
     {
-     "ex": "Siempre que quiero ir a algo, las entradas están ___.",
-     "svar": "agotadas",
-     "exSv": "Varje gång jag vill gå på något är biljetterna slutsålda."
+     "ex": "___ cuando les conté la historia.",
+     "svar": "Fliparon",
+     "exSv": "De häpnade när jag berättade historien.",
+     "x": [
+      "Crecieron",
+      "Montaron"
+     ]
     },
     {
-     "ex": "El grupo ___ las entradas en todas las ciudades.",
-     "svar": "agotó",
-     "exSv": "Bandet sålde slut i alla städer."
+     "ex": "De pequeño me ___ los dinosaurios.",
+     "svar": "flipaban",
+     "exSv": "Som liten älskade jag dinosaurier.",
+     "x": [
+      "averiguaban",
+      "opinaban"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "a lo mejor",
-   "sv": "kanske (+ indikativ)",
-   "ex": "___ vamos al cine esta noche.",
-   "svar": "A lo mejor",
-   "exSv": "Vi kanske går på bio i kväll.",
+   "es": "tampoco",
+   "sv": "inte heller",
+   "ex": "Yo ___ lo sé.",
+   "svar": "tampoco",
+   "exSv": "Jag vet det inte heller.",
    "acc": [
-    "a lo mejor"
+    "tampoco"
    ]
   },
   {
-   "es": "ni siquiera",
-   "sv": "inte ens",
-   "ex": "No he visto ___ el tráiler.",
-   "svar": "ni siquiera",
-   "exSv": "Jag har inte ens sett trailern.",
+   "es": "luego",
+   "sv": "sedan, senare",
+   "ex": "Primero comemos y ___ paseamos.",
+   "svar": "luego",
+   "exSv": "Först äter vi och sedan promenerar vi.",
    "acc": [
-    "ni siquiera"
+    "luego"
    ]
   },
   {
-   "es": "por lo menos",
-   "sv": "åtminstone",
-   "ex": "La peli fue un rollo, pero ___ las palomitas estaban buenas.",
-   "svar": "por lo menos",
-   "exSv": "Filmen var tråkig, men popcornen var åtminstone goda.",
+   "es": "según",
+   "sv": "enligt, beroende på",
+   "ex": "___ mi madre, va a llover.",
+   "svar": "Según",
+   "exSv": "Enligt min mamma kommer det att regna.",
    "acc": [
-    "por lo menos"
+    "según"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Filmen har premiär i helgen.",
+   "sit": "Säg på spanska: ”Har ni haft kul?”",
    "opts": [
-    "El estreno es este fin de semana.",
-    "El taquillazo es este fin de semana.",
-    "La versión es este fin de semana.",
-    "El rollo es este fin de semana."
+    "¿Os habéis divertido?",
+    "¿Os habéis divertirse?",
+    "¿Os habéis nevado?",
+    "¿Os habéis divirtiendo?"
    ],
    "ratt": 0,
-   "why": "Premiär = el estreno."
+   "why": "divertirse = ha kul. Rätt form är «divertido» (particip)."
   },
   {
-   "sit": "Berätta inte slutet!",
+   "sit": "Säg på spanska: ”Motorcyklar är väldigt högljudda.”",
    "opts": [
-    "¡No me lo destripes!",
-    "¡No me lo flipes!",
-    "¡No me lo agotes!",
-    "¡No me lo estrenes!"
+    "Las motos son muy ruidosas.",
+    "Las motos son muy ruidoso.",
+    "Las motos son muy mimadas.",
+    "Las motos son muy ruidosa."
    ],
    "ratt": 0,
-   "why": "Spoila = destripar."
+   "why": "ruidoso = högljudd, bullrig. Rätt form är «ruidosas» (plural)."
   },
   {
-   "sit": "Filmen drog in miljoner.",
+   "sit": "Säg på spanska: ”Jag har jättekul med dig.”",
    "opts": [
-    "Fue un taquillazo.",
-    "Fue un estreno de rollo.",
-    "Fue una entrada.",
-    "Fue un destripe."
+    "Me divierto mucho contigo.",
+    "Se divierten mucho contigo.",
+    "Me imagino mucho contigo.",
+    "Te diviertes mucho contigo."
    ],
    "ratt": 0,
-   "why": "Kassasuccé = taquillazo."
+   "why": "divertirse = ha kul. Rätt form är «me divierto» (presens, yo)."
   },
   {
-   "sit": "Pjäsen var olidligt seg.",
+   "sit": "Säg på spanska: ”I går smög vi oss in på en fest.”",
    "opts": [
-    "Fue un rollo.",
-    "Fue un taquillazo.",
-    "Fue un flipe.",
-    "Fue un estreno."
+    "Ayer nos colamos en una fiesta.",
+    "Ayer me cuelo en una fiesta.",
+    "Ayer nos reímos en una fiesta.",
+    "Ayer se cuelan en una fiesta."
    ],
    "ratt": 0,
-   "why": "Tråkig = ser un rollo."
+   "why": "colarse = tränga sig före; planka. Rätt form är «nos colamos» (presens (nosotros) eller preteritum (nosotros))."
   },
   {
-   "sit": "Du blev helt tagen av showen.",
+   "sit": "Säg på spanska: ”Det syns att han är bakis.”",
    "opts": [
-    "Flipé.",
-    "Destripé.",
-    "Me agoté de rollo.",
-    "Estrené."
+    "Se le nota la resaca.",
+    "Se le nota la resacas.",
+    "Se le nota la copa.",
+    "Se le nota la infancia."
    ],
    "ratt": 0,
-   "why": "Bli paff = flipar."
+   "why": "la resaca = baksmälla. Rätt form är «resaca» (singular)."
   },
   {
-   "sit": "Du vill se den på engelska med text.",
+   "sit": "Säg på spanska: ”Jag kan inte sluta skratta.”",
    "opts": [
-    "En versión original.",
-    "En versión doblada original.",
-    "En taquillazo original.",
-    "En estreno original."
+    "No puedo dejar de reírme.",
+    "No puedo dejar de se ríe.",
+    "No puedo dejar de mudarme.",
+    "No puedo dejar de me río."
    ],
    "ratt": 0,
-   "why": "Originalversion = VO."
+   "why": "reírse = skratta. Rätt form är «reírme» (infinitiv)."
   },
   {
-   "sit": "Det fanns inga biljetter kvar.",
+   "sit": "Säg på spanska: ”Baren är för högljudd.”",
    "opts": [
-    "Se agotaron las entradas.",
-    "Se destriparon las entradas.",
-    "Se fliparon las entradas.",
-    "Se estrenaron las entradas."
+    "El bar es demasiado ruidoso.",
+    "El bar es demasiado ruidosas.",
+    "El bar es demasiado inalámbrico.",
+    "El bar es demasiado ruidosos."
    ],
    "ratt": 0,
-   "why": "Sälja slut = agotarse."
+   "why": "ruidoso = högljudd, bullrig. Rätt form är «ruidoso» (singular)."
   },
   {
-   "sit": "Vi kanske går på konsert.",
+   "sit": "Säg på spanska: ”Vad skrattar du åt?”",
    "opts": [
-    "A lo mejor vamos al concierto.",
-    "Ni siquiera vamos al concierto quizá.",
-    "Por lo menos vamos al concierto quizás.",
-    "A lo mejor vayamos al concierto."
+    "¿De qué te ríes?",
+    "¿De qué se ríen?",
+    "¿De qué te apañas?",
+    "¿De qué os reís?"
    ],
    "ratt": 0,
-   "why": "A lo mejor + indikativ."
+   "why": "reírse = skratta. Rätt form är «te ríes» (presens, tú)."
   },
   {
-   "sit": "Du har inte ens hört låten.",
+   "sit": "Säg på spanska: ”I dag går jag inte ut, jag är bakis.”",
    "opts": [
-    "Ni siquiera he oído la canción.",
-    "A lo mejor he oído la canción.",
-    "Por lo menos he oído la canción no.",
-    "Ni si quiera he oído la canción."
+    "Hoy no salgo, tengo resaca.",
+    "Hoy no salgo, tengo resacas.",
+    "Hoy no salgo, tengo infancia.",
+    "Hoy no salgo, tengo herramienta."
    ],
    "ratt": 0,
-   "why": "Ni siquiera, ett ord."
+   "why": "la resaca = baksmälla. Rätt form är «resaca» (singular)."
   },
   {
-   "sit": "Åtminstone var biljetterna billiga.",
+   "sit": "Säg på spanska: ”Vinglasen står i skåpet.”",
    "opts": [
-    "Por lo menos las entradas eran baratas.",
-    "A lo mejor las entradas eran baratas.",
-    "Ni siquiera las entradas eran baratas.",
-    "Por menos las entradas eran baratas."
+    "Las copas están en el armario.",
+    "Las copa están en el armario.",
+    "Las pantallas están en el armario.",
+    "Las resacas están en el armario."
    ],
    "ratt": 0,
-   "why": "Por lo menos = åtminstone."
+   "why": "la copa = glas (på fot); drink. Rätt form är «copas» (plural)."
   }
  ]
 }

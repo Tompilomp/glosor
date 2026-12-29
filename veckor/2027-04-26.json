@@ -1,965 +1,1235 @@
 {
  "vecka_start": "2027-04-26",
- "tema": "Nyheter, politik och samhälle",
+ "tema": "Tänka och tycka",
  "ord": [
   {
    "dag": 1,
-   "es": "el telediario",
-   "sv": "tv-nyheterna",
+   "es": "opinar",
+   "sv": "tycka, ha en åsikt",
    "ton": "Neutral",
-   "reg": "Spanskt ord för tv-nyheterna, särskilt kl. 15 och 21 på TVE.",
-   "anv": "Nyhetssändningen på tv. Många spanjorer äter lunch och middag med telediario på: 'lo han dicho en el telediario'.",
-   "uttal": "[teleˈðjaɾjo] · te-le-DJA-rjo",
-   "bojning": "Substantiv, maskulinum: el telediario, los telediarios.",
-   "ex": "Lo han dicho esta noche en el ___.",
-   "svar": "telediario",
-   "exSv": "De sa det i tv-nyheterna i kväll.",
+   "reg": "",
+   "anv": "¿Qué opinas de...? = vad tycker du om...? En åsikt är una opinión.",
+   "uttal": "[opiˈnaɾ] · o-pi-NAR",
+   "bojning": "Presens: opino, opinas, opina, opinamos, opináis, opinan. Preteritum: opiné, opinaste, opinó, opinamos, opinasteis, opinaron. Particip: opinado. Konjunktiv: que opine.",
+   "ex": "¿Qué ___ de esto?",
+   "svar": "opinas",
+   "exSv": "Vad tycker du om det här?",
+   "x": [
+    "mides",
+    "frenas"
+   ],
    "acc": [
-    "telediario",
-    "el telediario"
+    "opinas"
    ],
    "prov": [
     {
-     "sit": "Det sades på nyheterna.",
+     "sit": "Säg på spanska: ”Förr tyckte jag något annat.”",
      "opts": [
-      "Lo han dicho en el telediario.",
-      "Lo han dicho a el telediario.",
-      "Lo han decido en el telediario."
+      "Antes opinaba otra cosa.",
+      "Antes opinábamos otra cosa.",
+      "Antes nevaba otra cosa."
      ],
      "ratt": 0,
-     "why": "Dicho; en el."
+     "why": "opinar = tycka, ha en åsikt. Rätt form är «opinaba» (imperfekt (yo) eller imperfekt (él/ella))."
     },
     {
-     "sit": "Ni äter middag med nyheterna på.",
+     "sit": "Säg på spanska: ”Min mamma har åsikter om allt.”",
      "opts": [
-      "Cenamos con el telediario puesto.",
-      "Cenamos con el telediario puesta.",
-      "Cenamos con la telediario puesto."
+      "Mi madre opina de todo.",
+      "Mi madre opináis de todo.",
+      "Mi madre aparca de todo."
      ],
      "ratt": 0,
-     "why": "Puesto kongruerar med telediario."
+     "why": "opinar = tycka, ha en åsikt. Rätt form är «opina» (presens, él/ella)."
     },
     {
-     "sit": "Nyheterna börjar klockan nio.",
+     "sit": "Säg på spanska: ”De tycker till utan att veta.”",
      "opts": [
-      "El telediario empieza a las nueve.",
-      "El telediario empeza a las nueve.",
-      "El telediario empieza en las nueve."
+      "Están opinando sin saber.",
+      "Están opinado sin saber.",
+      "Están refrescando sin saber."
      ],
      "ratt": 0,
-     "why": "Empezar e→ie; a las."
+     "why": "opinar = tycka, ha en åsikt. Rätt form är «opinando» (gerundium)."
     },
     {
-     "sit": "Svärfar ser alltid på nyheterna.",
+     "sit": "Säg på spanska: ”Ingen sa sin åsikt på mötet.”",
      "opts": [
-      "Mi suegro siempre ve el telediario.",
-      "Mi suegro siempre mira a el telediario.",
-      "Mi suegro siempre vee el telediario."
+      "Nadie opinó en la reunión.",
+      "Nadie opinaste en la reunión.",
+      "Nadie colgó en la reunión."
      ],
      "ratt": 0,
-     "why": "Suegro (vecka 18)."
+     "why": "opinar = tycka, ha en åsikt. Rätt form är «opinó» (preteritum, él/ella)."
     },
     {
-     "sit": "Du såg det inte, du hade somnat.",
+     "sit": "Säg på spanska: ”Alla har sagt sin åsikt utom du.”",
      "opts": [
-      "No lo vi, me había quedado dormido.",
-      "No lo ví, me había quedado dormido.",
-      "No lo vi, me había quedado dormiendo."
+      "Todos han opinado menos tú.",
+      "Todos han opinando menos tú.",
+      "Todos han colgado menos tú."
      ],
      "ratt": 0,
-     "why": "Vi utan accent."
+     "why": "opinar = tycka, ha en åsikt. Rätt form är «opinado» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi padre ve el ___ mientras come.",
-     "svar": "telediario",
-     "exSv": "Pappa tittar på nyheterna medan han äter."
+     "ex": "Yo ___ lo mismo que tú.",
+     "svar": "opino",
+     "exSv": "Jag tycker samma sak som du.",
+     "x": [
+      "cruzo",
+      "crezco"
+     ]
     },
     {
-     "ex": "Ha salido en el ___ de las nueve.",
-     "svar": "telediario",
-     "exSv": "Det var med i niornyheterna."
+     "ex": "Mi madre ___ de todo.",
+     "svar": "opina",
+     "exSv": "Min mamma har åsikter om allt.",
+     "x": [
+      "aparca",
+      "refresca"
+     ]
     },
     {
-     "ex": "En el ___ hablaron del accidente.",
-     "svar": "telediario",
-     "exSv": "På tv-nyheterna pratade de om olyckan."
+     "ex": "Prefiero no ___.",
+     "svar": "opinar",
+     "exSv": "Jag vill helst inte säga vad jag tycker.",
+     "x": [
+      "enchufar",
+      "cruzar"
+     ]
     },
     {
-     "ex": "Mis padres cenan viendo el ___.",
-     "svar": "telediario",
-     "exSv": "Mina föräldrar äter middag framför nyheterna."
+     "ex": "¿Qué ___ tus padres?",
+     "svar": "opinan",
+     "exSv": "Vad tycker dina föräldrar?",
+     "x": [
+      "nievan",
+      "averiguan"
+     ]
     },
     {
-     "ex": "¿Has visto el ___ de hoy?",
-     "svar": "telediario",
-     "exSv": "Har du sett dagens nyheter?"
+     "ex": "Todos han ___ menos tú.",
+     "svar": "opinado",
+     "exSv": "Alla har sagt sin åsikt utom du.",
+     "x": [
+      "colgado",
+      "perdido"
+     ]
     },
     {
-     "ex": "El ___ de las tres es el más visto.",
-     "svar": "telediario",
-     "exSv": "Nyheterna klockan tre är de mest sedda."
+     "ex": "Antes ___ otra cosa.",
+     "svar": "opinaba",
+     "exSv": "Förr tyckte jag något annat.",
+     "x": [
+      "nevaba",
+      "frenaba"
+     ]
     },
     {
-     "ex": "Salí en el ___ porque estaba en la manifestación.",
-     "svar": "telediario",
-     "exSv": "Jag syntes på nyheterna för att jag var på demonstrationen."
+     "ex": "Nadie ___ en la reunión.",
+     "svar": "opinó",
+     "exSv": "Ingen sa sin åsikt på mötet.",
+     "x": [
+      "colgó",
+      "enchufó"
+     ]
     },
     {
-     "ex": "Ya no veo el ___, me informo por internet.",
-     "svar": "telediario",
-     "exSv": "Jag tittar inte längre på nyheterna, jag håller mig uppdaterad via internet."
+     "ex": "Están ___ sin saber.",
+     "svar": "opinando",
+     "exSv": "De tycker till utan att veta.",
+     "x": [
+      "refrescando",
+      "averiguando"
+     ]
     },
     {
-     "ex": "El presentador del ___ es muy serio.",
-     "svar": "telediario",
-     "exSv": "Nyhetsuppläsaren är väldigt seriös."
+     "ex": "¿Y vosotros qué ___?",
+     "svar": "opináis",
+     "exSv": "Och vad tycker ni?",
+     "x": [
+      "aparcáis",
+      "averiguáis"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "el bulo",
-   "sv": "falsk nyhet, rykte",
-   "ton": "Negativ",
-   "reg": "Spanskt standardord för fake news och desinformation.",
-   "anv": "En lögn som sprids som nyhet, ofta via wasap: 'eso es un bulo, no lo reenvíes'. Spanska motsvarigheten till fake news.",
-   "uttal": "[ˈbulo] · BU-lo",
-   "bojning": "Substantiv, maskulinum: el bulo, los bulos.",
-   "ex": "No reenvíes eso, es un ___.",
-   "svar": "bulo",
-   "exSv": "Vidarebefordra inte det där, det är en falsk nyhet.",
+   "es": "el consejo",
+   "sv": "råd",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Dar un consejo = ge ett råd. Seguir un consejo = följa ett råd. Verbet är aconsejar.",
+   "uttal": "[el konˈsexo] · el con-SE-jo (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Substantiv, maskulinum: el consejo, los consejos.",
+   "ex": "¿Me das un ___?",
+   "svar": "consejo",
+   "exSv": "Ger du mig ett råd?",
+   "x": [
+    "tornillo",
+    "billete"
+   ],
    "acc": [
-    "bulo",
-    "el bulo"
+    "consejo"
    ],
    "prov": [
     {
-     "sit": "Det där är en falsk nyhet.",
+     "sit": "Säg på spanska: ”Det är det bästa råd jag har fått.”",
      "opts": [
-      "Eso es un bulo.",
-      "Eso es una bula.",
-      "Eso está un bulo."
+      "Es el mejor consejo que me han dado.",
+      "Es el mejor consejos que me han dado.",
+      "Es el mejor atasco que me han dado."
      ],
      "ratt": 0,
-     "why": "Maskulinum; ser."
+     "why": "el consejo = råd. Rätt form är «consejo» (singular)."
     },
     {
-     "sit": "Skicka inte vidare.",
+     "sit": "Säg på spanska: ”Tack för rådet.”",
      "opts": [
-      "No lo reenvíes.",
-      "No lo reenvías.",
-      "No lo reenvía tú."
+      "Gracias por el consejo.",
+      "Gracias por el consejos.",
+      "Gracias por el atasco."
      ],
      "ratt": 0,
-     "why": "Negativ imperativ: no reenvíes."
+     "why": "el consejo = råd. Rätt form är «consejo» (singular)."
     },
     {
-     "sit": "Ryktet spreds i familjegruppen.",
+     "sit": "Säg på spanska: ”Jag ger dig ett vänskapligt råd.”",
      "opts": [
-      "El bulo corrió por el grupo de la familia.",
-      "El bulo corrió para el grupo de la familia.",
-      "La bulo corrió por el grupo de la familia."
+      "Te doy un consejo de amigo.",
+      "Te doy un consejos de amigo.",
+      "Te doy un billete de amigo."
      ],
      "ratt": 0,
-     "why": "Correr por."
+     "why": "el consejo = råd. Rätt form är «consejo» (singular)."
     },
     {
-     "sit": "Mamma skickade en fejkad ljudfil.",
+     "sit": "Säg på spanska: ”Mormors råd är kloka.”",
      "opts": [
-      "Mi madre mandó un audio que era un bulo.",
-      "Mi madre mandó un audio que era una bulo.",
-      "Mi madre mandó un audio que fue un bulo siempre."
+      "Los consejos de mi abuela son sabios.",
+      "Los consejo de mi abuela son sabios.",
+      "Los sobrinos de mi abuela son sabios."
      ],
      "ratt": 0,
-     "why": "Audio (vecka 16)."
+     "why": "el consejo = råd. Rätt form är «consejos» (plural)."
     },
     {
-     "sit": "Du kollar om det är sant.",
+     "sit": "Säg på spanska: ”Ger du mig ett råd?”",
      "opts": [
-      "Voy a comprobar si es un bulo.",
-      "Voy a comprobar si sea un bulo.",
-      "Voy comprobar si es un bulo."
+      "¿Me das un consejo?",
+      "¿Me das un consejos?",
+      "¿Me das un tornillo?"
      ],
      "ratt": 0,
-     "why": "Si + indikativ; ir a."
+     "why": "el consejo = råd. Rätt form är «consejo» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Eso del cierre del metro es un ___.",
-     "svar": "bulo",
-     "exSv": "Det där om att tunnelbanan stänger är en falsk nyhet."
+     "ex": "Mi madre me da muchos ___.",
+     "svar": "consejos",
+     "exSv": "Min mamma ger mig många råd.",
+     "x": [
+      "sobrinos",
+      "billetes"
+     ]
     },
     {
-     "ex": "En los grupos de la familia circulan muchos ___.",
-     "svar": "bulos",
-     "exSv": "I familjegrupperna sprids många falska nyheter."
+     "ex": "Gracias por el ___.",
+     "svar": "consejo",
+     "exSv": "Tack för rådet.",
+     "x": [
+      "atasco",
+      "billete"
+     ]
     },
     {
-     "ex": "Ese ___ se ha hecho viral.",
-     "svar": "bulo",
-     "exSv": "Den falska nyheten har blivit viral."
+     "ex": "Seguí tu ___ y funcionó.",
+     "svar": "consejo",
+     "exSv": "Jag följde ditt råd och det funkade.",
+     "x": [
+      "billete",
+      "sobrino"
+     ]
     },
     {
-     "ex": "Hay que comprobar las noticias para no difundir ___.",
-     "svar": "bulos",
-     "exSv": "Man måste kontrollera nyheterna för att inte sprida falska rykten."
+     "ex": "Es el mejor ___ que me han dado.",
+     "svar": "consejo",
+     "exSv": "Det är det bästa råd jag har fått.",
+     "x": [
+      "atasco",
+      "billete"
+     ]
     },
     {
-     "ex": "Mi tío siempre reenvía ___ por WhatsApp.",
-     "svar": "bulos",
-     "exSv": "Min farbror vidarebefordrar alltid falska nyheter på WhatsApp."
+     "ex": "No necesito tus ___.",
+     "svar": "consejos",
+     "exSv": "Jag behöver inte dina råd.",
+     "x": [
+      "billetes",
+      "atascos"
+     ]
     },
     {
-     "ex": "Resultó ser un ___, no era verdad.",
-     "svar": "bulo",
-     "exSv": "Det visade sig vara en falsk nyhet, det var inte sant."
+     "ex": "Un ___: no vayas en agosto.",
+     "svar": "consejo",
+     "exSv": "Ett råd: åk inte i augusti.",
+     "x": [
+      "atasco",
+      "tornillo"
+     ]
     },
     {
-     "ex": "Los ___ en redes sociales son un problema.",
-     "svar": "bulos",
-     "exSv": "Falska nyheter på sociala medier är ett problem."
+     "ex": "Nunca escucha mis ___.",
+     "svar": "consejos",
+     "exSv": "Han lyssnar aldrig på mina råd.",
+     "x": [
+      "tornillos",
+      "billetes"
+     ]
     },
     {
-     "ex": "No te creas ese ___.",
-     "svar": "bulo",
-     "exSv": "Tro inte på den där lögnen."
+     "ex": "Te doy un ___ de amigo.",
+     "svar": "consejo",
+     "exSv": "Jag ger dig ett vänskapligt råd.",
+     "x": [
+      "billete",
+      "sobrino"
+     ]
     },
     {
-     "ex": "Han desmentido el ___ sobre el cierre del colegio.",
-     "svar": "bulo",
-     "exSv": "De har dementerat ryktet om att skolan ska stänga."
+     "ex": "Los ___ de mi abuela son sabios.",
+     "svar": "consejos",
+     "exSv": "Mormors råd är kloka.",
+     "x": [
+      "sobrinos",
+      "atascos"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "la polémica",
-   "sv": "kontrovers, debatt",
+   "es": "acordarse",
+   "sv": "komma ihåg",
    "ton": "Neutral",
-   "reg": "Adjektiv 'polémico'. 'Estar en el centro de la polémica'.",
-   "anv": "Offentlig strid eller kontrovers: 'la polémica del día', 'una decisión polémica'. Typiskt ord i nyhetsrubriker.",
-   "uttal": "[poˈlemika] · po-LE-mi-ka",
-   "bojning": "Substantiv, femininum; adjektiv polémico/polémica.",
-   "ex": "Su comentario ha causado mucha ___.",
-   "svar": "polémica",
-   "exSv": "Hans kommentar har väckt stor debatt.",
+   "reg": "",
+   "anv": "Acordarse de algo = komma ihåg något. Recordar betyder samma sak men utan se och de.",
+   "uttal": "[akoɾˈðaɾse] · a-cor-DAR-se",
+   "bojning": "Presens: me acuerdo, te acuerdas, se acuerda, nos acordamos, os acordáis, se acuerdan. Preteritum: me acordé, te acordaste, se acordó, nos acordamos, os acordasteis, se acordaron. Particip: acordado. Konjunktiv: que me acuerde.",
+   "ex": "¿___ de mí?",
+   "svar": "Te acuerdas",
+   "exSv": "Kommer du ihåg mig?",
+   "x": [
+    "Te imaginas",
+    "Te apañas"
+   ],
    "acc": [
-    "polémica",
-    "polemica",
-    "la polémica",
-    "la polemica"
+    "te acuerdas"
    ],
    "prov": [
     {
-     "sit": "Kommentaren väckte stor kontrovers.",
+     "sit": "Säg på spanska: ”Mina föräldrar minns inte.”",
      "opts": [
-      "El comentario causó mucha polémica.",
-      "El comentario causó mucho polémica.",
-      "El comentario causó muchas polémico."
+      "Mis padres no se acuerdan.",
+      "Mis padres no te acuerdas.",
+      "Mis padres no se nublan."
      ],
      "ratt": 0,
-     "why": "Femininum: mucha."
+     "why": "acordarse = komma ihåg. Rätt form är «se acuerdan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Ett kontroversiellt beslut.",
+     "sit": "Säg på spanska: ”Jag måste komma ihåg att ringa.”",
      "opts": [
-      "Una decisión polémica.",
-      "Una decisión polémico.",
-      "Un decisión polémica."
+      "Tengo que acordarme de llamar.",
+      "Tengo que se acuerda de llamar.",
+      "Tengo que apañarme de llamar."
      ],
      "ratt": 0,
-     "why": "Adjektivet kongruerar."
+     "why": "acordarse = komma ihåg. Rätt form är «acordarme» (infinitiv)."
     },
     {
-     "sit": "Hon står mitt i stormen.",
+     "sit": "Säg på spanska: ”Kommer du ihåg mig?”",
      "opts": [
-      "Está en el centro de la polémica.",
-      "Es en el centro de la polémica.",
-      "Está en el centro del polémica."
+      "¿Te acuerdas de mí?",
+      "¿Se acuerda de mí?",
+      "¿Te imaginas de mí?"
      ],
      "ratt": 0,
-     "why": "Estar för plats."
+     "why": "acordarse = komma ihåg. Rätt form är «te acuerdas» (presens, tú)."
     },
     {
-     "sit": "Du vill inte röra i kontroversen.",
+     "sit": "Säg på spanska: ”Jag hoppas att du kommer ihåg tiden.”",
      "opts": [
-      "No quiero entrar en polémicas.",
-      "No quiero entrar a polémicas de.",
-      "No quiero entrar en polémicos."
+      "Espero que te acuerdes de la cita.",
+      "Espero que me acuerde de la cita.",
+      "Espero que te apañes de la cita."
      ],
      "ratt": 0,
-     "why": "Entrar en polémicas."
+     "why": "acordarse = komma ihåg. Rätt form är «te acuerdes» (konjunktiv, tú)."
     },
     {
-     "sit": "Svågern älskar debatter vid bordet.",
+     "sit": "Säg på spanska: ”Morfar kommer ihåg allt.”",
      "opts": [
-      "A mi cuñado le encanta la polémica.",
-      "A mi cuñado le encantan la polémica.",
-      "Mi cuñado le encanta la polémica."
+      "Mi abuelo se acuerda de todo.",
+      "Mi abuelo se acuerdan de todo.",
+      "Mi abuelo se estropea de todo."
      ],
      "ratt": 0,
-     "why": "Cuñado (vecka 18); a + le."
+     "why": "acordarse = komma ihåg. Rätt form är «se acuerda» (presens, él/ella)."
     }
    ],
    "exempel": [
     {
-     "ex": "Hay mucha ___ con el nuevo estadio.",
-     "svar": "polémica",
-     "exSv": "Det är mycket debatt kring den nya arenan."
+     "ex": "No ___ de su nombre.",
+     "svar": "me acuerdo",
+     "exSv": "Jag kommer inte ihåg vad hon heter.",
+     "x": [
+      "me nublo",
+      "me estropeo"
+     ]
     },
     {
-     "ex": "Fue una decisión muy ___.",
-     "svar": "polémica",
-     "exSv": "Det var ett väldigt kontroversiellt beslut."
+     "ex": "Tengo que ___ de llamar.",
+     "svar": "acordarme",
+     "exSv": "Jag måste komma ihåg att ringa.",
+     "x": [
+      "apañarme",
+      "perderme"
+     ]
     },
     {
-     "ex": "El gol fue muy ___.",
-     "svar": "polémico",
-     "exSv": "Målet var väldigt omdiskuterat."
+     "ex": "Mi abuelo ___ de todo.",
+     "svar": "se acuerda",
+     "exSv": "Morfar kommer ihåg allt.",
+     "x": [
+      "se estropea",
+      "se imagina"
+     ]
     },
     {
-     "ex": "La ___ duró semanas en los periódicos.",
-     "svar": "polémica",
-     "exSv": "Debatten pågick i veckor i tidningarna."
+     "ex": "Me he ___ de tu cumpleaños.",
+     "svar": "acordado",
+     "exSv": "Jag har kommit ihåg din födelsedag.",
+     "x": [
+      "borrado",
+      "mudado"
+     ]
     },
     {
-     "ex": "No quiero entrar en ___.",
-     "svar": "polémicas",
-     "exSv": "Jag vill inte ge mig in i några kontroverser."
+     "ex": "Ayer ___ de ti.",
+     "svar": "me acordé",
+     "exSv": "I går tänkte jag på dig.",
+     "x": [
+      "me mudé",
+      "me estropeé"
+     ]
     },
     {
-     "ex": "Sus palabras han creado ___ en redes.",
-     "svar": "polémica",
-     "exSv": "Hans ord har skapat debatt på sociala medier."
+     "ex": "Mis padres no ___.",
+     "svar": "se acuerdan",
+     "exSv": "Mina föräldrar minns inte.",
+     "x": [
+      "se nublan",
+      "se mojan"
+     ]
     },
     {
-     "ex": "Es un tema ___, mejor no hablar de él en la cena.",
-     "svar": "polémico",
-     "exSv": "Det är ett kontroversiellt ämne, bäst att inte prata om det vid middagen."
+     "ex": "Siempre ___ de las llaves.",
+     "svar": "se acordaba",
+     "exSv": "Hon kom alltid ihåg nycklarna.",
+     "x": [
+      "se mojaba",
+      "se imaginaba"
+     ]
     },
     {
-     "ex": "La ___ sobre los pisos turísticos sigue.",
-     "svar": "polémica",
-     "exSv": "Debatten om turistlägenheterna fortsätter."
+     "ex": "___ mucho de vosotros.",
+     "svar": "Nos acordamos",
+     "exSv": "Vi tänker mycket på er.",
+     "x": [
+      "Nos perdemos",
+      "Nos nublamos"
+     ]
     },
     {
-     "ex": "Ese programa siempre busca la ___.",
-     "svar": "polémica",
-     "exSv": "Det programmet söker alltid kontroverser."
+     "ex": "Espero que ___ de la cita.",
+     "svar": "te acuerdes",
+     "exSv": "Jag hoppas att du kommer ihåg tiden.",
+     "x": [
+      "te apañes",
+      "te imagines"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "dimitir",
-   "sv": "avgå",
-   "ton": "Neutral",
-   "reg": "'La dimisión' = avgången. '¡Dimisión!' ropas på demonstrationer.",
-   "anv": "Att lämna en post frivilligt (eller under tryck): 'el ministro ha dimitido'. Även på jobbet: 'dimití de mi puesto'.",
-   "uttal": "[dimiˈtiɾ] · di-mi-TIR",
-   "bojning": "Regelbundet -ir: dimito, dimites, dimite; dimití, dimitió; ha dimitido; que dimita.",
-   "ex": "El ministro ha ___ esta mañana.",
-   "svar": "dimitido",
-   "exSv": "Ministern har avgått i morse.",
+   "es": "cabezota",
+   "sv": "envis, tjurskallig",
+   "ton": "Negativ, vardaglig",
+   "reg": "",
+   "anv": "Vardagligt och ofta kärleksfullt i Spanien. Samma form för han och hon, plural cabezotas.",
+   "uttal": "[kaβeˈθota] · ca-be-ZO-ta (z och mjukt c som engelskt th)",
+   "bojning": "Adjektiv: cabezota, cabezotas.",
+   "ex": "Mi novia es muy ___.",
+   "svar": "cabezota",
+   "exSv": "Min flickvän är väldigt envis.",
+   "x": [
+    "mimado",
+    "soleado"
+   ],
    "acc": [
-    "dimitido",
-    "dimitir"
+    "cabezota"
    ],
    "prov": [
     {
-     "sit": "Ministern har avgått.",
+     "sit": "Säg på spanska: ”Redan som liten var hon envis.”",
      "opts": [
-      "El ministro ha dimitido.",
-      "El ministro se ha dimitido.",
-      "El ministro ha dimido."
+      "De pequeña ya era cabezota.",
+      "De pequeña ya era cabezotas.",
+      "De pequeña ya era estrecho."
      ],
      "ratt": 0,
-     "why": "Inte reflexivt."
+     "why": "cabezota = envis, tjurskallig. Rätt form är «cabezota» (singular)."
     },
     {
-     "sit": "Folk kräver att hon avgår.",
+     "sit": "Säg på spanska: ”Hunden är envis och rör sig inte.”",
      "opts": [
-      "La gente pide que dimita.",
-      "La gente pide que dimite.",
-      "La gente pide a dimitir que."
+      "El perro es cabezota y no se mueve.",
+      "El perro es cabezotas y no se mueve.",
+      "El perro es soleado y no se mueve."
      ],
      "ratt": 0,
-     "why": "Pedir que + subjunktiv."
+     "why": "cabezota = envis, tjurskallig. Rätt form är «cabezota» (singular)."
     },
     {
-     "sit": "Han lämnade sin post.",
+     "sit": "Säg på spanska: ”Mina systrar är väldigt envisa.”",
      "opts": [
-      "Dimitió de su cargo.",
-      "Dimitió a su cargo.",
-      "Se dimitió de su cargo."
+      "Mis hermanas son muy cabezotas.",
+      "Mis hermanas son muy cabezota.",
+      "Mis hermanas son muy mimados."
      ],
      "ratt": 0,
-     "why": "Dimitir de."
+     "why": "cabezota = envis, tjurskallig. Rätt form är «cabezotas» (plural)."
     },
     {
-     "sit": "Hon var utbränd och sa upp sig.",
+     "sit": "Säg på spanska: ”Han är så envis att han aldrig ber om hjälp.”",
      "opts": [
-      "Estaba quemada y dimitió.",
-      "Era quemada y dimitió.",
-      "Estaba quemada y dimitía (en gång)."
+      "Es tan cabezota que nunca pide ayuda.",
+      "Es tan cabezotas que nunca pide ayuda.",
+      "Es tan estrecho que nunca pide ayuda."
      ],
      "ratt": 0,
-     "why": "Quemado (vecka 12)."
+     "why": "cabezota = envis, tjurskallig. Rätt form är «cabezota» (singular)."
     },
     {
-     "sit": "Avgången var oväntad.",
+     "sit": "Säg på spanska: ”Min flickvän är väldigt envis.”",
      "opts": [
-      "La dimisión fue inesperada.",
-      "El dimisión fue inesperada.",
-      "La dimitida fue inesperada."
+      "Mi novia es muy cabezota.",
+      "Mi novia es muy cabezotas.",
+      "Mi novia es muy mimado."
      ],
      "ratt": 0,
-     "why": "La dimisión."
+     "why": "cabezota = envis, tjurskallig. Rätt form är «cabezota» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Pidieron que el alcalde ___.",
-     "svar": "dimitiera",
-     "exSv": "De krävde att borgmästaren skulle avgå."
+     "ex": "No seas ___.",
+     "svar": "cabezota",
+     "exSv": "Var inte så tjurskallig.",
+     "x": [
+      "inalámbrico",
+      "flojo"
+     ]
     },
     {
-     "ex": "No pienso ___, dijo el ministro.",
-     "svar": "dimitir",
-     "exSv": "Jag tänker inte avgå, sa ministern."
+     "ex": "Los dos sois unos ___.",
+     "svar": "cabezotas",
+     "exSv": "Ni är tjurskalliga båda två.",
+     "x": [
+      "estrechos",
+      "flojos"
+     ]
     },
     {
-     "ex": "El presidente del club ha ___.",
-     "svar": "dimitido",
-     "exSv": "Klubbens ordförande har avgått."
+     "ex": "Mi padre es más ___ que yo.",
+     "svar": "cabezota",
+     "exSv": "Pappa är envisare än jag.",
+     "x": [
+      "flojo",
+      "estrecho"
+     ]
     },
     {
-     "ex": "Si no cambian las cosas, ___.",
-     "svar": "dimito",
-     "exSv": "Om saker inte förändras avgår jag."
+     "ex": "¡Qué ___ eres!",
+     "svar": "cabezota",
+     "exSv": "Vad envis du är!",
+     "x": [
+      "flojo",
+      "estrecho"
+     ]
     },
     {
-     "ex": "La ministra ___ tras el escándalo.",
-     "svar": "dimitió",
-     "exSv": "Ministern avgick efter skandalen."
+     "ex": "Los niños de esta edad son ___.",
+     "svar": "cabezotas",
+     "exSv": "Barn i den här åldern är envisa.",
+     "x": [
+      "flojos",
+      "mimados"
+     ]
     },
     {
-     "ex": "Piden que el alcalde ___.",
-     "svar": "dimita",
-     "exSv": "De kräver att borgmästaren avgår."
+     "ex": "Es tan ___ que nunca pide ayuda.",
+     "svar": "cabezota",
+     "exSv": "Han är så envis att han aldrig ber om hjälp.",
+     "x": [
+      "estrecho",
+      "soleado"
+     ]
     },
     {
-     "ex": "Nadie quiere ___ en este país.",
-     "svar": "dimitir",
-     "exSv": "Ingen vill avgå i det här landet."
+     "ex": "Mis hermanas son muy ___.",
+     "svar": "cabezotas",
+     "exSv": "Mina systrar är väldigt envisa.",
+     "x": [
+      "mimados",
+      "flojos"
+     ]
     },
     {
-     "ex": "Ha decidido ___ por motivos personales.",
-     "svar": "dimitir",
-     "exSv": "Hon har bestämt sig för att avgå av personliga skäl."
+     "ex": "El perro es ___ y no se mueve.",
+     "svar": "cabezota",
+     "exSv": "Hunden är envis och rör sig inte.",
+     "x": [
+      "soleado",
+      "flojo"
+     ]
     },
     {
-     "ex": "¿Por qué no ___ el entrenador?",
-     "svar": "dimite",
-     "exSv": "Varför avgår inte tränaren?"
+     "ex": "De pequeña ya era ___.",
+     "svar": "cabezota",
+     "exSv": "Redan som liten var hon envis.",
+     "x": [
+      "estrecho",
+      "soleado"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "el chanchullo",
-   "sv": "fiffel, skumt trixande",
-   "ton": "Negativ, vardaglig",
-   "reg": "Vardagligt om korruption i liten eller stor skala.",
-   "anv": "Skumma affärer och fusk, ofta politiskt: 'aquí hay chanchullo'. Mer vardagligt än 'corrupción'.",
-   "uttal": "[tʃanˈtʃuʎo] · tjan-TJU-jo",
-   "bojning": "Substantiv, maskulinum: el chanchullo, los chanchullos.",
-   "ex": "Seguro que ahí hay algún ___.",
-   "svar": "chanchullo",
-   "exSv": "Där finns säkert något fiffel.",
+   "es": "imaginarse",
+   "sv": "föreställa sig",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Me imagino = jag kan tänka mig. ¡Imagínate! = tänk dig!",
+   "uttal": "[imaxiˈnaɾse] · i-ma-gi-NAR-se (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Presens: me imagino, te imaginas, se imagina, nos imaginamos, os imagináis, se imaginan. Preteritum: me imaginé, te imaginaste, se imaginó, nos imaginamos, os imaginasteis, se imaginaron. Particip: imaginado. Konjunktiv: que me imagine.",
+   "ex": "___ que estás cansada.",
+   "svar": "Me imagino",
+   "exSv": "Jag kan tänka mig att du är trött.",
+   "x": [
+    "Me parezco",
+    "Me acuerdo"
+   ],
    "acc": [
-    "chanchullo",
-    "el chanchullo"
+    "me imagino"
    ],
    "prov": [
     {
-     "sit": "Det här är skumt.",
+     "sit": "Säg på spanska: ”Inbilla dig inte konstiga saker.”",
      "opts": [
-      "Aquí hay chanchullo.",
-      "Aquí está chanchullo.",
-      "Aquí hay chanchulla."
+      "No te imagines cosas raras.",
+      "No se imaginen cosas raras.",
+      "No te estropees cosas raras."
      ],
      "ratt": 0,
-     "why": "Hay; maskulinum."
+     "why": "imaginarse = föreställa sig. Rätt form är «te imagines» (konjunktiv, tú)."
     },
     {
-     "sit": "Han fick jobbet genom kontakter och fiffel.",
+     "sit": "Säg på spanska: ”Jag kan inte föreställa mig något annat.”",
      "opts": [
-      "Le dieron el puesto por enchufe y chanchullos.",
-      "Le dieron el puesto por enchufe y chanchullas.",
-      "Le dieron el puesto para enchufe y chanchullos."
+      "No puedo imaginarme otra cosa.",
+      "No puedo se imagina otra cosa.",
+      "No puedo mudarme otra cosa."
      ],
      "ratt": 0,
-     "why": "Enchufe (vecka 12)."
+     "why": "imaginarse = föreställa sig. Rätt form är «imaginarme» (infinitiv)."
     },
     {
-     "sit": "Politikerna och deras fiffel.",
+     "sit": "Säg på spanska: ”Hon ser sig själv på stranden.”",
      "opts": [
-      "Los políticos y sus chanchullos.",
-      "Los políticos y sus chanchullo.",
-      "Los políticos y su chanchullos."
+      "Ella se imagina en la playa.",
+      "Ella te imaginas en la playa.",
+      "Ella se apaña en la playa."
      ],
      "ratt": 0,
-     "why": "Plural kongruens."
+     "why": "imaginarse = föreställa sig. Rätt form är «se imagina» (presens, él/ella)."
     },
     {
-     "sit": "Du vill inte vara med i trixandet.",
+     "sit": "Säg på spanska: ”Jag föreställde mig det värsta.”",
      "opts": [
-      "No quiero meterme en chanchullos.",
-      "No quiero meter en chanchullos.",
-      "No quiero meterme a chanchullos."
+      "Me imaginé lo peor.",
+      "Se imaginaron lo peor.",
+      "Me mudé lo peor."
      ],
      "ratt": 0,
-     "why": "Meterse en."
+     "why": "imaginarse = föreställa sig. Rätt form är «me imaginé» (preteritum, yo)."
     },
     {
-     "sit": "Det verkar som en bluff, inte bara fiffel.",
+     "sit": "Säg på spanska: ”Det är svårt att föreställa sig livet utan mobil.”",
      "opts": [
-      "Esto ya no es un chanchullo, es un timo.",
-      "Esto ya no es una chanchullo, es un timo.",
-      "Esto ya no está un chanchullo, es un timo."
+      "Es difícil imaginarse la vida sin móvil.",
+      "Es difícil me imagino la vida sin móvil.",
+      "Es difícil acordarse la vida sin móvil."
      ],
      "ratt": 0,
-     "why": "Timo (vecka 14)."
+     "why": "imaginarse = föreställa sig. Rätt form är «imaginarse» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "Ese concurso fue un ___, ganó el sobrino del jefe.",
-     "svar": "chanchullo",
-     "exSv": "Den tävlingen var fiffel, chefens brorson vann."
+     "ex": "¿___ vivir aquí?",
+     "svar": "Te imaginas",
+     "exSv": "Kan du föreställa dig att bo här?",
+     "x": [
+      "Te acuerdas",
+      "Te estropeas"
+     ]
     },
     {
-     "ex": "Está metido en ___ con las facturas.",
-     "svar": "chanchullos",
-     "exSv": "Han är inblandad i skumt trixande med fakturorna."
+     "ex": "Es difícil ___ la vida sin móvil.",
+     "svar": "imaginarse",
+     "exSv": "Det är svårt att föreställa sig livet utan mobil.",
+     "x": [
+      "acordarse",
+      "mojarse"
+     ]
     },
     {
-     "ex": "Esa empresa tiene muchos ___ con el ayuntamiento.",
-     "svar": "chanchullos",
-     "exSv": "Det företaget har mycket fiffel med kommunen."
+     "ex": "___ lo peor.",
+     "svar": "Me imaginé",
+     "exSv": "Jag föreställde mig det värsta.",
+     "x": [
+      "Me mudé",
+      "Me acordé"
+     ]
     },
     {
-     "ex": "Descubrieron el ___ de las facturas falsas.",
-     "svar": "chanchullo",
-     "exSv": "De avslöjade fifflet med de falska fakturorna."
+     "ex": "Me lo había ___ diferente.",
+     "svar": "imaginado",
+     "exSv": "Jag hade föreställt mig det annorlunda.",
+     "x": [
+      "convivido",
+      "medido"
+     ]
     },
     {
-     "ex": "No quiero ___ en mi negocio.",
-     "svar": "chanchullos",
-     "exSv": "Jag vill inget skumt trixande i min verksamhet."
+     "ex": "Mis hijos ___ monstruos.",
+     "svar": "se imaginan",
+     "exSv": "Mina barn inbillar sig monster.",
+     "x": [
+      "se mudan",
+      "se parecen"
+     ]
     },
     {
-     "ex": "Seguro que hay algún ___ detrás de esa obra.",
-     "svar": "chanchullo",
-     "exSv": "Det ligger säkert något fiffel bakom det där bygget."
+     "ex": "No puedo ___ otra cosa.",
+     "svar": "imaginarme",
+     "exSv": "Jag kan inte föreställa mig något annat.",
+     "x": [
+      "mudarme",
+      "estropearme"
+     ]
     },
     {
-     "ex": "Se hizo rico con ___.",
-     "svar": "chanchullos",
-     "exSv": "Han blev rik på skumma affärer."
+     "ex": "Ella ___ en la playa.",
+     "svar": "se imagina",
+     "exSv": "Hon ser sig själv på stranden.",
+     "x": [
+      "se apaña",
+      "se muda"
+     ]
     },
     {
-     "ex": "Ese ___ le costó el puesto.",
-     "svar": "chanchullo",
-     "exSv": "Det där fifflet kostade honom jobbet."
+     "ex": "De pequeño ___ pilotando un avión.",
+     "svar": "me imaginaba",
+     "exSv": "Som liten föreställde jag mig att jag flög plan.",
+     "x": [
+      "me nublaba",
+      "me parecía"
+     ]
     },
     {
-     "ex": "¿Qué ___ os traéis vosotros dos?",
-     "svar": "chanchullo",
-     "exSv": "Vad är det ni två håller på och trixar med?"
+     "ex": "No ___ cosas raras.",
+     "svar": "te imagines",
+     "exSv": "Inbilla dig inte konstiga saker.",
+     "x": [
+      "te estropees",
+      "te acuerdes"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "la mani",
-   "sv": "demo(nstration)",
-   "ton": "Vardaglig",
-   "reg": "Förkortning av 'la manifestación'. 'Ir a la mani'.",
-   "anv": "Vardagligt för demonstration: 'el domingo vamos a la mani'. Verbet är 'manifestarse'.",
-   "uttal": "[ˈmani] · MA-ni",
-   "bojning": "Substantiv, femininum: la mani, las manis (manifestación). Manifestarse e→ie: me manifiesto.",
-   "ex": "El sábado hay una ___ por la vivienda.",
-   "svar": "mani",
-   "exSv": "På lördag är det en demo för bostäder.",
+   "es": "la duda",
+   "sv": "tvivel, fråga",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Tengo una duda = jag har en fråga, jag undrar en sak. Sin duda = utan tvekan.",
+   "uttal": "[la ˈduða] · la DU-da",
+   "bojning": "Substantiv, femininum: la duda, las dudas.",
+   "ex": "Tengo una ___.",
+   "svar": "duda",
+   "exSv": "Jag har en fråga.",
+   "x": [
+    "acera",
+    "infancia"
+   ],
    "acc": [
-    "mani",
-    "la mani"
+    "duda"
    ],
    "prov": [
     {
-     "sit": "Ni går på demon på söndag.",
+     "sit": "Säg på spanska: ”Några frågor?”",
      "opts": [
-      "El domingo vamos a la mani.",
-      "El domingo vamos en la mani.",
-      "El domingo vamos al mani."
+      "¿Alguna duda?",
+      "¿Alguna dudas?",
+      "¿Alguna acera?"
      ],
      "ratt": 0,
-     "why": "Ir a la."
+     "why": "la duda = tvivel, fråga. Rätt form är «duda» (singular)."
     },
     {
-     "sit": "Tusentals demonstrerade.",
+     "sit": "Säg på spanska: ”Om du har frågor, skriv till mig.”",
      "opts": [
-      "Miles de personas se manifestaron.",
-      "Miles de personas manifestaron.",
-      "Miles de personas se manifiestaron."
+      "Si tienes dudas, escríbeme.",
+      "Si tienes duda, escríbeme.",
+      "Si tienes infancias, escríbeme."
      ],
      "ratt": 0,
-     "why": "Reflexivt; preteritum regelbundet."
+     "why": "la duda = tvivel, fråga. Rätt form är «dudas» (plural)."
     },
     {
-     "sit": "Demon var enorm.",
+     "sit": "Säg på spanska: ”Det råder inget tvivel om att hon älskar dig.”",
      "opts": [
-      "La mani fue enorme.",
-      "El mani fue enorme.",
-      "La mani estuvo enorma."
+      "No hay duda de que te quiere.",
+      "No hay dudas de que te quiere.",
+      "No hay contraseña de que te quiere."
      ],
      "ratt": 0,
-     "why": "Femininum."
+     "why": "la duda = tvivel, fråga. Rätt form är «duda» (singular)."
     },
     {
-     "sit": "Du demonstrerar mot hyrorna.",
+     "sit": "Säg på spanska: ”Utan tvekan är det den bästa baren.”",
      "opts": [
-      "Me manifiesto contra los alquileres.",
-      "Me manifesto contra los alquileres.",
-      "Manifiesto contra los alquileres me."
+      "Sin duda, es el mejor bar.",
+      "Sin dudas, es el mejor bar.",
+      "Sin infancia, es el mejor bar."
      ],
      "ratt": 0,
-     "why": "E→ie: manifiesto."
+     "why": "la duda = tvivel, fråga. Rätt form är «duda» (singular)."
     },
     {
-     "sit": "Från och med i morgon är det demo varje dag.",
+     "sit": "Säg på spanska: ”Om du är osäker, fråga.”",
      "opts": [
-      "A partir de mañana hay mani todos los días.",
-      "A partir mañana hay mani todos los días.",
-      "A partir de mañana están mani todos los días."
+      "Ante la duda, pregunta.",
+      "Ante la dudas, pregunta.",
+      "Ante la niebla, pregunta."
      ],
      "ratt": 0,
-     "why": "A partir de."
+     "why": "la duda = tvivel, fråga. Rätt form är «duda» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Vienes a la ___ del domingo?",
-     "svar": "mani",
-     "exSv": "Följer du med på demon på söndag?"
+     "ex": "Sin ___, es el mejor bar.",
+     "svar": "duda",
+     "exSv": "Utan tvekan är det den bästa baren.",
+     "x": [
+      "infancia",
+      "contraseña"
+     ]
     },
     {
-     "ex": "Había miles de personas en la ___.",
-     "svar": "mani",
-     "exSv": "Det var tusentals människor på demonstrationen."
+     "ex": "¿Alguna ___?",
+     "svar": "duda",
+     "exSv": "Några frågor?",
+     "x": [
+      "acera",
+      "tormenta"
+     ]
     },
     {
-     "ex": "Mañana hay ___ por la sanidad pública.",
-     "svar": "mani",
-     "exSv": "I morgon är det demo för den offentliga vården."
+     "ex": "No hay ___ de que te quiere.",
+     "svar": "duda",
+     "exSv": "Det råder inget tvivel om att hon älskar dig.",
+     "x": [
+      "contraseña",
+      "tormenta"
+     ]
     },
     {
-     "ex": "Fuimos a la ___ con pancartas.",
-     "svar": "mani",
-     "exSv": "Vi gick på demonstrationen med plakat."
+     "ex": "Tengo muchas ___ sobre el piso.",
+     "svar": "dudas",
+     "exSv": "Jag har många frågetecken kring lägenheten.",
+     "x": [
+      "herramientas",
+      "pantallas"
+     ]
     },
     {
-     "ex": "Han cortado la Gran Vía por la ___.",
-     "svar": "mani",
-     "exSv": "De har stängt av Gran Vía för demonstrationen."
+     "ex": "La profesora resolvió mis ___.",
+     "svar": "dudas",
+     "exSv": "Läraren redde ut mina frågor.",
+     "x": [
+      "infancias",
+      "tormentas"
+     ]
     },
     {
-     "ex": "La ___ del 8 de marzo fue enorme.",
-     "svar": "mani",
-     "exSv": "Demonstrationen den 8 mars var enorm."
+     "ex": "Me has dejado con la ___.",
+     "svar": "duda",
+     "exSv": "Du har lämnat mig undrande.",
+     "x": [
+      "acera",
+      "tormenta"
+     ]
     },
     {
-     "ex": "¿Vas a ir a la ___ de los estudiantes?",
-     "svar": "mani",
-     "exSv": "Ska du gå på studenternas demo?"
+     "ex": "Ante la ___, pregunta.",
+     "svar": "duda",
+     "exSv": "Om du är osäker, fråga.",
+     "x": [
+      "niebla",
+      "acera"
+     ]
     },
     {
-     "ex": "En la ___ había gente de todas las edades.",
-     "svar": "mani",
-     "exSv": "På demonstrationen var det folk i alla åldrar."
+     "ex": "Pongo en ___ su historia.",
+     "svar": "duda",
+     "exSv": "Jag ifrågasätter hans historia.",
+     "x": [
+      "niebla",
+      "pantalla"
+     ]
     },
     {
-     "ex": "Convocaron una ___ por internet.",
-     "svar": "mani",
-     "exSv": "De kallade till en demonstration via internet."
+     "ex": "Si tienes ___, escríbeme.",
+     "svar": "dudas",
+     "exSv": "Om du har frågor, skriv till mig.",
+     "x": [
+      "infancias",
+      "herramientas"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "mojarse",
-   "sv": "ta ställning, våga säga sin åsikt",
+   "es": "averiguar",
+   "sv": "ta reda på",
    "ton": "Neutral",
-   "reg": "Bokstavligt 'bli blöt'. 'No se moja' = tar inte ställning.",
-   "anv": "Att våga ta ställning i en känslig fråga: 'mójate, ¿a quién votas?'. Motsats: 'no mojarse' = hålla sig neutral.",
-   "uttal": "[moˈxaɾse] · mo-CHAR-se",
-   "bojning": "Regelbundet reflexivt: me mojo, te mojas, se moja; me mojé; ¡mójate!; que me moje.",
-   "ex": "Venga, ___: ¿qué opinas tú?",
-   "svar": "mójate",
-   "exSv": "Kom igen, ta ställning: vad tycker du?",
+   "reg": "",
+   "anv": "Att ta reda på något man inte vet. Vete tú a averiguar = vem vet.",
+   "uttal": "[aβeɾiˈɣwaɾ] · a-ve-ri-GUAR",
+   "bojning": "Presens: averiguo, averiguas, averigua, averiguamos, averiguáis, averiguan. Preteritum: averigüé, averiguaste, averiguó, averiguamos, averiguasteis, averiguaron. Particip: averiguado. Konjunktiv: que averigüe.",
+   "ex": "Voy a ___ el precio.",
+   "svar": "averiguar",
+   "exSv": "Jag ska ta reda på priset.",
+   "x": [
+    "crecer",
+    "opinar"
+   ],
    "acc": [
-    "mójate",
-    "mojate",
-    "mojarse"
+    "averiguar"
    ],
    "prov": [
     {
-     "sit": "Kom igen, säg vad du tycker!",
+     "sit": "Säg på spanska: ”Jag ska ta reda på priset.”",
      "opts": [
-      "¡Venga, mójate!",
-      "¡Venga, mojate!",
-      "¡Venga, te moja!"
+      "Voy a averiguar el precio.",
+      "Voy a averigua el precio.",
+      "Voy a crecer el precio."
      ],
      "ratt": 0,
-     "why": "Imperativ med accent: mójate."
+     "why": "averiguar = ta reda på. Rätt form är «averiguar» (infinitiv)."
     },
     {
-     "sit": "Politikern tar aldrig ställning.",
+     "sit": "Säg på spanska: ”Jag vill att du tar reda på var han bor.”",
      "opts": [
-      "Ese político nunca se moja.",
-      "Ese político nunca moja.",
-      "Ese político nunca se mojea."
+      "Quiero que averigües dónde vive.",
+      "Quiero que averigüe dónde vive.",
+      "Quiero que opines dónde vive."
      ],
      "ratt": 0,
-     "why": "Reflexivt."
+     "why": "averiguar = ta reda på. Rätt form är «averigües» (konjunktiv, tú)."
     },
     {
-     "sit": "Du vill inte ta ställning.",
+     "sit": "Säg på spanska: ”I går tog jag reda på hennes efternamn.”",
      "opts": [
-      "Prefiero no mojarme.",
-      "Prefiero no mojar.",
-      "Prefiero no mojarse yo."
+      "Ayer averigüé su apellido.",
+      "Ayer averiguaste su apellido.",
+      "Ayer apagué su apellido."
      ],
      "ratt": 0,
-     "why": "Mojarme, eget pronomen."
+     "why": "averiguar = ta reda på. Rätt form är «averigüé» (preteritum, yo)."
     },
     {
-     "sit": "Hon tog ställning offentligt.",
+     "sit": "Säg på spanska: ”Polisen tog reda på sanningen.”",
      "opts": [
-      "Se mojó públicamente.",
-      "Se mojé públicamente (hon).",
-      "Mojó públicamente."
+      "La policía averiguó la verdad.",
+      "La policía averiguamos la verdad.",
+      "La policía frenó la verdad."
      ],
      "ratt": 0,
-     "why": "Tredje person: se mojó."
+     "why": "averiguar = ta reda på. Rätt form är «averiguó» (preteritum, él/ella)."
     },
     {
-     "sit": "Han blev blöt i skuren (bokstavligt).",
+     "sit": "Säg på spanska: ”Hur tog du reda på det?”",
      "opts": [
-      "Se mojó con el chaparrón.",
-      "Se mojó por el chaparrón de.",
-      "Mojó con el chaparrón."
+      "¿Cómo lo averiguaste?",
+      "¿Cómo lo averiguaron?",
+      "¿Cómo lo nevaste?"
      ],
      "ratt": 0,
-     "why": "Chaparrón (vecka 17)."
+     "why": "averiguar = ta reda på. Rätt form är «averiguaste» (preteritum, tú)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi jefe nunca se ___ en las reuniones.",
-     "svar": "moja",
-     "exSv": "Min chef tar aldrig ställning på mötena."
+     "ex": "¿Has ___ algo?",
+     "svar": "averiguado",
+     "exSv": "Har du fått reda på något?",
+     "x": [
+      "mojado",
+      "acordado"
+     ]
     },
     {
-     "ex": "No quiero ___ con ese tema.",
-     "svar": "mojarme",
-     "exSv": "Jag vill inte ta ställning i den frågan."
+     "ex": "Ayer ___ su apellido.",
+     "svar": "averigüé",
+     "exSv": "I går tog jag reda på hennes efternamn.",
+     "x": [
+      "apagué",
+      "monté"
+     ]
     },
     {
-     "ex": "Es un político que nunca se ___.",
-     "svar": "moja",
-     "exSv": "Han är en politiker som aldrig tar ställning."
+     "ex": "Yo ___ el horario y te digo.",
+     "svar": "averiguo",
+     "exSv": "Jag tar reda på tiderna och säger till.",
+     "x": [
+      "borro",
+      "nievo"
+     ]
     },
     {
-     "ex": "No me quiero ___ en esa discusión familiar.",
-     "svar": "mojar",
-     "exSv": "Jag vill inte ta ställning i det där familjegrälet."
+     "ex": "La policía ___ la verdad.",
+     "svar": "averiguó",
+     "exSv": "Polisen tog reda på sanningen.",
+     "x": [
+      "frenó",
+      "colgó"
+     ]
     },
     {
-     "ex": "¡___ de una vez! ¿Sí o no?",
-     "svar": "Mójate",
-     "exSv": "Ta ställning en gång för alla! Ja eller nej?"
+     "ex": "¿Cómo lo ___?",
+     "svar": "averiguaste",
+     "exSv": "Hur tog du reda på det?",
+     "x": [
+      "nevaste",
+      "creciste"
+     ]
     },
     {
-     "ex": "Mi jefa se ___ y defendió nuestra propuesta.",
-     "svar": "mojó",
-     "exSv": "Min chef tog ställning och försvarade vårt förslag."
+     "ex": "Están ___ qué pasó.",
+     "svar": "averiguando",
+     "exSv": "De håller på att ta reda på vad som hände.",
+     "x": [
+      "cruzando",
+      "conduciendo"
+     ]
     },
     {
-     "ex": "Hay que ___ por lo que uno cree.",
-     "svar": "mojarse",
-     "exSv": "Man måste stå upp för det man tror på."
+     "ex": "Mi hermana siempre ___ todo.",
+     "svar": "averigua",
+     "exSv": "Min syster tar alltid reda på allt.",
+     "x": [
+      "conduce",
+      "convive"
+     ]
     },
     {
-     "ex": "Prefiero no ___, no conozco bien el tema.",
-     "svar": "mojarme",
-     "exSv": "Jag föredrar att inte ta ställning, jag känner inte till ämnet."
+     "ex": "Quiero que ___ dónde vive.",
+     "svar": "averigües",
+     "exSv": "Jag vill att du tar reda på var han bor.",
+     "x": [
+      "opines",
+      "crezcas"
+     ]
     },
     {
-     "ex": "El árbitro no se ___ y no pitó nada.",
-     "svar": "mojó",
-     "exSv": "Domaren vågade inte och blåste inte för något."
+     "ex": "Mañana lo ___.",
+     "svar": "averiguaremos",
+     "exSv": "I morgon ska vi ta reda på det.",
+     "x": [
+      "opinaremos",
+      "colgaremos"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "no obstante",
-   "sv": "emellertid, likväl",
-   "ex": "Es una buena medida; ___, llega tarde.",
-   "svar": "no obstante",
-   "exSv": "Det är en bra åtgärd; den kommer emellertid sent.",
+   "es": "entonces",
+   "sv": "då, i så fall",
+   "ex": "Si no vienes, ___ me quedo en casa.",
+   "svar": "entonces",
+   "exSv": "Om du inte kommer, då stannar jag hemma.",
    "acc": [
-    "no obstante"
+    "entonces"
    ]
   },
   {
-   "es": "dado que",
-   "sv": "eftersom, med tanke på att",
-   "ex": "___ nadie dimite, la gente protesta.",
-   "svar": "Dado que",
-   "exSv": "Eftersom ingen avgår protesterar folk.",
+   "es": "todavía",
+   "sv": "fortfarande, ännu",
+   "ex": "___ no he comido.",
+   "svar": "Todavía",
+   "exSv": "Jag har inte ätit än.",
    "acc": [
-    "dado que"
+    "todavía"
    ]
   },
   {
-   "es": "a partir de",
-   "sv": "från och med",
-   "ex": "___ mañana sube el precio de la luz.",
-   "svar": "A partir de",
-   "exSv": "Från och med i morgon höjs elpriset.",
+   "es": "incluso",
+   "sv": "till och med",
+   "ex": "Le gusta a todos, ___ a mi padre.",
+   "svar": "incluso",
+   "exSv": "Alla gillar det, till och med min pappa.",
    "acc": [
-    "a partir de"
+    "incluso"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Ni tittar på kvällsnyheterna.",
+   "sit": "Säg på spanska: ”I morgon ska vi ta reda på det.”",
    "opts": [
-    "Vemos el telediario.",
-    "Vemos el bulo.",
-    "Vemos la mani.",
-    "Vemos el chanchullo."
+    "Mañana lo averiguaremos.",
+    "Mañana lo averiguaré.",
+    "Mañana lo opinaremos.",
+    "Mañana lo averiguarás."
    ],
    "ratt": 0,
-   "why": "Tv-nyheterna = el telediario."
+   "why": "averiguar = ta reda på. Rätt form är «averiguaremos» (futurum, nosotros)."
   },
   {
-   "sit": "Det där klippet är fejk.",
+   "sit": "Säg på spanska: ”Han lyssnar aldrig på mina råd.”",
    "opts": [
-    "Es un bulo.",
-    "Es una polémica falsa.",
-    "Es un telediario.",
-    "Es una mani."
+    "Nunca escucha mis consejos.",
+    "Nunca escucha mis consejo.",
+    "Nunca escucha mis tornillos.",
+    "Nunca escucha mis billetes."
    ],
    "ratt": 0,
-   "why": "Falsk nyhet = el bulo."
+   "why": "el consejo = råd. Rätt form är «consejos» (plural)."
   },
   {
-   "sit": "Beslutet väckte stor debatt.",
+   "sit": "Säg på spanska: ”Vad tycker dina föräldrar?”",
    "opts": [
-    "Causó mucha polémica.",
-    "Causó mucho bulo de debate.",
-    "Causó mucha mani.",
-    "Causó mucho chanchullo de opinión."
+    "¿Qué opinan tus padres?",
+    "¿Qué opino tus padres?",
+    "¿Qué nievan tus padres?",
+    "¿Qué opinas tus padres?"
    ],
    "ratt": 0,
-   "why": "Kontrovers = la polémica."
+   "why": "opinar = tycka, ha en åsikt. Rätt form är «opinan» (presens, ellos/ellas)."
   },
   {
-   "sit": "Ministern lämnade sin post.",
+   "sit": "Säg på spanska: ”Som liten föreställde jag mig att jag flög plan.”",
    "opts": [
-    "Dimitió.",
-    "Se mojó.",
-    "Se manifestó.",
-    "Hizo polémica."
+    "De pequeño me imaginaba pilotando un avión.",
+    "De pequeño te imaginabas pilotando un avión.",
+    "De pequeño me nublaba pilotando un avión.",
+    "De pequeño nos imaginábamos pilotando un avión."
    ],
    "ratt": 0,
-   "why": "Avgå = dimitir."
+   "why": "imaginarse = föreställa sig. Rätt form är «me imaginaba» (imperfekt, yo)."
   },
   {
-   "sit": "Det finns något skumt bakom.",
+   "sit": "Säg på spanska: ”Kan du föreställa dig att bo här?”",
    "opts": [
-    "Hay chanchullo.",
-    "Hay telediario.",
-    "Hay mani.",
-    "Hay dimisión de bulo."
+    "¿Te imaginas vivir aquí?",
+    "¿Os imagináis vivir aquí?",
+    "¿Te acuerdas vivir aquí?",
+    "¿Se imaginan vivir aquí?"
    ],
    "ratt": 0,
-   "why": "Fiffel = el chanchullo."
+   "why": "imaginarse = föreställa sig. Rätt form är «te imaginas» (presens, tú)."
   },
   {
-   "sit": "Ni går och demonstrerar.",
+   "sit": "Säg på spanska: ”Jag följde ditt råd och det funkade.”",
    "opts": [
-    "Vamos a la mani.",
-    "Vamos al bulo.",
-    "Vamos a la polémica.",
-    "Vamos al telediario."
+    "Seguí tu consejo y funcionó.",
+    "Seguí tu consejos y funcionó.",
+    "Seguí tu billete y funcionó.",
+    "Seguí tu sobrino y funcionó."
    ],
    "ratt": 0,
-   "why": "Demo = la mani."
+   "why": "el consejo = råd. Rätt form är «consejo» (singular)."
   },
   {
-   "sit": "Du ber kompisen säga vad hen tycker.",
+   "sit": "Säg på spanska: ”Vad envis du är!”",
    "opts": [
-    "¡Mójate!",
-    "¡Dimite!",
-    "¡Manifiéstate de opinión!",
-    "¡Polémica!"
+    "¡Qué cabezota eres!",
+    "¡Qué cabezotas eres!",
+    "¡Qué flojo eres!",
+    "¡Qué estrecho eres!"
    ],
    "ratt": 0,
-   "why": "Ta ställning = mojarse."
+   "why": "cabezota = envis, tjurskallig. Rätt form är «cabezota» (singular)."
   },
   {
-   "sit": "Bra idé; den kommer emellertid sent.",
+   "sit": "Säg på spanska: ”Jag ifrågasätter hans historia.”",
    "opts": [
-    "Es buena idea; no obstante, llega tarde.",
-    "Es buena idea; dado que, llega tarde.",
-    "Es buena idea; a partir de, llega tarde.",
-    "Es buena idea; no obstanto, llega tarde."
+    "Pongo en duda su historia.",
+    "Pongo en dudas su historia.",
+    "Pongo en niebla su historia.",
+    "Pongo en pantalla su historia."
    ],
    "ratt": 0,
-   "why": "No obstante = emellertid."
+   "why": "la duda = tvivel, fråga. Rätt form är «duda» (singular)."
   },
   {
-   "sit": "Eftersom ingen lyssnar protesterar vi.",
+   "sit": "Säg på spanska: ”Har du fått reda på något?”",
    "opts": [
-    "Dado que nadie escucha, protestamos.",
-    "No obstante nadie escucha, protestamos.",
-    "A partir de nadie escucha, protestamos.",
-    "Dado de que nadie escucha, protestamos."
+    "¿Has averiguado algo?",
+    "¿Has averiguar algo?",
+    "¿Has mojado algo?",
+    "¿Has averiguando algo?"
    ],
    "ratt": 0,
-   "why": "Dado que = eftersom."
+   "why": "averiguar = ta reda på. Rätt form är «averiguado» (particip)."
   },
   {
-   "sit": "Från och med måndag är det nya regler.",
+   "sit": "Säg på spanska: ”Hon kom alltid ihåg nycklarna.”",
    "opts": [
-    "A partir del lunes hay nuevas normas.",
-    "Dado que el lunes hay nuevas normas desde.",
-    "No obstante el lunes hay nuevas normas.",
-    "A partir el lunes hay nuevas normas."
+    "Siempre se acordaba de las llaves.",
+    "Siempre os acordabais de las llaves.",
+    "Siempre se mojaba de las llaves.",
+    "Siempre nos acordábamos de las llaves."
    ],
    "ratt": 0,
-   "why": "A partir de + del."
+   "why": "acordarse = komma ihåg. Rätt form är «se acordaba» (imperfekt, él/ella)."
   }
  ]
 }

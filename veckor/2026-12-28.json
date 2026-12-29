@@ -1,6 +1,6 @@
 {
  "vecka_start": "2026-12-28",
- "tema": "Nyår och trettondagen i Spanien",
+ "tema": "Nyår: fira och börja om",
  "ord": [
   {
    "dag": 1,
@@ -235,734 +235,922 @@
   },
   {
    "dag": 3,
-   "es": "el cotillón",
-   "sv": "nyårsfest; festprylar (serpentiner, hattar)",
+   "es": "brindar",
+   "sv": "skåla",
    "ton": "Positiv",
-   "reg": "Både nyårsfesten på en lokal och påsen med festprylar.",
-   "anv": "Nyårsfest, ofta på en lokal eller hotell efter midnatt med inträde. Betyder också festprylarna: hattar, serpentiner och visselpipor ('la bolsa de cotillón').",
-   "uttal": "[kotiˈʎon] · ko-ti-JON",
-   "bojning": "Substantiv, maskulinum: el cotillón, los cotillones (accenten försvinner i plural).",
-   "ex": "Después de las uvas nos vamos a un ___ en Malasaña.",
-   "svar": "cotillón",
-   "exSv": "Efter druvorna går vi på en nyårsfest i Malasaña.",
+   "reg": "",
+   "anv": "Brindar por något eller någon = skåla för. Själva skålen heter el brindis. Säg ¡Salud! eller ¡Chin chin!",
+   "uttal": "[bɾinˈdaɾ] · brin-DAR",
+   "bojning": "Presens: brindo, brindas, brinda, brindamos, brindáis, brindan. Preteritum: brindé, brindaste, brindó, brindamos, brindasteis, brindaron. Particip: brindado. Konjunktiv: que brinde.",
+   "ex": "___ por el año nuevo.",
+   "svar": "Brindamos",
+   "exSv": "Vi skålar för det nya året.",
+   "x": [
+    "Trasnochamos",
+    "Estrenamos"
+   ],
    "acc": [
-    "cotillón",
-    "cotillon",
-    "el cotillón",
-    "el cotillon"
+    "brindamos"
    ],
    "prov": [
     {
-     "sit": "Du frågar om de ska på nyårsfest efter midnatt.",
+     "sit": "Säg på spanska: ”I morgon ska vi skåla för ditt nya jobb.”",
      "opts": [
-      "¿Vais a algún cotillón después de las uvas?",
-      "¿Vais a alguna cotillón después de las uvas?",
-      "¿Vais en algún cotillón después de las uvas?"
+      "Mañana brindaremos por tu nuevo trabajo.",
+      "Mañana brindará por tu nuevo trabajo.",
+      "Mañana trasnocharemos por tu nuevo trabajo."
      ],
      "ratt": 0,
-     "why": "Ir a + maskulint cotillón."
+     "why": "brindar = skåla. Rätt form är «brindaremos» (futurum, nosotros)."
     },
     {
-     "sit": "Biljetten till festen var dyr.",
+     "sit": "Säg på spanska: ”När klockan slog tolv skålade jag med mina vänner.”",
      "opts": [
-      "La entrada del cotillón costaba ochenta euros.",
-      "La entrada del cotillón costaban ochenta euros.",
-      "El entrado del cotillón costaba ochenta euros."
+      "Cuando dieron las doce, brindé con mis amigos.",
+      "Cuando dieron las doce, brindaste con mis amigos.",
+      "Cuando dieron las doce, trasnoché con mis amigos."
      ],
      "ratt": 0,
-     "why": "Subjektet la entrada är singular."
+     "why": "brindar = skåla. Rätt form är «brindé» (preteritum, yo)."
     },
     {
-     "sit": "Du köpte festprylar.",
+     "sit": "Säg på spanska: ”Jag vill skåla för oss.”",
      "opts": [
-      "He comprado una bolsa de cotillón con gorritos y serpentinas.",
-      "He comprado una bolsa de cotillones con gorritas y serpentinos.",
-      "He comprado una bolsa del cotillón con gorritos y serpentinas siempre."
+      "Quiero brindar por nosotros.",
+      "Quiero brindando por nosotros.",
+      "Quiero estrenar por nosotros."
      ],
      "ratt": 0,
-     "why": "Fast uttryck bolsa de cotillón; serpentinas är femininum."
+     "why": "brindar = skåla. Rätt form är «brindar» (infinitiv)."
     },
     {
-     "sit": "Det fanns flera nyårsfester i området.",
+     "sit": "Säg på spanska: ”Min pappa skålar alltid för hälsan.”",
      "opts": [
-      "Había varios cotillones en el barrio.",
-      "Habían varios cotillones en el barrio.",
-      "Había varios cotillónes en el barrio."
+      "Mi padre siempre brinda por la salud.",
+      "Mi padre siempre brindo por la salud.",
+      "Mi padre siempre estrena por la salud."
      ],
      "ratt": 0,
-     "why": "Opersonligt haber står i singular; pluralen saknar accent."
+     "why": "brindar = skåla. Rätt form är «brinda» (presens, él/ella)."
     },
     {
-     "sit": "Ni åt mycket och gick sedan på fest.",
+     "sit": "Säg på spanska: ”När jag var ung skålade jag med läsk.”",
      "opts": [
-      "Nos pusimos las botas y luego fuimos al cotillón.",
-      "Nos pusimos las botas y luego fuimos al cotillona.",
-      "Pusimos las botas y luego fuimos a el cotillón."
+      "De joven brindaba con refresco.",
+      "De joven brindabas con refresco.",
+      "De joven estrenaba con refresco."
      ],
      "ratt": 0,
-     "why": "Ponerse las botas (vecka 2) är reflexivt; a + el = al."
+     "why": "brindar = skåla. Rätt form är «brindaba» (imperfekt (yo) eller imperfekt (él/ella))."
     }
    ],
    "exempel": [
     {
-     "ex": "Compramos gorritos y matasuegras en la tienda de ___.",
-     "svar": "cotillón",
-     "exSv": "Vi köpte hattar och tutor i festbutiken."
+     "ex": "¿Por qué ___ tú?",
+     "svar": "brindas",
+     "exSv": "Vad skålar du för?",
+     "x": [
+      "estrenas",
+      "trasnochas"
+     ]
     },
     {
-     "ex": "La entrada del ___ incluye barra libre.",
-     "svar": "cotillón",
-     "exSv": "Inträdet till nyårsfesten inkluderar fri bar."
+     "ex": "Quiero ___ por nosotros.",
+     "svar": "brindar",
+     "exSv": "Jag vill skåla för oss.",
+     "x": [
+      "estrenar",
+      "trasnochar"
+     ]
     },
     {
-     "ex": "Las entradas para el ___ de Nochevieja están agotadas.",
-     "svar": "cotillón",
-     "exSv": "Biljetterna till nyårsfesten är slutsålda."
+     "ex": "Anoche ___ con cava.",
+     "svar": "brindaron",
+     "exSv": "I går kväll skålade de med cava.",
+     "x": [
+      "estrenaron",
+      "trasnocharon"
+     ]
     },
     {
-     "ex": "Trajimos confeti y serpentinas de ___.",
-     "svar": "cotillón",
-     "exSv": "Vi tog med konfetti och serpentiner till festen."
+     "ex": "Mi padre siempre ___ por la salud.",
+     "svar": "brinda",
+     "exSv": "Min pappa skålar alltid för hälsan.",
+     "x": [
+      "estrena",
+      "trasnocha"
+     ]
     },
     {
-     "ex": "El ___ del hotel incluye cena y baile.",
-     "svar": "cotillón",
-     "exSv": "Hotellets nyårsfest inkluderar middag och dans."
+     "ex": "Hemos ___ tres veces.",
+     "svar": "brindado",
+     "exSv": "Vi har skålat tre gånger.",
+     "x": [
+      "estrenado",
+      "trasnochado"
+     ]
     },
     {
-     "ex": "Después del ___ fuimos a desayunar churros.",
-     "svar": "cotillón",
-     "exSv": "Efter nyårsfesten gick vi och åt churros till frukost."
+     "ex": "Cuando dieron las doce, ___ con mis amigos.",
+     "svar": "brindé",
+     "exSv": "När klockan slog tolv skålade jag med mina vänner.",
+     "x": [
+      "trasnoché",
+      "estrené"
+     ]
     },
     {
-     "ex": "En la bolsa de ___ había un gorrito y un matasuegras.",
-     "svar": "cotillón",
-     "exSv": "I festpåsen fanns en hatt och en tuta."
+     "ex": "Están ___ en la cocina.",
+     "svar": "brindando",
+     "exSv": "De står i köket och skålar.",
+     "x": [
+      "estrenando",
+      "trasnochando"
+     ]
     },
     {
-     "ex": "Este año no vamos a ningún ___, nos quedamos en casa.",
-     "svar": "cotillón",
-     "exSv": "I år går vi inte på någon nyårsfest, vi stannar hemma."
+     "ex": "De joven ___ con refresco.",
+     "svar": "brindaba",
+     "exSv": "När jag var ung skålade jag med läsk.",
+     "x": [
+      "estrenaba",
+      "trasnochaba"
+     ]
     },
     {
-     "ex": "Los ___ de Madrid son carísimos.",
-     "svar": "cotillones",
-     "exSv": "Nyårsfesterna i Madrid är jättedyra."
+     "ex": "Mañana ___ por tu nuevo trabajo.",
+     "svar": "brindaremos",
+     "exSv": "I morgon ska vi skåla för ditt nya jobb.",
+     "x": [
+      "trasnocharemos",
+      "estrenaremos"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "el roscón de Reyes",
-   "sv": "trettondagskaka (kransformad bulle)",
-   "ton": "Positiv",
-   "reg": "Äts 6 januari; innehåller en figur och en böna.",
-   "anv": "Kransformad söt bulle som äts på trettondagen den 6 januari, ofta fylld med grädde. Den som får figuren (la sorpresa) har tur; den som får bönan (el haba) betalar roscónet nästa år.",
-   "uttal": "[rosˈkon de ˈreʝes] · rås-KON de RE-jes",
-   "bojning": "Substantiv, maskulinum: el roscón, los roscones.",
-   "ex": "Me ha tocado el haba del ___, así que pago yo el año que viene.",
-   "svar": "roscón",
-   "exSv": "Jag fick bönan i trettondagskakan, så jag betalar nästa år.",
+   "es": "trasnochar",
+   "sv": "vara uppe sent",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att stanna uppe långt in på natten, för fest, jobb eller serier. Motsatsen är madrugar, gå upp tidigt.",
+   "uttal": "[tɾasnoˈtʃaɾ] · tras-no-CHAR",
+   "bojning": "Presens: trasnocho, trasnochas, trasnocha, trasnochamos, trasnocháis, trasnochan. Preteritum: trasnoché, trasnochaste, trasnochó, trasnochamos, trasnochasteis, trasnocharon. Particip: trasnochado. Konjunktiv: que trasnoche.",
+   "ex": "En Nochevieja todo el mundo ___.",
+   "svar": "trasnocha",
+   "exSv": "På nyårsafton är alla uppe sent.",
+   "x": [
+    "brinda",
+    "estrena"
+   ],
    "acc": [
-    "roscón",
-    "roscon",
-    "el roscón de reyes",
-    "el roscon de reyes"
+    "trasnocha"
    ],
    "prov": [
     {
-     "sit": "Du fick bönan.",
+     "sit": "Säg på spanska: ”Mina grannar är uppe sent varje lördag.”",
      "opts": [
-      "Me ha tocado el haba, así que pago yo el roscón.",
-      "Me ha tocado la haba, así que pago yo el roscón.",
-      "He tocado el haba, así que pago yo el roscón."
+      "Mis vecinos trasnochan todos los sábados.",
+      "Mis vecinos trasnocho todos los sábados.",
+      "Mis vecinos estrenan todos los sábados."
      ],
      "ratt": 0,
-     "why": "Haba är femininum men tar el (betonat a-); tocarle a alguien."
+     "why": "trasnochar = vara uppe sent. Rätt form är «trasnochan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du vill ha roscón med grädde.",
+     "sit": "Säg på spanska: ”I kväll är jag inte uppe sent, för jag jobbar i morgon.”",
      "opts": [
-      "Lo quiero relleno de nata.",
-      "Lo quiero rellena de nata.",
-      "La quiero relleno con nata."
+      "Hoy no trasnocho, que mañana trabajo.",
+      "Hoy no trasnochamos, que mañana trabajo.",
+      "Hoy no estreno, que mañana trabajo."
      ],
      "ratt": 0,
-     "why": "Roscón är maskulint: lo quiero relleno; relleno de."
+     "why": "trasnochar = vara uppe sent. Rätt form är «trasnocho» (presens, yo)."
     },
     {
-     "sit": "Du berättar när man äter det.",
+     "sit": "Säg på spanska: ”Jag gillar inte att vara uppe sent på vardagarna.”",
      "opts": [
-      "El roscón se come el 6 de enero, el día de Reyes.",
-      "El roscón se come el 24 de diciembre, el día de Reyes.",
-      "La roscón se come el 6 de enero, el día de Reyes."
+      "No me gusta trasnochar entre semana.",
+      "No me gusta trasnochando entre semana.",
+      "No me gusta estrenar entre semana."
      ],
      "ratt": 0,
-     "why": "Trettondagen, 6 januari."
+     "why": "trasnochar = vara uppe sent. Rätt form är «trasnochar» (infinitiv)."
     },
     {
-     "sit": "Du hittade figuren.",
+     "sit": "Säg på spanska: ”På nyårsafton är alla uppe sent.”",
      "opts": [
-      "¡Me ha salido la sorpresa del roscón!",
-      "¡Me ha salido el sorpresa del roscón!",
-      "¡He salido la sorpresa del roscón!"
+      "En Nochevieja todo el mundo trasnocha.",
+      "En Nochevieja todo el mundo trasnocháis.",
+      "En Nochevieja todo el mundo brinda."
      ],
      "ratt": 0,
-     "why": "La sorpresa är femininum; salirle algo a alguien."
+     "why": "trasnochar = vara uppe sent. Rätt form är «trasnocha» (presens, él/ella)."
     },
     {
-     "sit": "Din svärmor skämmer bort er med hemgjord roscón.",
+     "sit": "Säg på spanska: ”Jag har varit uppe sent en hel vecka.”",
      "opts": [
-      "Mi suegra nos mima con un roscón casero.",
-      "Mi suegra nos mima con una roscón casera.",
-      "Mi suegra nos mime con un roscón casero."
+      "Llevo una semana trasnochando.",
+      "Llevo una semana trasnochado.",
+      "Llevo una semana estrenando."
      ],
      "ratt": 0,
-     "why": "Mimar (vecka 1) i indikativ; roscón är maskulint."
+     "why": "trasnochar = vara uppe sent. Rätt form är «trasnochando» (gerundium)."
     }
    ],
    "exempel": [
     {
-     "ex": "El 6 de enero desayunamos ___ con chocolate.",
-     "svar": "roscón",
-     "exSv": "Den 6 januari äter vi trettondagskaka med choklad till frukost."
+     "ex": "Ayer ___ viendo una serie.",
+     "svar": "trasnoché",
+     "exSv": "I går var jag uppe sent och såg en serie.",
+     "x": [
+      "brindé",
+      "estrené"
+     ]
     },
     {
-     "ex": "Me ha tocado la sorpresa del ___ de Reyes.",
-     "svar": "roscón",
-     "exSv": "Jag fick överraskningen i trettondagskakan."
+     "ex": "No me gusta ___ entre semana.",
+     "svar": "trasnochar",
+     "exSv": "Jag gillar inte att vara uppe sent på vardagarna.",
+     "x": [
+      "estrenar",
+      "brindar"
+     ]
     },
     {
-     "ex": "Mi suegra hace el ___ de Reyes casero.",
-     "svar": "roscón",
-     "exSv": "Min svärmor bakar trettondagskakan själv."
+     "ex": "Si ___, mañana estarás fatal.",
+     "svar": "trasnochas",
+     "exSv": "Om du är uppe sent kommer du att må uselt i morgon.",
+     "x": [
+      "brindas",
+      "estrenas"
+     ]
     },
     {
-     "ex": "¿Quieres el roscón con nata o sin ___?",
-     "svar": "nata",
-     "exSv": "Vill du ha trettondagskakan med eller utan grädde?"
+     "ex": "De estudiantes ___ mucho.",
+     "svar": "trasnochábamos",
+     "exSv": "Som studenter var vi ofta uppe sent.",
+     "x": [
+      "estrenábamos",
+      "brindábamos"
+     ]
     },
     {
-     "ex": "Al que le toca el haba del ___ paga el año siguiente.",
-     "svar": "roscón",
-     "exSv": "Den som får bönan i trettondagskakan betalar året därpå."
+     "ex": "Hoy no ___, que mañana trabajo.",
+     "svar": "trasnocho",
+     "exSv": "I kväll är jag inte uppe sent, för jag jobbar i morgon.",
+     "x": [
+      "estreno",
+      "brindo"
+     ]
     },
     {
-     "ex": "En enero las pastelerías venden miles de ___.",
-     "svar": "roscones",
-     "exSv": "I januari säljer konditorierna tusentals trettondagskakor."
+     "ex": "¿Habéis ___ otra vez?",
+     "svar": "trasnochado",
+     "exSv": "Har ni varit uppe sent igen?",
+     "x": [
+      "estrenado",
+      "brindado"
+     ]
     },
     {
-     "ex": "Me comí tres trozos de ___ y ahora no puedo más.",
-     "svar": "roscón",
-     "exSv": "Jag åt tre bitar trettondagskaka och nu orkar jag inte mer."
+     "ex": "Mis vecinos ___ todos los sábados.",
+     "svar": "trasnochan",
+     "exSv": "Mina grannar är uppe sent varje lördag.",
+     "x": [
+      "estrenan",
+      "brindan"
+     ]
     },
     {
-     "ex": "Encargamos el ___ de Reyes en la pastelería del barrio.",
-     "svar": "roscón",
-     "exSv": "Vi beställde trettondagskakan på kvarterets konditori."
+     "ex": "Llevo una semana ___.",
+     "svar": "trasnochando",
+     "exSv": "Jag har varit uppe sent en hel vecka.",
+     "x": [
+      "estrenando",
+      "brindando"
+     ]
     },
     {
-     "ex": "El ___ lleva fruta escarchada por encima.",
-     "svar": "roscón",
-     "exSv": "Trettondagskakan har kanderad frukt ovanpå."
+     "ex": "No ___ tanto, necesitas dormir.",
+     "svar": "trasnoches",
+     "exSv": "Var inte uppe så sent, du behöver sova.",
+     "x": [
+      "brindes",
+      "estrenes"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "la cabalgata",
-   "sv": "trettondagsparaden med de tre vise männen",
+   "es": "estrenar",
+   "sv": "använda för första gången",
    "ton": "Positiv",
-   "reg": "5 januari på kvällen; de kastar godis till barnen.",
-   "anv": "Paraden den 5 januari där de tre vise männen (los Reyes Magos) åker genom staden och kastar godis. 'Ir a ver la cabalgata' är en stor familjegrej i Spanien.",
-   "uttal": "[kaβalˈɣata] · ka-bal-GA-ta",
-   "bojning": "Substantiv, femininum: la cabalgata, las cabalgatas.",
-   "ex": "Los niños cogieron un montón de caramelos en ___.",
-   "svar": "la cabalgata",
-   "exSv": "Barnen plockade massor av godis på paraden.",
+   "reg": "",
+   "anv": "Används om kläder, mobil, bil eller lägenhet som man använder för första gången. Om film och teater betyder det ha premiär.",
+   "uttal": "[estɾeˈnaɾ] · es-tre-NAR",
+   "bojning": "Presens: estreno, estrenas, estrena, estrenamos, estrenáis, estrenan. Preteritum: estrené, estrenaste, estrenó, estrenamos, estrenasteis, estrenaron. Particip: estrenado. Konjunktiv: que estrene.",
+   "ex": "Hoy ___ zapatos.",
+   "svar": "estreno",
+   "exSv": "I dag har jag nya skor på mig för första gången.",
+   "x": [
+    "trasnocho",
+    "brindo"
+   ],
    "acc": [
-    "la cabalgata"
+    "estreno"
    ],
    "prov": [
     {
-     "sit": "Du berättar när paraden är.",
+     "sit": "Säg på spanska: ”I dag har jag nya skor på mig för första gången.”",
      "opts": [
-      "La cabalgata de Reyes es el 5 de enero por la tarde.",
-      "La cabalgata de Reyes es el 6 de enero por la noche.",
-      "El cabalgata de Reyes es el 5 de enero por la tarde."
+      "Hoy estreno zapatos.",
+      "Hoy estrenáis zapatos.",
+      "Hoy trasnocho zapatos."
      ],
      "ratt": 0,
-     "why": "Paraden går kvällen den 5 januari."
+     "why": "estrenar = använda för första gången. Rätt form är «estreno» (presens, yo)."
     },
     {
-     "sit": "Du säger att de kastar godis.",
+     "sit": "Säg på spanska: ”Mina föräldrar flyttade in i sin nya lägenhet i maj.”",
      "opts": [
-      "Los Reyes tiran caramelos desde las carrozas.",
-      "Los Reyes tiran caramelos desde los carruajes de la cabalgata siempre a todos.",
-      "Los Reyes lanzan caramelos desde las carrozos."
+      "Mis padres estrenaron piso en mayo.",
+      "Mis padres estrené piso en mayo.",
+      "Mis padres trasnocharon piso en mayo."
      ],
      "ratt": 0,
-     "why": "Vagnarna heter carrozas."
+     "why": "estrenar = använda för första gången. Rätt form är «estrenaron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "Ni gick och såg paraden med syskonbarnen.",
+     "sit": "Säg på spanska: ”På nyårsafton tar många på sig nya röda underkläder.”",
      "opts": [
-      "Fuimos a ver la cabalgata con los sobrinos.",
-      "Fuimos a ver el cabalgata con los sobrinos.",
-      "Fuimos a mirar a la cabalgata con los sobrinos."
+      "En Nochevieja mucha gente estrena ropa interior roja.",
+      "En Nochevieja mucha gente estrenan ropa interior roja.",
+      "En Nochevieja mucha gente trasnocha ropa interior roja."
      ],
      "ratt": 0,
-     "why": "Ir a ver la cabalgata."
+     "why": "estrenar = använda för första gången. Rätt form är «estrena» (presens, él/ella)."
     },
     {
-     "sit": "Det var mycket folk på paraden.",
+     "sit": "Säg på spanska: ”I går använde jag den nya kaffebryggaren för första gången.”",
      "opts": [
-      "Había muchísima gente en la cabalgata.",
-      "Habían muchísima gente en la cabalgata.",
-      "Había muchísimas gentes en la cabalgata."
+      "Ayer estrené la cafetera nueva.",
+      "Ayer estrenamos la cafetera nueva.",
+      "Ayer brindé la cafetera nueva."
      ],
      "ratt": 0,
-     "why": "Opersonligt había; gente är singular."
+     "why": "estrenar = använda för första gången. Rätt form är «estrené» (preteritum, yo)."
     },
     {
-     "sit": "Du ältade var ni skulle stå.",
+     "sit": "Säg på spanska: ”När jag var liten fick jag alltid ny pyjamas till trettondagen.”",
      "opts": [
-      "Le di muchas vueltas a dónde ponernos para ver la cabalgata.",
-      "Le dio muchas vueltas a dónde ponernos para ver la cabalgata yo.",
-      "Di muchas vueltas dónde ponernos para ver la cabalgata."
+      "De pequeño siempre estrenaba pijama en Reyes.",
+      "De pequeño siempre estrenabais pijama en Reyes.",
+      "De pequeño siempre brindaba pijama en Reyes."
      ],
      "ratt": 0,
-     "why": "Darle vueltas a algo i första person preteritum: le di."
+     "why": "estrenar = använda för första gången. Rätt form är «estrenaba» (imperfekt (yo) eller imperfekt (él/ella))."
     }
    ],
    "exempel": [
     {
-     "ex": "Los Reyes Magos tiran caramelos desde ___.",
-     "svar": "la cabalgata",
-     "exSv": "De tre vise männen kastar godis från paraden."
+     "ex": "¿Cuándo vas a ___ el abrigo?",
+     "svar": "estrenar",
+     "exSv": "När ska du använda kappan för första gången?",
+     "x": [
+      "trasnochar",
+      "brindar"
+     ]
     },
     {
-     "ex": "Hay que ir pronto para ver bien la ___.",
-     "svar": "cabalgata",
-     "exSv": "Man måste gå tidigt för att se paraden ordentligt."
+     "ex": "Ayer ___ la cafetera nueva.",
+     "svar": "estrené",
+     "exSv": "I går använde jag den nya kaffebryggaren för första gången.",
+     "x": [
+      "brindé",
+      "trasnoché"
+     ]
     },
     {
-     "ex": "La ___ empieza a las seis de la tarde.",
-     "svar": "cabalgata",
-     "exSv": "Trettondagsparaden börjar klockan sex på kvällen."
+     "ex": "En Nochevieja mucha gente ___ ropa interior roja.",
+     "svar": "estrena",
+     "exSv": "På nyårsafton tar många på sig nya röda underkläder.",
+     "x": [
+      "trasnocha",
+      "brinda"
+     ]
     },
     {
-     "ex": "Mi sobrina saludó a Baltasar en la ___.",
-     "svar": "cabalgata",
-     "exSv": "Min brorsdotter vinkade till Baltasar i paraden."
+     "ex": "Todavía no hemos ___ el sofá.",
+     "svar": "estrenado",
+     "exSv": "Vi har inte invigt soffan än.",
+     "x": [
+      "trasnochado",
+      "brindado"
+     ]
     },
     {
-     "ex": "Llevamos un paraguas al revés para coger caramelos en la ___.",
-     "svar": "cabalgata",
-     "exSv": "Vi tar med ett uppochnedvänt paraply för att fånga godis i paraden."
+     "ex": "Mis padres ___ piso en mayo.",
+     "svar": "estrenaron",
+     "exSv": "Mina föräldrar flyttade in i sin nya lägenhet i maj.",
+     "x": [
+      "trasnocharon",
+      "brindaron"
+     ]
     },
     {
-     "ex": "Han cortado la Castellana por la ___.",
-     "svar": "cabalgata",
-     "exSv": "De har stängt av Castellana för paraden."
+     "ex": "La película se ___ el viernes.",
+     "svar": "estrena",
+     "exSv": "Filmen har premiär på fredag.",
+     "x": [
+      "brinda",
+      "trasnocha"
+     ]
     },
     {
-     "ex": "Cada barrio tiene su propia ___.",
-     "svar": "cabalgata",
-     "exSv": "Varje stadsdel har sin egen trettondagsparad."
+     "ex": "¿Ese vestido lo ___ hoy?",
+     "svar": "estrenas",
+     "exSv": "Har du den klänningen för första gången i dag?",
+     "x": [
+      "trasnochas",
+      "brindas"
+     ]
     },
     {
-     "ex": "Este año la ___ tuvo carrozas espectaculares.",
-     "svar": "cabalgata",
-     "exSv": "I år hade paraden spektakulära vagnar."
+     "ex": "De pequeño siempre ___ pijama en Reyes.",
+     "svar": "estrenaba",
+     "exSv": "När jag var liten fick jag alltid ny pyjamas till trettondagen.",
+     "x": [
+      "brindaba",
+      "trasnochaba"
+     ]
     },
     {
-     "ex": "Después de la ___ los niños se van a dormir pronto.",
-     "svar": "cabalgata",
-     "exSv": "Efter paraden går barnen och lägger sig tidigt."
+     "ex": "Estoy ___ móvil y no entiendo nada.",
+     "svar": "estrenando",
+     "exSv": "Jag har precis fått ny mobil och fattar ingenting.",
+     "x": [
+      "brindando",
+      "trasnochando"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "el propósito de Año Nuevo",
-   "sv": "nyårslöfte",
-   "ton": "Neutral",
-   "reg": "'Este año me propongo...' är det vanliga sättet att uttrycka det.",
-   "anv": "Ett nyårslöfte. Man 'hace' eller 'tiene' propósitos och 'los cumple' (håller dem). Vanligt med verbet proponerse: 'me he propuesto ir al gimnasio'.",
-   "uttal": "[pɾoˈposito ðe ˈaɲo ˈnweβo] · pro-PO-si-to de A-njo NUE-bo",
-   "bojning": "Substantiv, maskulinum: el propósito, los propósitos. Proponerse böjs som poner: me propuse, me he propuesto.",
-   "ex": "Mi ___ es no mosquearme por tonterías.",
-   "svar": "propósito de Año Nuevo",
-   "exSv": "Mitt nyårslöfte är att inte bli sur för struntsaker.",
+   "es": "el deseo",
+   "sv": "önskan",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Pedir un deseo = önska sig något, till exempel när man blåser ut ljus eller äter nyårsdruvorna. Verbet är desear.",
+   "uttal": "[el deˈseo] · el de-SE-o",
+   "bojning": "Substantiv, maskulinum: el deseo, los deseos.",
+   "ex": "Pide un ___.",
+   "svar": "deseo",
+   "exSv": "Önska dig något.",
+   "x": [
+    "zapato",
+    "vecino"
+   ],
    "acc": [
-    "propósito de año nuevo",
-    "proposito de ano nuevo",
-    "el propósito de año nuevo",
-    "el proposito de ano nuevo"
+    "deseo"
    ],
    "prov": [
     {
-     "sit": "Du berättar om ditt nyårslöfte.",
+     "sit": "Säg på spanska: ”Berätta inte din önskan för mig.”",
      "opts": [
-      "Este año me he propuesto aprender más vocabulario.",
-      "Este año me he proponido aprender más vocabulario.",
-      "Este año he propuesto me aprender más vocabulario."
+      "No me cuentes tu deseo.",
+      "No me cuentes tu deseos.",
+      "No me cuentes tu vecino."
      ],
      "ratt": 0,
-     "why": "Particip av proponer är propuesto."
+     "why": "el deseo = önskan. Rätt form är «deseo» (singular)."
     },
     {
-     "sit": "Du frågar om din flickväns nyårslöften.",
+     "sit": "Säg på spanska: ”Alla mina önskningar har gått i uppfyllelse.”",
      "opts": [
-      "¿Qué propósitos tienes para este año?",
-      "¿Qué propositos tienes para este año?",
-      "¿Cuáles propósitos tienes para este año?"
+      "Se han cumplido todos mis deseos.",
+      "Se han cumplido todos mis deseo.",
+      "Se han cumplido todos mis zapatos."
      ],
      "ratt": 0,
-     "why": "Propósitos med accent; qué + substantiv."
+     "why": "el deseo = önskan. Rätt form är «deseos» (plural)."
     },
     {
-     "sit": "Du har aldrig hållit något löfte.",
+     "sit": "Säg på spanska: ”Anden uppfyller tre önskningar.”",
      "opts": [
-      "Nunca cumplo mis propósitos de Año Nuevo.",
-      "Nunca hago cumplir mis propósitos de Año Nuevo.",
-      "Nunca cumplo con mis propósitas de Año Nuevo."
+      "El genio concede tres deseos.",
+      "El genio concede tres deseo.",
+      "El genio concede tres vecinos."
      ],
      "ratt": 0,
-     "why": "Cumplir un propósito = hålla ett löfte."
+     "why": "el deseo = önskan. Rätt form är «deseos» (plural)."
     },
     {
-     "sit": "Ditt löfte är att inte bli arg för småsaker.",
+     "sit": "Säg på spanska: ”Min önskan för i år är att resa mer.”",
      "opts": [
-      "Mi propósito es no mosquearme por tonterías.",
-      "Mi propósito es no mosquearse por tonterías yo.",
-      "Mi propósito es no mosquearme para tonterías."
+      "Mi deseo para este año es viajar más.",
+      "Mi deseos para este año es viajar más.",
+      "Mi zapato para este año es viajar más."
      ],
      "ratt": 0,
-     "why": "Mosquearse (vecka 1) i första person; por tonterías."
+     "why": "el deseo = önskan. Rätt form är «deseo» (singular)."
     },
     {
-     "sit": "Ni lovar att sluta bråka.",
+     "sit": "Säg på spanska: ”Det var bara en önskan.”",
      "opts": [
-      "Nuestro propósito es dejar de echarnos cosas en cara.",
-      "Nuestro propósito es dejar de echarnos cosas a la cara.",
-      "Nuestro propósito es dejar echarnos cosas en cara."
+      "Fue solo un deseo.",
+      "Fue solo un deseos.",
+      "Fue solo un vecino."
      ],
      "ratt": 0,
-     "why": "Echar en cara (vecka 1); dejar de + infinitiv."
+     "why": "el deseo = önskan. Rätt form är «deseo» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi ___ de Año Nuevo es ir al gimnasio.",
-     "svar": "propósito",
-     "exSv": "Mitt nyårslöfte är att gå till gymmet."
+     "ex": "Mi ___ para este año es viajar más.",
+     "svar": "deseo",
+     "exSv": "Min önskan för i år är att resa mer.",
+     "x": [
+      "zapato",
+      "vecino"
+     ]
     },
     {
-     "ex": "En febrero ya nadie se acuerda de sus ___.",
-     "svar": "propósitos",
-     "exSv": "I februari minns ingen längre sina nyårslöften."
+     "ex": "Se han cumplido todos mis ___.",
+     "svar": "deseos",
+     "exSv": "Alla mina önskningar har gått i uppfyllelse.",
+     "x": [
+      "zapatos",
+      "vecinos"
+     ]
     },
     {
-     "ex": "Mi ___ es aprender a cocinar.",
-     "svar": "propósito",
-     "exSv": "Mitt nyårslöfte är att lära mig laga mat."
+     "ex": "No me cuentes tu ___.",
+     "svar": "deseo",
+     "exSv": "Berätta inte din önskan för mig.",
+     "x": [
+      "vecino",
+      "libro"
+     ]
     },
     {
-     "ex": "¿Cuál es tu propósito de Año ___?",
-     "svar": "Nuevo",
-     "exSv": "Vad är ditt nyårslöfte?"
+     "ex": "Con cada uva pido un ___.",
+     "svar": "deseo",
+     "exSv": "För varje druva önskar jag mig något.",
+     "x": [
+      "libro",
+      "vecino"
+     ]
     },
     {
-     "ex": "Este año no hago ___, nunca los cumplo.",
-     "svar": "propósitos",
-     "exSv": "I år ger jag inga nyårslöften, jag håller dem aldrig."
+     "ex": "Tengo muchos ___ para el año nuevo.",
+     "svar": "deseos",
+     "exSv": "Jag har många önskningar inför det nya året.",
+     "x": [
+      "zapatos",
+      "vecinos"
+     ]
     },
     {
-     "ex": "Uno de mis propósitos de Año Nuevo es ___ más.",
-     "svar": "ahorrar",
-     "exSv": "Ett av mina nyårslöften är att spara mer."
+     "ex": "Su mayor ___ es tener hijos.",
+     "svar": "deseo",
+     "exSv": "Hennes största önskan är att få barn.",
+     "x": [
+      "libro",
+      "zapato"
+     ]
     },
     {
-     "ex": "El ___ de dejar de fumar me duró una semana.",
-     "svar": "propósito",
-     "exSv": "Nyårslöftet att sluta röka höll i en vecka."
+     "ex": "El genio concede tres ___.",
+     "svar": "deseos",
+     "exSv": "Anden uppfyller tre önskningar.",
+     "x": [
+      "vecinos",
+      "libros"
+     ]
     },
     {
-     "ex": "Escribimos nuestros propósitos de Año ___ en un papel.",
-     "svar": "Nuevo",
-     "exSv": "Vi skrev våra nyårslöften på en lapp."
+     "ex": "Te mando mis mejores ___.",
+     "svar": "deseos",
+     "exSv": "Jag skickar mina bästa önskningar till dig.",
+     "x": [
+      "libros",
+      "zapatos"
+     ]
     },
     {
-     "ex": "Mi ___ es hablar español sin miedo.",
-     "svar": "propósito",
-     "exSv": "Mitt nyårslöfte är att prata spanska utan rädsla."
+     "ex": "Fue solo un ___.",
+     "svar": "deseo",
+     "exSv": "Det var bara en önskan.",
+     "x": [
+      "vecino",
+      "zapato"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "la resaca",
-   "sv": "baksmälla",
-   "ton": "Negativ, vardaglig",
-   "reg": "'Tener resaca'; skämtsamt 'resacón' för en riktigt svår.",
-   "anv": "Baksmälla. Man 'tiene resaca' eller 'está de resaca'. Förstärkt: 'un resacón'. Används också bildligt om efterdyningar: 'la resaca de las fiestas'.",
-   "uttal": "[reˈsaka] · re-SA-ka (rullat r)",
-   "bojning": "Substantiv, femininum: la resaca, las resacas. Augmentativ: el resacón.",
-   "ex": "El día 1 todo el mundo está de ___.",
-   "svar": "resaca",
-   "exSv": "Den 1 januari är alla bakfulla.",
+   "es": "ilusionado",
+   "sv": "förväntansfull",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Att vara glad och se fram emot något: estoy ilusionado con el viaje. Böjs efter personen. Ilusión = förväntan, glädje.",
+   "uttal": "[ilusjoˈnaðo] · i-lu-sio-NA-do",
+   "bojning": "Adjektiv: ilusionado, ilusionada, ilusionados, ilusionadas.",
+   "ex": "Pablo está ___ con el viaje.",
+   "svar": "ilusionado",
+   "exSv": "Pablo ser verkligen fram emot resan.",
+   "x": [
+    "alto",
+    "cansado"
+   ],
    "acc": [
-    "resaca",
-    "la resaca"
+    "ilusionado"
    ],
    "prov": [
     {
-     "sit": "Du är bakfull på nyårsdagen.",
+     "sit": "Säg på spanska: ”Barnen ser fram emot trettondagen.”",
      "opts": [
-      "Hoy tengo una resaca horrible.",
-      "Hoy estoy una resaca horrible.",
-      "Hoy tengo un resaca horrible."
+      "Los niños están ilusionados con los Reyes.",
+      "Los niños están ilusionada con los Reyes.",
+      "Los niños están cansados con los Reyes."
      ],
      "ratt": 0,
-     "why": "Tener resaca; femininum."
+     "why": "ilusionado = förväntansfull. Rätt form är «ilusionados» (plural)."
     },
     {
-     "sit": "Du säger att alla är bakfulla.",
+     "sit": "Säg på spanska: ”Pablo ser verkligen fram emot resan.”",
      "opts": [
-      "Todo el mundo está de resaca.",
-      "Todo el mundo están de resaca.",
-      "Todo el mundo es de resaca."
+      "Pablo está ilusionado con el viaje.",
+      "Pablo está ilusionadas con el viaje.",
+      "Pablo está alto con el viaje."
      ],
      "ratt": 0,
-     "why": "Estar de resaca; todo el mundo tar singular."
+     "why": "ilusionado = förväntansfull. Rätt form är «ilusionado» (singular)."
     },
     {
-     "sit": "Din kompis har en riktigt svår baksmälla.",
+     "sit": "Säg på spanska: ”Brudarna var förväntansfulla.”",
      "opts": [
-      "Tiene un resacón de los que hacen historia.",
-      "Tiene una resacón de los que hacen historia.",
-      "Tiene un resacona de las que hacen historia."
+      "Las novias estaban ilusionadas.",
+      "Las novias estaban ilusionado.",
+      "Las novias estaban lentas."
      ],
      "ratt": 0,
-     "why": "Augmentativet resacón är maskulint."
+     "why": "ilusionado = förväntansfull. Rätt form är «ilusionadas» (plural)."
     },
     {
-     "sit": "Du förklarar varför du inte svarade.",
+     "sit": "Säg på spanska: ”Min syster är förväntansfull över sin nya lägenhet.”",
      "opts": [
-      "No te contesté porque estaba de resaca.",
-      "No te contesté porque fui de resaca.",
-      "No te contesté porque estuve de resaca toda mi vida."
+      "Mi hermana está ilusionada con su nuevo piso.",
+      "Mi hermana está ilusionadas con su nuevo piso.",
+      "Mi hermana está barata con su nuevo piso."
      ],
      "ratt": 0,
-     "why": "Bakgrundstillstånd: imperfekt estaba."
+     "why": "ilusionado = förväntansfull. Rätt form är «ilusionada» (singular)."
     },
     {
-     "sit": "Efter julhelgerna är alla trötta.",
+     "sit": "Säg på spanska: ”Min son har vaknat full av förväntan.”",
      "opts": [
-      "Estamos en plena resaca de las fiestas.",
-      "Estamos en pleno resaca de las fiestas.",
-      "Estamos en plena resaca de los fiestas."
+      "Mi hijo se ha levantado ilusionado.",
+      "Mi hijo se ha levantado ilusionadas.",
+      "Mi hijo se ha levantado barato."
      ],
      "ratt": 0,
-     "why": "Bildligt: en plena resaca de las fiestas."
+     "why": "ilusionado = förväntansfull. Rätt form är «ilusionado» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Tengo una ___ tremenda, no bebo más.",
-     "svar": "resaca",
-     "exSv": "Jag är så bakis, jag dricker aldrig mer."
+     "ex": "Mi hermana está ___ con su nuevo piso.",
+     "svar": "ilusionada",
+     "exSv": "Min syster är förväntansfull över sin nya lägenhet.",
+     "x": [
+      "barata",
+      "alta"
+     ]
     },
     {
-     "ex": "Para la ___, un buen caldo.",
-     "svar": "resaca",
-     "exSv": "Mot baksmälla hjälper en god buljong."
+     "ex": "Los niños están ___ con los Reyes.",
+     "svar": "ilusionados",
+     "exSv": "Barnen ser fram emot trettondagen.",
+     "x": [
+      "cansados",
+      "altos"
+     ]
     },
     {
-     "ex": "Con esta ___ no puedo ni abrir los ojos.",
-     "svar": "resaca",
-     "exSv": "Med den här baksmällan kan jag inte ens öppna ögonen."
+     "ex": "¿Por qué está tu madre tan ___?",
+     "svar": "ilusionada",
+     "exSv": "Varför är din mamma så förväntansfull?",
+     "x": [
+      "lenta",
+      "barata"
+     ]
     },
     {
-     "ex": "El domingo me lo pasé en el sofá con ___.",
-     "svar": "resaca",
-     "exSv": "Söndagen tillbringade jag i soffan med baksmälla."
+     "ex": "Mis padres están muy ___ con la boda.",
+     "svar": "ilusionados",
+     "exSv": "Mina föräldrar ser mycket fram emot bröllopet.",
+     "x": [
+      "cansados",
+      "baratos"
+     ]
     },
     {
-     "ex": "Mezclar bebidas da una ___ horrible.",
-     "svar": "resaca",
-     "exSv": "Att blanda drycker ger en hemsk baksmälla."
+     "ex": "Nunca he visto a Marta tan ___.",
+     "svar": "ilusionada",
+     "exSv": "Jag har aldrig sett Marta så förväntansfull.",
+     "x": [
+      "lenta",
+      "cansada"
+     ]
     },
     {
-     "ex": "Mi amigo tiene la mejor receta contra la ___.",
-     "svar": "resaca",
-     "exSv": "Min kompis har det bästa receptet mot baksmälla."
+     "ex": "El equipo está ___ con la final.",
+     "svar": "ilusionado",
+     "exSv": "Laget ser fram emot finalen.",
+     "x": [
+      "barato",
+      "alto"
+     ]
     },
     {
-     "ex": "¿Tienes ___? Te traigo un ibuprofeno.",
-     "svar": "resaca",
-     "exSv": "Är du bakis? Jag hämtar en ipren."
+     "ex": "Las novias estaban ___.",
+     "svar": "ilusionadas",
+     "exSv": "Brudarna var förväntansfulla.",
+     "x": [
+      "lentas",
+      "baratas"
+     ]
     },
     {
-     "ex": "Después de la boda tuve una ___ de dos días.",
-     "svar": "resaca",
-     "exSv": "Efter bröllopet var jag bakis i två dagar."
+     "ex": "Mi hijo se ha levantado ___.",
+     "svar": "ilusionado",
+     "exSv": "Min son har vaknat full av förväntan.",
+     "x": [
+      "barato",
+      "alto"
+     ]
     },
     {
-     "ex": "Con los años las ___ son peores.",
-     "svar": "resacas",
-     "exSv": "Med åren blir baksmällorna värre."
+     "ex": "Mi abuelo parece ___ con la visita.",
+     "svar": "ilusionado",
+     "exSv": "Morfar verkar glad inför besöket.",
+     "x": [
+      "barato",
+      "alto"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "nada más",
-   "sv": "direkt efter att (+ infinitiv)",
-   "ex": "___ tomarnos las uvas, nos fuimos de fiesta.",
-   "svar": "Nada más",
-   "exSv": "Direkt efter att vi ätit druvorna gick vi ut och festade.",
+   "es": "mientras",
+   "sv": "medan",
+   "ex": "Tú recoges ___ yo friego.",
+   "svar": "mientras",
+   "exSv": "Du plockar undan medan jag diskar.",
    "acc": [
-    "nada más",
-    "nada mas"
+    "mientras"
    ]
   },
   {
-   "es": "en cambio",
-   "sv": "däremot",
-   "ex": "Yo me atraganto con las uvas; tú, ___, te las comes todas.",
-   "svar": "en cambio",
-   "exSv": "Jag sätter druvorna i halsen; du däremot äter upp alla.",
+   "es": "aunque",
+   "sv": "även om, fast",
+   "ex": "Voy a salir, ___ estoy cansado.",
+   "svar": "aunque",
+   "exSv": "Jag ska gå ut fast jag är trött.",
    "acc": [
-    "en cambio"
+    "aunque"
    ]
   },
   {
-   "es": "de ahí que",
-   "sv": "därav att, därför (+ subjunktiv)",
-   "ex": "Bebió demasiado, ___ tenga una resaca tremenda.",
-   "svar": "de ahí que",
-   "exSv": "Han drack för mycket, därav den fruktansvärda baksmällan.",
+   "es": "además",
+   "sv": "dessutom",
+   "ex": "Es barato y ___ está cerca.",
+   "svar": "además",
+   "exSv": "Det är billigt och dessutom ligger det nära.",
    "acc": [
-    "de ahí que",
-    "de ahi que"
+    "además"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Ni äter tolv druvor vid midnatt.",
+   "sit": "Säg på spanska: ”Jag har många önskningar inför det nya året.”",
    "opts": [
-    "Nos tomamos las uvas a medianoche.",
-    "Nos tomamos el cotillón a medianoche.",
-    "Nos tomamos la cabalgata a medianoche.",
-    "Nos tomamos la resaca a medianoche."
+    "Tengo muchos deseos para el año nuevo.",
+    "Tengo muchos deseo para el año nuevo.",
+    "Tengo muchos zapatos para el año nuevo.",
+    "Tengo muchos vecinos para el año nuevo."
    ],
    "ratt": 0,
-   "why": "Nyårsdruvorna: tomarse las uvas."
+   "why": "el deseo = önskan. Rätt form är «deseos» (plural)."
   },
   {
-   "sit": "Du väntar på klockslagen innan du börjar.",
+   "sit": "Säg på spanska: ”Jag har aldrig sett Marta så förväntansfull.”",
    "opts": [
-    "Espero a las campanadas para empezar.",
-    "Espero al roscón para empezar.",
-    "Espero a la resaca para empezar.",
-    "Espero al propósito para empezar."
+    "Nunca he visto a Marta tan ilusionada.",
+    "Nunca he visto a Marta tan ilusionados.",
+    "Nunca he visto a Marta tan lenta.",
+    "Nunca he visto a Marta tan ilusionadas."
    ],
    "ratt": 0,
-   "why": "Tolvslagen = las campanadas."
+   "why": "ilusionado = förväntansfull. Rätt form är «ilusionada» (singular)."
   },
   {
-   "sit": "Efter midnatt går ni på nyårsfest.",
+   "sit": "Säg på spanska: ”Vi har skålat tre gånger.”",
    "opts": [
-    "Después vamos a un cotillón.",
-    "Después vamos a una campanada.",
-    "Después vamos a un roscón.",
-    "Después vamos a una resaca."
+    "Hemos brindado tres veces.",
+    "Hemos brindar tres veces.",
+    "Hemos estrenado tres veces.",
+    "Hemos brindando tres veces."
    ],
    "ratt": 0,
-   "why": "Nyårsfest = el cotillón."
+   "why": "brindar = skåla. Rätt form är «brindado» (particip)."
   },
   {
-   "sit": "Du fick bönan i kakan på trettondagen.",
+   "sit": "Säg på spanska: ”I går var jag uppe sent och såg en serie.”",
    "opts": [
-    "Me ha tocado el haba del roscón.",
-    "Me ha tocado el haba de la cabalgata.",
-    "Me ha tocado el haba del cotillón.",
-    "Me ha tocado el haba de las uvas."
+    "Ayer trasnoché viendo una serie.",
+    "Ayer trasnochasteis viendo una serie.",
+    "Ayer brindé viendo una serie.",
+    "Ayer trasnocharon viendo una serie."
    ],
    "ratt": 0,
-   "why": "Trettondagskakan = el roscón de Reyes."
+   "why": "trasnochar = vara uppe sent. Rätt form är «trasnoché» (preteritum, yo)."
   },
   {
-   "sit": "Barnen samlade godis från vagnarna.",
+   "sit": "Säg på spanska: ”Vi har inte invigt soffan än.”",
    "opts": [
-    "Los niños cogieron caramelos en la cabalgata.",
-    "Los niños cogieron caramelos en la resaca.",
-    "Los niños cogieron caramelos en el propósito.",
-    "Los niños cogieron caramelos en las campanadas."
+    "Todavía no hemos estrenado el sofá.",
+    "Todavía no hemos estrenar el sofá.",
+    "Todavía no hemos trasnochado el sofá.",
+    "Todavía no hemos estrenando el sofá."
    ],
    "ratt": 0,
-   "why": "Paraden = la cabalgata."
+   "why": "estrenar = använda för första gången. Rätt form är «estrenado» (particip)."
   },
   {
-   "sit": "Ditt löfte är att träna mer.",
+   "sit": "Säg på spanska: ”Vi skålar för det nya året.”",
    "opts": [
-    "Mi propósito de Año Nuevo es hacer más deporte.",
-    "Mi cotillón de Año Nuevo es hacer más deporte.",
-    "Mi roscón de Año Nuevo es hacer más deporte.",
-    "Mi resaca de Año Nuevo es hacer más deporte."
+    "Brindamos por el año nuevo.",
+    "Brindáis por el año nuevo.",
+    "Trasnochamos por el año nuevo.",
+    "Brindan por el año nuevo."
    ],
    "ratt": 0,
-   "why": "Nyårslöfte = propósito de Año Nuevo."
+   "why": "brindar = skåla. Rätt form är «brindamos» (presens (nosotros) eller preteritum (nosotros))."
   },
   {
-   "sit": "Den 1 januari mår du dåligt efter festen.",
+   "sit": "Säg på spanska: ”Önska dig något.”",
    "opts": [
-    "El día 1 estoy de resaca.",
-    "El día 1 estoy de cabalgata.",
-    "El día 1 estoy de campanadas.",
-    "El día 1 estoy de roscón."
+    "Pide un deseo.",
+    "Pide un deseos.",
+    "Pide un zapato.",
+    "Pide un vecino."
    ],
    "ratt": 0,
-   "why": "Bakfull = de resaca."
+   "why": "el deseo = önskan. Rätt form är «deseo» (singular)."
   },
   {
-   "sit": "Direkt efter druvorna gick ni ut.",
+   "sit": "Säg på spanska: ”Som studenter var vi ofta uppe sent.”",
    "opts": [
-    "Nada más tomarnos las uvas, salimos de fiesta.",
-    "Nada más tomarnos la resaca, salimos de fiesta.",
-    "Nada más tomarnos el roscón de Reyes, salimos al cotillón de Nochevieja.",
-    "Nada más tomarnos la cabalgata, salimos de fiesta."
+    "De estudiantes trasnochábamos mucho.",
+    "De estudiantes trasnochabais mucho.",
+    "De estudiantes estrenábamos mucho.",
+    "De estudiantes trasnochaba mucho."
    ],
    "ratt": 0,
-   "why": "Nada más + infinitiv; tomarse las uvas."
+   "why": "trasnochar = vara uppe sent. Rätt form är «trasnochábamos» (imperfekt, nosotros)."
   },
   {
-   "sit": "Han drack för mycket, därav baksmällan.",
+   "sit": "Säg på spanska: ”Varför är din mamma så förväntansfull?”",
    "opts": [
-    "Bebió demasiado, de ahí que tenga resaca.",
-    "Bebió demasiado, de ahí que tenga cabalgata.",
-    "Bebió demasiado, de ahí que tenga campanadas.",
-    "Bebió demasiado, de ahí que tenga roscón."
+    "¿Por qué está tu madre tan ilusionada?",
+    "¿Por qué está tu madre tan ilusionados?",
+    "¿Por qué está tu madre tan lenta?",
+    "¿Por qué está tu madre tan ilusionadas?"
    ],
    "ratt": 0,
-   "why": "De ahí que + subjunktiv; resaca."
+   "why": "ilusionado = förväntansfull. Rätt form är «ilusionada» (singular)."
   },
   {
-   "sit": "Du sätter druvorna i halsen, din flickvän däremot inte.",
+   "sit": "Säg på spanska: ”När ska du använda kappan för första gången?”",
    "opts": [
-    "Yo me atraganto con las uvas; ella, en cambio, no.",
-    "Yo me atraganto con el cotillón; ella, en cambio, no.",
-    "Yo me atraganto con la cabalgata; ella, en cambio, no.",
-    "Yo me atraganto con las campanadas; ella, en cambio, no."
+    "¿Cuándo vas a estrenar el abrigo?",
+    "¿Cuándo vas a estrenando el abrigo?",
+    "¿Cuándo vas a trasnochar el abrigo?",
+    "¿Cuándo vas a estrena el abrigo?"
    ],
    "ratt": 0,
-   "why": "En cambio = däremot; druvorna = las uvas."
+   "why": "estrenar = använda för första gången. Rätt form är «estrenar» (infinitiv)."
   }
  ]
 }

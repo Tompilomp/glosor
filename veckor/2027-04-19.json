@@ -1,962 +1,1235 @@
 {
  "vecka_start": "2027-04-19",
- "tema": "Ärenden, myndigheter och service",
+ "tema": "Fixa och laga hemma",
  "ord": [
   {
    "dag": 1,
-   "es": "hacer cola",
-   "sv": "köa, stå i kö",
-   "ton": "Neutral",
-   "reg": "'La cola' = kön; '¿Quién es el último?' när man ställer sig i kö.",
-   "anv": "Att stå i kö. I Spanien frågar man '¿quién es el último?' när man kommer, i stället för att ta nummerlapp. 'Colarse' = tränga sig före.",
-   "uttal": "[aˈθeɾ ˈkola] · a-THER KO-la",
-   "bojning": "Hacer är oregelbundet: hago cola, haces, hace; hice, hizo; he hecho; que haga.",
-   "ex": "Llevo media hora haciendo ___ en Correos.",
-   "svar": "cola",
-   "exSv": "Jag har stått i kö en halvtimme på posten.",
+   "es": "estropearse",
+   "sv": "gå sönder",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Om apparater som slutar fungera och mat som blir dålig. Trasig heter estropeado.",
+   "uttal": "[estɾopeˈaɾse] · es-tro-pe-AR-se",
+   "bojning": "Presens: me estropeo, te estropeas, se estropea, nos estropeamos, os estropeáis, se estropean. Preteritum: me estropeé, te estropeaste, se estropeó, nos estropeamos, os estropeasteis, se estropearon. Particip: estropeado. Konjunktiv: que me estropee.",
+   "ex": "Se ha ___ la lavadora.",
+   "svar": "estropeado",
+   "exSv": "Tvättmaskinen har gått sönder.",
+   "x": [
+    "enchufado",
+    "apañado"
+   ],
    "acc": [
-    "cola",
-    "hacer cola"
+    "estropeado"
    ],
    "prov": [
     {
-     "sit": "Du har köat en timme.",
+     "sit": "Säg på spanska: ”Jag vill inte att maten blir dålig.”",
      "opts": [
-      "Llevo una hora haciendo cola.",
-      "Llevo una hora haciendo la fila de cola.",
-      "Llevo una hora hecho cola."
+      "No quiero que se estropee la comida.",
+      "No quiero que te estropees la comida.",
+      "No quiero que se pierda la comida."
      ],
      "ratt": 0,
-     "why": "Llevar + gerundium."
+     "why": "estropearse = gå sönder. Rätt form är «se estropee» (konjunktiv, él/ella)."
     },
     {
-     "sit": "Du kommer till kön och frågar vem som är sist.",
+     "sit": "Säg på spanska: ”Billiga apparater går snabbt sönder.”",
      "opts": [
-      "¿Quién es el último?",
-      "¿Quién está el último?",
-      "¿Quién es la última cola?"
+      "Los aparatos baratos se estropean pronto.",
+      "Los aparatos baratos te estropeas pronto.",
+      "Los aparatos baratos se pierden pronto."
      ],
      "ratt": 0,
-     "why": "Fast fras: ¿quién es el último?"
+     "why": "estropearse = gå sönder. Rätt form är «se estropean» (presens, ellos/ellas)."
     },
     {
-     "sit": "Någon tränger sig före.",
+     "sit": "Säg på spanska: ”Bilen håller på att gå sönder.”",
      "opts": [
-      "Ese señor se ha colado.",
-      "Ese señor ha colado.",
-      "Ese señor se ha colocado."
+      "El coche se está estropeando.",
+      "El coche se está estropearse.",
+      "El coche se está mudando."
      ],
      "ratt": 0,
-     "why": "Colarse = tränga sig före."
+     "why": "estropearse = gå sönder. Rätt form är «estropeando» (gerundium)."
     },
     {
-     "sit": "Kön var enorm.",
+     "sit": "Säg på spanska: ”Den här mobilen går sönder varje månad.”",
      "opts": [
-      "Había una cola enorme.",
-      "Habían una cola enorme.",
-      "Estaba una cola enorme."
+      "Este móvil se estropea cada mes.",
+      "Este móvil me estropeo cada mes.",
+      "Este móvil se parece cada mes."
      ],
      "ratt": 0,
-     "why": "Había, singular."
+     "why": "estropearse = gå sönder. Rätt form är «se estropea» (presens, él/ella)."
     },
     {
-     "sit": "Du hatar att köa, det gör dig sur.",
+     "sit": "Säg på spanska: ”Om det regnar går planen i stöpet.”",
      "opts": [
-      "Hacer cola me mosquea muchísimo.",
-      "Hacer cola me mosquea muchísima.",
-      "Hacer cola me mosqueo muchísimo."
+      "Si llueve, se estropea el plan.",
+      "Si llueve, os estropeáis el plan.",
+      "Si llueve, se apaña el plan."
      ],
      "ratt": 0,
-     "why": "Mosquear (vecka 1)."
+     "why": "estropearse = gå sönder. Rätt form är «se estropea» (presens, él/ella)."
     }
    ],
    "exempel": [
     {
-     "ex": "Hay que hacer ___ para entrar al museo.",
-     "svar": "cola",
-     "exSv": "Man måste köa för att komma in på museet."
+     "ex": "Este móvil ___ cada mes.",
+     "svar": "se estropea",
+     "exSv": "Den här mobilen går sönder varje månad.",
+     "x": [
+      "se parece",
+      "se apaña"
+     ]
     },
     {
-     "ex": "No me gusta ___ cola en el banco.",
-     "svar": "hacer",
-     "exSv": "Jag gillar inte att stå i kö på banken."
+     "ex": "Ayer ___ el ascensor.",
+     "svar": "se estropeó",
+     "exSv": "I går gick hissen sönder.",
+     "x": [
+      "se perdió",
+      "se mojó"
+     ]
     },
     {
-     "ex": "Hicimos ___ dos horas para entrar al concierto.",
-     "svar": "cola",
-     "exSv": "Vi köade i två timmar för att komma in på konserten."
+     "ex": "Los aparatos baratos ___ pronto.",
+     "svar": "se estropean",
+     "exSv": "Billiga apparater går snabbt sönder.",
+     "x": [
+      "se pierden",
+      "se marean"
+     ]
     },
     {
-     "ex": "En el supermercado siempre ___ cola a las siete.",
-     "svar": "hay",
-     "exSv": "I mataffären är det alltid kö klockan sju."
+     "ex": "No quiero que ___ la comida.",
+     "svar": "se estropee",
+     "exSv": "Jag vill inte att maten blir dålig.",
+     "x": [
+      "se pierda",
+      "se parezca"
+     ]
     },
     {
-     "ex": "Odio ___ cola en la Seguridad Social.",
-     "svar": "hacer",
-     "exSv": "Jag hatar att köa på Försäkringskassan."
+     "ex": "La nevera va a ___.",
+     "svar": "estropearse",
+     "exSv": "Kylen kommer att gå sönder.",
+     "x": [
+      "parecerse",
+      "apañarse"
+     ]
     },
     {
-     "ex": "Estamos haciendo ___ para la churrería.",
-     "svar": "cola",
-     "exSv": "Vi står i kö till churroståndet."
+     "ex": "Antes las cosas no ___ tanto.",
+     "svar": "se estropeaban",
+     "exSv": "Förr gick saker inte sönder lika ofta.",
+     "x": [
+      "se apañaban",
+      "se mojaban"
+     ]
     },
     {
-     "ex": "¿Esta es la ___ para los billetes?",
-     "svar": "cola",
-     "exSv": "Är det här kön till biljetterna?"
+     "ex": "El coche se está ___.",
+     "svar": "estropeando",
+     "exSv": "Bilen håller på att gå sönder.",
+     "x": [
+      "mudando",
+      "nublando"
+     ]
     },
     {
-     "ex": "Se coló en la ___ y la gente se enfadó.",
-     "svar": "cola",
-     "exSv": "Han trängde sig i kön och folk blev arga."
+     "ex": "___ los dos relojes.",
+     "svar": "Se estropearon",
+     "exSv": "Båda klockorna gick sönder.",
+     "x": [
+      "Se marearon",
+      "Se nublaron"
+     ]
     },
     {
-     "ex": "Si vas pronto, no tienes que ___ cola.",
-     "svar": "hacer",
-     "exSv": "Om du går tidigt behöver du inte köa."
+     "ex": "Si llueve, ___ el plan.",
+     "svar": "se estropea",
+     "exSv": "Om det regnar går planen i stöpet.",
+     "x": [
+      "se apaña",
+      "se nubla"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "pedir cita previa",
-   "sv": "boka tid (i förväg)",
+   "es": "la herramienta",
+   "sv": "verktyg",
    "ton": "Neutral",
-   "reg": "'Cita previa' är standardordet på myndigheter och vårdcentraler.",
-   "anv": "Att boka tid hos en myndighet, läkare eller frisör. 'Sin cita previa no te atienden' är en klassisk spansk byråkratimardröm.",
-   "uttal": "[peˈðiɾ ˈθita ˈpɾeβja] · pe-DIR THI-ta PRE-bja",
-   "bojning": "Pedir e→i: pido, pides, pide, pedimos, pedís, piden; pedí, pidió; que pida.",
-   "ex": "Tienes que pedir cita ___ por internet.",
-   "svar": "previa",
-   "exSv": "Du måste boka tid i förväg på nätet.",
+   "reg": "",
+   "anv": "Verktyg i allmänhet, även digitala. Verktygslådan heter la caja de herramientas.",
+   "uttal": "[la eraˈmjenta] · la he-rra-MIEN-ta (h är stumt)",
+   "bojning": "Substantiv, femininum: la herramienta, las herramientas.",
+   "ex": "¿Tienes alguna ___?",
+   "svar": "herramienta",
+   "exSv": "Har du något verktyg?",
+   "x": [
+    "contraseña",
+    "niebla"
+   ],
    "acc": [
-    "previa",
-    "pedir cita previa"
+    "herramienta"
    ],
    "prov": [
     {
-     "sit": "Du måste boka tid.",
+     "sit": "Säg på spanska: ”Det är det perfekta verktyget för det här.”",
      "opts": [
-      "Tengo que pedir cita previa.",
-      "Tengo que preguntar cita previa.",
-      "Tengo que pedir una previa cita de."
+      "Es la herramienta perfecta para esto.",
+      "Es la herramientas perfecta para esto.",
+      "Es la herida perfecta para esto."
      ],
      "ratt": 0,
-     "why": "Pedir, inte preguntar."
+     "why": "la herramienta = verktyg. Rätt form är «herramienta» (singular)."
     },
     {
-     "sit": "Utan tidsbokning tar de inte emot.",
+     "sit": "Säg på spanska: ”Jag saknar ett verktyg för att montera sängen.”",
      "opts": [
-      "Sin cita previa no te atienden.",
-      "Sin cita previa no te atiendan.",
-      "Sin cita previa no te atenden."
+      "Me falta una herramienta para montar la cama.",
+      "Me falta una herramientas para montar la cama.",
+      "Me falta una infancia para montar la cama."
      ],
      "ratt": 0,
-     "why": "Atender e→ie: atienden."
+     "why": "la herramienta = verktyg. Rätt form är «herramienta» (singular)."
     },
     {
-     "sit": "Du bokade tid igår.",
+     "sit": "Säg på spanska: ”Mobilen är ett arbetsverktyg.”",
      "opts": [
-      "Ayer pedí cita previa.",
-      "Ayer pidí cita previa.",
-      "Ayer pedé cita previa."
+      "El móvil es una herramienta de trabajo.",
+      "El móvil es una herramientas de trabajo.",
+      "El móvil es una niebla de trabajo."
      ],
      "ratt": 0,
-     "why": "Preteritum: pedí."
+     "why": "la herramienta = verktyg. Rätt form är «herramienta» (singular)."
     },
     {
-     "sit": "Du ber henne boka tid åt dig.",
+     "sit": "Säg på spanska: ”Verktygen är i garaget.”",
      "opts": [
-      "¿Me pides cita, porfa?",
-      "¿Me pidas cita, porfa?",
-      "¿Me pedes cita, porfa?"
+      "Las herramientas están en el garaje.",
+      "Las herramienta están en el garaje.",
+      "Las infancias están en el garaje."
      ],
      "ratt": 0,
-     "why": "Pides."
+     "why": "la herramienta = verktyg. Rätt form är «herramientas» (plural)."
     },
     {
-     "sit": "Det fanns inga tider förrän om en månad.",
+     "sit": "Säg på spanska: ”Pappa lånade ut sina verktyg till mig.”",
      "opts": [
-      "No había citas hasta dentro de un mes.",
-      "No habían citas hasta dentro de un mes.",
-      "No había citas hasta dentro un mes."
+      "Mi padre me prestó sus herramientas.",
+      "Mi padre me prestó sus herramienta.",
+      "Mi padre me prestó sus tormentas."
      ],
      "ratt": 0,
-     "why": "Dentro de (jfr dentro de nada, vecka 10)."
+     "why": "la herramienta = verktyg. Rätt form är «herramientas» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Para renovar el DNI hay que pedir ___ previa.",
-     "svar": "cita",
-     "exSv": "För att förnya id-kortet måste man boka tid i förväg."
+     "ex": "Las ___ están en el garaje.",
+     "svar": "herramientas",
+     "exSv": "Verktygen är i garaget.",
+     "x": [
+      "infancias",
+      "aceras"
+     ]
     },
     {
-     "ex": "Sin cita ___ no te atienden.",
-     "svar": "previa",
-     "exSv": "Utan tidsbokning får man ingen hjälp."
+     "ex": "Me falta una ___ para montar la cama.",
+     "svar": "herramienta",
+     "exSv": "Jag saknar ett verktyg för att montera sängen.",
+     "x": [
+      "infancia",
+      "pantalla"
+     ]
     },
     {
-     "ex": "Para el pasaporte tienes que ___ cita previa.",
-     "svar": "pedir",
-     "exSv": "För passet måste du boka tid i förväg."
+     "ex": "Mi padre me prestó sus ___.",
+     "svar": "herramientas",
+     "exSv": "Pappa lånade ut sina verktyg till mig.",
+     "x": [
+      "tormentas",
+      "nieblas"
+     ]
     },
     {
-     "ex": "No hay ___ hasta dentro de un mes.",
-     "svar": "citas",
-     "exSv": "Det finns inga tider förrän om en månad."
+     "ex": "Es la ___ perfecta para esto.",
+     "svar": "herramienta",
+     "exSv": "Det är det perfekta verktyget för det här.",
+     "x": [
+      "herida",
+      "niebla"
+     ]
     },
     {
-     "ex": "___ cita previa en el médico por teléfono.",
-     "svar": "Pedí",
-     "exSv": "Jag bokade tid hos läkaren per telefon."
+     "ex": "Guarda las ___ en la caja.",
+     "svar": "herramientas",
+     "exSv": "Lägg undan verktygen i lådan.",
+     "x": [
+      "infancias",
+      "contraseñas"
+     ]
     },
     {
-     "ex": "En Extranjería solo atienden con cita ___.",
-     "svar": "previa",
-     "exSv": "På migrationskontoret tar de bara emot med tidsbokning."
+     "ex": "Sin ___ no puedo arreglarlo.",
+     "svar": "herramientas",
+     "exSv": "Utan verktyg kan jag inte laga det.",
+     "x": [
+      "tormentas",
+      "infancias"
+     ]
     },
     {
-     "ex": "¿Has pedido ___ previa para la ITV?",
-     "svar": "cita",
-     "exSv": "Har du bokat tid för bilbesiktningen?"
+     "ex": "Esta ___ corta el metal.",
+     "svar": "herramienta",
+     "exSv": "Det här verktyget skär metall.",
+     "x": [
+      "pantalla",
+      "niebla"
+     ]
     },
     {
-     "ex": "Es imposible conseguir cita ___ en Madrid.",
-     "svar": "previa",
-     "exSv": "Det är omöjligt att få en tid i Madrid."
+     "ex": "El vecino siempre pide ___.",
+     "svar": "herramientas",
+     "exSv": "Grannen ber alltid om att få låna verktyg.",
+     "x": [
+      "infancias",
+      "heridas"
+     ]
     },
     {
-     "ex": "Mi abuela no sabe ___ cita por internet.",
-     "svar": "pedir",
-     "exSv": "Mormor kan inte boka tid på internet."
+     "ex": "El móvil es una ___ de trabajo.",
+     "svar": "herramienta",
+     "exSv": "Mobilen är ett arbetsverktyg.",
+     "x": [
+      "niebla",
+      "pantalla"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "el papeleo",
-   "sv": "pappersarbete, byråkrati",
-   "ton": "Negativ",
-   "reg": "Vardagligt och lite trött; formellt 'la documentación'.",
-   "anv": "Allt pappersarbete och krångel kring ett ärende: 'qué papeleo para alquilar un piso'. Används med en suck.",
-   "uttal": "[papeˈleo] · pa-pe-LE-o",
-   "bojning": "Substantiv, maskulinum, oftast singular: el papeleo.",
-   "ex": "Odio el ___ que hay que hacer para cualquier cosa.",
-   "svar": "papeleo",
-   "exSv": "Jag hatar pappersarbetet som krävs för allt.",
+   "es": "montar",
+   "sv": "montera; starta; rida",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Montar un mueble = montera en möbel. Montar una empresa = starta ett företag. Montar a caballo = rida.",
+   "uttal": "[monˈtaɾ] · mon-TAR",
+   "bojning": "Presens: monto, montas, monta, montamos, montáis, montan. Preteritum: monté, montaste, montó, montamos, montasteis, montaron. Particip: montado. Konjunktiv: que monte.",
+   "ex": "Tenemos que ___ la cama.",
+   "svar": "montar",
+   "exSv": "Vi måste montera sängen.",
+   "x": [
+    "aparcar",
+    "crecer"
+   ],
    "acc": [
-    "papeleo",
-    "el papeleo"
+    "montar"
    ],
    "prov": [
     {
-     "sit": "Så mycket krångel för att hyra lägenhet!",
+     "sit": "Säg på spanska: ”Varför sätter du inte upp tältet?”",
      "opts": [
-      "¡Qué papeleo para alquilar un piso!",
-      "¡Qué papeleos para alquilar un piso!",
-      "¡Qué papeleo por alquilar un piso de!"
+      "¿Por qué no montas la tienda de campaña?",
+      "¿Por qué no montáis la tienda de campaña?",
+      "¿Por qué no cuelgas la tienda de campaña?"
      ],
      "ratt": 0,
-     "why": "Singular; para + infinitiv."
+     "why": "montar = montera; starta; rida. Rätt form är «montas» (presens, tú)."
     },
     {
-     "sit": "Pappersarbetet tog veckor.",
+     "sit": "Säg på spanska: ”Grannarna ställde till med fest.”",
      "opts": [
-      "El papeleo tardó semanas.",
-      "La papeleo tardó semanas.",
-      "El papeleo tardaron semanas."
+      "Los vecinos montaron una fiesta.",
+      "Los vecinos montasteis una fiesta.",
+      "Los vecinos colgaron una fiesta."
      ],
      "ratt": 0,
-     "why": "Maskulinum singular."
+     "why": "montar = montera; starta; rida. Rätt form är «montaron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "Hyresvärden skötte pappren.",
+     "sit": "Säg på spanska: ”Vi måste montera sängen.”",
      "opts": [
-      "El casero se encargó del papeleo.",
-      "El casero se encargó de el papeleo.",
-      "El casero encargó del papeleo."
+      "Tenemos que montar la cama.",
+      "Tenemos que montando la cama.",
+      "Tenemos que aparcar la cama."
      ],
      "ratt": 0,
-     "why": "Casero (vecka 6); del."
+     "why": "montar = montera; starta; rida. Rätt form är «montar» (infinitiv)."
     },
     {
-     "sit": "Du har ingen lust med byråkratin.",
+     "sit": "Säg på spanska: ”I går monterade jag en bokhylla.”",
      "opts": [
-      "No me apetece nada el papeleo.",
-      "No me apetezco nada el papeleo.",
-      "No me apetece nada la papeleo."
+      "Ayer monté una estantería.",
+      "Ayer montaste una estantería.",
+      "Ayer descansé una estantería."
      ],
      "ratt": 0,
-     "why": "Apetecer + me."
+     "why": "montar = montera; starta; rida. Rätt form är «monté» (preteritum, yo)."
     },
     {
-     "sit": "Det är mycket krångel, men det är värt det.",
+     "sit": "Säg på spanska: ”Jag monterar aldrig möblerna rätt.”",
      "opts": [
-      "Hay mucho papeleo, pero merece la pena.",
-      "Hay mucho papeleo, pero merece pena.",
-      "Es mucho papeleo, pero merece la pena."
+      "Nunca monto los muebles bien.",
+      "Nunca montáis los muebles bien.",
+      "Nunca cruzo los muebles bien."
      ],
      "ratt": 0,
-     "why": "Merecer la pena."
+     "why": "montar = montera; starta; rida. Rätt form är «monto» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "El ___ para casarse es eterno.",
-     "svar": "papeleo",
-     "exSv": "Pappersarbetet för att gifta sig tar en evighet."
+     "ex": "Ayer ___ una estantería.",
+     "svar": "monté",
+     "exSv": "I går monterade jag en bokhylla.",
+     "x": [
+      "descansé",
+      "colgué"
+     ]
     },
     {
-     "ex": "Mi gestor se encarga de todo el ___.",
-     "svar": "papeleo",
-     "exSv": "Min redovisningskonsult sköter all byråkrati."
+     "ex": "¿Me ayudas a ___ el armario?",
+     "svar": "montar",
+     "exSv": "Hjälper du mig att montera garderoben?",
+     "x": [
+      "aparcar",
+      "descansar"
+     ]
     },
     {
-     "ex": "Para abrir una cuenta hay mucho ___.",
-     "svar": "papeleo",
-     "exSv": "Det är mycket pappersarbete för att öppna ett konto."
+     "ex": "Mi hermano ha ___ un bar.",
+     "svar": "montado",
+     "exSv": "Min bror har startat en bar.",
+     "x": [
+      "mojado",
+      "mudado"
+     ]
     },
     {
-     "ex": "El ___ de la herencia duró un año.",
-     "svar": "papeleo",
-     "exSv": "Pappersarbetet med arvet tog ett år."
+     "ex": "Nunca ___ los muebles bien.",
+     "svar": "monto",
+     "exSv": "Jag monterar aldrig möblerna rätt.",
+     "x": [
+      "cruzo",
+      "descanso"
+     ]
     },
     {
-     "ex": "Odio el ___, prefiero que lo haga un gestor.",
-     "svar": "papeleo",
-     "exSv": "Jag hatar byråkrati, jag föredrar att en ombudsman gör det."
+     "ex": "Mi hija ___ a caballo.",
+     "svar": "monta",
+     "exSv": "Min dotter rider.",
+     "x": [
+      "enchufa",
+      "convive"
+     ]
     },
     {
-     "ex": "Con tanto ___ se me ha olvidado comer.",
-     "svar": "papeleo",
-     "exSv": "Med så mycket pappersarbete har jag glömt att äta."
+     "ex": "Estamos ___ la mesa.",
+     "svar": "montando",
+     "exSv": "Vi håller på att montera bordet.",
+     "x": [
+      "cruzando",
+      "colgando"
+     ]
     },
     {
-     "ex": "El ___ para la boda en el extranjero es complicado.",
-     "svar": "papeleo",
-     "exSv": "Pappersarbetet för ett bröllop utomlands är krångligt."
+     "ex": "¿Por qué no ___ la tienda de campaña?",
+     "svar": "montas",
+     "exSv": "Varför sätter du inte upp tältet?",
+     "x": [
+      "cuelgas",
+      "borras"
+     ]
     },
     {
-     "ex": "¿Ya has terminado con el ___ del piso?",
-     "svar": "papeleo",
-     "exSv": "Är du klar med pappersarbetet för lägenheten?"
+     "ex": "Los vecinos ___ una fiesta.",
+     "svar": "montaron",
+     "exSv": "Grannarna ställde till med fest.",
+     "x": [
+      "colgaron",
+      "nevaron"
+     ]
     },
     {
-     "ex": "En España el ___ es lentísimo.",
-     "svar": "papeleo",
-     "exSv": "I Spanien går byråkratin jättelångsamt."
+     "ex": "De joven ___ en moto.",
+     "svar": "montaba",
+     "exSv": "När jag var ung åkte jag motorcykel.",
+     "x": [
+      "borraba",
+      "facturaba"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "empadronarse",
-   "sv": "folkbokföra sig (i kommunen)",
-   "ton": "Formell / neutral",
-   "reg": "'El padrón' = kommunens folkregister; 'el certificado de empadronamiento'.",
-   "anv": "Att skriva sig i kommunens register där man bor, nödvändigt för vård, skola och mycket annat i Spanien. 'Estar empadronado en Madrid'.",
-   "uttal": "[empaðɾoˈnaɾse] · em-pa-dro-NAR-se",
-   "bojning": "Regelbundet reflexivt: me empadrono, te empadronas, se empadrona; me empadroné; estoy empadronado.",
-   "ex": "Para tener médico, primero tienes que ___ en Madrid.",
-   "svar": "empadronarte",
-   "exSv": "För att få läkare måste du först folkbokföra dig i Madrid.",
+   "es": "flojo",
+   "sv": "lös, svag",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Om skruvar, knutar, kaffe och prestationer. Un café flojo = svagt kaffe. Motsatsen är fuerte eller apretado.",
+   "uttal": "[ˈfloxo] · FLO-jo (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Adjektiv: flojo, floja, flojos, flojas.",
+   "ex": "El tornillo está ___.",
+   "svar": "flojo",
+   "exSv": "Skruven är lös.",
+   "x": [
+    "estrecho",
+    "mimado"
+   ],
    "acc": [
-    "empadronarte",
-    "empadronarse"
+    "flojo"
    ],
    "prov": [
     {
-     "sit": "Du är folkbokförd i Madrid.",
+     "sit": "Säg på spanska: ”Bordsbenen är lösa.”",
      "opts": [
-      "Estoy empadronado en Madrid.",
-      "Soy empadronado en Madrid.",
-      "Estoy empadronando en Madrid."
+      "Las patas de la mesa están flojas.",
+      "Las patas de la mesa están floja.",
+      "Las patas de la mesa están acogedoras."
      ],
      "ratt": 0,
-     "why": "Estar + particip (tillstånd)."
+     "why": "flojo = lös, svag. Rätt form är «flojas» (plural)."
     },
     {
-     "sit": "Hon folkbokförde sig förra veckan.",
+     "sit": "Säg på spanska: ”Det här kaffet är väldigt svagt.”",
      "opts": [
-      "Se empadronó la semana pasada.",
-      "Empadronó la semana pasada.",
-      "Se empadronaba la semana pasada (en gång)."
+      "Este café está muy flojo.",
+      "Este café está muy flojas.",
+      "Este café está muy acogedor."
      ],
      "ratt": 0,
-     "why": "Reflexivt, preteritum."
+     "why": "flojo = lös, svag. Rätt form är «flojo» (singular)."
     },
     {
-     "sit": "Du behöver intyget.",
+     "sit": "Säg på spanska: ”Repet är löst.”",
      "opts": [
-      "Necesito el certificado de empadronamiento.",
-      "Necesito el certificado de empadronarse.",
-      "Necesito la certificada de empadronamiento."
+      "La cuerda está floja.",
+      "La cuerda está flojos.",
+      "La cuerda está inalámbrica."
      ],
      "ratt": 0,
-     "why": "Substantivet empadronamiento."
+     "why": "flojo = lös, svag. Rätt form är «floja» (singular)."
     },
     {
-     "sit": "För att få läkare måste man vara skriven.",
+     "sit": "Säg på spanska: ”Skosnörena är lösa.”",
      "opts": [
-      "Para tener médico hay que empadronarse.",
-      "Para tener médico hay empadronarse.",
-      "Para tener médico hay que empadronarte se."
+      "Los cordones están flojos.",
+      "Los cordones están floja.",
+      "Los cordones están estrechos."
      ],
      "ratt": 0,
-     "why": "Hay que + infinitiv."
+     "why": "flojo = lös, svag. Rätt form är «flojos» (plural)."
     },
     {
-     "sit": "När du delade lägenhet var du inte skriven där.",
+     "sit": "Säg på spanska: ”Min bror är svag i matte.”",
      "opts": [
-      "Cuando compartía piso no estaba empadronado.",
-      "Cuando compartí piso no estaba empadronado (länge).",
-      "Cuando compartía piso no era empadronado."
+      "Mi hermano va flojo en matemáticas.",
+      "Mi hermano va flojos en matemáticas.",
+      "Mi hermano va mimado en matemáticas."
      ],
      "ratt": 0,
-     "why": "Compartir piso (vecka 6); imperfekt."
+     "why": "flojo = lös, svag. Rätt form är «flojo» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Ya te has ___ en el piso nuevo?",
-     "svar": "empadronado",
-     "exSv": "Har du folkbokfört dig i den nya lägenheten än?"
+     "ex": "Este café está muy ___.",
+     "svar": "flojo",
+     "exSv": "Det här kaffet är väldigt svagt.",
+     "x": [
+      "acogedor",
+      "soleado"
+     ]
     },
     {
-     "ex": "Para ___ necesitas el contrato de alquiler.",
-     "svar": "empadronarte",
-     "exSv": "För att folkbokföra dig behöver du hyreskontraktet."
+     "ex": "La película es bastante ___.",
+     "svar": "floja",
+     "exSv": "Filmen är ganska svag.",
+     "x": [
+      "acogedora",
+      "mimada"
+     ]
     },
     {
-     "ex": "Me ___ en Madrid el mes pasado.",
-     "svar": "empadroné",
-     "exSv": "Jag folkbokförde mig i Madrid förra månaden."
+     "ex": "Los cordones están ___.",
+     "svar": "flojos",
+     "exSv": "Skosnörena är lösa.",
+     "x": [
+      "estrechos",
+      "acogedores"
+     ]
     },
     {
-     "ex": "Hay que ___ para votar en las municipales.",
-     "svar": "empadronarse",
-     "exSv": "Man måste vara folkbokförd för att rösta i kommunalvalet."
+     "ex": "La cuerda está ___.",
+     "svar": "floja",
+     "exSv": "Repet är löst.",
+     "x": [
+      "inalámbrica",
+      "estrecha"
+     ]
     },
     {
-     "ex": "¿Dónde estás ___?",
-     "svar": "empadronado",
-     "exSv": "Var är du folkbokförd?"
+     "ex": "Mi hermano va ___ en matemáticas.",
+     "svar": "flojo",
+     "exSv": "Min bror är svag i matte.",
+     "x": [
+      "mimado",
+      "acogedor"
+     ]
     },
     {
-     "ex": "Nos ___ en el piso nuevo la semana que viene.",
-     "svar": "empadronamos",
-     "exSv": "Vi folkbokför oss i den nya lägenheten nästa vecka."
+     "ex": "Las patas de la mesa están ___.",
+     "svar": "flojas",
+     "exSv": "Bordsbenen är lösa.",
+     "x": [
+      "acogedoras",
+      "mimadas"
+     ]
     },
     {
-     "ex": "Para ___ te piden el DNI y el contrato.",
-     "svar": "empadronarte",
-     "exSv": "För att folkbokföra dig vill de ha id-kortet och kontraktet."
+     "ex": "El cinturón me queda ___.",
+     "svar": "flojo",
+     "exSv": "Bältet sitter löst på mig.",
+     "x": [
+      "soleado",
+      "acogedor"
+     ]
     },
     {
-     "ex": "Mi novia todavía está ___ en casa de sus padres.",
-     "svar": "empadronada",
-     "exSv": "Min flickvän är fortfarande folkbokförd hemma hos sina föräldrar."
+     "ex": "Los resultados son ___.",
+     "svar": "flojos",
+     "exSv": "Resultaten är svaga.",
+     "x": [
+      "soleados",
+      "estrechos"
+     ]
     },
     {
-     "ex": "Mucha gente no se ___ y luego tiene problemas.",
-     "svar": "empadrona",
-     "exSv": "Många folkbokför sig inte och får sedan problem."
+     "ex": "La puerta tiene una bisagra ___.",
+     "svar": "floja",
+     "exSv": "Dörren har ett löst gångjärn.",
+     "x": [
+      "soleada",
+      "acogedora"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "la ventanilla",
-   "sv": "luckan (på myndighet/bank)",
+   "es": "medir",
+   "sv": "mäta, vara lång",
    "ton": "Neutral",
-   "reg": "Även bil-/tågfönster. 'Ventanilla única' = gemensam servicedisk.",
-   "anv": "Disken eller luckan där man blir betjänad: 'pase a la ventanilla tres'. Symbolen för att skickas runt mellan luckor.",
-   "uttal": "[bentaˈniʎa] · ben-ta-NI-ja",
-   "bojning": "Substantiv, femininum: la ventanilla, las ventanillas.",
-   "ex": "Me mandaron de una ___ a otra toda la mañana.",
-   "svar": "ventanilla",
-   "exSv": "De skickade mig från en lucka till en annan hela förmiddagen.",
+   "reg": "",
+   "anv": "¿Cuánto mides? = hur lång är du? Mått heter la medida.",
+   "uttal": "[meˈðiɾ] · me-DIR",
+   "bojning": "Presens: mido, mides, mide, medimos, medís, miden. Preteritum: medí, mediste, midió, medimos, medisteis, midieron. Particip: medido. Konjunktiv: que mida.",
+   "ex": "Hay que ___ la pared.",
+   "svar": "medir",
+   "exSv": "Vi måste mäta väggen.",
+   "x": [
+    "borrar",
+    "convivir"
+   ],
    "acc": [
-    "ventanilla",
-    "la ventanilla"
+    "medir"
    ],
    "prov": [
     {
-     "sit": "Gå till lucka tre.",
+     "sit": "Säg på spanska: ”I går mätte vi vardagsrummet.”",
      "opts": [
-      "Pase a la ventanilla tres.",
-      "Pase en la ventanilla tres.",
-      "Pasa a el ventanilla tres."
+      "Ayer medimos el salón.",
+      "Ayer mido el salón.",
+      "Ayer nevamos el salón."
      ],
      "ratt": 0,
-     "why": "Formellt usted: pase."
+     "why": "medir = mäta, vara lång. Rätt form är «medimos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Du skickades runt mellan luckor.",
+     "sit": "Säg på spanska: ”Hon mäter soffan.”",
      "opts": [
-      "Me mandaron de ventanilla en ventanilla.",
-      "Me mandaron de ventanilla a ventanilla en.",
-      "Me mandaron por ventanilla en ventanilla de."
+      "Está midiendo el sofá.",
+      "Está medido el sofá.",
+      "Está reservando el sofá."
      ],
      "ratt": 0,
-     "why": "Fast mönster: de X en X."
+     "why": "medir = mäta, vara lång. Rätt form är «midiendo» (gerundium)."
     },
     {
-     "sit": "Kvinnan i luckan var trevlig.",
+     "sit": "Säg på spanska: ”Jag vill att du mäter garderoben.”",
      "opts": [
-      "La señora de la ventanilla era muy maja.",
-      "La señora de la ventanilla era muy majo.",
-      "La señora de la ventanilla estaba muy maja de siempre."
+      "Quiero que midas el armario.",
+      "Quiero que midamos el armario.",
+      "Quiero que crezcas el armario."
      ],
      "ratt": 0,
-     "why": "Maja (vecka 5) kongruerar."
+     "why": "medir = mäta, vara lång. Rätt form är «midas» (konjunktiv, tú)."
     },
     {
-     "sit": "Det finns bara en öppen lucka.",
+     "sit": "Säg på spanska: ”Vi måste mäta väggen.”",
      "opts": [
-      "Solo hay una ventanilla abierta.",
-      "Solo hay una ventanilla abierto.",
-      "Solo están una ventanilla abierta."
+      "Hay que medir la pared.",
+      "Hay que midiendo la pared.",
+      "Hay que borrar la pared."
      ],
      "ratt": 0,
-     "why": "Hay; femininum."
+     "why": "medir = mäta, vara lång. Rätt form är «medir» (infinitiv)."
     },
     {
-     "sit": "Han tittade ut genom bilfönstret.",
+     "sit": "Säg på spanska: ”Jag har mätt fönstret två gånger.”",
      "opts": [
-      "Miró por la ventanilla del coche.",
-      "Miró por la ventana del coche.",
-      "Miró a través la ventanilla del coche."
+      "He medido la ventana dos veces.",
+      "He medir la ventana dos veces.",
+      "He apañado la ventana dos veces."
      ],
      "ratt": 0,
-     "why": "I fordon heter det ventanilla."
+     "why": "medir = mäta, vara lång. Rätt form är «medido» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "Pase a la ___ número tres.",
-     "svar": "ventanilla",
-     "exSv": "Gå till lucka nummer tre."
+     "ex": "¿Cuánto ___?",
+     "svar": "mides",
+     "exSv": "Hur lång är du?",
+     "x": [
+      "frenas",
+      "creces"
+     ]
     },
     {
-     "ex": "En esa ___ solo atienden por la mañana.",
-     "svar": "ventanilla",
-     "exSv": "Vid den luckan tar de bara emot på förmiddagen."
+     "ex": "___ un metro ochenta.",
+     "svar": "Mido",
+     "exSv": "Jag är en och åttio.",
+     "x": [
+      "Aterrizo",
+      "Convivo"
+     ]
     },
     {
-     "ex": "La ___ cierra a las dos.",
-     "svar": "ventanilla",
-     "exSv": "Luckan stänger klockan två."
+     "ex": "Ayer ___ el salón.",
+     "svar": "medimos",
+     "exSv": "I går mätte vi vardagsrummet.",
+     "x": [
+      "nevamos",
+      "enchufamos"
+     ]
     },
     {
-     "ex": "Pregunta en la ___ de información.",
-     "svar": "ventanilla",
-     "exSv": "Fråga i informationsluckan."
+     "ex": "La mesa ___ dos metros.",
+     "svar": "mide",
+     "exSv": "Bordet är två meter långt.",
+     "x": [
+      "conduce",
+      "convive"
+     ]
     },
     {
-     "ex": "Había una cola enorme delante de la ___.",
-     "svar": "ventanilla",
-     "exSv": "Det var en enorm kö framför luckan."
+     "ex": "He ___ la ventana dos veces.",
+     "svar": "medido",
+     "exSv": "Jag har mätt fönstret två gånger.",
+     "x": [
+      "apañado",
+      "colgado"
+     ]
     },
     {
-     "ex": "En la ___ me dijeron que faltaba un papel.",
-     "svar": "ventanilla",
-     "exSv": "Vid luckan sa de att ett papper saknades."
+     "ex": "Mis hermanos ___ más que yo.",
+     "svar": "miden",
+     "exSv": "Mina bröder är längre än jag.",
+     "x": [
+      "enchufan",
+      "conducen"
+     ]
     },
     {
-     "ex": "Compré los billetes en la ___ de la estación.",
-     "svar": "ventanilla",
-     "exSv": "Jag köpte biljetterna i stationens biljettlucka."
+     "ex": "Está ___ el sofá.",
+     "svar": "midiendo",
+     "exSv": "Hon mäter soffan.",
+     "x": [
+      "reservando",
+      "conduciendo"
+     ]
     },
     {
-     "ex": "Esa ___ solo es para pagos.",
-     "svar": "ventanilla",
-     "exSv": "Den luckan är bara för betalningar."
+     "ex": "___ mal y no cabe.",
+     "svar": "Medí",
+     "exSv": "Jag mätte fel och det får inte plats.",
+     "x": [
+      "Frené",
+      "Refresqué"
+     ]
     },
     {
-     "ex": "Abre la ___ del coche, que hace calor.",
-     "svar": "ventanilla",
-     "exSv": "Öppna bilrutan, det är varmt."
+     "ex": "Quiero que ___ el armario.",
+     "svar": "midas",
+     "exSv": "Jag vill att du mäter garderoben.",
+     "x": [
+      "crezcas",
+      "factures"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "dar largas a alguien",
-   "sv": "dra ut på det, ge någon undanflykter",
-   "ton": "Negativ",
-   "reg": "Vardagligt. 'Me están dando largas' = de drar ut på det.",
-   "anv": "Att skjuta upp och komma med ursäkter i stället för att lösa något: 'el seguro me está dando largas'. Även om att undvika en dejt.",
-   "uttal": "[ˈdaɾ ˈlaɾɣas] · DAR LAR-gas",
-   "bojning": "Dar är oregelbundet: doy, das, da; di, dio; he dado; que dé.",
-   "ex": "Llevan un mes dándome ___ con la devolución.",
-   "svar": "largas",
-   "exSv": "De har dragit ut på återbetalningen i en månad.",
+   "es": "el tornillo",
+   "sv": "skruv",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Skruvmejseln heter el destornillador. Le falta un tornillo = han är inte riktigt klok.",
+   "uttal": "[el toɾˈniʎo] · el tor-NI-llo (ll som svenskt j)",
+   "bojning": "Substantiv, maskulinum: el tornillo, los tornillos.",
+   "ex": "Me sobra un ___.",
+   "svar": "tornillo",
+   "exSv": "Jag har en skruv över.",
+   "x": [
+    "billete",
+    "equipaje"
+   ],
    "acc": [
-    "largas",
-    "dar largas a alguien"
+    "tornillo"
    ],
    "prov": [
     {
-     "sit": "Försäkringsbolaget drar ut på det.",
+     "sit": "Säg på spanska: ”Det saknas två skruvar i påsen.”",
      "opts": [
-      "El seguro me está dando largas.",
-      "El seguro me está dando largos.",
-      "El seguro me está dando a largas."
+      "Faltan dos tornillos en la bolsa.",
+      "Faltan dos tornillo en la bolsa.",
+      "Faltan dos billetes en la bolsa."
      ],
      "ratt": 0,
-     "why": "Alltid largas, femininum plural."
+     "why": "el tornillo = skruv. Rätt form är «tornillos» (plural)."
     },
     {
-     "sit": "Sluta komma med undanflykter!",
+     "sit": "Säg på spanska: ”Man måste dra åt skruvarna.”",
      "opts": [
-      "¡Deja de darme largas!",
-      "¡Deja darme largas!",
-      "¡Deja de dame largas!"
+      "Hay que apretar los tornillos.",
+      "Hay que apretar los tornillo.",
+      "Hay que apretar los sobrinos."
      ],
      "ratt": 0,
-     "why": "Dejar de + infinitiv."
+     "why": "el tornillo = skruv. Rätt form är «tornillos» (plural)."
     },
     {
-     "sit": "Han drog ut på svaret.",
+     "sit": "Säg på spanska: ”Jag har en skruv över.”",
      "opts": [
-      "Me dio largas.",
-      "Me dió largas.",
-      "Me daba largas una vez."
+      "Me sobra un tornillo.",
+      "Me sobra un tornillos.",
+      "Me sobra un billete."
      ],
      "ratt": 0,
-     "why": "Dio utan accent."
+     "why": "el tornillo = skruv. Rätt form är «tornillo» (singular)."
     },
     {
-     "sit": "Hon undviker att träffa honom.",
+     "sit": "Säg på spanska: ”Stolen är ostadig, det saknas en skruv.”",
      "opts": [
-      "Le está dando largas porque no quiere quedar.",
-      "Le está dando largas porque no quiera quedar.",
-      "Le está dando largo porque no quiere quedar."
+      "La silla se mueve, le falta un tornillo.",
+      "La silla se mueve, le falta un tornillos.",
+      "La silla se mueve, le falta un equipaje."
      ],
      "ratt": 0,
-     "why": "Quedar (vecka 7)."
+     "why": "el tornillo = skruv. Rätt form är «tornillo» (singular)."
     },
     {
-     "sit": "Du tror att de drar ut på det, tydligen.",
+     "sit": "Säg på spanska: ”Din kusin är inte riktigt klok.”",
      "opts": [
-      "Por lo visto, nos están dando largas.",
-      "Por lo visto, nos están dando largas de.",
-      "Por visto, nos están dando largas."
+      "A tu primo le falta un tornillo.",
+      "A tu primo le falta un tornillos.",
+      "A tu primo le falta un sobrino."
      ],
      "ratt": 0,
-     "why": "Por lo visto."
+     "why": "el tornillo = skruv. Rätt form är «tornillo» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Me está dando ___, no quiere quedar.",
-     "svar": "largas",
-     "exSv": "Han drar ut på det, han vill inte ses."
+     "ex": "Hay que apretar los ___.",
+     "svar": "tornillos",
+     "exSv": "Man måste dra åt skruvarna.",
+     "x": [
+      "sobrinos",
+      "atascos"
+     ]
     },
     {
-     "ex": "No me des más ___ y dime que sí o que no.",
-     "svar": "largas",
-     "exSv": "Ge mig inga fler undanflykter och säg ja eller nej."
+     "ex": "Se ha caído un ___ de las gafas.",
+     "svar": "tornillo",
+     "exSv": "En skruv har ramlat ur glasögonen.",
+     "x": [
+      "equipaje",
+      "billete"
+     ]
     },
     {
-     "ex": "El fontanero nos está dando ___.",
-     "svar": "largas",
-     "exSv": "Rörmokaren drar ut på det."
+     "ex": "Faltan dos ___ en la bolsa.",
+     "svar": "tornillos",
+     "exSv": "Det saknas två skruvar i påsen.",
+     "x": [
+      "billetes",
+      "atascos"
+     ]
     },
     {
-     "ex": "Siempre me ___ largas cuando le pido el dinero.",
-     "svar": "da",
-     "exSv": "Han ger mig alltid undanflykter när jag ber om pengarna."
+     "ex": "Este ___ es demasiado largo.",
+     "svar": "tornillo",
+     "exSv": "Den här skruven är för lång.",
+     "x": [
+      "billete",
+      "equipaje"
+     ]
     },
     {
-     "ex": "Si te da ___, es que no quiere quedar.",
-     "svar": "largas",
-     "exSv": "Om hon drar ut på det betyder det att hon inte vill träffas."
+     "ex": "A tu primo le falta un ___.",
+     "svar": "tornillo",
+     "exSv": "Din kusin är inte riktigt klok.",
+     "x": [
+      "sobrino",
+      "equipaje"
+     ]
     },
     {
-     "ex": "No me ___ más largas y dime la verdad.",
-     "svar": "des",
-     "exSv": "Ge mig inga fler undanflykter och säg sanningen."
+     "ex": "Los ___ están en el cajón.",
+     "svar": "tornillos",
+     "exSv": "Skruvarna ligger i lådan.",
+     "x": [
+      "billetes",
+      "atascos"
+     ]
     },
     {
-     "ex": "El banco me ha ___ largas durante meses.",
-     "svar": "dado",
-     "exSv": "Banken har dragit ut på det i månader."
+     "ex": "No encuentro el ___ pequeño.",
+     "svar": "tornillo",
+     "exSv": "Jag hittar inte den lilla skruven.",
+     "x": [
+      "sobrino",
+      "equipaje"
+     ]
     },
     {
-     "ex": "Le ___ largas a su jefe para no trabajar el sábado.",
-     "svar": "dio",
-     "exSv": "Hon gav sin chef undanflykter för att slippa jobba på lördag."
+     "ex": "La silla se mueve, le falta un ___.",
+     "svar": "tornillo",
+     "exSv": "Stolen är ostadig, det saknas en skruv.",
+     "x": [
+      "equipaje",
+      "sobrino"
+     ]
     },
     {
-     "ex": "Estoy cansado de que me ___ largas.",
-     "svar": "den",
-     "exSv": "Jag är trött på att de drar ut på det."
+     "ex": "Compré una caja de ___.",
+     "svar": "tornillos",
+     "exSv": "Jag köpte en låda skruvar.",
+     "x": [
+      "equipajes",
+      "sobrinos"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "el funcionario",
-   "sv": "statstjänsteman",
-   "ton": "Neutral",
-   "reg": "'Opositar' = plugga till statlig tjänst; 'sacarse una plaza'.",
-   "anv": "Offentligt anställd med fast tjänst. I Spanien drömmer många om att bli funcionario via 'oposiciones' (statliga antagningsprov), för tryggheten.",
-   "uttal": "[funθjoˈnaɾjo] · fun-thjo-NA-rjo",
-   "bojning": "Substantiv: el funcionario, la funcionaria, los funcionarios.",
-   "ex": "Mi hermana estudia oposiciones para ser ___.",
-   "svar": "funcionaria",
-   "exSv": "Min syster pluggar till statliga prov för att bli tjänsteman.",
+   "es": "apañarse",
+   "sv": "klara sig, reda sig",
+   "ton": "Neutral, vardaglig",
+   "reg": "",
+   "anv": "Vardagligt i Spanien för att klara sig med det man har. Ya me apaño = jag klarar mig.",
+   "uttal": "[apaˈɲaɾse] · a-pa-ÑAR-se (ñ som nj)",
+   "bojning": "Presens: me apaño, te apañas, se apaña, nos apañamos, os apañáis, se apañan. Preteritum: me apañé, te apañaste, se apañó, nos apañamos, os apañasteis, se apañaron. Particip: apañado. Konjunktiv: que me apañe.",
+   "ex": "Ya ___ solo.",
+   "svar": "me apaño",
+   "exSv": "Jag klarar mig själv.",
+   "x": [
+    "me estropeo",
+    "me mudo"
+   ],
    "acc": [
-    "funcionaria",
-    "el funcionario"
+    "me apaño"
    ],
    "prov": [
     {
-     "sit": "Hon är statsanställd.",
+     "sit": "Säg på spanska: ”Mina barn klarar sig i köket.”",
      "opts": [
-      "Es funcionaria.",
-      "Es una funcionario.",
-      "Está funcionaria."
+      "Mis hijos se apañan en la cocina.",
+      "Mis hijos te apañas en la cocina.",
+      "Mis hijos se mojan en la cocina."
      ],
      "ratt": 0,
-     "why": "Ser; femininform."
+     "why": "apañarse = klara sig, reda sig. Rätt form är «se apañan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Han pluggar till de statliga proven.",
+     "sit": "Säg på spanska: ”Som student klarade jag mig på pasta.”",
      "opts": [
-      "Está preparando oposiciones.",
-      "Está preparando oposición de funcionario los.",
-      "Está preparando opositores."
+      "De estudiante me apañaba con pasta.",
+      "De estudiante os apañabais con pasta.",
+      "De estudiante me estropeaba con pasta."
      ],
      "ratt": 0,
-     "why": "Oposiciones, plural."
+     "why": "apañarse = klara sig, reda sig. Rätt form är «me apañaba» (imperfekt, yo)."
     },
     {
-     "sit": "Han vill ha trygghet, inte vara arbetslös.",
+     "sit": "Säg på spanska: ”Mormor klarar sig jättebra.”",
      "opts": [
-      "Quiere ser funcionario para no estar en paro.",
-      "Quiere estar funcionario para no estar en paro.",
-      "Quiere ser funcionario para no ser en paro."
+      "Mi abuela se apaña muy bien.",
+      "Mi abuela me apaño muy bien.",
+      "Mi abuela se estropea muy bien."
      ],
      "ratt": 0,
-     "why": "En paro (vecka 12)."
+     "why": "apañarse = klara sig, reda sig. Rätt form är «se apaña» (presens, él/ella)."
     },
     {
-     "sit": "Tjänstemannen bad om fler papper.",
+     "sit": "Säg på spanska: ”Du får klara dig själv.”",
      "opts": [
-      "El funcionario me pidió más papeles.",
-      "El funcionario me pedió más papeles.",
-      "El funcionario me preguntó más papeles."
+      "Tendrás que apañarte tú solo.",
+      "Tendrás que se apaña tú solo.",
+      "Tendrás que mudarte tú solo."
      ],
      "ratt": 0,
-     "why": "Pidió."
+     "why": "apañarse = klara sig, reda sig. Rätt form är «apañarte» (infinitiv)."
     },
     {
-     "sit": "Tjänstemännen strejkar.",
+     "sit": "Säg på spanska: ”Jag har klarat mig med en kniv.”",
      "opts": [
-      "Los funcionarios están de huelga.",
-      "Los funcionarios son de huelga.",
-      "Los funcionarios están en huelga de."
+      "Me he apañado con un cuchillo.",
+      "Me he apañando con un cuchillo.",
+      "Me he aterrizado con un cuchillo."
      ],
      "ratt": 0,
-     "why": "Estar de huelga."
+     "why": "apañarse = klara sig, reda sig. Rätt form är «apañado» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "El ___ me dijo que volviera mañana.",
-     "svar": "funcionario",
-     "exSv": "Tjänstemannen sa att jag skulle komma tillbaka i morgon."
+     "ex": "¿___ con esto?",
+     "svar": "Te apañas",
+     "exSv": "Klarar du dig med det här?",
+     "x": [
+      "Te pareces",
+      "Te estropeas"
+     ]
     },
     {
-     "ex": "Muchos ___ trabajan solo por la mañana.",
-     "svar": "funcionarios",
-     "exSv": "Många statstjänstemän jobbar bara på förmiddagen."
+     "ex": "Mi abuela ___ muy bien.",
+     "svar": "se apaña",
+     "exSv": "Mormor klarar sig jättebra.",
+     "x": [
+      "se estropea",
+      "se pierde"
+     ]
     },
     {
-     "ex": "Mi madre es ___ en el Ministerio.",
-     "svar": "funcionaria",
-     "exSv": "Mamma är tjänsteman på departementet."
+     "ex": "Habrá que ___ con poco dinero.",
+     "svar": "apañarse",
+     "exSv": "Vi får klara oss med lite pengar.",
+     "x": [
+      "mudarse",
+      "parecerse"
+     ]
     },
     {
-     "ex": "Ser ___ da mucha estabilidad.",
-     "svar": "funcionario",
-     "exSv": "Att vara statstjänsteman ger stor trygghet."
+     "ex": "Ayer ___ sin luz.",
+     "svar": "nos apañamos",
+     "exSv": "I går klarade vi oss utan ström.",
+     "x": [
+      "nos perdemos",
+      "nos mojamos"
+     ]
     },
     {
-     "ex": "El ___ revisó todos mis papeles.",
-     "svar": "funcionario",
-     "exSv": "Tjänstemannen gick igenom alla mina papper."
+     "ex": "Me he ___ con un cuchillo.",
+     "svar": "apañado",
+     "exSv": "Jag har klarat mig med en kniv.",
+     "x": [
+      "aterrizado",
+      "crecido"
+     ]
     },
     {
-     "ex": "Estudia oposiciones para ser ___ de prisiones.",
-     "svar": "funcionario",
-     "exSv": "Han pluggar till uttagningsprov för att bli kriminalvårdare."
+     "ex": "Mis hijos ___ en la cocina.",
+     "svar": "se apañan",
+     "exSv": "Mina barn klarar sig i köket.",
+     "x": [
+      "se mojan",
+      "se estropean"
+     ]
     },
     {
-     "ex": "Los ___ tienen vacaciones en agosto.",
-     "svar": "funcionarios",
-     "exSv": "Statstjänstemännen har semester i augusti."
+     "ex": "No sé cómo ___ sin coche.",
+     "svar": "te apañas",
+     "exSv": "Jag vet inte hur du klarar dig utan bil.",
+     "x": [
+      "te estropeas",
+      "te mojas"
+     ]
     },
     {
-     "ex": "La ___ fue muy amable conmigo.",
-     "svar": "funcionaria",
-     "exSv": "Tjänstekvinnan var väldigt vänlig mot mig."
+     "ex": "De estudiante ___ con pasta.",
+     "svar": "me apañaba",
+     "exSv": "Som student klarade jag mig på pasta.",
+     "x": [
+      "me estropeaba",
+      "me parecía"
+     ]
     },
     {
-     "ex": "Hay pocos ___ y mucha gente esperando.",
-     "svar": "funcionarios",
-     "exSv": "Det är få tjänstemän och många som väntar."
+     "ex": "Tendrás que ___ tú solo.",
+     "svar": "apañarte",
+     "exSv": "Du får klara dig själv.",
+     "x": [
+      "mudarte",
+      "parecerte"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "con el fin de",
-   "sv": "i syfte att",
-   "ex": "Pedí cita ___ renovar el DNI.",
-   "svar": "con el fin de",
-   "exSv": "Jag bokade tid i syfte att förnya id-kortet.",
+   "es": "mientras",
+   "sv": "medan",
+   "ex": "Tú recoges ___ yo friego.",
+   "svar": "mientras",
+   "exSv": "Du plockar undan medan jag diskar.",
    "acc": [
-    "con el fin de"
+    "mientras"
    ]
   },
   {
-   "es": "salvo que",
-   "sv": "såvida inte (+ subjunktiv)",
-   "ex": "Te atienden sin cita, ___ haya mucha gente.",
-   "svar": "salvo que",
-   "exSv": "De tar emot dig utan tid, såvida det inte är mycket folk.",
+   "es": "aunque",
+   "sv": "även om, fast",
+   "ex": "Voy a salir, ___ estoy cansado.",
+   "svar": "aunque",
+   "exSv": "Jag ska gå ut fast jag är trött.",
    "acc": [
-    "salvo que"
+    "aunque"
    ]
   },
   {
-   "es": "por lo visto",
-   "sv": "tydligen",
-   "ex": "___, han cambiado otra vez los horarios.",
-   "svar": "Por lo visto",
-   "exSv": "Tydligen har de ändrat öppettiderna igen.",
+   "es": "además",
+   "sv": "dessutom",
+   "ex": "Es barato y ___ está cerca.",
+   "svar": "además",
+   "exSv": "Det är billigt och dessutom ligger det nära.",
    "acc": [
-    "por lo visto"
+    "además"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Du står i en lång kö på posten.",
+   "sit": "Säg på spanska: ”Kylen kommer att gå sönder.”",
    "opts": [
-    "Estoy haciendo cola.",
-    "Estoy dando largas.",
-    "Estoy empadronando cola.",
-    "Estoy pidiendo ventanilla."
+    "La nevera va a estropearse.",
+    "La nevera va a me estropeo.",
+    "La nevera va a parecerse.",
+    "La nevera va a se estropea."
    ],
    "ratt": 0,
-   "why": "Köa = hacer cola."
+   "why": "estropearse = gå sönder. Rätt form är «estropearse» (infinitiv)."
   },
   {
-   "sit": "Du måste ringa och boka tid.",
+   "sit": "Säg på spanska: ”Skruvarna ligger i lådan.”",
    "opts": [
-    "Tengo que pedir cita previa.",
-    "Tengo que hacer cita previa cola.",
-    "Tengo que dar cita previa.",
-    "Tengo que empadronar cita."
+    "Los tornillos están en el cajón.",
+    "Los tornillo están en el cajón.",
+    "Los billetes están en el cajón.",
+    "Los atascos están en el cajón."
    ],
    "ratt": 0,
-   "why": "Boka tid = pedir cita previa."
+   "why": "el tornillo = skruv. Rätt form är «tornillos» (plural)."
   },
   {
-   "sit": "Så mycket byråkrati!",
+   "sit": "Säg på spanska: ”Utan verktyg kan jag inte laga det.”",
    "opts": [
-    "¡Qué papeleo!",
-    "¡Qué ventanilla!",
-    "¡Qué funcionario!",
-    "¡Qué largas!"
+    "Sin herramientas no puedo arreglarlo.",
+    "Sin herramienta no puedo arreglarlo.",
+    "Sin tormentas no puedo arreglarlo.",
+    "Sin infancias no puedo arreglarlo."
    ],
    "ratt": 0,
-   "why": "Pappersarbete = el papeleo."
+   "why": "la herramienta = verktyg. Rätt form är «herramientas» (plural)."
   },
   {
-   "sit": "Du skriver dig i kommunen.",
+   "sit": "Säg på spanska: ”Grannen ber alltid om att få låna verktyg.”",
    "opts": [
-    "Me empadrono.",
-    "Me papeleo.",
-    "Me funciono.",
-    "Me hago cola."
+    "El vecino siempre pide herramientas.",
+    "El vecino siempre pide herramienta.",
+    "El vecino siempre pide infancias.",
+    "El vecino siempre pide heridas."
    ],
    "ratt": 0,
-   "why": "Folkbokföra sig = empadronarse."
+   "why": "la herramienta = verktyg. Rätt form är «herramientas» (plural)."
   },
   {
-   "sit": "Du skickas till lucka fyra.",
+   "sit": "Säg på spanska: ”Hur lång är du?”",
    "opts": [
-    "Pase a la ventanilla cuatro.",
-    "Pase al papeleo cuatro.",
-    "Pase a la cola previa cuatro.",
-    "Pase al funcionario de largas cuatro."
+    "¿Cuánto mides?",
+    "¿Cuánto medimos?",
+    "¿Cuánto frenas?",
+    "¿Cuánto miden?"
    ],
    "ratt": 0,
-   "why": "Lucka = ventanilla."
+   "why": "medir = mäta, vara lång. Rätt form är «mides» (presens, tú)."
   },
   {
-   "sit": "Företaget skjuter upp och skjuter upp.",
+   "sit": "Säg på spanska: ”I går klarade vi oss utan ström.”",
    "opts": [
-    "Me están dando largas.",
-    "Me están haciendo largas.",
-    "Me están pidiendo largas.",
-    "Me están dando largos."
+    "Ayer nos apañamos sin luz.",
+    "Ayer os apañáis sin luz.",
+    "Ayer nos perdemos sin luz.",
+    "Ayer se apaña sin luz."
    ],
    "ratt": 0,
-   "why": "Dar largas."
+   "why": "apañarse = klara sig, reda sig. Rätt form är «nos apañamos» (presens (nosotros) eller preteritum (nosotros))."
   },
   {
-   "sit": "Hon har fast statlig tjänst.",
+   "sit": "Säg på spanska: ”Förr gick saker inte sönder lika ofta.”",
    "opts": [
-    "Es funcionaria.",
-    "Es ventanilla.",
-    "Es papeleo.",
-    "Es empadronada de plaza."
+    "Antes las cosas no se estropeaban tanto.",
+    "Antes las cosas no nos estropeábamos tanto.",
+    "Antes las cosas no se apañaban tanto.",
+    "Antes las cosas no me estropeaba tanto."
    ],
    "ratt": 0,
-   "why": "Statstjänsteman = funcionario."
+   "why": "estropearse = gå sönder. Rätt form är «se estropeaban» (imperfekt, ellos/ellas)."
   },
   {
-   "sit": "Du bokade tid i syfte att förnya passet.",
+   "sit": "Säg på spanska: ”Vi håller på att montera bordet.”",
    "opts": [
-    "Pedí cita con el fin de renovar el pasaporte.",
-    "Pedí cita salvo que renovar el pasaporte.",
-    "Pedí cita por lo visto renovar el pasaporte.",
-    "Pedí cita con fin de renovar el pasaporte."
+    "Estamos montando la mesa.",
+    "Estamos montar la mesa.",
+    "Estamos cruzando la mesa.",
+    "Estamos montado la mesa."
    ],
    "ratt": 0,
-   "why": "Con el fin de + infinitiv."
+   "why": "montar = montera; starta; rida. Rätt form är «montando» (gerundium)."
   },
   {
-   "sit": "Du kommer, såvida det inte regnar.",
+   "sit": "Säg på spanska: ”Jag är en och åttio.”",
    "opts": [
-    "Voy, salvo que llueva.",
-    "Voy, salvo que llueve.",
-    "Voy, con el fin de que llueva.",
-    "Voy, por lo visto llueva."
+    "Mido un metro ochenta.",
+    "Miden un metro ochenta.",
+    "Aterrizo un metro ochenta.",
+    "Medís un metro ochenta."
    ],
    "ratt": 0,
-   "why": "Salvo que + subjunktiv."
+   "why": "medir = mäta, vara lång. Rätt form är «mido» (presens, yo)."
   },
   {
-   "sit": "Tydligen har kontoret stängt.",
+   "sit": "Säg på spanska: ”Min dotter rider.”",
    "opts": [
-    "Por lo visto, la oficina está cerrada.",
-    "Salvo que, la oficina está cerrada.",
-    "Con el fin de, la oficina está cerrada.",
-    "Por visto lo, la oficina está cerrada."
+    "Mi hija monta a caballo.",
+    "Mi hija montáis a caballo.",
+    "Mi hija enchufa a caballo.",
+    "Mi hija montan a caballo."
    ],
    "ratt": 0,
-   "why": "Por lo visto = tydligen."
+   "why": "montar = montera; starta; rida. Rätt form är «monta» (presens, él/ella)."
   }
  ]
 }

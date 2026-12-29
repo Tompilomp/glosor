@@ -1,962 +1,1231 @@
 {
  "vecka_start": "2027-02-08",
- "tema": "Romantik, dejting och ömhetsord",
+ "tema": "Kärlek och ömhet",
  "ord": [
   {
    "dag": 1,
    "es": "ligar",
    "sv": "flörta, ragga",
    "ton": "Neutral, vardaglig",
-   "reg": "Spanien: 'ligar con alguien'; 'un ligue' = ett ragg/en flört.",
-   "anv": "Att flörta eller lyckas få till något med någon: 'ligó con una chica en el bar'. 'Un ligue' = en flört eller tillfällig partner. 'Ligón' = någon som flörtar mycket.",
-   "uttal": "[liˈɣaɾ] · li-GAR (mjukt g)",
-   "bojning": "Regelbundet -ar-verb, g→gu före e: ligo, ligas; ligué (pret. jag); que ligue; ligado.",
-   "ex": "Anoche mi amigo ___ con una chica en el garito.",
-   "svar": "ligó",
-   "exSv": "I går kväll fick min kompis till det med en tjej på baren.",
+   "reg": "",
+   "anv": "Vardagligt i Spanien för att flörta eller få napp. Ett ragg eller en flirt är un ligue.",
+   "uttal": "[liˈɣaɾ] · li-GAR",
+   "bojning": "Presens: ligo, ligas, liga, ligamos, ligáis, ligan. Preteritum: ligué, ligaste, ligó, ligamos, ligasteis, ligaron. Particip: ligado. Konjunktiv: que ligue.",
+   "ex": "Pablo ___ mucho.",
+   "svar": "liga",
+   "exSv": "Pablo får lätt napp.",
+   "x": [
+    "envuelve",
+    "fríe"
+   ],
    "acc": [
-    "ligó",
-    "ligo",
-    "ligar"
+    "liga"
    ],
    "prov": [
     {
-     "sit": "Din kompis fick till det i går.",
+     "sit": "Säg på spanska: ”Får du napp i den där skjortan?”",
      "opts": [
-      "Anoche ligó con una chica.",
-      "Anoche ligó a una chica.",
-      "Anoche ligué con una chica (om kompisen)."
+      "¿Tú ligas con esa camisa?",
+      "¿Tú liga con esa camisa?",
+      "¿Tú cuidas con esa camisa?"
      ],
      "ratt": 0,
-     "why": "Ligar con alguien; tredje person ligó."
+     "why": "ligar = flörta, ragga. Rätt form är «ligas» (presens, tú)."
     },
     {
-     "sit": "Du flörtade aldrig på krogen.",
+     "sit": "Säg på spanska: ”Jag kan inte flörta.”",
      "opts": [
-      "Yo nunca ligaba en los bares.",
-      "Yo nunca ligué en los bares todos los años.",
-      "Yo nunca ligaba a los bares."
+      "No sé ligar.",
+      "No sé ligando.",
+      "No sé probar."
      ],
      "ratt": 0,
-     "why": "Vana i det förflutna: imperfekt."
+     "why": "ligar = flörta, ragga. Rätt form är «ligar» (infinitiv)."
     },
     {
-     "sit": "Han flörtar med alla.",
+     "sit": "Säg på spanska: ”De har hittat varandra på bröllopet.”",
      "opts": [
-      "Es un ligón.",
-      "Es un ligador.",
-      "Está un ligón."
+      "Han ligado en la boda.",
+      "Han ligando en la boda.",
+      "Han fregado en la boda."
      ],
      "ratt": 0,
-     "why": "Ligón = flörtig typ."
+     "why": "ligar = flörta, ragga. Rätt form är «ligado» (particip)."
     },
     {
-     "sit": "Du berättar hur ni träffades, skämtsamt.",
+     "sit": "Säg på spanska: ”Många raggar på nätet.”",
      "opts": [
-      "Te ligué con mi mejor sonrisa.",
-      "Te ligé con mi mejor sonrisa.",
-      "Te ligaba con mi mejor sonrisa ayer una vez."
+      "Mucha gente liga por internet.",
+      "Mucha gente ligan por internet.",
+      "Mucha gente fríe por internet."
      ],
      "ratt": 0,
-     "why": "g→gu: ligué."
+     "why": "ligar = flörta, ragga. Rätt form är «liga» (presens, él/ella)."
     },
     {
-     "sit": "Han raggade på en bar.",
+     "sit": "Säg på spanska: ”I går kväll fick jag napp på diskoteket.”",
      "opts": [
-      "Ligó en un garito de Malasaña.",
-      "Ligó en una garita de Malasaña.",
-      "Ligó a un garito de Malasaña."
+      "Anoche ligué en la discoteca.",
+      "Anoche ligamos en la discoteca.",
+      "Anoche devolví en la discoteca."
      ],
      "ratt": 0,
-     "why": "Garito (vecka 7)."
+     "why": "ligar = flörta, ragga. Rätt form är «ligué» (preteritum, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Ese chico solo sale para ___.",
-     "svar": "ligar",
-     "exSv": "Den där killen går bara ut för att ragga."
-    },
-    {
-     "ex": "¿Estás ___ con la camarera?",
+     "ex": "¿Estás ___ conmigo?",
      "svar": "ligando",
-     "exSv": "Flörtar du med servitrisen?"
+     "exSv": "Flörtar du med mig?",
+     "x": [
+      "devolviendo",
+      "trasnochando"
+     ]
     },
     {
-     "ex": "Mi primo siempre intenta ___ en las bodas.",
+     "ex": "No sé ___.",
      "svar": "ligar",
-     "exSv": "Min kusin försöker alltid ragga på bröllop."
+     "exSv": "Jag kan inte flörta.",
+     "x": [
+      "probar",
+      "envolver"
+     ]
     },
     {
-     "ex": "Ayer ___ con un chico muy majo.",
+     "ex": "Anoche ___ en la discoteca.",
      "svar": "ligué",
-     "exSv": "I går flörtade jag med en väldigt trevlig kille."
+     "exSv": "I går kväll fick jag napp på diskoteket.",
+     "x": [
+      "devolví",
+      "quedé"
+     ]
     },
     {
-     "ex": "Las apps para ___ no me gustan.",
-     "svar": "ligar",
-     "exSv": "Jag gillar inte dejtingappar."
-    },
-    {
-     "ex": "¿___ mucho cuando estabas soltero?",
-     "svar": "Ligabas",
-     "exSv": "Raggade du mycket när du var singel?"
-    },
-    {
-     "ex": "Mi amiga ___ con todo el mundo.",
+     "ex": "Mucha gente ___ por internet.",
      "svar": "liga",
-     "exSv": "Min väninna flörtar med alla."
+     "exSv": "Många raggar på nätet.",
+     "x": [
+      "fríe",
+      "cobra"
+     ]
     },
     {
-     "ex": "Fuimos al garito para ___, pero no había nadie.",
-     "svar": "ligar",
-     "exSv": "Vi gick till baren för att ragga, men det var ingen där."
+     "ex": "De joven ___ bastante.",
+     "svar": "ligaba",
+     "exSv": "När jag var ung fick jag napp ganska ofta.",
+     "x": [
+      "freía",
+      "envolvía"
+     ]
     },
     {
-     "ex": "Se le da fatal ___, se pone muy nervioso.",
-     "svar": "ligar",
-     "exSv": "Han är urdålig på att flörta, han blir så nervös."
+     "ex": "¿Tú ___ con esa camisa?",
+     "svar": "ligas",
+     "exSv": "Får du napp i den där skjortan?",
+     "x": [
+      "cuidas",
+      "avisas"
+     ]
+    },
+    {
+     "ex": "Mis amigos no ___ nada.",
+     "svar": "ligan",
+     "exSv": "Mina vänner får inget napp alls.",
+     "x": [
+      "cobran",
+      "abrazan"
+     ]
+    },
+    {
+     "ex": "Han ___ en la boda.",
+     "svar": "ligado",
+     "exSv": "De har hittat varandra på bröllopet.",
+     "x": [
+      "fregado",
+      "picado"
+     ]
+    },
+    {
+     "ex": "Yo ya no ___, tengo novia.",
+     "svar": "ligo",
+     "exSv": "Jag raggar inte längre, jag har flickvän.",
+     "x": [
+      "friego",
+      "devuelvo"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "tirar los tejos",
-   "sv": "stöta på någon, visa intresse",
-   "ton": "Neutral, vardaglig",
-   "reg": "Typiskt Spanien: 'tirarle los tejos a alguien'.",
-   "anv": "Att försöka flörta med någon och visa att man är intresserad: 'le está tirando los tejos'. Mer indirekt än 'ligar', handlar om försöket.",
-   "uttal": "[tiˈɾaɾ los ˈtexos] · ti-RAR los TE-chos",
-   "bojning": "Regelbundet -ar-verb: le tiro los tejos; le tiré los tejos; que le tire los tejos.",
-   "ex": "Creo que tu compañero me está ___ los tejos.",
-   "svar": "tirando",
-   "exSv": "Jag tror att din kollega stöter på mig.",
+   "es": "el cariño",
+   "sv": "ömhet; älskling",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Både känslan tillgivenhet och ett smeknamn: cariño = älskling. Con cariño = med ömhet, en fin avslutning på meddelanden.",
+   "uttal": "[el kaˈɾiɲo] · el ca-RI-ño (ñ som nj)",
+   "bojning": "Substantiv, maskulinum: el cariño, los cariños.",
+   "ex": "Hola, ___, ¿qué tal?",
+   "svar": "cariño",
+   "exSv": "Hej älskling, hur är det?",
+   "x": [
+    "cepillo",
+    "polvo"
+   ],
    "acc": [
-    "tirando",
-    "tirar los tejos"
+    "cariño"
    ],
    "prov": [
     {
-     "sit": "Du tror att någon stöter på din flickvän.",
+     "sit": "Säg på spanska: ”Jag sparar det brevet med stor ömhet.”",
      "opts": [
-      "Ese tío te está tirando los tejos.",
-      "Ese tío te está tirando las tejas.",
-      "Ese tío te está echando los tejos."
+      "Guardo esa carta con mucho cariño.",
+      "Guardo esa carta con mucho cariños.",
+      "Guardo esa carta con mucho cepillo."
      ],
      "ratt": 0,
-     "why": "Fast uttryck: tirar los tejos."
+     "why": "el cariño = ömhet; älskling. Rätt form är «cariño» (singular)."
     },
     {
-     "sit": "Du stötte på henne först.",
+     "sit": "Säg på spanska: ”Hundar ger mycket kärlek.”",
      "opts": [
-      "Yo le tiré los tejos primero.",
-      "Yo la tiré los tejos primero.",
-      "Yo le tiré tejos primero los."
+      "Los perros dan mucho cariño.",
+      "Los perros dan mucho cariños.",
+      "Los perros dan mucho despertador."
      ],
      "ratt": 0,
-     "why": "Le (indirekt objekt) + tirar los tejos."
+     "why": "el cariño = ömhet; älskling. Rätt form är «cariño» (singular)."
     },
     {
-     "sit": "Hon stöter på dig.",
+     "sit": "Säg på spanska: ”God natt, älskling.”",
      "opts": [
-      "Me está tirando los tejos.",
-      "Me está tirando a los tejos.",
-      "Me está tirado los tejos."
+      "Buenas noches, cariño.",
+      "Buenas noches, cariños.",
+      "Buenas noches, recibo."
      ],
      "ratt": 0,
-     "why": "Gerundium tirando."
+     "why": "el cariño = ömhet; älskling. Rätt form är «cariño» (singular)."
     },
     {
-     "sit": "Ni bestämde träff efter att han visat intresse.",
+     "sit": "Säg på spanska: ”Barn behöver ömhet.”",
      "opts": [
-      "Me tiró los tejos y quedamos.",
-      "Me tiró los tejos y nos quedamos.",
-      "Me tiró los tejos y quedemos."
+      "Los niños necesitan cariño.",
+      "Los niños necesitan cariños.",
+      "Los niños necesitan cepillo."
      ],
      "ratt": 0,
-     "why": "Quedar (vecka 7), inte reflexivt."
+     "why": "el cariño = ömhet; älskling. Rätt form är «cariño» (singular)."
     },
     {
-     "sit": "Du ber kollegan sluta stöta på henne.",
+     "sit": "Säg på spanska: ”Kan du räcka mig saltet, älskling?”",
      "opts": [
-      "Deja de tirarle los tejos a mi novia.",
-      "Deja de tirarle las tejas a mi novia.",
-      "Deja tirarle los tejos a mi novia."
+      "¿Me pasas la sal, cariño?",
+      "¿Me pasas la sal, cariños?",
+      "¿Me pasas la sal, deseo?"
      ],
      "ratt": 0,
-     "why": "Dejar de + infinitiv."
+     "why": "el cariño = ömhet; älskling. Rätt form är «cariño» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi compañera me tira los ___ en cada cena.",
-     "svar": "tejos",
-     "exSv": "Min kollega stöter på mig på varje middag."
+     "ex": "Le tengo mucho ___ a tu abuela.",
+     "svar": "cariño",
+     "exSv": "Jag är väldigt fäst vid din mormor.",
+     "x": [
+      "recibo",
+      "deseo"
+     ]
     },
     {
-     "ex": "Le estuve ___ los tejos toda la noche y nada.",
-     "svar": "tirando",
-     "exSv": "Jag stötte på henne hela kvällen och inget hände."
+     "ex": "Me trata con ___.",
+     "svar": "cariño",
+     "exSv": "Hon behandlar mig ömt.",
+     "x": [
+      "deseo",
+      "recibo"
+     ]
     },
     {
-     "ex": "El camarero te estaba ___ los tejos.",
-     "svar": "tirando",
-     "exSv": "Servitören stötte på dig."
+     "ex": "Necesito un poco de ___.",
+     "svar": "cariño",
+     "exSv": "Jag behöver lite ömhet.",
+     "x": [
+      "cepillo",
+      "polvo"
+     ]
     },
     {
-     "ex": "¿Me estás tirando los ___?",
-     "svar": "tejos",
-     "exSv": "Stöter du på mig?"
+     "ex": "Buenas noches, ___.",
+     "svar": "cariño",
+     "exSv": "God natt, älskling.",
+     "x": [
+      "recibo",
+      "despertador"
+     ]
     },
     {
-     "ex": "Le ___ los tejos a mi hermana en la fiesta.",
-     "svar": "tiró",
-     "exSv": "Han stötte på min syster på festen."
+     "ex": "Guardo esa carta con mucho ___.",
+     "svar": "cariño",
+     "exSv": "Jag sparar det brevet med stor ömhet.",
+     "x": [
+      "cepillo",
+      "polvo"
+     ]
     },
     {
-     "ex": "No le tires los ___ a mi novia.",
-     "svar": "tejos",
-     "exSv": "Stöt inte på min flickvän."
+     "ex": "Los niños necesitan ___.",
+     "svar": "cariño",
+     "exSv": "Barn behöver ömhet.",
+     "x": [
+      "cepillo",
+      "deseo"
+     ]
     },
     {
-     "ex": "Me ha ___ los tejos por WhatsApp.",
-     "svar": "tirado",
-     "exSv": "Han har stött på mig via WhatsApp."
+     "ex": "¿Me pasas la sal, ___?",
+     "svar": "cariño",
+     "exSv": "Kan du räcka mig saltet, älskling?",
+     "x": [
+      "deseo",
+      "retraso"
+     ]
     },
     {
-     "ex": "Siempre ___ los tejos a las chicas del gimnasio.",
-     "svar": "tira",
-     "exSv": "Han stöter alltid på tjejerna på gymmet."
+     "ex": "Lo hice con todo mi ___.",
+     "svar": "cariño",
+     "exSv": "Jag gjorde det med all min kärlek.",
+     "x": [
+      "recibo",
+      "cepillo"
+     ]
     },
     {
-     "ex": "No sé si me está tirando los ___ o si es simpático.",
-     "svar": "tejos",
-     "exSv": "Jag vet inte om han stöter på mig eller bara är trevlig."
+     "ex": "Los perros dan mucho ___.",
+     "svar": "cariño",
+     "exSv": "Hundar ger mycket kärlek.",
+     "x": [
+      "despertador",
+      "recibo"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "estar colado por alguien",
-   "sv": "vara kär i någon, vara helt såld",
-   "ton": "Positiv, vardaglig",
-   "reg": "Vardagligt Spanien: 'estoy colado por ti'.",
-   "anv": "Att vara förälskad eller helt såld på någon: 'está coladísimo por ella'. Kongruerar i genus: colado/colada. Vanligt och ömt.",
-   "uttal": "[koˈlaðo] · ko-LA-do (mjukt d)",
-   "bojning": "Adjektiv/particip: colado, colada, colados, coladas. Med estar.",
-   "ex": "Desde el primer día estoy ___ por ti.",
-   "svar": "colado",
-   "exSv": "Sedan första dagen är jag helt kär i dig.",
+   "es": "enamorarse",
+   "sv": "bli förälskad",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Enamorarse de alguien = bli kär i någon. Estar enamorado = vara kär.",
+   "uttal": "[enamoˈɾaɾse] · e-na-mo-RAR-se",
+   "bojning": "Presens: me enamoro, te enamoras, se enamora, nos enamoramos, os enamoráis, se enamoran. Preteritum: me enamoré, te enamoraste, se enamoró, nos enamoramos, os enamorasteis, se enamoraron. Particip: enamorado. Konjunktiv: que me enamore.",
+   "ex": "___ de ti en Madrid.",
+   "svar": "Me enamoré",
+   "exSv": "Jag blev kär i dig i Madrid.",
+   "x": [
+    "Me arreglé",
+    "Me abrigué"
+   ],
    "acc": [
-    "colado",
-    "estar colado por alguien"
+    "me enamoré"
    ],
    "prov": [
     {
-     "sit": "Du skriver till din flickvän.",
+     "sit": "Säg på spanska: ”Så småningom blev vi kära.”",
      "opts": [
-      "Estoy colado por ti.",
-      "Soy colado por ti.",
-      "Estoy colado para ti."
+      "Poco a poco nos enamoramos.",
+      "Poco a poco os enamoráis.",
+      "Poco a poco nos arreglamos."
      ],
      "ratt": 0,
-     "why": "Estar colado por alguien."
+     "why": "enamorarse = bli förälskad. Rätt form är «nos enamoramos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Hon är kär i honom.",
+     "sit": "Säg på spanska: ”Jag vill inte bli kär.”",
      "opts": [
-      "Está colada por él.",
-      "Está colado por él (om henne).",
-      "Está colada a él."
+      "No quiero enamorarme.",
+      "No quiero me enamoro.",
+      "No quiero espabilarme."
      ],
      "ratt": 0,
-     "why": "Kongruens + por."
+     "why": "enamorarse = bli förälskad. Rätt form är «enamorarme» (infinitiv)."
     },
     {
-     "sit": "Du säger att din vän är superkär.",
+     "sit": "Säg på spanska: ”När blev du kär i henne?”",
      "opts": [
-      "Está coladísimo por esa chica.",
-      "Está coladísima por esa chica (om honom).",
-      "Es coladísimo por esa chica."
+      "¿Cuándo te enamoraste de ella?",
+      "¿Cuándo se enamoró de ella?",
+      "¿Cuándo te apuntaste de ella?"
      ],
      "ratt": 0,
-     "why": "Superlativ och kongruens."
+     "why": "enamorarse = bli förälskad. Rätt form är «te enamoraste» (preteritum, tú)."
     },
     {
-     "sit": "Du var kär i henne redan då.",
+     "sit": "Säg på spanska: ”Mina föräldrar blev kära på stranden.”",
      "opts": [
-      "Ya entonces estaba colado por ella.",
-      "Ya entonces estuve colado por ella siempre.",
-      "Ya entonces estaba colado a ella."
+      "Mis padres se enamoraron en la playa.",
+      "Mis padres se enamoró en la playa.",
+      "Mis padres se abrigaron en la playa."
      ],
      "ratt": 0,
-     "why": "Tillstånd i det förflutna: imperfekt."
+     "why": "enamorarse = bli förälskad. Rätt form är «se enamoraron» (preteritum, ellos/ellas)."
     },
     {
-     "sit": "Även om hon är kinkig är du kär.",
+     "sit": "Säg på spanska: ”Jag blir aldrig kär så snabbt.”",
      "opts": [
-      "Aunque sea tiquismiquis, estoy colado por ella.",
-      "Aunque es tiquismiquis, estoy colado por ella mañana.",
-      "Aunque sea tiquismiquisa, estoy colado por ella."
+      "Nunca me enamoro tan rápido.",
+      "Nunca os enamoráis tan rápido.",
+      "Nunca me espabilo tan rápido."
      ],
      "ratt": 0,
-     "why": "Tiquismiquis (vecka 5) oböjligt."
+     "why": "enamorarse = bli förälskad. Rätt form är «me enamoro» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi hermano está ___ por su profesora de baile.",
-     "svar": "colado",
-     "exSv": "Min bror är helt kär i sin danslärare."
+     "ex": "Es fácil ___ de esta ciudad.",
+     "svar": "enamorarse",
+     "exSv": "Det är lätt att bli förälskad i den här staden.",
+     "x": [
+      "apuntarse",
+      "espabilarse"
+     ]
     },
     {
-     "ex": "Se nota que estás ___ por él.",
-     "svar": "colada",
-     "exSv": "Man märker att du är förälskad i honom."
+     "ex": "Mi hermano ___ cada semana.",
+     "svar": "se enamora",
+     "exSv": "Min bror blir kär varje vecka.",
+     "x": [
+      "se abriga",
+      "se apunta"
+     ]
     },
     {
-     "ex": "Estoy ___ por ti desde que te conocí.",
-     "svar": "colado",
-     "exSv": "Jag har varit kär i dig sedan jag träffade dig."
+     "ex": "Creo que me he ___.",
+     "svar": "enamorado",
+     "exSv": "Jag tror att jag har blivit kär.",
+     "x": [
+      "abrigado",
+      "cobrado"
+     ]
     },
     {
-     "ex": "Mi amiga está ___ por su vecino.",
-     "svar": "colada",
-     "exSv": "Min väninna är kär i sin granne."
+     "ex": "¿Cuándo ___ de ella?",
+     "svar": "te enamoraste",
+     "exSv": "När blev du kär i henne?",
+     "x": [
+      "te apuntaste",
+      "te arreglaste"
+     ]
     },
     {
-     "ex": "Se nota que está ___ por ella.",
-     "svar": "colado",
-     "exSv": "Man märker att han är kär i henne."
+     "ex": "Mis padres ___ en la playa.",
+     "svar": "se enamoraron",
+     "exSv": "Mina föräldrar blev kära på stranden.",
+     "x": [
+      "se abrigaron",
+      "se arreglaron"
+     ]
     },
     {
-     "ex": "En el instituto estaba ___ por mi profesora de inglés.",
-     "svar": "colado",
-     "exSv": "På gymnasiet var jag kär i min engelsklärare."
+     "ex": "No quiero ___.",
+     "svar": "enamorarme",
+     "exSv": "Jag vill inte bli kär.",
+     "x": [
+      "espabilarme",
+      "arreglarme"
+     ]
     },
     {
-     "ex": "Las dos están ___ por el mismo chico.",
-     "svar": "coladas",
-     "exSv": "Båda är kära i samma kille."
+     "ex": "Nunca ___ tan rápido.",
+     "svar": "me enamoro",
+     "exSv": "Jag blir aldrig kär så snabbt.",
+     "x": [
+      "me espabilo",
+      "me arreglo"
+     ]
     },
     {
-     "ex": "¿Estás ___ por alguien?",
-     "svar": "colado",
-     "exSv": "Är du kär i någon?"
+     "ex": "Poco a poco ___.",
+     "svar": "nos enamoramos",
+     "exSv": "Så småningom blev vi kära.",
+     "x": [
+      "nos arreglamos",
+      "nos abrigamos"
+     ]
     },
     {
-     "ex": "Estoy completamente ___ por mi novia.",
-     "svar": "colado",
-     "exSv": "Jag är helt kär i min flickvän."
+     "ex": "Se están ___.",
+     "svar": "enamorando",
+     "exSv": "De håller på att bli kära i varandra.",
+     "x": [
+      "abrigando",
+      "apuntando"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "la media naranja",
-   "sv": "själsfrände, ens andra hälft",
-   "ton": "Positiv",
-   "reg": "Lite klyschigt men mycket vanligt.",
-   "anv": "Den perfekta partnern, ens andra hälft. Används romantiskt eller lite ironiskt: 'por fin he encontrado a mi media naranja'.",
-   "uttal": "[ˈmeðja naˈɾanxa] · ME-dja na-RAN-cha",
-   "bojning": "Substantiv, femininum: la media naranja (även om partnern är en man).",
-   "ex": "Eres mi ___.",
-   "svar": "media naranja",
-   "exSv": "Du är min andra hälft.",
+   "es": "celoso",
+   "sv": "svartsjuk",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Estar celoso = vara svartsjuk just nu. Ser celoso = vara en svartsjuk person. Svartsjuka heter los celos.",
+   "uttal": "[θeˈloso] · ce-LO-so (z och mjukt c som engelskt th)",
+   "bojning": "Adjektiv: celoso, celosa, celosos, celosas.",
+   "ex": "Mi primo es muy ___.",
+   "svar": "celoso",
+   "exSv": "Min kusin är väldigt svartsjuk.",
+   "x": [
+    "crudo",
+    "puntual"
+   ],
    "acc": [
-    "media naranja",
-    "la media naranja"
+    "celoso"
    ],
    "prov": [
     {
-     "sit": "Du kallar henne din själsfrände.",
+     "sit": "Säg på spanska: ”Båda katterna är svartsjuka.”",
      "opts": [
-      "Eres mi media naranja.",
-      "Eres mi medio naranja.",
-      "Eres mi mitad naranja."
+      "Las dos gatas están celosas.",
+      "Las dos gatas están celosa.",
+      "Las dos gatas están pegajosas."
      ],
      "ratt": 0,
-     "why": "Fast uttryck: media naranja."
+     "why": "celoso = svartsjuk. Rätt form är «celosas» (plural)."
     },
     {
-     "sit": "Han är hennes andra hälft.",
+     "sit": "Säg på spanska: ”Ana är svartsjuk på sin syster.”",
      "opts": [
-      "Él es su media naranja.",
-      "Él es su medio naranjo.",
-      "Él es su media naranjo."
+      "Ana está celosa de su hermana.",
+      "Ana está celosas de su hermana.",
+      "Ana está ilusionada de su hermana."
      ],
      "ratt": 0,
-     "why": "Alltid femininum."
+     "why": "celoso = svartsjuk. Rätt form är «celosa» (singular)."
     },
     {
-     "sit": "Du hittade din andra hälft.",
+     "sit": "Säg på spanska: ”Tvillingarna är svartsjuka.”",
      "opts": [
-      "He encontrado a mi media naranja.",
-      "He encontrado mi media naranja a.",
-      "He encontrado a mi media naranjas."
+      "Los gemelos son celosos.",
+      "Los gemelos son celosa.",
+      "Los gemelos son puntuales."
      ],
      "ratt": 0,
-     "why": "Personligt a före människa."
+     "why": "celoso = svartsjuk. Rätt form är «celosos» (plural)."
     },
     {
-     "sit": "Din vän letar fortfarande.",
+     "sit": "Säg på spanska: ”Hunden blir svartsjuk.”",
      "opts": [
-      "Sigue buscando a su media naranja.",
-      "Sigue buscando su medias naranjas.",
-      "Sigue buscando a su naranja media."
+      "El perro se pone celoso.",
+      "El perro se pone celosas.",
+      "El perro se pone despeinado."
      ],
      "ratt": 0,
-     "why": "Rätt ordföljd."
+     "why": "celoso = svartsjuk. Rätt form är «celoso» (singular)."
     },
     {
-     "sit": "Du ältar om hon är rätt.",
+     "sit": "Säg på spanska: ”Min ex-flickvän var väldigt svartsjuk.”",
      "opts": [
-      "Le doy vueltas a si es mi media naranja.",
-      "Doy vueltas a si es mi media naranja.",
-      "Le doy vueltas a si sea mi media naranja."
+      "Mi ex era muy celosa.",
+      "Mi ex era muy celosos.",
+      "Mi ex era muy puntual."
      ],
      "ratt": 0,
-     "why": "Darle vueltas (vecka 1); si + indikativ."
+     "why": "celoso = svartsjuk. Rätt form är «celosa» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Por fin he encontrado a mi media ___.",
-     "svar": "naranja",
-     "exSv": "Äntligen har jag hittat min andra hälft."
+     "ex": "Ana está ___ de su hermana.",
+     "svar": "celosa",
+     "exSv": "Ana är svartsjuk på sin syster.",
+     "x": [
+      "ilusionada",
+      "pegajosa"
+     ]
     },
     {
-     "ex": "¿Crees en la ___ naranja?",
-     "svar": "media",
-     "exSv": "Tror du på själsfränder?"
+     "ex": "El perro se pone ___.",
+     "svar": "celoso",
+     "exSv": "Hunden blir svartsjuk.",
+     "x": [
+      "despeinado",
+      "crudo"
+     ]
     },
     {
-     "ex": "Mis padres dicen que son la media ___ el uno del otro.",
-     "svar": "naranja",
-     "exSv": "Mina föräldrar säger att de är varandras andra hälft."
+     "ex": "Los novios ___ cansan.",
+     "svar": "celosos",
+     "exSv": "Svartsjuka pojkvänner är tröttsamma.",
+     "x": [
+      "crudos",
+      "despeinados"
+     ]
     },
     {
-     "ex": "¿Has encontrado ya a tu ___ naranja?",
-     "svar": "media",
-     "exSv": "Har du hittat din andra hälft än?"
+     "ex": "Su novia no es nada ___.",
+     "svar": "celosa",
+     "exSv": "Hans flickvän är inte alls svartsjuk.",
+     "x": [
+      "despeinada",
+      "puntual"
+     ]
     },
     {
-     "ex": "Te presento a mi ___ naranja.",
-     "svar": "media",
-     "exSv": "Får jag presentera min bättre hälft."
+     "ex": "Mi hijo está ___ del bebé.",
+     "svar": "celoso",
+     "exSv": "Min son är svartsjuk på bebisen.",
+     "x": [
+      "crudo",
+      "puntual"
+     ]
     },
     {
-     "ex": "No creo en la ___ naranja, creo en el amor.",
-     "svar": "media",
-     "exSv": "Jag tror inte på själsfränder, jag tror på kärleken."
+     "ex": "Pablo se puso ___ en la fiesta.",
+     "svar": "celoso",
+     "exSv": "Pablo blev svartsjuk på festen.",
+     "x": [
+      "crudo",
+      "puntual"
+     ]
     },
     {
-     "ex": "Dicen que en algún sitio está tu media ___.",
-     "svar": "naranja",
-     "exSv": "Man säger att din andra hälft finns någonstans."
+     "ex": "Las dos gatas están ___.",
+     "svar": "celosas",
+     "exSv": "Båda katterna är svartsjuka.",
+     "x": [
+      "pegajosas",
+      "puntuales"
+     ]
     },
     {
-     "ex": "Eres mi media ___ y mi mejor amiga.",
-     "svar": "naranja",
-     "exSv": "Du är min andra hälft och min bästa vän."
+     "ex": "Mi ex era muy ___.",
+     "svar": "celosa",
+     "exSv": "Min ex-flickvän var väldigt svartsjuk.",
+     "x": [
+      "puntual",
+      "agotada"
+     ]
     },
     {
-     "ex": "Encontró a su ___ naranja en un viaje a Perú.",
-     "svar": "media",
-     "exSv": "Han hittade sin själsfrände på en resa till Peru."
+     "ex": "Los gemelos son ___.",
+     "svar": "celosos",
+     "exSv": "Tvillingarna är svartsjuka.",
+     "x": [
+      "puntuales",
+      "despeinados"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "cari",
-   "sv": "älskling (kort för cariño)",
-   "ton": "Positiv, vardaglig",
-   "reg": "Supervanligt i Spanien mellan partner, även lite ironiskt.",
-   "anv": "Kortform av 'cariño' som tilltal mellan partner. Mycket vanligt i Spanien. Kan också användas ironiskt: 'mira, cari...' före en tillrättavisning.",
-   "uttal": "[ˈkaɾi] · KA-ri",
-   "bojning": "Oböjligt tilltal; används till både män och kvinnor.",
-   "ex": "___, ¿te recojo en el cercanías?",
-   "svar": "Cari",
-   "exSv": "Älskling, ska jag hämta dig vid pendeln?",
+   "es": "abrazar",
+   "sv": "krama",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Att krama. En kram är un abrazo, och un abrazo är också en vanlig hälsning i slutet av meddelanden.",
+   "uttal": "[aβɾaˈθaɾ] · a-bra-ZAR (z och mjukt c som engelskt th)",
+   "bojning": "Presens: abrazo, abrazas, abraza, abrazamos, abrazáis, abrazan. Preteritum: abracé, abrazaste, abrazó, abrazamos, abrazasteis, abrazaron. Particip: abrazado. Konjunktiv: que abrace.",
+   "ex": "Quiero ___.",
+   "svar": "abrazarte",
+   "exSv": "Jag vill krama dig.",
    "acc": [
-    "cari"
+    "abrazarte"
    ],
    "prov": [
     {
-     "sit": "Du frågar din flickvän om middag.",
+     "sit": "Säg på spanska: ”Jag behöver att du kramar mig.”",
      "opts": [
-      "Cari, ¿qué cenamos?",
-      "Cari, ¿qué cenemos?",
-      "Caria, ¿qué cenamos?"
+      "Necesito que me abraces.",
+      "Necesito que me abracen.",
+      "Necesito que me pruebes."
      ],
      "ratt": 0,
-     "why": "Oböjligt; indikativ i fråga."
+     "why": "abrazar = krama. Rätt form är «abraces» (konjunktiv, tú)."
     },
     {
-     "sit": "Hon kallar dig älskling.",
+     "sit": "Säg på spanska: ”Hon kramade mig utan att säga något.”",
      "opts": [
-      "Me llama cari.",
-      "Me llama caro.",
-      "Me llama a cari."
+      "Me abrazó sin decir nada.",
+      "Me abrazaste sin decir nada.",
+      "Me devolvió sin decir nada."
      ],
      "ratt": 0,
-     "why": "Oböjligt."
+     "why": "abrazar = krama. Rätt form är «abrazó» (preteritum, él/ella)."
     },
     {
-     "sit": "Du vill vara ömmare och längre.",
+     "sit": "Säg på spanska: ”Jag kramar dig hårt.”",
      "opts": [
-      "Cariño mío, te echo de menos.",
-      "Cariña mía, te echo de menos.",
-      "Cariño mío, te echo en menos."
+      "Te abrazo fuerte.",
+      "Te abrazamos fuerte.",
+      "Te tiendo fuerte."
      ],
      "ratt": 0,
-     "why": "Echar de menos."
+     "why": "abrazar = krama. Rätt form är «abrazo» (presens, yo)."
     },
     {
-     "sit": "Ironiskt före en tillrättavisning.",
+     "sit": "Säg på spanska: ”I Spanien kramas folk mycket.”",
      "opts": [
-      "Mira, cari, no seas pesado.",
-      "Mira, cari, no eres pesado.",
-      "Mira, cari, no estés pesado."
+      "En España la gente abraza mucho.",
+      "En España la gente abrazáis mucho.",
+      "En España la gente aplaza mucho."
      ],
      "ratt": 0,
-     "why": "Pesado (vecka 5); no seas."
+     "why": "abrazar = krama. Rätt form är «abraza» (presens, él/ella)."
     },
     {
-     "sit": "Du skriver ett godnattmeddelande.",
+     "sit": "Säg på spanska: ”I går kramade jag mormor.”",
      "opts": [
-      "Buenas noches, cari 😘",
-      "Buena noche, cari 😘",
-      "Buenas noches, caria 😘"
+      "Ayer abracé a mi abuela.",
+      "Ayer abrazaste a mi abuela.",
+      "Ayer devolví a mi abuela."
      ],
      "ratt": 0,
-     "why": "Buenas noches i plural."
+     "why": "abrazar = krama. Rätt form är «abracé» (preteritum, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "___, ¿qué quieres cenar?",
-     "svar": "Cari",
-     "exSv": "Älskling, vad vill du äta till middag?"
+     "ex": "Te ___ fuerte.",
+     "svar": "abrazo",
+     "exSv": "Jag kramar dig hårt.",
+     "x": [
+      "tiendo",
+      "frío"
+     ]
     },
     {
-     "ex": "Te quiero, ___.",
-     "svar": "cari",
-     "exSv": "Jag älskar dig, älskling."
+     "ex": "Me ___ sin decir nada.",
+     "svar": "abrazó",
+     "exSv": "Hon kramade mig utan att säga något.",
+     "x": [
+      "devolvió",
+      "avisó"
+     ]
     },
     {
-     "ex": "___, ¿has visto mis llaves?",
-     "svar": "Cari",
-     "exSv": "Älskling, har du sett mina nycklar?"
+     "ex": "¿Por qué no me ___?",
+     "svar": "abrazas",
+     "exSv": "Varför kramar du mig inte?",
+     "x": [
+      "remueves",
+      "picas"
+     ]
     },
     {
-     "ex": "Buenos días, ___.",
-     "svar": "cari",
-     "exSv": "God morgon, älskling."
+     "ex": "Los niños ___ a su perro.",
+     "svar": "abrazan",
+     "exSv": "Barnen kramar sin hund.",
+     "x": [
+      "cuidan",
+      "fríen"
+     ]
     },
     {
-     "ex": "¿Qué tal el día, ___?",
-     "svar": "cari",
-     "exSv": "Hur var dagen, älskling?"
+     "ex": "Nos hemos ___ en el aeropuerto.",
+     "svar": "abrazado",
+     "exSv": "Vi kramades på flygplatsen.",
+     "x": [
+      "ligado",
+      "tendido"
+     ]
     },
     {
-     "ex": "___, llego en cinco minutos.",
-     "svar": "Cari",
-     "exSv": "Älskling, jag är där om fem minuter."
+     "ex": "Ayer ___ a mi abuela.",
+     "svar": "abracé",
+     "exSv": "I går kramade jag mormor.",
+     "x": [
+      "devolví",
+      "barrí"
+     ]
     },
     {
-     "ex": "Gracias, ___, eres un sol.",
-     "svar": "cari",
-     "exSv": "Tack, älskling, du är en ängel."
+     "ex": "Estaban ___ a todo el mundo.",
+     "svar": "abrazando",
+     "exSv": "De kramade alla.",
+     "x": [
+      "cobrando",
+      "picando"
+     ]
     },
     {
-     "ex": "___, no te enfades, era broma.",
-     "svar": "Cari",
-     "exSv": "Älskling, bli inte arg, det var ett skämt."
+     "ex": "En España la gente ___ mucho.",
+     "svar": "abraza",
+     "exSv": "I Spanien kramas folk mycket.",
+     "x": [
+      "aplaza",
+      "cuida"
+     ]
     },
     {
-     "ex": "¿Pedimos una pizza, ___?",
-     "svar": "cari",
-     "exSv": "Ska vi beställa en pizza, älskling?"
+     "ex": "Necesito que me ___.",
+     "svar": "abraces",
+     "exSv": "Jag behöver att du kramar mig.",
+     "x": [
+      "pruebes",
+      "envuelvas"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "los celos",
-   "sv": "svartsjuka",
-   "ton": "Negativ",
-   "reg": "Alltid i plural: 'tener celos', 'dar celos', 'estar celoso'.",
-   "anv": "Svartsjuka, alltid i plural: 'tengo celos'. 'Dar celos a alguien' = göra någon svartsjuk. Adjektiv: celoso/celosa.",
-   "uttal": "[ˈθelos] · THE-los (läspljud)",
-   "bojning": "Substantiv, maskulinum plural: los celos. Adjektiv: celoso, celosa, celosos, celosas.",
-   "ex": "No me gusta que me des ___.",
-   "svar": "celos",
-   "exSv": "Jag gillar inte att du gör mig svartsjuk.",
+   "es": "la pareja",
+   "sv": "par, partner",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Betyder både ett par och ens partner. Mi pareja är vanligt och säger inget om kön.",
+   "uttal": "[la paˈɾexa] · la pa-RE-ja (j och mjukt g som tyskt ach-ljud)",
+   "bojning": "Substantiv, femininum: la pareja, las parejas.",
+   "ex": "Mi ___ vive en Madrid.",
+   "svar": "pareja",
+   "exSv": "Min partner bor i Madrid.",
+   "x": [
+    "olla",
+    "escoba"
+   ],
    "acc": [
-    "celos",
-    "los celos"
+    "pareja"
    ],
    "prov": [
     {
-     "sit": "Du blir svartsjuk.",
+     "sit": "Säg på spanska: ”Hon kom till festen utan sin partner.”",
      "opts": [
-      "Me dan celos cuando te tira los tejos.",
-      "Me da celo cuando te tira los tejos.",
-      "Me dan celos cuando te tira las tejas."
+      "Vino a la fiesta sin su pareja.",
+      "Vino a la fiesta sin su parejas.",
+      "Vino a la fiesta sin su sartén."
      ],
      "ratt": 0,
-     "why": "Alltid plural: dan celos."
+     "why": "la pareja = par, partner. Rätt form är «pareja» (singular)."
     },
     {
-     "sit": "Han är en svartsjuk typ.",
+     "sit": "Säg på spanska: ”Min partner bor i Madrid.”",
      "opts": [
-      "Es muy celoso.",
-      "Está muy celos.",
-      "Es muy celos."
+      "Mi pareja vive en Madrid.",
+      "Mi parejas vive en Madrid.",
+      "Mi olla vive en Madrid."
      ],
      "ratt": 0,
-     "why": "Adjektiv celoso."
+     "why": "la pareja = par, partner. Rätt form är «pareja» (singular)."
     },
     {
-     "sit": "Hon blev svartsjuk.",
+     "sit": "Säg på spanska: ”Han bor med sin partner och en katt.”",
      "opts": [
-      "Se puso celosa.",
-      "Se puso celoso (om henne).",
-      "Puso celosa."
+      "Vive con su pareja y un gato.",
+      "Vive con su parejas y un gato.",
+      "Vive con su cita y un gato."
      ],
      "ratt": 0,
-     "why": "Ponerse celosa, kongruens."
+     "why": "la pareja = par, partner. Rätt form är «pareja» (singular)."
     },
     {
-     "sit": "Du säger att du inte är svartsjuk.",
+     "sit": "Säg på spanska: ”De är ett väldigt fint par.”",
      "opts": [
-      "No tengo celos, de verdad.",
-      "No tengo celo, de verdad.",
-      "No estoy celos, de verdad."
+      "Hacen muy buena pareja.",
+      "Hacen muy buena parejas.",
+      "Hacen muy buena olla."
      ],
      "ratt": 0,
-     "why": "Tener celos."
+     "why": "la pareja = par, partner. Rätt form är «pareja» (singular)."
     },
     {
-     "sit": "Svartsjukan ledde till ett gräl.",
+     "sit": "Säg på spanska: ”Det är ett väldigt roligt par.”",
      "opts": [
-      "Los celos acabaron en bronca.",
-      "Los celos acabó en bronca.",
-      "Las celos acabaron en bronca."
+      "Es una pareja muy divertida.",
+      "Es una parejas muy divertida.",
+      "Es una escoba muy divertida."
      ],
      "ratt": 0,
-     "why": "Plural verb; bronca (vecka 1)."
+     "why": "la pareja = par, partner. Rätt form är «pareja» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Tiene ___ de su mejor amiga.",
-     "svar": "celos",
-     "exSv": "Hon är svartsjuk på sin bästa vän."
+     "ex": "Hacen muy buena ___.",
+     "svar": "pareja",
+     "exSv": "De är ett väldigt fint par.",
+     "x": [
+      "olla",
+      "cita"
+     ]
     },
     {
-     "ex": "No seas ___, solo es un compañero.",
-     "svar": "celoso",
-     "exSv": "Var inte svartsjuk, det är bara en kollega."
+     "ex": "¿Tienes ___?",
+     "svar": "pareja",
+     "exSv": "Har du en partner?",
+     "x": [
+      "olla",
+      "sartén"
+     ]
     },
     {
-     "ex": "Los ___ destruyen las relaciones.",
-     "svar": "celos",
-     "exSv": "Svartsjuka förstör relationer."
+     "ex": "Las ___ pasean por el Retiro.",
+     "svar": "parejas",
+     "exSv": "Paren promenerar i Retiroparken.",
+     "x": [
+      "escobas",
+      "ollas"
+     ]
     },
     {
-     "ex": "Me dan ___ cuando hablas con tu ex.",
-     "svar": "celos",
-     "exSv": "Jag blir svartsjuk när du pratar med ditt ex."
+     "ex": "Llevamos dos años de ___.",
+     "svar": "pareja",
+     "exSv": "Vi har varit ett par i två år.",
+     "x": [
+      "escoba",
+      "olla"
+     ]
     },
     {
-     "ex": "Está ___ porque su novia sale con amigos.",
-     "svar": "celoso",
-     "exSv": "Han är svartsjuk för att hans flickvän går ut med vänner."
+     "ex": "Vive con su ___ y un gato.",
+     "svar": "pareja",
+     "exSv": "Han bor med sin partner och en katt.",
+     "x": [
+      "cita",
+      "escoba"
+     ]
     },
     {
-     "ex": "Mi hermano pequeño tiene ___ del bebé.",
-     "svar": "celos",
-     "exSv": "Min lillebror är svartsjuk på bebisen."
+     "ex": "Es una ___ muy divertida.",
+     "svar": "pareja",
+     "exSv": "Det är ett väldigt roligt par.",
+     "x": [
+      "escoba",
+      "olla"
+     ]
     },
     {
-     "ex": "No es amor, son ___.",
-     "svar": "celos",
-     "exSv": "Det är inte kärlek, det är svartsjuka."
+     "ex": "Vino a la fiesta sin su ___.",
+     "svar": "pareja",
+     "exSv": "Hon kom till festen utan sin partner.",
+     "x": [
+      "sartén",
+      "escoba"
+     ]
     },
     {
-     "ex": "Mi perro tiene ___ del gato.",
-     "svar": "celos",
-     "exSv": "Min hund är svartsjuk på katten."
+     "ex": "Todas las ___ discuten a veces.",
+     "svar": "parejas",
+     "exSv": "Alla par bråkar ibland.",
+     "x": [
+      "citas",
+      "escobas"
+     ]
     },
     {
-     "ex": "Ella es muy ___, revisa mi móvil.",
-     "svar": "celosa",
-     "exSv": "Hon är väldigt svartsjuk, hon går igenom min mobil."
+     "ex": "En la mesa de al lado había una ___.",
+     "svar": "pareja",
+     "exSv": "Vid bordet bredvid satt ett par.",
+     "x": [
+      "olla",
+      "ganga"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "echar de menos",
-   "sv": "sakna (någon/något)",
-   "ton": "Positiv (ömt)",
-   "reg": "I Spanien säger man 'echar de menos' snarare än 'extrañar'.",
-   "anv": "Att sakna någon eller något: 'te echo de menos'. Mycket vanligt i distansförhållanden. I Spanien är detta det naturliga uttrycket.",
-   "uttal": "[eˈtʃaɾ ðe ˈmenos] · e-TJAR de ME-nos",
-   "bojning": "Regelbundet -ar-verb: te echo de menos, me echas de menos; te eché de menos; que me eches de menos.",
-   "ex": "Cari, te ___ de menos.",
-   "svar": "echo",
-   "exSv": "Älskling, jag saknar dig.",
+   "es": "cuidar",
+   "sv": "ta hand om",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Cuidar a eller de alguien = ta hand om någon. ¡Cuídate! = ta hand om dig!",
+   "uttal": "[kwiˈðaɾ] · cui-DAR",
+   "bojning": "Presens: cuido, cuidas, cuida, cuidamos, cuidáis, cuidan. Preteritum: cuidé, cuidaste, cuidó, cuidamos, cuidasteis, cuidaron. Particip: cuidado. Konjunktiv: que cuide.",
+   "ex": "Yo te ___ cuando estás malo.",
+   "svar": "cuido",
+   "exSv": "Jag tar hand om dig när du är sjuk.",
+   "x": [
+    "remuevo",
+    "tiendo"
+   ],
    "acc": [
-    "echo",
-    "echar de menos"
+    "cuido"
    ],
    "prov": [
     {
-     "sit": "Du saknar henne.",
+     "sit": "Säg på spanska: ”Man måste vårda relationer.”",
      "opts": [
-      "Te echo de menos.",
-      "Te echo en menos.",
-      "Te hecho de menos."
+      "Hay que cuidar las relaciones.",
+      "Hay que cuidando las relaciones.",
+      "Hay que remover las relaciones."
      ],
      "ratt": 0,
-     "why": "Echar (utan h) de menos."
+     "why": "cuidar = ta hand om. Rätt form är «cuidar» (infinitiv)."
     },
     {
-     "sit": "Du saknade henne hela veckan.",
+     "sit": "Säg på spanska: ”Om vi tar hand om huset håller det i åratal.”",
      "opts": [
-      "Te eché de menos toda la semana.",
-      "Te echaba de menos toda la semana una vez.",
-      "Te eché a menos toda la semana."
+      "Si cuidamos la casa, durará años.",
+      "Si cuidas la casa, durará años.",
+      "Si barremos la casa, durará años."
      ],
      "ratt": 0,
-     "why": "Avgränsad period: preteritum."
+     "why": "cuidar = ta hand om. Rätt form är «cuidamos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Du frågar om hon saknar dig.",
+     "sit": "Säg på spanska: ”Mormor tog hand om oss på somrarna.”",
      "opts": [
-      "¿Me echas de menos?",
-      "¿Me echas en menos?",
-      "¿Echas me de menos?"
+      "Mi abuela nos cuidaba en verano.",
+      "Mi abuela nos cuidábamos en verano.",
+      "Mi abuela nos barría en verano."
      ],
      "ratt": 0,
-     "why": "Pronomen före verbet."
+     "why": "cuidar = ta hand om. Rätt form är «cuidaba» (imperfekt (yo) eller imperfekt (él/ella))."
     },
     {
-     "sit": "Du saknar spansk mat i Sverige.",
+     "sit": "Säg på spanska: ”Mina föräldrar sköter trädgården väl.”",
      "opts": [
-      "Echo de menos las croquetas de tu madre.",
-      "Echo de menos a las croquetas de tu madre.",
-      "Echo de menos las croquetas de tu madre a."
+      "Mis padres cuidan mucho el jardín.",
+      "Mis padres cuidamos mucho el jardín.",
+      "Mis padres recogen mucho el jardín."
      ],
      "ratt": 0,
-     "why": "Saker utan personligt a."
+     "why": "cuidar = ta hand om. Rätt form är «cuidan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Varje gång du ser bilden saknar du henne.",
+     "sit": "Säg på spanska: ”Du har tagit jättebra hand om mig.”",
      "opts": [
-      "Cada vez que veo la foto, te echo de menos.",
-      "Cada vez que vea la foto, te echo de menos siempre.",
-      "Cada vez que veo la foto, te echo a menos."
+      "Me has cuidado muy bien.",
+      "Me has cuidando muy bien.",
+      "Me has abrazado muy bien."
      ],
      "ratt": 0,
-     "why": "Cada vez que + indikativ för vana."
+     "why": "cuidar = ta hand om. Rätt form är «cuidado» (particip)."
     }
    ],
    "exempel": [
     {
-     "ex": "Echo de ___ el sol de Madrid.",
-     "svar": "menos",
-     "exSv": "Jag saknar Madrids sol."
+     "ex": "Hay que ___ las relaciones.",
+     "svar": "cuidar",
+     "exSv": "Man måste vårda relationer.",
+     "x": [
+      "remover",
+      "tender"
+     ]
     },
     {
-     "ex": "¿Me has ___ de menos?",
-     "svar": "echado",
-     "exSv": "Har du saknat mig?"
+     "ex": "¿Quién ___ al niño hoy?",
+     "svar": "cuida",
+     "exSv": "Vem tar hand om barnet i dag?",
+     "x": [
+      "liga",
+      "recoge"
+     ]
     },
     {
-     "ex": "Te ___ de menos cada día.",
-     "svar": "echo",
-     "exSv": "Jag saknar dig varje dag."
+     "ex": "Mi abuela nos ___ en verano.",
+     "svar": "cuidaba",
+     "exSv": "Mormor tog hand om oss på somrarna.",
+     "x": [
+      "barría",
+      "cobraba"
+     ]
     },
     {
-     "ex": "Echo de ___ la comida de mi madre.",
-     "svar": "menos",
-     "exSv": "Jag saknar mammas mat."
+     "ex": "Me has ___ muy bien.",
+     "svar": "cuidado",
+     "exSv": "Du har tagit jättebra hand om mig.",
+     "x": [
+      "abrazado",
+      "cobrado"
+     ]
     },
     {
-     "ex": "Mi novia ___ de menos a su familia de Perú.",
-     "svar": "echa",
-     "exSv": "Min flickvän saknar sin familj i Peru."
+     "ex": "Ayer ___ al perro de mi vecina.",
+     "svar": "cuidé",
+     "exSv": "I går passade jag grannens hund.",
+     "x": [
+      "abracé",
+      "ligué"
+     ]
     },
     {
-     "ex": "Cuando vivía fuera, ___ de menos el jamón.",
-     "svar": "echaba",
-     "exSv": "När jag bodde utomlands saknade jag skinkan."
+     "ex": "Mis padres ___ mucho el jardín.",
+     "svar": "cuidan",
+     "exSv": "Mina föräldrar sköter trädgården väl.",
+     "x": [
+      "recogen",
+      "tienden"
+     ]
     },
     {
-     "ex": "¿Me vas a ___ de menos?",
-     "svar": "echar",
-     "exSv": "Kommer du att sakna mig?"
+     "ex": "Estoy ___ a mis sobrinos.",
+     "svar": "cuidando",
+     "exSv": "Jag passar mina syskonbarn.",
+     "x": [
+      "quedando",
+      "probando"
+     ]
     },
     {
-     "ex": "Os ___ mucho de menos en la cena.",
-     "svar": "echamos",
-     "exSv": "Vi saknade er mycket på middagen."
+     "ex": "Quiero que ___ tu salud.",
+     "svar": "cuides",
+     "exSv": "Jag vill att du tar hand om din hälsa.",
+     "x": [
+      "barras",
+      "quedes"
+     ]
     },
     {
-     "ex": "No ___ de menos el frío de Suecia.",
-     "svar": "echo",
-     "exSv": "Jag saknar inte kylan i Sverige."
+     "ex": "Si ___ la casa, durará años.",
+     "svar": "cuidamos",
+     "exSv": "Om vi tar hand om huset håller det i åratal.",
+     "x": [
+      "barremos",
+      "probamos"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "cada vez que",
-   "sv": "varje gång (som)",
-   "ex": "___ me llamas, me alegras el día.",
-   "svar": "Cada vez que",
-   "exSv": "Varje gång du ringer gör du min dag.",
+   "es": "desde",
+   "sv": "sedan, från",
+   "ex": "Vivo aquí ___ enero.",
+   "svar": "desde",
+   "exSv": "Jag bor här sedan januari.",
    "acc": [
-    "cada vez que"
+    "desde"
    ]
   },
   {
-   "es": "por si acaso",
-   "sv": "för säkerhets skull",
-   "ex": "Te escribo ___ no has visto el mensaje.",
-   "svar": "por si acaso",
-   "exSv": "Jag skriver för säkerhets skull ifall du inte sett meddelandet.",
+   "es": "salvo",
+   "sv": "utom, förutom",
+   "ex": "Vinieron todos, ___ Pablo.",
+   "svar": "salvo",
+   "exSv": "Alla kom utom Pablo.",
    "acc": [
-    "por si acaso"
+    "salvo"
    ]
   },
   {
-   "es": "sin embargo",
-   "sv": "emellertid, ändå",
-   "ex": "Vive lejos; ___, hablamos todos los días.",
-   "svar": "sin embargo",
-   "exSv": "Hon bor långt bort; ändå pratar vi varje dag.",
+   "es": "así",
+   "sv": "så, på det sättet",
+   "ex": "Si lo haces ___, es más fácil.",
+   "svar": "así",
+   "exSv": "Om du gör det så är det lättare.",
    "acc": [
-    "sin embargo"
+    "así"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Din kompis fick till det på krogen.",
+   "sit": "Säg på spanska: ”Jag blev kär i dig i Madrid.”",
    "opts": [
-    "Ligó en el bar.",
-    "Se coló en el bar de media naranja.",
-    "Echó de menos en el bar.",
-    "Le dio celos en el bar."
+    "Me enamoré de ti en Madrid.",
+    "Te enamoraste de ti en Madrid.",
+    "Me arreglé de ti en Madrid.",
+    "Se enamoraron de ti en Madrid."
    ],
    "ratt": 0,
-   "why": "Ragga = ligar."
+   "why": "enamorarse = bli förälskad. Rätt form är «me enamoré» (preteritum, yo)."
   },
   {
-   "sit": "Kollegan försöker flörta med henne.",
+   "sit": "Säg på spanska: ”Har du en partner?”",
    "opts": [
-    "Le está tirando los tejos.",
-    "Le está echando de menos los tejos.",
-    "Le está dando celos los tejos.",
-    "Le está ligando los tejos."
+    "¿Tienes pareja?",
+    "¿Tienes parejas?",
+    "¿Tienes olla?",
+    "¿Tienes sartén?"
    ],
    "ratt": 0,
-   "why": "Stöta på = tirar los tejos."
+   "why": "la pareja = par, partner. Rätt form är «pareja» (singular)."
   },
   {
-   "sit": "Du är helt såld på henne.",
+   "sit": "Säg på spanska: ”Varför kramar du mig inte?”",
    "opts": [
-    "Estoy colado por ella.",
-    "Estoy celoso por ella de colado.",
-    "Estoy media naranja por ella.",
-    "Estoy ligado por ella."
+    "¿Por qué no me abrazas?",
+    "¿Por qué no me abrazáis?",
+    "¿Por qué no me remueves?",
+    "¿Por qué no me abrazo?"
    ],
    "ratt": 0,
-   "why": "Kär = colado por."
+   "why": "abrazar = krama. Rätt form är «abrazas» (presens, tú)."
   },
   {
-   "sit": "Hon är din perfekta partner.",
+   "sit": "Säg på spanska: ”Alla par bråkar ibland.”",
    "opts": [
-    "Es mi media naranja.",
-    "Es mi colada.",
-    "Es mi celos.",
-    "Es mi ligue para siempre."
+    "Todas las parejas discuten a veces.",
+    "Todas las pareja discuten a veces.",
+    "Todas las citas discuten a veces.",
+    "Todas las escobas discuten a veces."
    ],
    "ratt": 0,
-   "why": "Själsfrände = media naranja."
+   "why": "la pareja = par, partner. Rätt form är «parejas» (plural)."
   },
   {
-   "sit": "Du tilltalar henne ömt.",
+   "sit": "Säg på spanska: ”Hans flickvän är inte alls svartsjuk.”",
    "opts": [
-    "Cari, ¿quedamos?",
-    "Celos, ¿quedamos?",
-    "Media, ¿quedamos?",
-    "Tejos, ¿quedamos?"
+    "Su novia no es nada celosa.",
+    "Su novia no es nada celosos.",
+    "Su novia no es nada despeinada.",
+    "Su novia no es nada celosas."
    ],
    "ratt": 0,
-   "why": "Älskling = cari."
+   "why": "celoso = svartsjuk. Rätt form är «celosa» (singular)."
   },
   {
-   "sit": "Du blir svartsjuk när andra flörtar.",
+   "sit": "Säg på spanska: ”Vi kramades på flygplatsen.”",
    "opts": [
-    "Me dan celos.",
-    "Me dan tejos.",
-    "Me dan cari.",
-    "Me dan media naranja."
+    "Nos hemos abrazado en el aeropuerto.",
+    "Nos hemos abrazando en el aeropuerto.",
+    "Nos hemos ligado en el aeropuerto.",
+    "Nos hemos abrazar en el aeropuerto."
    ],
    "ratt": 0,
-   "why": "Svartsjuka = celos."
+   "why": "abrazar = krama. Rätt form är «abrazado» (particip)."
   },
   {
-   "sit": "Du saknar henne när hon är i Madrid.",
+   "sit": "Säg på spanska: ”Jag raggar inte längre, jag har flickvän.”",
    "opts": [
-    "La echo de menos.",
-    "La tiro los tejos.",
-    "La ligo de menos.",
-    "Le doy celos de menos."
+    "Yo ya no ligo, tengo novia.",
+    "Yo ya no ligan, tengo novia.",
+    "Yo ya no friego, tengo novia.",
+    "Yo ya no ligas, tengo novia."
    ],
    "ratt": 0,
-   "why": "Sakna = echar de menos."
+   "why": "ligar = flörta, ragga. Rätt form är «ligo» (presens, yo)."
   },
   {
-   "sit": "Varje gång hon ringer blir du glad.",
+   "sit": "Säg på spanska: ”Det är lätt att bli förälskad i den här staden.”",
    "opts": [
-    "Cada vez que me llama, me alegra el día.",
-    "Cada vez que me da celos, me alegra el día.",
-    "Cada vez que me da plantón, me alegra el día.",
-    "Cada vez que la echo de menos, me alegra el día."
+    "Es fácil enamorarse de esta ciudad.",
+    "Es fácil se enamora de esta ciudad.",
+    "Es fácil apuntarse de esta ciudad.",
+    "Es fácil me enamoro de esta ciudad."
    ],
    "ratt": 0,
-   "why": "Cada vez que = varje gång."
+   "why": "enamorarse = bli förälskad. Rätt form är «enamorarse» (infinitiv)."
   },
   {
-   "sit": "Du skriver igen för säkerhets skull.",
+   "sit": "Säg på spanska: ”Jag behöver lite ömhet.”",
    "opts": [
-    "Te escribo otra vez por si acaso.",
-    "Te echo de menos otra vez por si acaso no lo sabes de menos.",
-    "Te tiro los tejos por si acaso.",
-    "Te doy celos por si acaso."
+    "Necesito un poco de cariño.",
+    "Necesito un poco de cariños.",
+    "Necesito un poco de cepillo.",
+    "Necesito un poco de polvo."
    ],
    "ratt": 0,
-   "why": "Por si acaso = för säkerhets skull."
+   "why": "el cariño = ömhet; älskling. Rätt form är «cariño» (singular)."
   },
   {
-   "sit": "Hon bor långt bort; ändå är ni lyckliga.",
+   "sit": "Säg på spanska: ”Min kusin är väldigt svartsjuk.”",
    "opts": [
-    "Vive lejos; sin embargo, somos felices.",
-    "Vive lejos; sin embargo, estoy celoso.",
-    "Vive lejos; sin embargo, le tiro los tejos.",
-    "Vive lejos; sin embargo, ligamos."
+    "Mi primo es muy celoso.",
+    "Mi primo es muy celosos.",
+    "Mi primo es muy crudo.",
+    "Mi primo es muy celosas."
    ],
    "ratt": 0,
-   "why": "Sin embargo = ändå."
+   "why": "celoso = svartsjuk. Rätt form är «celoso» (singular)."
   }
  ]
 }

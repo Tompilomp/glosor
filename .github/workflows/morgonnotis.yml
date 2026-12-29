@@ -1,15 +1,16 @@
 name: Morgonnotis
 on:
   schedule:
-    - cron: '0 4 * * *'   # 06:00 Stockholm sommartid
-    - cron: '0 5 * * *'   # 06:00 Stockholm vintertid
+    - cron: '7 3 * * *'   # 05:07 Stockholm sommartid
+    - cron: '7 4 * * *'   # 05:07 Stockholm vintertid
   workflow_dispatch:
 permissions:
   contents: read
+  actions: write   # för steget som håller schemat vid liv
 jobs:
   skicka:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,3 +25,9 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_SUBSCRIPTIONS: ${{ secrets.PUSH_SUBSCRIPTIONS }}
+      # GitHub stänger av scheman i publika repon efter 60 dagar utan aktivitet. Att slå på arbetsflödet igen nollställer det.
+      - if: always()
+        continue-on-error: true
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/morgonnotis.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,962 +1,1235 @@
 {
  "vecka_start": "2027-02-22",
- "tema": "Kroppen, utseende och kläder",
+ "tema": "Känslor och humör",
  "ord": [
   {
    "dag": 1,
-   "es": "ir hecho un pincel",
-   "sv": "vara snyggt klädd, uppklädd",
-   "ton": "Positiv, vardaglig",
-   "reg": "Spanien; ofta lite skämtsamt.",
-   "anv": "Att vara välklädd och prydlig: 'vas hecho un pincel'. Kongruerar: hecho/hecha. Ofta sagt med lite beundran eller skämt.",
-   "uttal": "[ˈetʃo un pinˈθel] · E-tjo un pin-THEL",
-   "bojning": "Ir böjs oregelbundet (voy, vas, fui, iba); hecho kongruerar: hecho, hecha, hechos, hechas.",
-   "ex": "¡Qué guapo! Vas hecho un ___.",
-   "svar": "pincel",
-   "exSv": "Vad snygg! Du är riktigt uppklädd.",
+   "es": "enfadarse",
+   "sv": "bli arg",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Det vanliga ordet för att bli arg i Spanien. Enfadarse con alguien = bli arg på någon.",
+   "uttal": "[enfaˈðaɾse] · en-fa-DAR-se",
+   "bojning": "Presens: me enfado, te enfadas, se enfada, nos enfadamos, os enfadáis, se enfadan. Preteritum: me enfadé, te enfadaste, se enfadó, nos enfadamos, os enfadasteis, se enfadaron. Particip: enfadado. Konjunktiv: que me enfade.",
+   "ex": "No ___ conmigo.",
+   "svar": "te enfades",
+   "exSv": "Bli inte arg på mig.",
+   "x": [
+    "te preocupes",
+    "te desahogues"
+   ],
    "acc": [
-    "pincel",
-    "ir hecho un pincel"
+    "te enfades"
    ],
    "prov": [
     {
-     "sit": "Du komplimangerar honom.",
+     "sit": "Säg på spanska: ”Har du blivit arg?”",
      "opts": [
-      "Vas hecho un pincel.",
-      "Vas hecha un pincel (till honom).",
-      "Eres hecho un pincel."
+      "¿Te has enfadado?",
+      "¿Te has enfadando?",
+      "¿Te has charlado?"
      ],
      "ratt": 0,
-     "why": "Ir hecho, kongruens."
+     "why": "enfadarse = bli arg. Rätt form är «enfadado» (particip)."
     },
     {
-     "sit": "Hon var snyggt klädd.",
+     "sit": "Säg på spanska: ”I går blev vi osams om en småsak.”",
      "opts": [
-      "Iba hecha un pincel.",
-      "Iba hecho un pincel (om henne).",
-      "Iba hecha una pincela."
+      "Ayer nos enfadamos por una tontería.",
+      "Ayer te enfadas por una tontería.",
+      "Ayer nos desahogamos por una tontería."
      ],
      "ratt": 0,
-     "why": "Kongruens: hecha."
+     "why": "enfadarse = bli arg. Rätt form är «nos enfadamos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Ni var uppklädda till julmiddagen.",
+     "sit": "Säg på spanska: ”När jag var liten blev jag ofta arg.”",
      "opts": [
-      "En la cena de empresa íbamos hechos unos pinceles.",
-      "En la cena de empresa íbamos hecho un pincel todos.",
-      "En la cena de empresa fuimos hechos unos pincelas."
+      "De pequeño me enfadaba mucho.",
+      "De pequeño os enfadabais mucho.",
+      "De pequeño me desahogaba mucho."
      ],
      "ratt": 0,
-     "why": "Plural: hechos unos pinceles; cena de empresa (vecka 2)."
+     "why": "enfadarse = bli arg. Rätt form är «me enfadaba» (imperfekt, yo)."
     },
     {
-     "sit": "Du säger att din kompis aldrig är uppklädd.",
+     "sit": "Säg på spanska: ”Min pappa blir arg för allt.”",
      "opts": [
-      "Nunca va hecho un pincel.",
-      "Nunca está hecho una pincel.",
-      "Nunca va hecho un pinceles."
+      "Mi padre se enfada por todo.",
+      "Mi padre me enfado por todo.",
+      "Mi padre se apunta por todo."
      ],
      "ratt": 0,
-     "why": "Fast uttryck i singular."
+     "why": "enfadarse = bli arg. Rätt form är «se enfada» (presens, él/ella)."
     },
     {
-     "sit": "Du var uppklädd men hon dök inte upp.",
+     "sit": "Säg på spanska: ”Det är inte värt att bli arg.”",
      "opts": [
-      "Iba hecho un pincel y me dio plantón.",
-      "Iba hecho un pincel y me dio un plantona.",
-      "Fui hecho un pincel y me dé plantón."
+      "No vale la pena enfadarse.",
+      "No vale la pena me enfado.",
+      "No vale la pena desahogarse."
      ],
      "ratt": 0,
-     "why": "Plantón (vecka 7)."
+     "why": "enfadarse = bli arg. Rätt form är «enfadarse» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "Para la boda iba ___ un pincel.",
-     "svar": "hecho",
-     "exSv": "Han var jättesnyggt uppklädd på bröllopet."
+     "ex": "___ cuando llegas tarde.",
+     "svar": "Me enfado",
+     "exSv": "Jag blir arg när du kommer sent.",
+     "x": [
+      "Me desahogo",
+      "Me preocupo"
+     ]
     },
     {
-     "ex": "¿Adónde vas tan hecho un ___?",
-     "svar": "pincel",
-     "exSv": "Vart ska du så uppklädd?"
+     "ex": "Mi padre ___ por todo.",
+     "svar": "se enfada",
+     "exSv": "Min pappa blir arg för allt.",
+     "x": [
+      "se apunta",
+      "se agobia"
+     ]
     },
     {
-     "ex": "Mi abuelo va siempre hecho un ___, con corbata y todo.",
-     "svar": "pincel",
-     "exSv": "Morfar är alltid snyggt klädd, med slips och allt."
+     "ex": "¿Te has ___?",
+     "svar": "enfadado",
+     "exSv": "Har du blivit arg?",
+     "x": [
+      "charlado",
+      "frito"
+     ]
     },
     {
-     "ex": "Para la entrevista fui ___ un pincel.",
-     "svar": "hecho",
-     "exSv": "Till intervjun var jag snyggt uppklädd."
+     "ex": "Ayer ___ por una tontería.",
+     "svar": "nos enfadamos",
+     "exSv": "I går blev vi osams om en småsak.",
+     "x": [
+      "nos desahogamos",
+      "nos agobiamos"
+     ]
     },
     {
-     "ex": "¡Mira qué guapo! Va hecho un ___.",
-     "svar": "pincel",
-     "exSv": "Titta vad snygg han är! Han är jättefin i kläderna."
+     "ex": "No vale la pena ___.",
+     "svar": "enfadarse",
+     "exSv": "Det är inte värt att bli arg.",
+     "x": [
+      "desahogarse",
+      "enamorarse"
+     ]
     },
     {
-     "ex": "Los niños ___ hechos unos pinceles en la comunión.",
-     "svar": "iban",
-     "exSv": "Barnen var jättefina i kläderna på kommunionen."
+     "ex": "Mis hermanas ___ cada semana.",
+     "svar": "se enfadan",
+     "exSv": "Mina systrar blir osams varje vecka.",
+     "x": [
+      "se desahogan",
+      "se apuntan"
+     ]
     },
     {
-     "ex": "Siempre que sale con su novia ___ hecho un pincel.",
-     "svar": "va",
-     "exSv": "Varje gång han går ut med sin flickvän är han snyggt klädd."
+     "ex": "___ con el casero.",
+     "svar": "Me enfadé",
+     "exSv": "Jag blev arg på hyresvärden.",
+     "x": [
+      "Me apunté",
+      "Me enamoré"
+     ]
     },
     {
-     "ex": "Mi hermana iba hecha un ___ a la boda.",
-     "svar": "pincel",
-     "exSv": "Min syster var jättefin på bröllopet."
+     "ex": "¿Por qué ___ tanto?",
+     "svar": "te enfadas",
+     "exSv": "Varför blir du så arg?",
+     "x": [
+      "te apuntas",
+      "te enamoras"
+     ]
     },
     {
-     "ex": "No hace falta ir hecho un ___, es una cena informal.",
-     "svar": "pincel",
-     "exSv": "Man behöver inte vara uppklädd, det är en informell middag."
+     "ex": "De pequeño ___ mucho.",
+     "svar": "me enfadaba",
+     "exSv": "När jag var liten blev jag ofta arg.",
+     "x": [
+      "me desahogaba",
+      "me agobiaba"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "hacer juego",
-   "sv": "matcha, passa ihop",
-   "ton": "Neutral",
-   "reg": "'Hacer juego con algo' om kläder och färger.",
-   "anv": "När kläder eller saker matchar varandra: 'los zapatos hacen juego con el bolso'. 'A juego' = matchande: 'unos pendientes a juego'.",
-   "uttal": "[aˈθeɾ ˈxweɣo] · a-THER CHUE-go",
-   "bojning": "Hacer är oregelbundet: hago, haces, hace; hizo; hacía; que haga.",
-   "ex": "Esa corbata no ___ juego con la camisa.",
-   "svar": "hace",
-   "exSv": "Den slipsen matchar inte skjortan.",
+   "es": "la vergüenza",
+   "sv": "skam, blygsel",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Me da vergüenza = jag skäms, jag tycker det är pinsamt. ¡Qué vergüenza! = så pinsamt!",
+   "uttal": "[la beɾˈɣwenθa] · la ver-GÜEN-za (z och mjukt c som engelskt th)",
+   "bojning": "Substantiv, femininum: la vergüenza, las vergüenzas.",
+   "ex": "Me da ___ hablar en público.",
+   "svar": "vergüenza",
+   "exSv": "Jag tycker det är pinsamt att prata inför folk.",
+   "x": [
+    "olla",
+    "sartén"
+   ],
    "acc": [
-    "hace",
-    "hacer juego"
+    "vergüenza"
    ],
    "prov": [
     {
-     "sit": "Skorna matchar väskan.",
+     "sit": "Säg på spanska: ”Jag tycker det är pinsamt att prata inför folk.”",
      "opts": [
-      "Los zapatos hacen juego con el bolso.",
-      "Los zapatos hacen juego al bolso.",
-      "Los zapatos hace juego con el bolso."
+      "Me da vergüenza hablar en público.",
+      "Me da vergüenzas hablar en público.",
+      "Me da olla hablar en público."
      ],
      "ratt": 0,
-     "why": "Hacer juego con; plural."
+     "why": "la vergüenza = skam, blygsel. Rätt form är «vergüenza» (singular)."
     },
     {
-     "sit": "Slipsen matchar inte.",
+     "sit": "Säg på spanska: ”Min dotter är blyg för att sjunga.”",
      "opts": [
-      "La corbata no hace juego con la camisa.",
-      "La corbata no hace juegos con la camisa.",
-      "La corbata no juega con la camisa."
+      "A mi hija le da vergüenza cantar.",
+      "A mi hija le da vergüenzas cantar.",
+      "A mi hija le da cita cantar."
      ],
      "ratt": 0,
-     "why": "Fast uttryck i singular."
+     "why": "la vergüenza = skam, blygsel. Rätt form är «vergüenza» (singular)."
     },
     {
-     "sit": "Hon köpte matchande örhängen.",
+     "sit": "Säg på spanska: ”Han blev röd av skam.”",
      "opts": [
-      "Se compró unos pendientes a juego.",
-      "Se compró unos pendientes de juego.",
-      "Se compró unos pendientes en juego."
+      "Se puso rojo de vergüenza.",
+      "Se puso rojo de vergüenzas.",
+      "Se puso rojo de sartén."
      ],
      "ratt": 0,
-     "why": "A juego = matchande."
+     "why": "la vergüenza = skam, blygsel. Rätt form är «vergüenza» (singular)."
     },
     {
-     "sit": "Ni har matchande tröjor.",
+     "sit": "Säg på spanska: ”Det är skamligt hur han behandlar dig.”",
      "opts": [
-      "Llevamos jerséis a juego.",
-      "Llevamos jerseys en juego.",
-      "Llevamos jerséis haciendo juego de."
+      "Es una vergüenza cómo te trata.",
+      "Es una vergüenzas cómo te trata.",
+      "Es una pareja cómo te trata."
      ],
      "ratt": 0,
-     "why": "Plural jerséis; a juego."
+     "why": "la vergüenza = skam, blygsel. Rätt form är «vergüenza» (singular)."
     },
     {
-     "sit": "Du frågar om färgerna passar ihop.",
+     "sit": "Säg på spanska: ”Hon slutade vara blyg med åren.”",
      "opts": [
-      "¿Hacen juego estos colores?",
-      "¿Hacen juegos estos colores?",
-      "¿Hace juego estos colores?"
+      "Perdió la vergüenza con los años.",
+      "Perdió la vergüenzas con los años.",
+      "Perdió la sartén con los años."
      ],
      "ratt": 0,
-     "why": "Plural subjekt."
+     "why": "la vergüenza = skam, blygsel. Rätt form är «vergüenza» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "El bolso ___ juego con los zapatos.",
-     "svar": "hace",
-     "exSv": "Väskan matchar skorna."
+     "ex": "¡Qué ___!",
+     "svar": "vergüenza",
+     "exSv": "Så pinsamt!",
+     "x": [
+      "cita",
+      "pareja"
+     ]
     },
     {
-     "ex": "Busco unos pendientes que hagan ___ con el vestido.",
-     "svar": "juego",
-     "exSv": "Jag letar efter örhängen som passar till klänningen."
+     "ex": "Se puso rojo de ___.",
+     "svar": "vergüenza",
+     "exSv": "Han blev röd av skam.",
+     "x": [
+      "sartén",
+      "ganga"
+     ]
     },
     {
-     "ex": "Los cojines ___ juego con las cortinas.",
-     "svar": "hacen",
-     "exSv": "Kuddarna matchar gardinerna."
+     "ex": "¿Te da ___ bailar?",
+     "svar": "vergüenza",
+     "exSv": "Tycker du det är pinsamt att dansa?",
+     "x": [
+      "cita",
+      "ganga"
+     ]
     },
     {
-     "ex": "Me compré un bolso que hace ___ con mis botas.",
-     "svar": "juego",
-     "exSv": "Jag köpte en väska som matchar mina stövlar."
+     "ex": "Pasé mucha ___ en la cena.",
+     "svar": "vergüenza",
+     "exSv": "Jag skämdes jättemycket på middagen.",
+     "x": [
+      "pena",
+      "sartén"
+     ]
     },
     {
-     "ex": "Esos calcetines no hacen ___ con nada.",
-     "svar": "juego",
-     "exSv": "De där strumporna passar inte till någonting."
+     "ex": "No tienes ___.",
+     "svar": "vergüenza",
+     "exSv": "Du har ingen skam i kroppen.",
+     "x": [
+      "pareja",
+      "olla"
+     ]
     },
     {
-     "ex": "Busco una camisa que ___ juego con este traje.",
-     "svar": "haga",
-     "exSv": "Jag letar efter en skjorta som passar till den här kostymen."
+     "ex": "A mi hija le da ___ cantar.",
+     "svar": "vergüenza",
+     "exSv": "Min dotter är blyg för att sjunga.",
+     "x": [
+      "cita",
+      "pena"
+     ]
     },
     {
-     "ex": "El sofá ___ juego con la alfombra.",
-     "svar": "hace",
-     "exSv": "Soffan matchar mattan."
+     "ex": "Es una ___ cómo te trata.",
+     "svar": "vergüenza",
+     "exSv": "Det är skamligt hur han behandlar dig.",
+     "x": [
+      "pareja",
+      "cita"
+     ]
     },
     {
-     "ex": "Las servilletas hacen ___ con el mantel.",
-     "svar": "juego",
-     "exSv": "Servetterna matchar duken."
+     "ex": "Antes me daba ___ hablar español.",
+     "svar": "vergüenza",
+     "exSv": "Förr tyckte jag det var pinsamt att prata spanska.",
+     "x": [
+      "olla",
+      "pena"
+     ]
     },
     {
-     "ex": "No me gusta que todo ___ juego, es aburrido.",
-     "svar": "haga",
-     "exSv": "Jag gillar inte när allt matchar, det är tråkigt."
+     "ex": "Perdió la ___ con los años.",
+     "svar": "vergüenza",
+     "exSv": "Hon slutade vara blyg med åren.",
+     "x": [
+      "sartén",
+      "pena"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "quedarle bien a alguien",
-   "sv": "klä någon, sitta bra",
-   "ton": "Positiv",
-   "reg": "Konstrueras som gustar: 'te queda bien'.",
-   "anv": "Om kläder som klär eller passar någon: 'ese vestido te queda genial'. Konstrueras som gustar. Motsats: 'me queda mal/grande/pequeño'.",
-   "uttal": "[keˈðaɾle ˈβjen] · ke-DAR-le BJEN",
-   "bojning": "Me queda, te queda, le queda; plural: te quedan bien los vaqueros; me quedó; me quedaba.",
-   "ex": "Ese vestido te ___ genial.",
-   "svar": "queda",
-   "exSv": "Den klänningen klär dig jättebra.",
+   "es": "preocuparse",
+   "sv": "oroa sig",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Preocuparse por algo = oroa sig för något. No te preocupes = oroa dig inte, ingen fara.",
+   "uttal": "[pɾeokuˈpaɾse] · pre-o-cu-PAR-se",
+   "bojning": "Presens: me preocupo, te preocupas, se preocupa, nos preocupamos, os preocupáis, se preocupan. Preteritum: me preocupé, te preocupaste, se preocupó, nos preocupamos, os preocupasteis, se preocuparon. Particip: preocupado. Konjunktiv: que me preocupe.",
+   "ex": "No ___, no pasa nada.",
+   "svar": "te preocupes",
+   "exSv": "Oroa dig inte, det är ingen fara.",
+   "x": [
+    "te apuntes",
+    "te desahogues"
+   ],
    "acc": [
-    "queda",
-    "quedarle bien a alguien"
+    "te preocupes"
    ],
    "prov": [
     {
-     "sit": "Klänningen klär henne.",
+     "sit": "Säg på spanska: ”Det tjänar ingenting till att oroa sig.”",
      "opts": [
-      "Ese vestido te queda genial.",
-      "Ese vestido quedas genial.",
-      "Ese vestido te quedas genial."
+      "No sirve de nada preocuparse.",
+      "No sirve de nada se preocupa.",
+      "No sirve de nada enfadarse."
      ],
      "ratt": 0,
-     "why": "Te queda, som gustar."
+     "why": "preocuparse = oroa sig. Rätt form är «preocuparse» (infinitiv)."
     },
     {
-     "sit": "Byxorna är för stora.",
+     "sit": "Säg på spanska: ”Mina föräldrar oroar sig för mig.”",
      "opts": [
-      "Los pantalones me quedan grandes.",
-      "Los pantalones me queda grandes.",
-      "Los pantalones me quedan grande."
+      "Mis padres se preocupan por mí.",
+      "Mis padres te preocupas por mí.",
+      "Mis padres se desahogan por mí."
      ],
      "ratt": 0,
-     "why": "Plural verb och adjektiv."
+     "why": "preocuparse = oroa sig. Rätt form är «se preocupan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Skjortan satt bra i går.",
+     "sit": "Säg på spanska: ”Varför oroar du dig så mycket?”",
      "opts": [
-      "La camisa me quedaba bien.",
-      "La camisa me quedé bien.",
-      "La camisa quedaba me bien."
+      "¿Por qué te preocupas tanto?",
+      "¿Por qué nos preocupamos tanto?",
+      "¿Por qué te enamoras tanto?"
      ],
      "ratt": 0,
-     "why": "Pronomen före verbet."
+     "why": "preocuparse = oroa sig. Rätt form är «te preocupas» (presens, tú)."
     },
     {
-     "sit": "Du frågar om tröjan klär dig.",
+     "sit": "Säg på spanska: ”Förr oroade jag mig för pengar.”",
      "opts": [
-      "¿Me queda bien este jersey?",
-      "¿Me quedo bien este jersey?",
-      "¿Me queda bueno este jersey?"
+      "Antes me preocupaba por el dinero.",
+      "Antes te preocupabas por el dinero.",
+      "Antes me enfadaba por el dinero."
      ],
      "ratt": 0,
-     "why": "Bien, adverb."
+     "why": "preocuparse = oroa sig. Rätt form är «me preocupaba» (imperfekt, yo)."
     },
     {
-     "sit": "Förresten klär det dig.",
+     "sit": "Säg på spanska: ”I går blev jag orolig när jag hörde ambulansen.”",
      "opts": [
-      "Por cierto, te queda muy bien.",
-      "Por cierto, te queda muy bueno.",
-      "Por cierto, te quedas muy bien."
+      "Ayer me preocupé al oír la ambulancia.",
+      "Ayer os preocupasteis al oír la ambulancia.",
+      "Ayer me enfadé al oír la ambulancia."
      ],
      "ratt": 0,
-     "why": "Por cierto = förresten."
+     "why": "preocuparse = oroa sig. Rätt form är «me preocupé» (preteritum, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Esos vaqueros te ___ muy bien.",
-     "svar": "quedan",
-     "exSv": "De där jeansen sitter jättebra på dig."
+     "ex": "Mi madre ___ por todo.",
+     "svar": "se preocupa",
+     "exSv": "Min mamma oroar sig för allt.",
+     "x": [
+      "se apunta",
+      "se enfada"
+     ]
     },
     {
-     "ex": "El rojo no me ___ nada bien.",
-     "svar": "queda",
-     "exSv": "Rött klär mig inte alls."
+     "ex": "___ cuando no contestas.",
+     "svar": "Me preocupo",
+     "exSv": "Jag blir orolig när du inte svarar.",
+     "x": [
+      "Me enfado",
+      "Me enamoro"
+     ]
     },
     {
-     "ex": "Ese corte de pelo te ___ muy bien.",
-     "svar": "queda",
-     "exSv": "Den frisyren klär dig jättebra."
+     "ex": "No sirve de nada ___.",
+     "svar": "preocuparse",
+     "exSv": "Det tjänar ingenting till att oroa sig.",
+     "x": [
+      "enfadarse",
+      "enamorarse"
+     ]
     },
     {
-     "ex": "Las gafas nuevas le quedan ___.",
-     "svar": "bien",
-     "exSv": "De nya glasögonen klär honom."
+     "ex": "¿Por qué ___ tanto?",
+     "svar": "te preocupas",
+     "exSv": "Varför oroar du dig så mycket?",
+     "x": [
+      "te enamoras",
+      "te desahogas"
+     ]
     },
     {
-     "ex": "¿Me ___ bien este abrigo o es muy grande?",
-     "svar": "queda",
-     "exSv": "Sitter den här kappan bra på mig eller är den för stor?"
+     "ex": "Ayer ___ al oír la ambulancia.",
+     "svar": "me preocupé",
+     "exSv": "I går blev jag orolig när jag hörde ambulansen.",
+     "x": [
+      "me enfadé",
+      "me desahogué"
+     ]
     },
     {
-     "ex": "Los pantalones cortos no me ___ bien.",
-     "svar": "quedan",
-     "exSv": "Shorts klär inte mig."
+     "ex": "Mis padres ___ por mí.",
+     "svar": "se preocupan",
+     "exSv": "Mina föräldrar oroar sig för mig.",
+     "x": [
+      "se desahogan",
+      "se enfadan"
+     ]
     },
     {
-     "ex": "A tu madre le ___ genial el azul.",
-     "svar": "queda",
-     "exSv": "Blått klär din mamma jättebra."
+     "ex": "Nos hemos ___ para nada.",
+     "svar": "preocupado",
+     "exSv": "Vi har oroat oss i onödan.",
+     "x": [
+      "cotilleado",
+      "enamorado"
+     ]
     },
     {
-     "ex": "Ese vestido te ___ como un guante.",
-     "svar": "queda",
-     "exSv": "Den klänningen sitter som en smäck på dig."
+     "ex": "Antes ___ por el dinero.",
+     "svar": "me preocupaba",
+     "exSv": "Förr oroade jag mig för pengar.",
+     "x": [
+      "me enfadaba",
+      "me desahogaba"
+     ]
     },
     {
-     "ex": "El traje del año pasado ya no me queda ___.",
-     "svar": "bien",
-     "exSv": "Fjolårets kostym sitter inte längre bra på mig."
+     "ex": "Tienes que ___ más por ti.",
+     "svar": "preocuparte",
+     "exSv": "Du måste bry dig mer om dig själv.",
+     "x": [
+      "enamorarte",
+      "enfadarte"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "las ojeras",
-   "sv": "mörka ringar under ögonen",
-   "ton": "Negativ",
-   "reg": "Alltid i plural i vardag: 'tener ojeras'.",
-   "anv": "Mörka ringar under ögonen av trötthet: 'tengo unas ojeras horribles'. 'Ojeroso' = med ringar under ögonen.",
-   "uttal": "[oˈxeɾas] · o-CHE-ras",
-   "bojning": "Substantiv, femininum plural: las ojeras. Adjektiv: ojeroso/ojerosa.",
-   "ex": "Después del madrugón tengo unas ___ enormes.",
-   "svar": "ojeras",
-   "exSv": "Efter den tidiga morgonen har jag enorma ringar under ögonen.",
+   "es": "orgulloso",
+   "sv": "stolt",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Estar orgulloso de alguien = vara stolt över någon. Ser orgulloso kan också betyda högmodig.",
+   "uttal": "[oɾɣuˈʎoso] · or-gu-LLO-so (ll som svenskt j)",
+   "bojning": "Adjektiv: orgulloso, orgullosa, orgullosos, orgullosas.",
+   "ex": "Mi padre está ___ de mí.",
+   "svar": "orgulloso",
+   "exSv": "Pappa är stolt över mig.",
+   "x": [
+    "celoso",
+    "puntual"
+   ],
    "acc": [
-    "ojeras",
-    "las ojeras"
+    "orgulloso"
    ],
    "prov": [
     {
-     "sit": "Du har mörka ringar.",
+     "sit": "Säg på spanska: ”Lärarna är stolta över klassen.”",
      "opts": [
-      "Tengo unas ojeras horribles.",
-      "Tengo unos ojeros horribles.",
-      "Estoy unas ojeras horribles."
+      "Las profesoras están orgullosas de la clase.",
+      "Las profesoras están orgullosa de la clase.",
+      "Las profesoras están calladas de la clase."
      ],
      "ratt": 0,
-     "why": "Las ojeras, femininum."
+     "why": "orgulloso = stolt. Rätt form är «orgullosas» (plural)."
     },
     {
-     "sit": "Hon ser trött ut.",
+     "sit": "Säg på spanska: ”Föräldrarna tittade stolt på.”",
      "opts": [
-      "Está ojerosa.",
-      "Está ojeroso (om henne).",
-      "Es ojerosa hoy."
+      "Los padres miraban orgullosos.",
+      "Los padres miraban orgulloso.",
+      "Los padres miraban agotados."
      ],
      "ratt": 0,
-     "why": "Kongruens; tillfälligt."
+     "why": "orgulloso = stolt. Rätt form är «orgullosos» (plural)."
     },
     {
-     "sit": "Efter festen hade du ringar.",
+     "sit": "Säg på spanska: ”Hon är stolt över sitt arbete.”",
      "opts": [
-      "Después de salir de marcha tenía ojeras.",
-      "Después de salir a marcha tenía ojeras.",
-      "Después de salir de marcha tenía ojeros."
+      "Ella está orgullosa de su trabajo.",
+      "Ella está orgullosas de su trabajo.",
+      "Ella está celosa de su trabajo."
      ],
      "ratt": 0,
-     "why": "Salir de marcha (vecka 7)."
+     "why": "orgulloso = stolt. Rätt form är «orgullosa» (singular)."
     },
     {
-     "sit": "Du döljer dem med concealer.",
+     "sit": "Säg på spanska: ”Marta verkar inte stolt över resultatet.”",
      "opts": [
-      "Me tapo las ojeras con corrector.",
-      "Me tapo los ojeras con corrector.",
-      "Tapo me las ojeras con corrector."
+      "Marta no parece orgullosa del resultado.",
+      "Marta no parece orgullosas del resultado.",
+      "Marta no parece cruda del resultado."
      ],
      "ratt": 0,
-     "why": "Las ojeras."
+     "why": "orgulloso = stolt. Rätt form är «orgullosa» (singular)."
     },
     {
-     "sit": "Ringarna beror på för lite sömn.",
+     "sit": "Säg på spanska: ”Pojken visade stolt sin teckning.”",
      "opts": [
-      "Las ojeras son por dormir poco.",
-      "Las ojeras son para dormir poco.",
-      "Las ojeras es por dormir poco."
+      "El niño enseñó orgulloso su dibujo.",
+      "El niño enseñó orgullosas su dibujo.",
+      "El niño enseñó agotado su dibujo."
      ],
      "ratt": 0,
-     "why": "Por = på grund av."
+     "why": "orgulloso = stolt. Rätt form är «orgulloso» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Con estas ___ parece que no he dormido en un mes.",
-     "svar": "ojeras",
-     "exSv": "Med de här ringarna under ögonen ser det ut som om jag inte sovit på en månad."
+     "ex": "Tu madre está muy ___ de ti.",
+     "svar": "orgullosa",
+     "exSv": "Din mamma är väldigt stolt över dig.",
+     "x": [
+      "celosa",
+      "callada"
+     ]
     },
     {
-     "ex": "Este corrector tapa bien las ___.",
-     "svar": "ojeras",
-     "exSv": "Det här concealern döljer ringarna under ögonen bra."
+     "ex": "Mis abuelos están ___ de su pueblo.",
+     "svar": "orgullosos",
+     "exSv": "Mina morföräldrar är stolta över sin by.",
+     "x": [
+      "crudos",
+      "puntuales"
+     ]
     },
     {
-     "ex": "Desde que nació el bebé tengo ___.",
-     "svar": "ojeras",
-     "exSv": "Sedan bebisen föddes har jag ringar under ögonen."
+     "ex": "Ella está ___ de su trabajo.",
+     "svar": "orgullosa",
+     "exSv": "Hon är stolt över sitt arbete.",
+     "x": [
+      "celosa",
+      "puntual"
+     ]
     },
     {
-     "ex": "Duerme más, que tienes unas ___ tremendas.",
-     "svar": "ojeras",
-     "exSv": "Sov mer, du har jättemörka ringar under ögonen."
+     "ex": "El niño enseñó ___ su dibujo.",
+     "svar": "orgulloso",
+     "exSv": "Pojken visade stolt sin teckning.",
+     "x": [
+      "agotado",
+      "callado"
+     ]
     },
     {
-     "ex": "Las ___ me salen cuando estoy estresado.",
-     "svar": "ojeras",
-     "exSv": "Jag får ringar under ögonen när jag är stressad."
+     "ex": "Las profesoras están ___ de la clase.",
+     "svar": "orgullosas",
+     "exSv": "Lärarna är stolta över klassen.",
+     "x": [
+      "calladas",
+      "agotadas"
+     ]
     },
     {
-     "ex": "Con el maquillaje no se te notan las ___.",
-     "svar": "ojeras",
-     "exSv": "Med sminket syns inte dina ringar under ögonen."
+     "ex": "Pablo es demasiado ___ para pedir perdón.",
+     "svar": "orgulloso",
+     "exSv": "Pablo är för stolt för att be om ursäkt.",
+     "x": [
+      "crudo",
+      "callado"
+     ]
     },
     {
-     "ex": "Después del vuelo nocturno tenía ___ hasta el suelo.",
-     "svar": "ojeras",
-     "exSv": "Efter nattflyget hade jag enorma ringar under ögonen."
+     "ex": "Los padres miraban ___.",
+     "svar": "orgullosos",
+     "exSv": "Föräldrarna tittade stolt på.",
+     "x": [
+      "agotados",
+      "crudos"
+     ]
     },
     {
-     "ex": "Las ___ son hereditarias en mi familia.",
-     "svar": "ojeras",
-     "exSv": "Ringar under ögonen är ärftligt i min familj."
+     "ex": "Marta no parece ___ del resultado.",
+     "svar": "orgullosa",
+     "exSv": "Marta verkar inte stolt över resultatet.",
+     "x": [
+      "cruda",
+      "callada"
+     ]
     },
     {
-     "ex": "¿Por qué tienes esas ___? ¿No has dormido?",
-     "svar": "ojeras",
-     "exSv": "Varför har du sådana ringar under ögonen? Har du inte sovit?"
+     "ex": "El cocinero está ___ de su tortilla.",
+     "svar": "orgulloso",
+     "exSv": "Kocken är stolt över sin tortilla.",
+     "x": [
+      "puntual",
+      "agotado"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "estar cachas",
-   "sv": "vara vältränad, muskulös",
-   "ton": "Positiv, vardaglig",
-   "reg": "Spanien, slang; oböjligt.",
-   "anv": "Vardagligt för att vara muskulös: 'está cachas'. Oböjligt. 'Ponerse cachas' = bli vältränad.",
-   "uttal": "[ˈkatʃas] · KA-tjas",
-   "bojning": "Oböjligt adjektiv: él/ella está cachas, están cachas.",
-   "ex": "Desde que va al gimnasio está ___.",
-   "svar": "cachas",
-   "exSv": "Sedan han började på gymmet är han vältränad.",
+   "es": "agobiarse",
+   "sv": "bli stressad",
+   "ton": "Negativ, vardaglig",
+   "reg": "",
+   "anv": "Mycket vanligt i Spanien om att känna press. ¡Qué agobio! = så stressigt!",
+   "uttal": "[aɣoˈβjaɾse] · a-go-BIAR-se",
+   "bojning": "Presens: me agobio, te agobias, se agobia, nos agobiamos, os agobiáis, se agobian. Preteritum: me agobié, te agobiaste, se agobió, nos agobiamos, os agobiasteis, se agobiaron. Particip: agobiado. Konjunktiv: que me agobie.",
+   "ex": "No ___, hay tiempo.",
+   "svar": "te agobies",
+   "exSv": "Stressa inte upp dig, det finns tid.",
+   "x": [
+    "te apuntes",
+    "te desahogues"
+   ],
    "acc": [
-    "cachas",
-    "estar cachas"
+    "te agobies"
    ],
    "prov": [
     {
-     "sit": "Han är muskulös.",
+     "sit": "Säg på spanska: ”Jag försöker att inte stressa upp mig.”",
      "opts": [
-      "Está muy cachas.",
-      "Está muy cacho.",
-      "Es muy cachas hoy."
+      "Intento no agobiarme.",
+      "Intento no me agobio.",
+      "Intento no apuntarme."
      ],
      "ratt": 0,
-     "why": "Oböjligt, estar."
+     "why": "agobiarse = bli stressad. Rätt form är «agobiarme» (infinitiv)."
     },
     {
-     "sit": "Hon är också vältränad.",
+     "sit": "Säg på spanska: ”Min syster får panik i tunnelbanan.”",
      "opts": [
-      "Ella también está cachas.",
-      "Ella también está cachasa.",
-      "Ella también es cachas siempre."
+      "Mi hermana se agobia en el metro.",
+      "Mi hermana se agobian en el metro.",
+      "Mi hermana se enfada en el metro."
      ],
      "ratt": 0,
-     "why": "Oböjligt."
+     "why": "agobiarse = bli stressad. Rätt form är «se agobia» (presens, él/ella)."
     },
     {
-     "sit": "Ditt nyårslöfte är att bli vältränad.",
+     "sit": "Säg på spanska: ”Jag har blivit stressad av proven.”",
      "opts": [
-      "Mi propósito es ponerme cachas.",
-      "Mi propósito es ponerme cacha.",
-      "Mi propósito es ponerme a cachas."
+      "Me he agobiado con los exámenes.",
+      "Me he agobiando con los exámenes.",
+      "Me he abrazado con los exámenes."
      ],
      "ratt": 0,
-     "why": "Propósito (vecka 3); ponerse cachas."
+     "why": "agobiarse = bli stressad. Rätt form är «agobiado» (particip)."
     },
     {
-     "sit": "Han tror han är snygg och vältränad.",
+     "sit": "Säg på spanska: ”Eleverna blir stressade i juni.”",
      "opts": [
-      "Se cree que está cachas.",
-      "Se cree que es cachas.",
-      "Cree se que está cachas."
+      "Los alumnos se agobian en junio.",
+      "Los alumnos os agobiáis en junio.",
+      "Los alumnos se enfadan en junio."
      ],
      "ratt": 0,
-     "why": "Creerse."
+     "why": "agobiarse = bli stressad. Rätt form är «se agobian» (presens, ellos/ellas)."
     },
     {
-     "sit": "Formellt: muskulös.",
+     "sit": "Säg på spanska: ”Varför stressar du upp dig över det?”",
      "opts": [
-      "Es una persona muy musculosa.",
-      "Es una persona muy cachas, estimado.",
-      "Es una persona muy musculoso."
+      "¿Por qué te agobias por eso?",
+      "¿Por qué se agobia por eso?",
+      "¿Por qué te apuntas por eso?"
      ],
      "ratt": 0,
-     "why": "Formellt: musculoso/a."
+     "why": "agobiarse = bli stressad. Rätt form är «te agobias» (presens, tú)."
     }
    ],
    "exempel": [
     {
-     "ex": "Tu primo está muy ___, ¿hace pesas?",
-     "svar": "cachas",
-     "exSv": "Din kusin är så vältränad, lyfter han vikter?"
+     "ex": "___ con tanto trabajo.",
+     "svar": "Me agobio",
+     "exSv": "Jag blir stressad av så mycket jobb.",
+     "x": [
+      "Me enamoro",
+      "Me apunto"
+     ]
     },
     {
-     "ex": "Quiero ponerme ___ para el verano.",
-     "svar": "cachas",
-     "exSv": "Jag vill bli muskulös till sommaren."
+     "ex": "Mi hermana ___ en el metro.",
+     "svar": "se agobia",
+     "exSv": "Min syster får panik i tunnelbanan.",
+     "x": [
+      "se enfada",
+      "se enamora"
+     ]
     },
     {
-     "ex": "El monitor del gimnasio está muy ___.",
-     "svar": "cachas",
-     "exSv": "Gyminstruktören är väldigt muskulös."
+     "ex": "Me he ___ con los exámenes.",
+     "svar": "agobiado",
+     "exSv": "Jag har blivit stressad av proven.",
+     "x": [
+      "abrazado",
+      "cotilleado"
+     ]
     },
     {
-     "ex": "Quiero ___ cachas como tú.",
-     "svar": "estar",
-     "exSv": "Jag vill vara lika vältränad som du."
+     "ex": "¿Por qué ___ por eso?",
+     "svar": "te agobias",
+     "exSv": "Varför stressar du upp dig över det?",
+     "x": [
+      "te apuntas",
+      "te enfadas"
+     ]
     },
     {
-     "ex": "Mi novio se ha puesto ___ este año.",
-     "svar": "cachas",
-     "exSv": "Min pojkvän har blivit muskulös i år."
+     "ex": "Ayer ___ en el centro comercial.",
+     "svar": "me agobié",
+     "exSv": "I går blev jag stressad i köpcentret.",
+     "x": [
+      "me apunté",
+      "me enfadé"
+     ]
     },
     {
-     "ex": "No hace falta estar ___ para ser feliz.",
-     "svar": "cachas",
-     "exSv": "Man behöver inte vara biffig för att vara lycklig."
+     "ex": "Los alumnos ___ en junio.",
+     "svar": "se agobian",
+     "exSv": "Eleverna blir stressade i juni.",
+     "x": [
+      "se enfadan",
+      "se enamoran"
+     ]
     },
     {
-     "ex": "Ese actor está ___ para la película.",
-     "svar": "cachas",
-     "exSv": "Den skådespelaren är biffig inför filmen."
+     "ex": "Es fácil ___ antes de una mudanza.",
+     "svar": "agobiarse",
+     "exSv": "Det är lätt att bli stressad före en flytt.",
+     "x": [
+      "enfadarse",
+      "enamorarse"
+     ]
     },
     {
-     "ex": "Mi hermana hace crossfit y ___ cachas.",
-     "svar": "está",
-     "exSv": "Min syster kör crossfit och är vältränad."
+     "ex": "Antes ___ mucho más.",
+     "svar": "me agobiaba",
+     "exSv": "Förr blev jag mycket mer stressad.",
+     "x": [
+      "me desahogaba",
+      "me enfadaba"
+     ]
     },
     {
-     "ex": "De joven ___ cachas, ahora tengo barriga.",
-     "svar": "estaba",
-     "exSv": "När jag var ung var jag vältränad, nu har jag mage."
+     "ex": "Intento no ___.",
+     "svar": "agobiarme",
+     "exSv": "Jag försöker att inte stressa upp mig.",
+     "x": [
+      "apuntarme",
+      "desahogarme"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "el probador",
-   "sv": "provhytt",
-   "ton": "Neutral",
-   "reg": "I butiker.",
-   "anv": "Provrummet i klädbutiker: '¿dónde están los probadores?'. Verbet probarse = prova (kläder).",
-   "uttal": "[pɾoβaˈðoɾ] · pro-ba-DOR",
-   "bojning": "Substantiv, maskulinum: el probador, los probadores. Probarse: me pruebo, me probé.",
-   "ex": "Hay una cola enorme en el ___.",
-   "svar": "probador",
-   "exSv": "Det är jättekö till provhytten.",
+   "es": "la pena",
+   "sv": "sorg; synd",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "¡Qué pena! = vad synd! Me da pena = jag tycker synd om, det gör mig ledsen. Vale la pena = det är värt det.",
+   "uttal": "[la ˈpena] · la PE-na",
+   "bojning": "Substantiv, femininum: la pena, las penas.",
+   "ex": "¡Qué ___ que no vengas!",
+   "svar": "pena",
+   "exSv": "Vad synd att du inte kommer!",
+   "x": [
+    "olla",
+    "pareja"
+   ],
    "acc": [
-    "probador",
-    "el probador"
+    "pena"
    ],
    "prov": [
     {
-     "sit": "Du frågar var provhytterna är.",
+     "sit": "Säg på spanska: ”Han drack för att glömma sorgerna.”",
      "opts": [
-      "¿Dónde están los probadores?",
-      "¿Dónde son los probadores?",
-      "¿Dónde están las probadoras?"
+      "Bebía para olvidar las penas.",
+      "Bebía para olvidar las pena.",
+      "Bebía para olvidar las parejas."
      ],
      "ratt": 0,
-     "why": "Läge: estar."
+     "why": "la pena = sorg; synd. Rätt form är «penas» (plural)."
     },
     {
-     "sit": "Du ska prova byxorna.",
+     "sit": "Säg på spanska: ”Det känns sorgligt att lämna Madrid.”",
      "opts": [
-      "Voy a probarme estos pantalones.",
-      "Voy a probar me estos pantalones.",
-      "Voy a probarme estas pantalones."
+      "Me da pena irme de Madrid.",
+      "Me da penas irme de Madrid.",
+      "Me da sartén irme de Madrid."
      ],
      "ratt": 0,
-     "why": "Probarse; los pantalones."
+     "why": "la pena = sorg; synd. Rätt form är «pena» (singular)."
     },
     {
-     "sit": "Du provade tre klänningar.",
+     "sit": "Säg på spanska: ”Han grät av sorg.”",
      "opts": [
-      "Me probé tres vestidos.",
-      "Me prové tres vestidos.",
-      "Me pruebé tres vestidos."
+      "Lloró de pena.",
+      "Lloró de penas.",
+      "Lloró de vergüenza."
      ],
      "ratt": 0,
-     "why": "Preteritum: probé."
+     "why": "la pena = sorg; synd. Rätt form är «pena» (singular)."
     },
     {
-     "sit": "I provhytten insåg du att den var för liten.",
+     "sit": "Säg på spanska: ”Jag tycker synd om den hunden.”",
      "opts": [
-      "En el probador vi que me quedaba pequeña.",
-      "En el probador vi que me quedaba pequeño la camiseta.",
-      "En el probador vi que me quedé pequeña."
+      "Me da pena ese perro.",
+      "Me da penas ese perro.",
+      "Me da ganga ese perro."
      ],
      "ratt": 0,
-     "why": "Quedarle (samma vecka)."
+     "why": "la pena = sorg; synd. Rätt form är «pena» (singular)."
     },
     {
-     "sit": "Det var kö till provhytten på reorna.",
+     "sit": "Säg på spanska: ”Sorgen syns i hennes ansikte.”",
      "opts": [
-      "En rebajas había cola en el probador.",
-      "En rebajas habían cola en el probador.",
-      "En rebajas había cola a la probadora."
+      "Se le nota la pena en la cara.",
+      "Se le nota la penas en la cara.",
+      "Se le nota la vergüenza en la cara."
      ],
      "ratt": 0,
-     "why": "Opersonligt había."
+     "why": "la pena = sorg; synd. Rätt form är «pena» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Dónde están los ___?",
-     "svar": "probadores",
-     "exSv": "Var är provhytterna?"
+     "ex": "Me da ___ ese perro.",
+     "svar": "pena",
+     "exSv": "Jag tycker synd om den hunden.",
+     "x": [
+      "ganga",
+      "sartén"
+     ]
     },
     {
-     "ex": "Solo puedes llevar seis prendas al ___.",
-     "svar": "probador",
-     "exSv": "Man får bara ta med sex plagg in i provhytten."
+     "ex": "Vale la ___ visitarlo.",
+     "svar": "pena",
+     "exSv": "Det är värt att besöka.",
+     "x": [
+      "olla",
+      "vergüenza"
+     ]
     },
     {
-     "ex": "Me lo voy a probar en el ___.",
-     "svar": "probador",
-     "exSv": "Jag ska prova det i provhytten."
+     "ex": "Es una ___ perder el tren.",
+     "svar": "pena",
+     "exSv": "Det är synd att missa tåget.",
+     "x": [
+      "vergüenza",
+      "sartén"
+     ]
     },
     {
-     "ex": "Los ___ estaban cerrados por inventario.",
-     "svar": "probadores",
-     "exSv": "Provhytterna var stängda för inventering."
+     "ex": "Me da ___ irme de Madrid.",
+     "svar": "pena",
+     "exSv": "Det känns sorgligt att lämna Madrid.",
+     "x": [
+      "sartén",
+      "pareja"
+     ]
     },
     {
-     "ex": "En el ___ me di cuenta de que era pequeño.",
-     "svar": "probador",
-     "exSv": "I provhytten märkte jag att den var för liten."
+     "ex": "Se le nota la ___ en la cara.",
+     "svar": "pena",
+     "exSv": "Sorgen syns i hennes ansikte.",
+     "x": [
+      "vergüenza",
+      "cita"
+     ]
     },
     {
-     "ex": "El espejo del ___ engaña mucho.",
-     "svar": "probador",
-     "exSv": "Spegeln i provhytten lurar en rejält."
+     "ex": "No vale la ___ enfadarse.",
+     "svar": "pena",
+     "exSv": "Det är inte värt att bli arg.",
+     "x": [
+      "pareja",
+      "olla"
+     ]
     },
     {
-     "ex": "Mi novia tardó media hora en el ___.",
-     "svar": "probador",
-     "exSv": "Min flickvän tog en halvtimme i provhytten."
+     "ex": "Lloró de ___.",
+     "svar": "pena",
+     "exSv": "Han grät av sorg.",
+     "x": [
+      "vergüenza",
+      "olla"
+     ]
     },
     {
-     "ex": "¿Hay ___ libres?",
-     "svar": "probadores",
-     "exSv": "Finns det lediga provhytter?"
+     "ex": "Bebía para olvidar las ___.",
+     "svar": "penas",
+     "exSv": "Han drack för att glömma sorgerna.",
+     "x": [
+      "parejas",
+      "ollas"
+     ]
     },
     {
-     "ex": "Me dejé la chaqueta en el ___.",
-     "svar": "probador",
-     "exSv": "Jag glömde jackan i provhytten."
+     "ex": "A mi madre le dio ___ vender la casa.",
+     "svar": "pena",
+     "exSv": "Mamma tyckte det var sorgligt att sälja huset.",
+     "x": [
+      "vergüenza",
+      "sartén"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "las rebajas",
-   "sv": "rean",
-   "ton": "Positiv",
-   "reg": "Stora reor i Spanien från 7 januari och 1 juli.",
-   "anv": "Reaperioden, i Spanien framför allt efter trettondagen och i juli: 'ir de rebajas'. 'Estar rebajado' = vara nedsatt.",
-   "uttal": "[reˈβaxas] · re-BA-chas",
-   "bojning": "Substantiv, femininum plural: las rebajas. Particip: rebajado/rebajada.",
-   "ex": "Me compré el abrigo en ___.",
-   "svar": "rebajas",
-   "exSv": "Jag köpte rocken på rean.",
+   "es": "desahogarse",
+   "sv": "lätta sitt hjärta",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att prata av sig, gråta ut eller få ur sig något. Desahogarse con alguien = lätta sitt hjärta för någon.",
+   "uttal": "[desaoˈɣaɾse] · de-sa-ho-GAR-se (h är stumt)",
+   "bojning": "Presens: me desahogo, te desahogas, se desahoga, nos desahogamos, os desahogáis, se desahogan. Preteritum: me desahogué, te desahogaste, se desahogó, nos desahogamos, os desahogasteis, se desahogaron. Particip: desahogado. Konjunktiv: que me desahogue.",
+   "ex": "Necesito ___ con alguien.",
+   "svar": "desahogarme",
+   "exSv": "Jag behöver prata av mig med någon.",
+   "x": [
+    "apuntarme",
+    "enfadarme"
+   ],
    "acc": [
-    "rebajas",
-    "las rebajas"
+    "desahogarme"
    ],
    "prov": [
     {
-     "sit": "Ni går på rean.",
+     "sit": "Säg på spanska: ”Ana lättar sitt hjärta för sin mamma.”",
      "opts": [
-      "Vamos de rebajas.",
-      "Vamos a rebajas de.",
-      "Vamos de rebaja."
+      "Ana se desahoga con su madre.",
+      "Ana nos desahogamos con su madre.",
+      "Ana se enamora con su madre."
      ],
      "ratt": 0,
-     "why": "Ir de rebajas."
+     "why": "desahogarse = lätta sitt hjärta. Rätt form är «se desahoga» (presens, él/ella)."
     },
     {
-     "sit": "Rocken var nedsatt.",
+     "sit": "Säg på spanska: ”Jag behöver prata av mig med någon.”",
      "opts": [
-      "El abrigo estaba rebajado.",
-      "El abrigo era rebajado.",
-      "El abrigo estaba rebajada."
+      "Necesito desahogarme con alguien.",
+      "Necesito me desahogo con alguien.",
+      "Necesito apuntarme con alguien."
      ],
      "ratt": 0,
-     "why": "Estar rebajado, kongruens."
+     "why": "desahogarse = lätta sitt hjärta. Rätt form är «desahogarme» (infinitiv)."
     },
     {
-     "sit": "Rean börjar efter trettondagen.",
+     "sit": "Säg på spanska: ”Nu har jag fått prata av mig, tack.”",
      "opts": [
-      "Las rebajas empiezan después de Reyes.",
-      "Las rebajas empieza después de Reyes.",
-      "Los rebajas empiezan después de Reyes."
+      "Ya me he desahogado, gracias.",
+      "Ya me he desahogando, gracias.",
+      "Ya me he agobiado, gracias."
      ],
      "ratt": 0,
-     "why": "Plural verb."
+     "why": "desahogarse = lätta sitt hjärta. Rätt form är «desahogado» (particip)."
     },
     {
-     "sit": "Du tog för dig på rean.",
+     "sit": "Säg på spanska: ”Vem pratar du av dig med?”",
      "opts": [
-      "Me puse las botas en las rebajas.",
-      "Me puse las botas a las rebajas.",
-      "Puse las botas en las rebajas."
+      "¿Con quién te desahogas tú?",
+      "¿Con quién me desahogo tú?",
+      "¿Con quién te agobias tú?"
      ],
      "ratt": 0,
-     "why": "Ponerse las botas (vecka 2)."
+     "why": "desahogarse = lätta sitt hjärta. Rätt form är «te desahogas» (presens, tú)."
     },
     {
-     "sit": "Det är inte dyrt, faktiskt är det på rea.",
+     "sit": "Säg på spanska: ”Det är bra att prata av sig ibland.”",
      "opts": [
-      "No es caro; de hecho, está en rebajas.",
-      "No es caro; de hecho, es en rebajas.",
-      "No es caro; de hecho, está en rebaja de."
+      "Es bueno desahogarse de vez en cuando.",
+      "Es bueno me desahogo de vez en cuando.",
+      "Es bueno apuntarse de vez en cuando."
      ],
      "ratt": 0,
-     "why": "Estar en rebajas."
+     "why": "desahogarse = lätta sitt hjärta. Rätt form är «desahogarse» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "En enero empiezan las ___.",
-     "svar": "rebajas",
-     "exSv": "I januari börjar rean."
+     "ex": "___ corriendo.",
+     "svar": "Me desahogo",
+     "exSv": "Jag får ur mig allt genom att springa.",
+     "x": [
+      "Me preocupo",
+      "Me agobio"
+     ]
     },
     {
-     "ex": "Estos zapatos estaban de ___, a mitad de precio.",
-     "svar": "rebajas",
-     "exSv": "De här skorna var på rea, till halva priset."
+     "ex": "Ana ___ con su madre.",
+     "svar": "se desahoga",
+     "exSv": "Ana lättar sitt hjärta för sin mamma.",
+     "x": [
+      "se enamora",
+      "se enfada"
+     ]
     },
     {
-     "ex": "Las ___ de verano empiezan el 1 de julio.",
-     "svar": "rebajas",
-     "exSv": "Sommarrean börjar den 1 juli."
+     "ex": "Lloró y ___.",
+     "svar": "se desahogó",
+     "exSv": "Hon grät ut och lättade sitt hjärta.",
+     "x": [
+      "se preocupó",
+      "se apuntó"
+     ]
     },
     {
-     "ex": "En ___ las tiendas están llenas de gente.",
-     "svar": "rebajas",
-     "exSv": "Under rean är butikerna fulla av folk."
+     "ex": "¿Con quién ___ tú?",
+     "svar": "te desahogas",
+     "exSv": "Vem pratar du av dig med?",
+     "x": [
+      "te agobias",
+      "te preocupas"
+     ]
     },
     {
-     "ex": "Espera a las ___ para comprar el sofá.",
-     "svar": "rebajas",
-     "exSv": "Vänta till rean med att köpa soffan."
+     "ex": "Ya me he ___, gracias.",
+     "svar": "desahogado",
+     "exSv": "Nu har jag fått prata av mig, tack.",
+     "x": [
+      "agobiado",
+      "picado"
+     ]
     },
     {
-     "ex": "Me he gastado un pastón en las ___.",
-     "svar": "rebajas",
-     "exSv": "Jag har gjort av med massor av pengar på rean."
+     "ex": "Ayer ___ contigo.",
+     "svar": "me desahogué",
+     "exSv": "I går lättade jag mitt hjärta för dig.",
+     "x": [
+      "me agobié",
+      "me enfadé"
+     ]
     },
     {
-     "ex": "Las segundas ___ tienen descuentos del setenta por ciento.",
-     "svar": "rebajas",
-     "exSv": "Andra rean har rabatter på sjuttio procent."
+     "ex": "Es bueno ___ de vez en cuando.",
+     "svar": "desahogarse",
+     "exSv": "Det är bra att prata av sig ibland.",
+     "x": [
+      "apuntarse",
+      "enfadarse"
+     ]
     },
     {
-     "ex": "Odio ir de ___, hay demasiada gente.",
-     "svar": "rebajas",
-     "exSv": "Jag hatar att gå på rea, det är för mycket folk."
+     "ex": "Mis amigas ___ en el chat.",
+     "svar": "se desahogan",
+     "exSv": "Mina vänner pratar av sig i chatten.",
+     "x": [
+      "se enamoran",
+      "se apuntan"
+     ]
     },
     {
-     "ex": "Este abrigo lo compré en ___ por la mitad.",
-     "svar": "rebajas",
-     "exSv": "Den här kappan köpte jag på rea för halva priset."
+     "ex": "Puedes ___ conmigo.",
+     "svar": "desahogarte",
+     "exSv": "Du kan prata av dig med mig.",
+     "x": [
+      "enfadarte",
+      "preocuparte"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "en vez de",
-   "sv": "i stället för",
-   "ex": "___ comprar otra chaqueta, usa la que tienes.",
-   "svar": "En vez de",
-   "exSv": "I stället för att köpa en ny jacka, använd den du har.",
+   "es": "mientras",
+   "sv": "medan",
+   "ex": "Tú recoges ___ yo friego.",
+   "svar": "mientras",
+   "exSv": "Du plockar undan medan jag diskar.",
    "acc": [
-    "en vez de"
+    "mientras"
    ]
   },
   {
-   "es": "de hecho",
-   "sv": "faktiskt, i själva verket",
-   "ex": "No es caro; ___, está en rebajas.",
-   "svar": "de hecho",
-   "exSv": "Det är inte dyrt; faktiskt är det på rea.",
+   "es": "aunque",
+   "sv": "även om, fast",
+   "ex": "Voy a salir, ___ estoy cansado.",
+   "svar": "aunque",
+   "exSv": "Jag ska gå ut fast jag är trött.",
    "acc": [
-    "de hecho"
+    "aunque"
    ]
   },
   {
-   "es": "por cierto",
-   "sv": "förresten",
-   "ex": "___, te queda genial ese vestido.",
-   "svar": "Por cierto",
-   "exSv": "Förresten, den klänningen klär dig jättebra.",
+   "es": "además",
+   "sv": "dessutom",
+   "ex": "Es barato y ___ está cerca.",
+   "svar": "además",
+   "exSv": "Det är billigt och dessutom ligger det nära.",
    "acc": [
-    "por cierto"
+    "además"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Han kom i kostym och såg jättebra ut.",
+   "sit": "Säg på spanska: ”Du har ingen skam i kroppen.”",
    "opts": [
-    "Iba hecho un pincel.",
-    "Iba cachas de probador.",
-    "Iba a juego de rebajas.",
-    "Iba con ojeras de pincel."
+    "No tienes vergüenza.",
+    "No tienes vergüenzas.",
+    "No tienes pareja.",
+    "No tienes olla."
    ],
    "ratt": 0,
-   "why": "Uppklädd = hecho un pincel."
+   "why": "la vergüenza = skam, blygsel. Rätt form är «vergüenza» (singular)."
   },
   {
-   "sit": "Skorna passar till väskan.",
+   "sit": "Säg på spanska: ”Du kan prata av dig med mig.”",
    "opts": [
-    "Hacen juego con el bolso.",
-    "Quedan rebajas con el bolso.",
-    "Hacen probador con el bolso.",
-    "Están cachas con el bolso."
+    "Puedes desahogarte conmigo.",
+    "Puedes se desahoga conmigo.",
+    "Puedes enfadarte conmigo.",
+    "Puedes me desahogo conmigo."
    ],
    "ratt": 0,
-   "why": "Matcha = hacer juego."
+   "why": "desahogarse = lätta sitt hjärta. Rätt form är «desahogarte» (infinitiv)."
   },
   {
-   "sit": "Klänningen klär henne.",
+   "sit": "Säg på spanska: ”Bli inte arg på mig.”",
    "opts": [
-    "Le queda muy bien.",
-    "Le hace juego muy bien a ella misma.",
-    "Le está cachas.",
-    "Le va de rebajas."
+    "No te enfades conmigo.",
+    "No me enfade conmigo.",
+    "No te preocupes conmigo.",
+    "No se enfade conmigo."
    ],
    "ratt": 0,
-   "why": "Klä = quedarle bien."
+   "why": "enfadarse = bli arg. Rätt form är «te enfades» (konjunktiv, tú)."
   },
   {
-   "sit": "Du har sovit dåligt och ser trött ut.",
+   "sit": "Säg på spanska: ”Pappa är stolt över mig.”",
    "opts": [
-    "Tengo ojeras.",
-    "Tengo rebajas.",
-    "Tengo probador.",
-    "Tengo pincel."
+    "Mi padre está orgulloso de mí.",
+    "Mi padre está orgullosos de mí.",
+    "Mi padre está celoso de mí.",
+    "Mi padre está orgullosas de mí."
    ],
    "ratt": 0,
-   "why": "Ringar under ögonen = ojeras."
+   "why": "orgulloso = stolt. Rätt form är «orgulloso» (singular)."
   },
   {
-   "sit": "Han har tränat mycket och har stora muskler.",
+   "sit": "Säg på spanska: ”Vi har oroat oss i onödan.”",
    "opts": [
-    "Está cachas.",
-    "Está ojeroso de gimnasio.",
-    "Está a juego.",
-    "Está de rebajas."
+    "Nos hemos preocupado para nada.",
+    "Nos hemos preocupando para nada.",
+    "Nos hemos cotilleado para nada.",
+    "Nos hemos preocuparse para nada."
    ],
    "ratt": 0,
-   "why": "Muskulös = cachas."
+   "why": "preocuparse = oroa sig. Rätt form är «preocupado» (particip)."
   },
   {
-   "sit": "Du provar byxorna i butiken.",
+   "sit": "Säg på spanska: ”Mina vänner pratar av sig i chatten.”",
    "opts": [
-    "Me los pruebo en el probador.",
-    "Me los pruebo en las rebajas de ojeras.",
-    "Me los pruebo en el pincel.",
-    "Me los pruebo a juego."
+    "Mis amigas se desahogan en el chat.",
+    "Mis amigas os desahogáis en el chat.",
+    "Mis amigas se enamoran en el chat.",
+    "Mis amigas nos desahogamos en el chat."
    ],
    "ratt": 0,
-   "why": "Provhytt = probador."
+   "why": "desahogarse = lätta sitt hjärta. Rätt form är «se desahogan» (presens, ellos/ellas)."
   },
   {
-   "sit": "Allt är billigare i januari.",
+   "sit": "Säg på spanska: ”Vad synd att du inte kommer!”",
    "opts": [
-    "Es época de rebajas.",
-    "Es época de probadores.",
-    "Es época de ojeras.",
-    "Es época de pinceles."
+    "¡Qué pena que no vengas!",
+    "¡Qué penas que no vengas!",
+    "¡Qué olla que no vengas!",
+    "¡Qué pareja que no vengas!"
    ],
    "ratt": 0,
-   "why": "Rea = rebajas."
+   "why": "la pena = sorg; synd. Rätt form är «pena» (singular)."
   },
   {
-   "sit": "I stället för att köpa ny, använd din gamla jacka.",
+   "sit": "Säg på spanska: ”Varför blir du så arg?”",
    "opts": [
-    "En vez de comprar otra, usa tu chaqueta vieja.",
-    "En vez de hacer juego, compra otra chaqueta vieja.",
-    "En vez de ojeras, usa tu chaqueta vieja.",
-    "En vez de probador, usa tu chaqueta vieja."
+    "¿Por qué te enfadas tanto?",
+    "¿Por qué se enfadan tanto?",
+    "¿Por qué te apuntas tanto?",
+    "¿Por qué os enfadáis tanto?"
    ],
    "ratt": 0,
-   "why": "En vez de + infinitiv."
+   "why": "enfadarse = bli arg. Rätt form är «te enfadas» (presens, tú)."
   },
   {
-   "sit": "Det är inte dyrt; faktiskt är det på rea.",
+   "sit": "Säg på spanska: ”Jag blir stressad av så mycket jobb.”",
    "opts": [
-    "De hecho, está en rebajas.",
-    "De hecho, está en probador.",
-    "De hecho, está cachas.",
-    "De hecho, está hecho un pincel de precio."
+    "Me agobio con tanto trabajo.",
+    "Te agobias con tanto trabajo.",
+    "Me enamoro con tanto trabajo.",
+    "Nos agobiamos con tanto trabajo."
    ],
    "ratt": 0,
-   "why": "De hecho = faktiskt."
+   "why": "agobiarse = bli stressad. Rätt form är «me agobio» (presens, yo)."
   },
   {
-   "sit": "Förresten, tröjan klär dig.",
+   "sit": "Säg på spanska: ”Du måste bry dig mer om dig själv.”",
    "opts": [
-    "Por cierto, te queda bien el jersey.",
-    "Por cierto, te hace ojeras el jersey.",
-    "Por cierto, te está cachas el jersey.",
-    "Por cierto, te va de rebajas el jersey."
+    "Tienes que preocuparte más por ti.",
+    "Tienes que me preocupo más por ti.",
+    "Tienes que enamorarte más por ti.",
+    "Tienes que se preocupa más por ti."
    ],
    "ratt": 0,
-   "why": "Por cierto = förresten."
+   "why": "preocuparse = oroa sig. Rätt form är «preocuparte» (infinitiv)."
   }
  ]
 }

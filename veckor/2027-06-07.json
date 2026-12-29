@@ -1,964 +1,1235 @@
 {
  "vecka_start": "2027-06-07",
- "tema": "Sommar, strand och semester",
+ "tema": "Sommar och strand",
  "ord": [
   {
    "dag": 1,
-   "es": "el chiringuito",
-   "sv": "strandbar",
-   "ton": "Positiv, vardaglig",
-   "reg": "Typiskt spanskt; 'montarse un chiringuito' = starta en liten (skum) verksamhet.",
-   "anv": "Enkel bar på stranden med öl, sardiner och paella: 'nos tomamos algo en el chiringuito'. Symbol för spansk sommar.",
-   "uttal": "[tʃiɾiŋˈɡito] · tji-ring-GI-to",
-   "bojning": "Substantiv, maskulinum: el chiringuito, los chiringuitos.",
-   "ex": "Comimos espetos en un ___ de la playa.",
-   "svar": "chiringuito",
-   "exSv": "Vi åt grillade sardiner på en strandbar.",
+   "es": "bañarse",
+   "sv": "bada",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Att bada i havet, poolen eller badkaret. Baddräkt eller badbyxor heter el bañador.",
+   "uttal": "[baˈɲaɾse] · ba-ÑAR-se (ñ som nj)",
+   "bojning": "Presens: me baño, te bañas, se baña, nos bañamos, os bañáis, se bañan. Preteritum: me bañé, te bañaste, se bañó, nos bañamos, os bañasteis, se bañaron. Particip: bañado. Konjunktiv: que me bañe.",
+   "ex": "¿Vamos a ___?",
+   "svar": "bañarnos",
+   "exSv": "Ska vi bada?",
+   "x": [
+    "divertirnos",
+    "quemarnos"
+   ],
    "acc": [
-    "chiringuito",
-    "el chiringuito"
+    "bañarnos"
    ],
    "prov": [
     {
-     "sit": "Ni tar något på strandbaren.",
+     "sit": "Säg på spanska: ”I dag har jag inte badat.”",
      "opts": [
-      "Nos tomamos algo en el chiringuito.",
-      "Nos tomamos algo a el chiringuito.",
-      "Nos tomamos algo en la chiringuita."
+      "Hoy no me he bañado.",
+      "Hoy no me he bañarse.",
+      "Hoy no me he reconciliado."
      ],
      "ratt": 0,
-     "why": "En el; maskulinum."
+     "why": "bañarse = bada. Rätt form är «bañado» (particip)."
     },
     {
-     "sit": "Grillade sardiner på strandbaren.",
+     "sit": "Säg på spanska: ”Ska vi bada?”",
      "opts": [
-      "Espetos en el chiringuito.",
-      "Espetos de el chiringuito.",
-      "Espetos en los chiringuito."
+      "¿Vamos a bañarnos?",
+      "¿Vamos a me baño?",
+      "¿Vamos a divertirnos?"
      ],
      "ratt": 0,
-     "why": "Kongruens."
+     "why": "bañarse = bada. Rätt form är «bañarnos» (infinitiv)."
     },
     {
-     "sit": "Strandbarerna var fulla.",
+     "sit": "Säg på spanska: ”Morfar badade i floden.”",
      "opts": [
-      "Los chiringuitos estaban llenos.",
-      "Los chiringuitos eran llenos.",
-      "Los chiringuitos estaban llenas."
+      "Mi abuelo se bañaba en el río.",
+      "Mi abuelo te bañabas en el río.",
+      "Mi abuelo se colaba en el río."
      ],
      "ratt": 0,
-     "why": "Estar för tillstånd."
+     "why": "bañarse = bada. Rätt form är «se bañaba» (imperfekt, él/ella)."
     },
     {
-     "sit": "Ni möttes på strandbaren.",
+     "sit": "Säg på spanska: ”I går badade vi på natten.”",
      "opts": [
-      "Quedamos en el chiringuito.",
-      "Quedamos al chiringuito.",
-      "Nos quedamos en el chiringuito (träffas)."
+      "Ayer nos bañamos de noche.",
+      "Ayer me baño de noche.",
+      "Ayer nos colamos de noche."
      ],
      "ratt": 0,
-     "why": "Quedar (vecka 7) = bestämma träff."
+     "why": "bañarse = bada. Rätt form är «nos bañamos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Strandbaren var ett fynd.",
+     "sit": "Säg på spanska: ”Det är förbjudet att bada.”",
      "opts": [
-      "El chiringuito era un chollo.",
-      "El chiringuito era una chollo.",
-      "El chiringuito estaba un chollo."
+      "Está prohibido bañarse.",
+      "Está prohibido se baña.",
+      "Está prohibido reconciliarse."
      ],
      "ratt": 0,
-     "why": "Chollo (vecka 14)."
+     "why": "bañarse = bada. Rätt form är «bañarse» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "Nos tomamos unas cañas en el ___.",
-     "svar": "chiringuito",
-     "exSv": "Vi tog några öl på strandbaren."
+     "ex": "___ en el mar cada mañana.",
+     "svar": "Me baño",
+     "exSv": "Jag badar i havet varje morgon.",
+     "x": [
+      "Me cuelo",
+      "Me río"
+     ]
     },
     {
-     "ex": "El ___ cierra en octubre.",
-     "svar": "chiringuito",
-     "exSv": "Strandbaren stänger i oktober."
+     "ex": "¿No ___?",
+     "svar": "te bañas",
+     "exSv": "Badar du inte?",
+     "x": [
+      "te tumbas",
+      "te diviertes"
+     ]
     },
     {
-     "ex": "Trabajé de camarero en un ___ el verano pasado.",
-     "svar": "chiringuito",
-     "exSv": "Jag jobbade som servitör på en strandbar förra sommaren."
+     "ex": "Hoy no me he ___.",
+     "svar": "bañado",
+     "exSv": "I dag har jag inte badat.",
+     "x": [
+      "reconciliado",
+      "estirado"
+     ]
     },
     {
-     "ex": "El ___ tiene música en directo por las noches.",
-     "svar": "chiringuito",
-     "exSv": "Strandbaren har livemusik på kvällarna."
+     "ex": "Ayer ___ de noche.",
+     "svar": "nos bañamos",
+     "exSv": "I går badade vi på natten.",
+     "x": [
+      "nos colamos",
+      "nos esforzamos"
+     ]
     },
     {
-     "ex": "En el ___ ponen unas sardinas buenísimas.",
-     "svar": "chiringuito",
-     "exSv": "På strandbaren serverar de jättegoda sardiner."
+     "ex": "Los niños ___ en la piscina.",
+     "svar": "se bañan",
+     "exSv": "Barnen badar i poolen.",
+     "x": [
+      "se ríen",
+      "se cuelan"
+     ]
     },
     {
-     "ex": "Los ___ de Málaga son famosos por los espetos.",
-     "svar": "chiringuitos",
-     "exSv": "Strandbarerna i Málaga är kända för sina sardinspett."
+     "ex": "Está prohibido ___.",
+     "svar": "bañarse",
+     "exSv": "Det är förbjudet att bada.",
+     "x": [
+      "reconciliarse",
+      "esforzarse"
+     ]
     },
     {
-     "ex": "Quedamos en el ___ a las siete.",
-     "svar": "chiringuito",
-     "exSv": "Vi ses på strandbaren klockan sju."
+     "ex": "Mi abuelo ___ en el río.",
+     "svar": "se bañaba",
+     "exSv": "Morfar badade i floden.",
+     "x": [
+      "se colaba",
+      "se reía"
+     ]
     },
     {
-     "ex": "Ese ___ está siempre lleno de turistas.",
-     "svar": "chiringuito",
-     "exSv": "Den strandbaren är alltid full av turister."
+     "ex": "___ y salí temblando.",
+     "svar": "Me bañé",
+     "exSv": "Jag badade och kom upp skakande.",
+     "x": [
+      "Me tumbé",
+      "Me rendí"
+     ]
     },
     {
-     "ex": "Vamos al ___ a por un helado.",
-     "svar": "chiringuito",
-     "exSv": "Vi går till strandbaren och köper en glass."
+     "ex": "No ___ con bandera roja.",
+     "svar": "te bañes",
+     "exSv": "Bada inte när det är röd flagg.",
+     "x": [
+      "te reconcilies",
+      "te tumbes"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "veranear",
-   "sv": "semestra (på sommaren)",
+   "es": "la arena",
+   "sv": "sand",
    "ton": "Neutral",
-   "reg": "'El veraneo' = sommarvistelsen; 'veraneante' = sommargäst.",
-   "anv": "Att tillbringa sommaren någonstans: 'veraneamos en Cádiz'. Många madrilenos 'veranean' vid kusten i augusti.",
-   "uttal": "[beɾaneˈaɾ] · be-ra-ne-AR",
-   "bojning": "Regelbundet -ear: veraneo, veraneas, veranea; veraneé; veraneando.",
-   "ex": "Este año ___ en la costa de Cádiz.",
-   "svar": "veraneamos",
-   "exSv": "I år semestrar vi på Cádizkusten.",
+   "reg": "",
+   "anv": "Sand på stranden. Används nästan alltid i singular. Un castillo de arena = ett sandslott.",
+   "uttal": "[la aˈɾena] · la a-RE-na",
+   "bojning": "Substantiv, femininum: la arena, las arenas.",
+   "ex": "La ___ quema mucho.",
+   "svar": "arena",
+   "exSv": "Sanden är jättehet.",
+   "x": [
+    "confianza",
+    "ola"
+   ],
    "acc": [
-    "veraneamos",
-    "veranear"
+    "arena"
    ],
    "prov": [
     {
-     "sit": "Ni semestrar i Cádiz.",
+     "sit": "Säg på spanska: ”Vi byggde ett sandslott.”",
      "opts": [
-      "Veraneamos en Cádiz.",
-      "Veraneamos a Cádiz.",
-      "Veranamos en Cádiz."
+      "Hicimos un castillo de arena.",
+      "Hicimos un castillo de arenas.",
+      "Hicimos un castillo de duda."
      ],
      "ratt": 0,
-     "why": "Veranear en."
+     "why": "la arena = sand. Rätt form är «arena» (singular)."
     },
     {
-     "sit": "Som barn semestrade du vid havet.",
+     "sit": "Säg på spanska: ”Jag har sand i skorna.”",
      "opts": [
-      "De pequeño veraneaba en la playa.",
-      "De pequeño veraneé en la playa (varje år).",
-      "De pequeño veraneaba a la playa."
+      "Tengo arena en los zapatos.",
+      "Tengo arenas en los zapatos.",
+      "Tengo copa en los zapatos."
      ],
      "ratt": 0,
-     "why": "Imperfekt för vana."
+     "why": "la arena = sand. Rätt form är «arena» (singular)."
     },
     {
-     "sit": "Var semestrar du?",
+     "sit": "Säg på spanska: ”Sanden är jättehet.”",
      "opts": [
-      "¿Dónde veraneas?",
-      "¿Dónde veranias?",
-      "¿A dónde veraneas en?"
+      "La arena quema mucho.",
+      "La arenas quema mucho.",
+      "La confianza quema mucho."
      ],
      "ratt": 0,
-     "why": "Veraneas."
+     "why": "la arena = sand. Rätt form är «arena» (singular)."
     },
     {
-     "sit": "Sommargästerna kommer i augusti.",
+     "sit": "Säg på spanska: ”Sanden i Cádiz är väldigt fin.”",
      "opts": [
-      "Los veraneantes llegan en agosto.",
-      "Los veraneantes llegan a agosto.",
-      "Los veraneando llegan en agosto."
+      "La arena de Cádiz es muy fina.",
+      "La arenas de Cádiz es muy fina.",
+      "La asignatura de Cádiz es muy fina."
      ],
      "ratt": 0,
-     "why": "En agosto."
+     "why": "la arena = sand. Rätt form är «arena» (singular)."
     },
     {
-     "sit": "Madrid är tomt i augusti, operación salida.",
+     "sit": "Säg på spanska: ”Jag tappade ett örhänge i sanden.”",
      "opts": [
-      "En agosto, con la operación salida, todos se van a veranear.",
-      "En agosto, con la operación salida, todos van veranear.",
-      "En agosto, con la operación salida, todos se van a veraneo de."
+      "Perdí un pendiente en la arena.",
+      "Perdí un pendiente en la arenas.",
+      "Perdí un pendiente en la resaca."
      ],
      "ratt": 0,
-     "why": "Operación salida (vecka 15)."
+     "why": "la arena = sand. Rätt form är «arena» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "¿Dónde ___ este año?",
-     "svar": "veraneáis",
-     "exSv": "Var semestrar ni i år?"
+     "ex": "Tengo ___ en los zapatos.",
+     "svar": "arena",
+     "exSv": "Jag har sand i skorna.",
+     "x": [
+      "copa",
+      "ola"
+     ]
     },
     {
-     "ex": "De pequeño ___ en un pueblo de Ávila.",
-     "svar": "veraneaba",
-     "exSv": "Som liten tillbringade jag somrarna i en by i Ávila."
+     "ex": "Los niños juegan en la ___.",
+     "svar": "arena",
+     "exSv": "Barnen leker i sanden.",
+     "x": [
+      "duda",
+      "asignatura"
+     ]
     },
     {
-     "ex": "Mis abuelos ___ en Benidorm desde hace treinta años.",
-     "svar": "veranean",
-     "exSv": "Mina morföräldrar har semestrat i Benidorm i trettio år."
+     "ex": "Hicimos un castillo de ___.",
+     "svar": "arena",
+     "exSv": "Vi byggde ett sandslott.",
+     "x": [
+      "duda",
+      "ola"
+     ]
     },
     {
-     "ex": "Este verano vamos a ___ en Galicia.",
-     "svar": "veranear",
-     "exSv": "Den här sommaren ska vi semestra i Galicien."
+     "ex": "Me gusta caminar por la ___.",
+     "svar": "arena",
+     "exSv": "Jag tycker om att gå i sanden.",
+     "x": [
+      "copa",
+      "confianza"
+     ]
     },
     {
-     "ex": "¿Dónde ___ de pequeña?",
-     "svar": "veraneabas",
-     "exSv": "Var tillbringade du somrarna när du var liten?"
+     "ex": "Hay ___ en toda la casa.",
+     "svar": "arena",
+     "exSv": "Det är sand i hela huset.",
+     "x": [
+      "asignatura",
+      "confianza"
+     ]
     },
     {
-     "ex": "Mucha gente de Madrid ___ en la costa.",
-     "svar": "veranea",
-     "exSv": "Många madrilenos semestrar vid kusten."
+     "ex": "La ___ de Cádiz es muy fina.",
+     "svar": "arena",
+     "exSv": "Sanden i Cádiz är väldigt fin.",
+     "x": [
+      "asignatura",
+      "resaca"
+     ]
     },
     {
-     "ex": "Nunca he ___ en el extranjero.",
-     "svar": "veraneado",
-     "exSv": "Jag har aldrig semestrat utomlands."
+     "ex": "Pon la toalla en la ___.",
+     "svar": "arena",
+     "exSv": "Lägg handduken på sanden.",
+     "x": [
+      "ola",
+      "copa"
+     ]
     },
     {
-     "ex": "Los ricos ___ en Marbella.",
-     "svar": "veranean",
-     "exSv": "De rika semestrar i Marbella."
+     "ex": "El bocadillo está lleno de ___.",
+     "svar": "arena",
+     "exSv": "Smörgåsen är full av sand.",
+     "x": [
+      "duda",
+      "culpa"
+     ]
     },
     {
-     "ex": "Nos encanta ___ en el pueblo.",
-     "svar": "veranear",
-     "exSv": "Vi älskar att tillbringa sommaren i byn."
+     "ex": "Perdí un pendiente en la ___.",
+     "svar": "arena",
+     "exSv": "Jag tappade ett örhänge i sanden.",
+     "x": [
+      "resaca",
+      "ola"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "darse un chapuzón",
-   "sv": "ta ett dopp",
-   "ton": "Positiv, vardaglig",
-   "reg": "'Chapuzón' = dopp, plask.",
-   "anv": "Att snabbt hoppa i vattnet: '¿nos damos un chapuzón?'. Används om hav, pool och flod.",
-   "uttal": "[ˈdaɾse un tʃapuˈθon] · DAR-se un tja-pu-THON",
-   "bojning": "Dar: me doy, te das, se da; me di, se dio; nos dimos.",
-   "ex": "¿Nos damos un ___ antes de comer?",
-   "svar": "chapuzón",
-   "exSv": "Ska vi ta ett dopp innan vi äter?",
+   "es": "bucear",
+   "sv": "dyka",
+   "ton": "Positiv",
+   "reg": "",
+   "anv": "Att dyka eller simma under vattnet. Tirarse de cabeza = dyka i med huvudet före.",
+   "uttal": "[buθeˈaɾ] · bu-ce-AR (z och mjukt c som engelskt th)",
+   "bojning": "Presens: buceo, buceas, bucea, buceamos, buceáis, bucean. Preteritum: buceé, buceaste, buceó, buceamos, buceasteis, bucearon. Particip: buceado. Konjunktiv: que bucee.",
+   "ex": "Quiero aprender a ___.",
+   "svar": "bucear",
+   "exSv": "Jag vill lära mig dyka.",
+   "x": [
+    "flipar",
+    "aprobar"
+   ],
    "acc": [
-    "chapuzón",
-    "chapuzon",
-    "darse un chapuzón",
-    "darse un chapuzon"
+    "bucear"
    ],
    "prov": [
     {
-     "sit": "Ska ni ta ett dopp?",
+     "sit": "Säg på spanska: ”Dyker du med tuber?”",
      "opts": [
-      "¿Nos damos un chapuzón?",
-      "¿Damos un chapuzón?",
-      "¿Nos damos una chapuzón?"
+      "¿Buceas con botella?",
+      "¿Buceáis con botella?",
+      "¿Rellenas con botella?"
      ],
      "ratt": 0,
-     "why": "Reflexivt; maskulinum."
+     "why": "bucear = dyka. Rätt form är «buceas» (presens, tú)."
     },
     {
-     "sit": "Du tog ett dopp i poolen.",
+     "sit": "Säg på spanska: ”I går dök vi med sköldpaddor.”",
      "opts": [
-      "Me di un chapuzón en la piscina.",
-      "Me dí un chapuzón en la piscina.",
-      "Me di un chapuzón a la piscina."
+      "Ayer buceamos con tortugas.",
+      "Ayer buceas con tortugas.",
+      "Ayer repasamos con tortugas."
      ],
      "ratt": 0,
-     "why": "Di utan accent; en."
+     "why": "bucear = dyka. Rätt form är «buceamos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Hon tog ett snabbt dopp.",
+     "sit": "Säg på spanska: ”De dyker nära klipporna.”",
      "opts": [
-      "Se dio un chapuzón rápido.",
-      "Se dió un chapuzón rápido.",
-      "Se dio una chapuzón rápida."
+      "Están buceando cerca de las rocas.",
+      "Están buceado cerca de las rocas.",
+      "Están discutiendo cerca de las rocas."
      ],
      "ratt": 0,
-     "why": "Dio."
+     "why": "bucear = dyka. Rätt form är «buceando» (gerundium)."
     },
     {
-     "sit": "Ni doppade er innan det blev för varmt.",
+     "sit": "Säg på spanska: ”Min flickvän dyker jättebra.”",
      "opts": [
-      "Nos dimos un chapuzón antes de que hiciera más calor.",
-      "Nos dimos un chapuzón antes de que hacía más calor.",
-      "Nos dimos un chapuzón antes que de hiciera más calor."
+      "Mi novia bucea muy bien.",
+      "Mi novia bucean muy bien.",
+      "Mi novia aprueba muy bien."
      ],
      "ratt": 0,
-     "why": "Antes de que + subjunktiv."
+     "why": "bucear = dyka. Rätt form är «bucea» (presens, él/ella)."
     },
     {
-     "sit": "Ett dopp när det är så kvavt.",
+     "sit": "Säg på spanska: ”Mina kusiner dyker på Costa Brava.”",
      "opts": [
-      "Con este bochorno, apetece un chapuzón.",
-      "Con este bochorno, apetezco un chapuzón.",
-      "Con esta bochorno, apetece un chapuzón."
+      "Mis primos bucean en la Costa Brava.",
+      "Mis primos buceas en la Costa Brava.",
+      "Mis primos suspenden en la Costa Brava."
      ],
      "ratt": 0,
-     "why": "Bochorno (vecka 17)."
+     "why": "bucear = dyka. Rätt form är «bucean» (presens, ellos/ellas)."
     }
    ],
    "exempel": [
     {
-     "ex": "Hace un calor horrible, me voy a dar un ___.",
-     "svar": "chapuzón",
-     "exSv": "Det är fruktansvärt varmt, jag ska ta ett dopp."
+     "ex": "___ en Tenerife.",
+     "svar": "Buceo",
+     "exSv": "Jag dyker på Teneriffa.",
+     "x": [
+      "Miento",
+      "Averiguo"
+     ]
     },
     {
-     "ex": "Nos ___ un chapuzón en el río.",
-     "svar": "dimos",
-     "exSv": "Vi tog ett dopp i floden."
+     "ex": "¿Has ___ alguna vez?",
+     "svar": "buceado",
+     "exSv": "Har du dykt någon gång?",
+     "x": [
+      "perdonado",
+      "ganado"
+     ]
     },
     {
-     "ex": "Al llegar al hotel nos ___ un chapuzón en la piscina.",
-     "svar": "dimos",
-     "exSv": "När vi kom till hotellet tog vi ett dopp i poolen."
+     "ex": "Mi novia ___ muy bien.",
+     "svar": "bucea",
+     "exSv": "Min flickvän dyker jättebra.",
+     "x": [
+      "aprueba",
+      "solicita"
+     ]
     },
     {
-     "ex": "¡Qué calor! Me apetece darme un ___.",
-     "svar": "chapuzón",
-     "exSv": "Vad varmt! Jag har lust att ta ett dopp."
+     "ex": "Ayer ___ con tortugas.",
+     "svar": "buceamos",
+     "exSv": "I går dök vi med sköldpaddor.",
+     "x": [
+      "repasamos",
+      "flipamos"
+     ]
     },
     {
-     "ex": "Me ___ un chapuzón cada mañana en verano.",
-     "svar": "doy",
-     "exSv": "Jag tar ett dopp varje morgon på sommaren."
+     "ex": "Están ___ cerca de las rocas.",
+     "svar": "buceando",
+     "exSv": "De dyker nära klipporna.",
+     "x": [
+      "discutiendo",
+      "mintiendo"
+     ]
     },
     {
-     "ex": "¿Vamos a ___ un chapuzón al río?",
-     "svar": "darnos",
-     "exSv": "Ska vi gå och ta ett dopp i floden?"
+     "ex": "¿___ con botella?",
+     "svar": "Buceas",
+     "exSv": "Dyker du med tuber?",
+     "x": [
+      "Rellenas",
+      "Discutes"
+     ]
     },
     {
-     "ex": "Después de la siesta, un ___ en la piscina.",
-     "svar": "chapuzón",
-     "exSv": "Efter siestan, ett dopp i poolen."
+     "ex": "___ a diez metros.",
+     "svar": "Buceé",
+     "exSv": "Jag dök till tio meters djup.",
+     "x": [
+      "Repasé",
+      "Perdoné"
+     ]
     },
     {
-     "ex": "El agua estaba helada, pero nos dimos un ___.",
-     "svar": "chapuzón",
-     "exSv": "Vattnet var iskallt, men vi tog ett dopp."
+     "ex": "Mis primos ___ en la Costa Brava.",
+     "svar": "bucean",
+     "exSv": "Mina kusiner dyker på Costa Brava.",
+     "x": [
+      "suspenden",
+      "repasan"
+     ]
     },
     {
-     "ex": "Los niños se ___ un chapuzón en la fuente.",
-     "svar": "dieron",
-     "exSv": "Barnen tog ett dopp i fontänen."
+     "ex": "No ___ solo.",
+     "svar": "bucees",
+     "exSv": "Dyk inte ensam.",
+     "x": [
+      "solicites",
+      "flipes"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "ponerse moreno",
-   "sv": "bli brun",
-   "ton": "Positiv",
-   "reg": "'Estar moreno' = vara brun; 'quemarse' = bränna sig.",
-   "anv": "Att bli solbränd: 'este verano me he puesto muy morena'. 'Quemarse' = bränna sig i solen.",
-   "uttal": "[poˈneɾse moˈɾeno] · po-NER-se mo-RE-no",
-   "bojning": "Poner oregelbundet: me pongo, me puse, me he puesto; moreno/morena kongruerar.",
-   "ex": "En una semana se ha puesto muy ___.",
+   "es": "moreno",
+   "sv": "solbränd; mörkhårig",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Ponerse moreno = bli solbränd. Ser moreno = vara mörkhårig eller mörk i hyn.",
+   "uttal": "[moˈɾeno] · mo-RE-no",
+   "bojning": "Adjektiv: moreno, morena, morenos, morenas.",
+   "ex": "Mi hermano se pone ___ enseguida.",
    "svar": "moreno",
-   "exSv": "På en vecka har han blivit väldigt brun.",
+   "exSv": "Min bror blir solbränd direkt.",
+   "x": [
+    "listo",
+    "ruidoso"
+   ],
    "acc": [
-    "moreno",
-    "ponerse moreno"
+    "moreno"
    ],
    "prov": [
     {
-     "sit": "Hon har blivit brun.",
+     "sit": "Säg på spanska: ”Pablo har kommit tillbaka solbränd från Málaga.”",
      "opts": [
-      "Se ha puesto muy morena.",
-      "Se ha ponido muy morena.",
-      "Se ha puesto muy moreno (hon)."
+      "Pablo ha vuelto moreno de Málaga.",
+      "Pablo ha vuelto morenos de Málaga.",
+      "Pablo ha vuelto torpe de Málaga."
      ],
      "ratt": 0,
-     "why": "Puesto; kongruens."
+     "why": "moreno = solbränd; mörkhårig. Rätt form är «moreno» (singular)."
     },
     {
-     "sit": "Du brände dig.",
+     "sit": "Säg på spanska: ”Min bror blir solbränd direkt.”",
      "opts": [
-      "Me quemé en la playa.",
-      "Me queme en la playa.",
-      "Quemé en la playa (mig)."
+      "Mi hermano se pone moreno enseguida.",
+      "Mi hermano se pone morenos enseguida.",
+      "Mi hermano se pone listo enseguida."
      ],
      "ratt": 0,
-     "why": "Reflexivt; quemé."
+     "why": "moreno = solbränd; mörkhårig. Rätt form är «moreno» (singular)."
     },
     {
-     "sit": "Du vill bli brun.",
+     "sit": "Säg på spanska: ”Mina systrar kommer tillbaka solbrända från stranden.”",
      "opts": [
-      "Quiero ponerme moreno.",
-      "Quiero ponerse moreno.",
-      "Quiero ponerme morenado."
+      "Mis hermanas vuelven morenas de la playa.",
+      "Mis hermanas vuelven moreno de la playa.",
+      "Mis hermanas vuelven caducadas de la playa."
      ],
      "ratt": 0,
-     "why": "Ponerme."
+     "why": "moreno = solbränd; mörkhårig. Rätt form är «morenas» (plural)."
     },
     {
-     "sit": "Du är brun efter semestern.",
+     "sit": "Säg på spanska: ”Den mörkhårige servitören är min kusin.”",
      "opts": [
-      "Estoy moreno después de las vacaciones.",
-      "Soy moreno después de las vacaciones.",
-      "Estoy morena después de las vacaciones (du man)."
+      "El camarero moreno es mi primo.",
+      "El camarero morenos es mi primo.",
+      "El camarero torpe es mi primo."
      ],
      "ratt": 0,
-     "why": "Estar = tillstånd."
+     "why": "moreno = solbränd; mörkhårig. Rätt form är «moreno» (singular)."
     },
     {
-     "sit": "Du läser medan du solar.",
+     "sit": "Säg på spanska: ”Turisterna vill bli solbrända.”",
      "opts": [
-      "Leo a la vez que me pongo moreno.",
-      "Leo a la vez de que me pongo moreno.",
-      "Leo a la vez que me pone moreno."
+      "Los turistas quieren ponerse morenos.",
+      "Los turistas quieren ponerse moreno.",
+      "Los turistas quieren ponerse sinceros."
      ],
      "ratt": 0,
-     "why": "A la vez que."
+     "why": "moreno = solbränd; mörkhårig. Rätt form är «morenos» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Me pongo ___ muy rápido.",
-     "svar": "moreno",
-     "exSv": "Jag blir brun väldigt snabbt."
-    },
-    {
-     "ex": "¡Qué ___ te has puesto en la playa!",
+     "ex": "Tu novia está muy ___.",
      "svar": "morena",
-     "exSv": "Vad brun du har blivit på stranden!"
+     "exSv": "Din flickvän är väldigt solbränd.",
+     "x": [
+      "lista",
+      "torpe"
+     ]
     },
     {
-     "ex": "En una semana de playa me ___ muy moreno.",
-     "svar": "puse",
-     "exSv": "På en vecka på stranden blev jag väldigt brun."
+     "ex": "Los niños están ___.",
+     "svar": "morenos",
+     "exSv": "Barnen är solbrända.",
+     "x": [
+      "caducados",
+      "listos"
+     ]
     },
     {
-     "ex": "Quiero ponerme ___ antes de la boda.",
+     "ex": "Ana es alta y ___.",
      "svar": "morena",
-     "exSv": "Jag vill bli brun före bröllopet."
+     "exSv": "Ana är lång och mörkhårig.",
+     "x": [
+      "ruidosa",
+      "sincera"
+     ]
     },
     {
-     "ex": "Con esta crema te ___ moreno sin quemarte.",
-     "svar": "pones",
-     "exSv": "Med den här krämen blir du brun utan att bränna dig."
-    },
-    {
-     "ex": "¡Qué ___ estás! ¿Has estado de vacaciones?",
+     "ex": "El camarero ___ es mi primo.",
      "svar": "moreno",
-     "exSv": "Vad brun du är! Har du varit på semester?"
+     "exSv": "Den mörkhårige servitören är min kusin.",
+     "x": [
+      "torpe",
+      "sincero"
+     ]
     },
     {
-     "ex": "Yo no me pongo ___, me pongo rojo.",
+     "ex": "Mis primas son ___.",
+     "svar": "morenas",
+     "exSv": "Mina kvinnliga kusiner är mörkhåriga.",
+     "x": [
+      "listas",
+      "ruidosas"
+     ]
+    },
+    {
+     "ex": "Pablo ha vuelto ___ de Málaga.",
      "svar": "moreno",
-     "exSv": "Jag blir inte brun, jag blir röd."
+     "exSv": "Pablo har kommit tillbaka solbränd från Málaga.",
+     "x": [
+      "torpe",
+      "ruidoso"
+     ]
     },
     {
-     "ex": "Se ha puesto muy ___ en el pueblo.",
+     "ex": "Los turistas quieren ponerse ___.",
+     "svar": "morenos",
+     "exSv": "Turisterna vill bli solbrända.",
+     "x": [
+      "sinceros",
+      "ruidosos"
+     ]
+    },
+    {
+     "ex": "Marta quiere ponerse ___ rápido.",
      "svar": "morena",
-     "exSv": "Hon har blivit jättebrun i byn."
+     "exSv": "Marta vill bli solbränd snabbt.",
+     "x": [
+      "torpe",
+      "sincera"
+     ]
     },
     {
-     "ex": "Los suecos en España se ___ morenos enseguida.",
-     "svar": "ponen",
-     "exSv": "Svenskar i Spanien blir bruna direkt."
+     "ex": "Mis hermanas vuelven ___ de la playa.",
+     "svar": "morenas",
+     "exSv": "Mina systrar kommer tillbaka solbrända från stranden.",
+     "x": [
+      "caducadas",
+      "listas"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "echarse la siesta",
-   "sv": "ta en tupplur (siesta)",
+   "es": "tumbarse",
+   "sv": "lägga sig (och vila)",
    "ton": "Neutral",
-   "reg": "'Siesta de pijama y orinal' = lång, ordentlig siesta (skämt).",
-   "anv": "Att sova en stund efter lunch: 'me voy a echar la siesta'. Särskilt på sommaren när det är för varmt för annat.",
-   "uttal": "[eˈtʃaɾse la ˈsjesta] · e-TJAR-se la SJES-ta",
-   "bojning": "Regelbundet reflexivt: me echo, te echas; me eché; échate.",
-   "ex": "Después de comer me ___ la siesta.",
-   "svar": "echo",
-   "exSv": "Efter lunchen tar jag en siesta.",
+   "reg": "",
+   "anv": "Att lägga sig på soffan, stranden eller sängen utan att gå och sova. En solstol är una tumbona.",
+   "uttal": "[tumˈbaɾse] · tum-BAR-se",
+   "bojning": "Presens: me tumbo, te tumbas, se tumba, nos tumbamos, os tumbáis, se tumban. Preteritum: me tumbé, te tumbaste, se tumbó, nos tumbamos, os tumbasteis, se tumbaron. Particip: tumbado. Konjunktiv: que me tumbe.",
+   "ex": "Voy a ___ un rato.",
+   "svar": "tumbarme",
+   "exSv": "Jag ska lägga mig en stund.",
+   "x": [
+    "divertirme",
+    "rendirme"
+   ],
    "acc": [
-    "echo",
-    "echarse la siesta"
+    "tumbarme"
    ],
    "prov": [
     {
-     "sit": "Du ska ta en siesta.",
+     "sit": "Säg på spanska: ”Jag lägger mig i sanden.”",
      "opts": [
-      "Me voy a echar la siesta.",
-      "Voy a echar la siesta me.",
-      "Me voy a hechar la siesta."
+      "Me tumbo en la arena.",
+      "Se tumba en la arena.",
+      "Me quemo en la arena."
      ],
      "ratt": 0,
-     "why": "Reflexivt; echar utan h."
+     "why": "tumbarse = lägga sig (och vila). Rätt form är «me tumbo» (presens, yo)."
     },
     {
-     "sit": "Han tog en lång siesta.",
+     "sit": "Säg på spanska: ”Turisterna lägger sig på stranden.”",
      "opts": [
-      "Se echó una siesta larguísima.",
-      "Se echó una siesta larguísimo.",
-      "Echó una siesta larguísima se."
+      "Los turistas se tumban en la playa.",
+      "Los turistas me tumbo en la playa.",
+      "Los turistas se bañan en la playa."
      ],
      "ratt": 0,
-     "why": "Siesta femininum."
+     "why": "tumbarse = lägga sig (och vila). Rätt form är «se tumban» (presens, ellos/ellas)."
     },
     {
-     "sit": "Ta en tupplur!",
+     "sit": "Säg på spanska: ”Lägg dig inte på min handduk.”",
      "opts": [
-      "¡Échate la siesta!",
-      "¡Echate la siesta!",
-      "¡Te echa la siesta!"
+      "No te tumbes en mi toalla.",
+      "No os tumbéis en mi toalla.",
+      "No te cueles en mi toalla."
      ],
      "ratt": 0,
-     "why": "Accent: échate."
+     "why": "tumbarse = lägga sig (och vila). Rätt form är «te tumbes» (konjunktiv, tú)."
     },
     {
-     "sit": "När du väl ätit tar du siesta.",
+     "sit": "Säg på spanska: ”Jag ska lägga mig en stund.”",
      "opts": [
-      "Una vez que como, me echo la siesta.",
-      "Una vez como, me echo la siesta.",
-      "Una vez que como, me hecho la siesta."
+      "Voy a tumbarme un rato.",
+      "Voy a se tumba un rato.",
+      "Voy a divertirme un rato."
      ],
      "ratt": 0,
-     "why": "Una vez que."
+     "why": "tumbarse = lägga sig (och vila). Rätt form är «tumbarme» (infinitiv)."
     },
     {
-     "sit": "Du försov dig efter siestan.",
+     "sit": "Säg på spanska: ”Jag behöver lägga mig, jag är yr.”",
      "opts": [
-      "Se me pegaron las sábanas en la siesta.",
-      "Se me pegó las sábanas en la siesta.",
-      "Me pegaron las sábanas en la siesta."
+      "Necesito tumbarme, estoy mareado.",
+      "Necesito se tumba, estoy mareado.",
+      "Necesito esforzarme, estoy mareado."
      ],
      "ratt": 0,
-     "why": "Pegársele las sábanas (vecka 10)."
+     "why": "tumbarse = lägga sig (och vila). Rätt form är «tumbarme» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "Los domingos me ___ una siesta de dos horas.",
-     "svar": "echo",
-     "exSv": "På söndagar tar jag en tupplur på två timmar."
+     "ex": "___ en la arena.",
+     "svar": "Me tumbo",
+     "exSv": "Jag lägger mig i sanden.",
+     "x": [
+      "Me quemo",
+      "Me esfuerzo"
+     ]
     },
     {
-     "ex": "¿Te has echado la ___? Tienes la cara marcada.",
-     "svar": "siesta",
-     "exSv": "Har du tagit en tupplur? Du har märken i ansiktet."
+     "ex": "Mi perro ___ al sol.",
+     "svar": "se tumba",
+     "exSv": "Min hund lägger sig i solen.",
+     "x": [
+      "se ríe",
+      "se cuela"
+     ]
     },
     {
-     "ex": "En verano me ___ la siesta todos los días.",
-     "svar": "echo",
-     "exSv": "På sommaren tar jag siesta varje dag."
+     "ex": "¿Por qué no ___?",
+     "svar": "te tumbas",
+     "exSv": "Varför lägger du dig inte?",
+     "x": [
+      "te bañas",
+      "te rindes"
+     ]
     },
     {
-     "ex": "No me llames a las cuatro, que me estoy echando la ___.",
-     "svar": "siesta",
-     "exSv": "Ring inte klockan fyra, då tar jag siesta."
+     "ex": "Se ha ___ en el sofá.",
+     "svar": "tumbado",
+     "exSv": "Han har lagt sig på soffan.",
+     "x": [
+      "flipado",
+      "buceado"
+     ]
     },
     {
-     "ex": "Mi abuelo se ___ la siesta en el sofá.",
-     "svar": "echa",
-     "exSv": "Morfar tar sin siesta i soffan."
+     "ex": "Ayer ___ en el césped.",
+     "svar": "nos tumbamos",
+     "exSv": "I går la vi oss på gräset.",
+     "x": [
+      "nos bañamos",
+      "nos quemamos"
+     ]
     },
     {
-     "ex": "¿Te ___ la siesta o salimos?",
-     "svar": "echas",
-     "exSv": "Tar du en siesta eller går vi ut?"
+     "ex": "Los turistas ___ en la playa.",
+     "svar": "se tumban",
+     "exSv": "Turisterna lägger sig på stranden.",
+     "x": [
+      "se bañan",
+      "se esfuerzan"
+     ]
     },
     {
-     "ex": "Me eché una ___ de tres horas, ¡qué vergüenza!",
-     "svar": "siesta",
-     "exSv": "Jag tog en tupplur på tre timmar, så pinsamt!"
+     "ex": "Necesito ___, estoy mareado.",
+     "svar": "tumbarme",
+     "exSv": "Jag behöver lägga mig, jag är yr.",
+     "x": [
+      "esforzarme",
+      "reconciliarme"
+     ]
     },
     {
-     "ex": "En la oficina no puedo ___ la siesta.",
-     "svar": "echarme",
-     "exSv": "På kontoret kan jag inte ta siesta."
+     "ex": "___ y me dormí.",
+     "svar": "Me tumbé",
+     "exSv": "Jag la mig ner och somnade.",
+     "x": [
+      "Me quemé",
+      "Me esforcé"
+     ]
     },
     {
-     "ex": "Los niños se ___ la siesta después de comer.",
-     "svar": "echan",
-     "exSv": "Barnen tar en tupplur efter lunchen."
+     "ex": "No ___ en mi toalla.",
+     "svar": "te tumbes",
+     "exSv": "Lägg dig inte på min handduk.",
+     "x": [
+      "te cueles",
+      "te rías"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "el tinto de verano",
-   "sv": "rödvin med läsk (sommardrink)",
-   "ton": "Vardaglig",
-   "reg": "Spaniens vardagliga sommardrink; sangría är mer för turister.",
-   "anv": "Rödvin blandat med sockerdricka eller citronläsk och is. Det spanjorer faktiskt dricker på sommaren, oftare än sangría.",
-   "uttal": "[ˈtinto ðe βeˈɾano] · TIN-to de be-RA-no",
-   "bojning": "Substantiv, maskulinum: un tinto de verano, dos tintos de verano.",
-   "ex": "Ponme un ___ de verano, por favor.",
-   "svar": "tinto",
-   "exSv": "En tinto de verano, tack.",
+   "es": "la ola",
+   "sv": "våg",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Vågor i havet. Också i överförd betydelse: una ola de calor = en värmebölja.",
+   "uttal": "[la ˈola] · la O-la",
+   "bojning": "Substantiv, femininum: la ola, las olas.",
+   "ex": "Hoy hay muchas ___.",
+   "svar": "olas",
+   "exSv": "I dag är det mycket vågor.",
+   "x": [
+    "copas",
+    "culpas"
+   ],
    "acc": [
-    "tinto",
-    "el tinto de verano"
+    "olas"
    ],
    "prov": [
     {
-     "sit": "Du beställer en.",
+     "sit": "Säg på spanska: ”Jag älskar ljudet av vågorna.”",
      "opts": [
-      "Ponme un tinto de verano.",
-      "Ponme una tinta de verano.",
-      "Póneme un tinto de verano."
+      "Me encanta el sonido de las olas.",
+      "Me encanta el sonido de las ola.",
+      "Me encanta el sonido de las confianzas."
      ],
      "ratt": 0,
-     "why": "Ponme; maskulinum."
+     "why": "la ola = våg. Rätt form är «olas» (plural)."
     },
     {
-     "sit": "Två stycken.",
+     "sit": "Säg på spanska: ”Vi hoppar över varje våg hand i hand.”",
      "opts": [
-      "Dos tintos de verano.",
-      "Dos tinto de veranos.",
-      "Dos tintos de veranos."
+      "Saltamos cada ola de la mano.",
+      "Saltamos cada olas de la mano.",
+      "Saltamos cada arena de la mano."
      ],
      "ratt": 0,
-     "why": "Plural på tinto."
+     "why": "la ola = våg. Rätt form är «ola» (singular)."
     },
     {
-     "sit": "Ni delar kostnaden.",
+     "sit": "Säg på spanska: ”I norr är det mer vågor.”",
      "opts": [
-      "Pagamos los tintos a escote.",
-      "Pagamos los tintos en escote.",
-      "Pagamos los tintos de escote."
+      "En el norte hay más olas.",
+      "En el norte hay más ola.",
+      "En el norte hay más copas."
      ],
      "ratt": 0,
-     "why": "Pagar a escote (vecka 7)."
+     "why": "la ola = våg. Rätt form är «olas» (plural)."
     },
     {
-     "sit": "Det dricker spanjorer, inte sangría.",
+     "sit": "Säg på spanska: ”Den här stranden har inga vågor.”",
      "opts": [
-      "Aquí se bebe más tinto de verano que sangría.",
-      "Aquí se bebe más tinto de verano de sangría.",
-      "Aquí se beben más tinto de verano que sangría."
+      "Esta playa no tiene olas.",
+      "Esta playa no tiene ola.",
+      "Esta playa no tiene resacas."
      ],
      "ratt": 0,
-     "why": "Más ... que."
+     "why": "la ola = våg. Rätt form är «olas» (plural)."
     },
     {
-     "sit": "Den var god och kall.",
+     "sit": "Säg på spanska: ”I dag är det mycket vågor.”",
      "opts": [
-      "Estaba fresquito y buenísimo.",
-      "Era fresquito y buenísimo.",
-      "Estaba fresquita y buenísimo."
+      "Hoy hay muchas olas.",
+      "Hoy hay muchas ola.",
+      "Hoy hay muchas copas."
      ],
      "ratt": 0,
-     "why": "Estar; maskulinum."
+     "why": "la ola = våg. Rätt form är «olas» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "En el chiringuito pedimos dos ___ de verano.",
-     "svar": "tintos",
-     "exSv": "På strandbaren beställde vi två sommarviner."
+     "ex": "Una ___ me tiró al suelo.",
+     "svar": "ola",
+     "exSv": "En våg slog omkull mig.",
+     "x": [
+      "resaca",
+      "arena"
+     ]
     },
     {
-     "ex": "El tinto de ___ se hace con vino y gaseosa.",
-     "svar": "verano",
-     "exSv": "Tinto de verano görs med vin och läsk."
+     "ex": "Las ___ son enormes.",
+     "svar": "olas",
+     "exSv": "Vågorna är enorma.",
+     "x": [
+      "arenas",
+      "asignaturas"
+     ]
     },
     {
-     "ex": "Dos ___ de verano con limón, por favor.",
-     "svar": "tintos",
-     "exSv": "Två sommarviner med citron, tack."
+     "ex": "Viene una ___ de calor.",
+     "svar": "ola",
+     "exSv": "Det kommer en värmebölja.",
+     "x": [
+      "asignatura",
+      "resaca"
+     ]
     },
     {
-     "ex": "En la terraza pedimos un tinto de ___.",
-     "svar": "verano",
-     "exSv": "På uteserveringen beställde vi ett sommarvin."
+     "ex": "Los surfistas esperan la ___ perfecta.",
+     "svar": "ola",
+     "exSv": "Surfarna väntar på den perfekta vågen.",
+     "x": [
+      "asignatura",
+      "arena"
+     ]
     },
     {
-     "ex": "El ___ de verano es más barato que la sangría.",
-     "svar": "tinto",
-     "exSv": "Tinto de verano är billigare än sangria."
+     "ex": "Me encanta el sonido de las ___.",
+     "svar": "olas",
+     "exSv": "Jag älskar ljudet av vågorna.",
+     "x": [
+      "confianzas",
+      "copas"
+     ]
     },
     {
-     "ex": "Me tomé tres tintos de ___ y acabé piripi.",
-     "svar": "verano",
-     "exSv": "Jag drack tre sommarviner och blev lite berusad."
+     "ex": "La ___ se llevó mi toalla.",
+     "svar": "ola",
+     "exSv": "Vågen tog min handduk.",
+     "x": [
+      "culpa",
+      "confianza"
+     ]
     },
     {
-     "ex": "En verano, con calor, un ___ de verano bien frío.",
-     "svar": "tinto",
-     "exSv": "På sommaren, när det är varmt, ett iskallt sommarvin."
+     "ex": "En el norte hay más ___.",
+     "svar": "olas",
+     "exSv": "I norr är det mer vågor.",
+     "x": [
+      "copas",
+      "agujetas"
+     ]
     },
     {
-     "ex": "Mi madre prepara el tinto de ___ con gaseosa.",
-     "svar": "verano",
-     "exSv": "Mamma gör sommarvinet med läsk."
+     "ex": "Saltamos cada ___ de la mano.",
+     "svar": "ola",
+     "exSv": "Vi hoppar över varje våg hand i hand.",
+     "x": [
+      "arena",
+      "culpa"
+     ]
     },
     {
-     "ex": "¿Prefieres caña o ___ de verano?",
-     "svar": "tinto",
-     "exSv": "Vill du hellre ha en öl eller ett sommarvin?"
+     "ex": "Esta playa no tiene ___.",
+     "svar": "olas",
+     "exSv": "Den här stranden har inga vågor.",
+     "x": [
+      "resacas",
+      "arenas"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "la sombrilla",
-   "sv": "parasoll",
-   "ton": "Neutral",
-   "reg": "'Paraguas' = regnparaply; 'sombrilla' = parasoll.",
-   "anv": "Strandparasollet: 'clavar la sombrilla' = sätta ner parasollet i sanden. Klassisk bild: familjer som 'cogen sitio' tidigt.",
-   "uttal": "[somˈbɾiʎa] · som-BRI-ja",
-   "bojning": "Substantiv, femininum: la sombrilla, las sombrillas.",
-   "ex": "Clava bien la ___, que hace viento.",
-   "svar": "sombrilla",
-   "exSv": "Sätt ner parasollet ordentligt, det blåser.",
+   "es": "quemarse",
+   "sv": "bränna sig",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Om solen, elden och heta saker. Solkräm heter la crema solar.",
+   "uttal": "[keˈmaɾse] · que-MAR-se",
+   "bojning": "Presens: me quemo, te quemas, se quema, nos quemamos, os quemáis, se queman. Preteritum: me quemé, te quemaste, se quemó, nos quemamos, os quemasteis, se quemaron. Particip: quemado. Konjunktiv: que me queme.",
+   "ex": "Ponte crema para no ___.",
+   "svar": "quemarte",
+   "exSv": "Ta på dig solkräm så att du inte bränner dig.",
+   "x": [
+    "bañarte",
+    "reírte"
+   ],
    "acc": [
-    "sombrilla",
-    "la sombrilla"
+    "quemarte"
    ],
    "prov": [
     {
-     "sit": "Sätt ner parasollet ordentligt.",
+     "sit": "Säg på spanska: ”Jag har bränt mig på ryggen.”",
      "opts": [
-      "Clava bien la sombrilla.",
-      "Clava bien el sombrillo.",
-      "Clavas bien la sombrilla (imperativ)."
+      "Me he quemado la espalda.",
+      "Me he quemando la espalda.",
+      "Me he suspendido la espalda."
      ],
      "ratt": 0,
-     "why": "Imperativ: clava."
+     "why": "quemarse = bränna sig. Rätt form är «quemado» (particip)."
     },
     {
-     "sit": "Ni sitter under parasollet.",
+     "sit": "Säg på spanska: ”Tortillan håller på att brännas vid.”",
      "opts": [
-      "Estamos debajo de la sombrilla.",
-      "Estamos debajo la sombrilla.",
-      "Somos debajo de la sombrilla."
+      "Se está quemando la tortilla.",
+      "Se está quemarse la tortilla.",
+      "Se está bañando la tortilla."
      ],
      "ratt": 0,
-     "why": "Debajo de."
+     "why": "quemarse = bränna sig. Rätt form är «quemando» (gerundium)."
     },
     {
-     "sit": "Det regnar, ta paraplyet (inte parasoll).",
+     "sit": "Säg på spanska: ”I går brände jag mig på stekpannan.”",
      "opts": [
-      "Llévate el paraguas, que llueve.",
-      "Llévate la sombrilla, que llueve.",
-      "Llevate el paraguas, que llueve."
+      "Ayer me quemé con la sartén.",
+      "Ayer os quemasteis con la sartén.",
+      "Ayer me reí con la sartén."
      ],
      "ratt": 0,
-     "why": "Paraguas för regn."
+     "why": "quemarse = bränna sig. Rätt form är «me quemé» (preteritum, yo)."
     },
     {
-     "sit": "Det blåste iväg parasollet.",
+     "sit": "Säg på spanska: ”Akta, bränn dig inte.”",
      "opts": [
-      "El viento se llevó la sombrilla.",
-      "El viento se llevó el sombrilla.",
-      "El viento llevó se la sombrilla."
+      "Cuidado, no te quemes.",
+      "Cuidado, no nos quememos.",
+      "Cuidado, no te rindas."
      ],
      "ratt": 0,
-     "why": "Femininum."
+     "why": "quemarse = bränna sig. Rätt form är «te quemes» (konjunktiv, tú)."
     },
     {
-     "sit": "Ni tog plats tidigt, innan alla kom.",
+     "sit": "Säg på spanska: ”Ta på dig solkräm så att du inte bränner dig.”",
      "opts": [
-      "Pusimos la sombrilla antes de que llegara todo el mundo.",
-      "Pusimos la sombrilla antes de que llegó todo el mundo.",
-      "Ponimos la sombrilla antes de que llegara todo el mundo."
+      "Ponte crema para no quemarte.",
+      "Ponte crema para no me quemo.",
+      "Ponte crema para no bañarte."
      ],
      "ratt": 0,
-     "why": "Antes de que + subjunktiv."
+     "why": "quemarse = bränna sig. Rätt form är «quemarte» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "Ponte debajo de la ___, que te vas a quemar.",
-     "svar": "sombrilla",
-     "exSv": "Ställ dig under parasollet, annars bränner du dig."
+     "ex": "___ enseguida al sol.",
+     "svar": "Me quemo",
+     "exSv": "Jag bränner mig direkt i solen.",
+     "x": [
+      "Me reconcilio",
+      "Me cuelo"
+     ]
     },
     {
-     "ex": "Alquilamos dos hamacas y una ___.",
-     "svar": "sombrilla",
-     "exSv": "Vi hyrde två solstolar och ett parasoll."
+     "ex": "Me he ___ la espalda.",
+     "svar": "quemado",
+     "exSv": "Jag har bränt mig på ryggen.",
+     "x": [
+      "suspendido",
+      "estirado"
+     ]
     },
     {
-     "ex": "Olvidamos la ___ y nos quemamos.",
-     "svar": "sombrilla",
-     "exSv": "Vi glömde parasollet och brände oss."
+     "ex": "Mi hermano ___ siempre.",
+     "svar": "se quema",
+     "exSv": "Min bror bränner sig alltid.",
+     "x": [
+      "se ríe",
+      "se cuela"
+     ]
     },
     {
-     "ex": "El viento se llevó la ___.",
-     "svar": "sombrilla",
-     "exSv": "Vinden tog parasollet."
+     "ex": "Ayer ___ con la sartén.",
+     "svar": "me quemé",
+     "exSv": "I går brände jag mig på stekpannan.",
+     "x": [
+      "me reí",
+      "me bañé"
+     ]
     },
     {
-     "ex": "Pusimos la ___ cerca de la orilla.",
-     "svar": "sombrilla",
-     "exSv": "Vi satte parasollet nära strandkanten."
+     "ex": "Los suecos ___ el primer día.",
+     "svar": "se queman",
+     "exSv": "Svenskar bränner sig första dagen.",
+     "x": [
+      "se rinden",
+      "se reconcilian"
+     ]
     },
     {
-     "ex": "En la terraza hay ___ para el sol.",
-     "svar": "sombrillas",
-     "exSv": "På uteserveringen finns det parasoll mot solen."
+     "ex": "¿___ fácilmente?",
+     "svar": "Te quemas",
+     "exSv": "Bränner du dig lätt?",
+     "x": [
+      "Te rindes",
+      "Te ríes"
+     ]
     },
     {
-     "ex": "La playa estaba llena de ___.",
-     "svar": "sombrillas",
-     "exSv": "Stranden var full av parasoll."
+     "ex": "Se está ___ la tortilla.",
+     "svar": "quemando",
+     "exSv": "Tortillan håller på att brännas vid.",
+     "x": [
+      "bañando",
+      "tumbando"
+     ]
     },
     {
-     "ex": "Siéntate debajo de la ___, que hace mucho sol.",
-     "svar": "sombrilla",
-     "exSv": "Sätt dig under parasollet, solen är stark."
+     "ex": "La casa ___ en agosto.",
+     "svar": "se quemó",
+     "exSv": "Huset brann ner i augusti.",
+     "x": [
+      "se bañó",
+      "se tumbó"
+     ]
     },
     {
-     "ex": "Me he comprado una ___ nueva para la playa.",
-     "svar": "sombrilla",
-     "exSv": "Jag har köpt ett nytt parasoll till stranden."
+     "ex": "Cuidado, no ___.",
+     "svar": "te quemes",
+     "exSv": "Akta, bränn dig inte.",
+     "x": [
+      "te rindas",
+      "te cueles"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "antes de que",
-   "sv": "innan (+ subjunktiv)",
-   "ex": "Vámonos a la playa ___ haga demasiado calor.",
-   "svar": "antes de que",
-   "exSv": "Vi drar till stranden innan det blir för varmt.",
+   "es": "pues",
+   "sv": "tja, då så",
+   "ex": "___ no lo sé, la verdad.",
+   "svar": "Pues",
+   "exSv": "Tja, jag vet faktiskt inte.",
    "acc": [
-    "antes de que"
+    "pues"
    ]
   },
   {
-   "es": "una vez que",
-   "sv": "när väl, så snart",
-   "ex": "___ llegues al hotel, avísame.",
-   "svar": "Una vez que",
-   "exSv": "När du väl kommer fram till hotellet, säg till.",
+   "es": "porque",
+   "sv": "eftersom, därför att",
+   "ex": "No salgo ___ estoy malo.",
+   "svar": "porque",
+   "exSv": "Jag går inte ut därför att jag är sjuk.",
    "acc": [
-    "una vez que"
+    "porque"
    ]
   },
   {
-   "es": "a la vez que",
-   "sv": "samtidigt som",
-   "ex": "Leo ___ tomo el sol.",
-   "svar": "a la vez que",
-   "exSv": "Jag läser samtidigt som jag solar.",
+   "es": "cuando",
+   "sv": "när",
+   "ex": "Llámame ___ llegues.",
+   "svar": "cuando",
+   "exSv": "Ring mig när du kommer fram.",
    "acc": [
-    "a la vez que"
+    "cuando"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Ni tar en öl på stranden.",
+   "sit": "Säg på spanska: ”Jag dyker på Teneriffa.”",
    "opts": [
-    "Vamos al chiringuito.",
-    "Vamos a la sombrilla.",
-    "Vamos al chapuzón.",
-    "Vamos al veraneo de bar."
+    "Buceo en Tenerife.",
+    "Bucea en Tenerife.",
+    "Miento en Tenerife.",
+    "Buceamos en Tenerife."
    ],
    "ratt": 0,
-   "why": "Strandbar = el chiringuito."
+   "why": "bucear = dyka. Rätt form är «buceo» (presens, yo)."
   },
   {
-   "sit": "Familjen tillbringar sommaren i Alicante.",
+   "sit": "Säg på spanska: ”Surfarna väntar på den perfekta vågen.”",
    "opts": [
-    "Veranean en Alicante.",
-    "Se chapuzan en Alicante.",
-    "Se ponen morenos de Alicante.",
-    "Siestan en Alicante."
+    "Los surfistas esperan la ola perfecta.",
+    "Los surfistas esperan la olas perfecta.",
+    "Los surfistas esperan la asignatura perfecta.",
+    "Los surfistas esperan la arena perfecta."
    ],
    "ratt": 0,
-   "why": "Semestra = veranear."
+   "why": "la ola = våg. Rätt form är «ola» (singular)."
   },
   {
-   "sit": "Ett snabbt dopp i havet.",
+   "sit": "Säg på spanska: ”Det är sand i hela huset.”",
    "opts": [
-    "Nos damos un chapuzón.",
-    "Nos damos una sombrilla.",
-    "Nos damos un chiringuito.",
-    "Nos damos moreno."
+    "Hay arena en toda la casa.",
+    "Hay arenas en toda la casa.",
+    "Hay asignatura en toda la casa.",
+    "Hay confianza en toda la casa."
    ],
    "ratt": 0,
-   "why": "Dopp = chapuzón."
+   "why": "la arena = sand. Rätt form är «arena» (singular)."
   },
   {
-   "sit": "Efter en vecka i solen är du brun.",
+   "sit": "Säg på spanska: ”Bränner du dig lätt?”",
    "opts": [
-    "Me he puesto moreno.",
-    "Me he dado moreno.",
-    "Me he echado moreno.",
-    "Me he puesto chapuzón."
+    "¿Te quemas fácilmente?",
+    "¿Se queman fácilmente?",
+    "¿Te rindes fácilmente?",
+    "¿Me quemo fácilmente?"
    ],
    "ratt": 0,
-   "why": "Bli brun = ponerse moreno."
+   "why": "quemarse = bränna sig. Rätt form är «te quemas» (presens, tú)."
   },
   {
-   "sit": "Efter lunchen sover du en stund.",
+   "sit": "Säg på spanska: ”Jag badade och kom upp skakande.”",
    "opts": [
-    "Me echo la siesta.",
-    "Me pongo la siesta.",
-    "Me doy la sombrilla.",
-    "Me echo el chapuzón de siesta."
+    "Me bañé y salí temblando.",
+    "Te bañaste y salí temblando.",
+    "Me tumbé y salí temblando.",
+    "Se bañó y salí temblando."
    ],
    "ratt": 0,
-   "why": "Siesta = echarse la siesta."
+   "why": "bañarse = bada. Rätt form är «me bañé» (preteritum, yo)."
   },
   {
-   "sit": "Rödvin med läsk och is.",
+   "sit": "Säg på spanska: ”Badar du inte?”",
    "opts": [
-    "Un tinto de verano.",
-    "Un chiringuito de verano.",
-    "Un chapuzón de verano.",
-    "Una sombrilla de verano."
+    "¿No te bañas?",
+    "¿No nos bañamos?",
+    "¿No te tumbas?",
+    "¿No os bañáis?"
    ],
    "ratt": 0,
-   "why": "Tinto de verano."
+   "why": "bañarse = bada. Rätt form är «te bañas» (presens, tú)."
   },
   {
-   "sit": "Ni söker skugga på stranden.",
+   "sit": "Säg på spanska: ”Varför lägger du dig inte?”",
    "opts": [
-    "Ponemos la sombrilla.",
-    "Ponemos el paraguas de sol al revés.",
-    "Ponemos el chiringuito.",
-    "Ponemos la siesta."
+    "¿Por qué no te tumbas?",
+    "¿Por qué no nos tumbamos?",
+    "¿Por qué no te bañas?",
+    "¿Por qué no me tumbo?"
    ],
    "ratt": 0,
-   "why": "Parasoll = la sombrilla."
+   "why": "tumbarse = lägga sig (och vila). Rätt form är «te tumbas» (presens, tú)."
   },
   {
-   "sit": "Ni går innan det börjar regna.",
+   "sit": "Säg på spanska: ”Barnen leker i sanden.”",
    "opts": [
-    "Nos vamos antes de que llueva.",
-    "Nos vamos antes de que llueve.",
-    "Nos vamos una vez que llueva antes.",
-    "Nos vamos a la vez que llueva."
+    "Los niños juegan en la arena.",
+    "Los niños juegan en la arenas.",
+    "Los niños juegan en la duda.",
+    "Los niños juegan en la asignatura."
    ],
    "ratt": 0,
-   "why": "Antes de que + subjunktiv."
+   "why": "la arena = sand. Rätt form är «arena» (singular)."
   },
   {
-   "sit": "När du väl är framme, ring.",
+   "sit": "Säg på spanska: ”Ana är lång och mörkhårig.”",
    "opts": [
-    "Una vez que llegues, llama.",
-    "Una vez que llegas, llama (framtid).",
-    "A la vez que llegues, llama.",
-    "Antes de que llegues, llama."
+    "Ana es alta y morena.",
+    "Ana es alta y morenos.",
+    "Ana es alta y ruidosa.",
+    "Ana es alta y morenas."
    ],
    "ratt": 0,
-   "why": "Una vez que + subjunktiv om framtid."
+   "why": "moreno = solbränd; mörkhårig. Rätt form är «morena» (singular)."
   },
   {
-   "sit": "Du läser samtidigt som du solar.",
+   "sit": "Säg på spanska: ”Det kommer en värmebölja.”",
    "opts": [
-    "Leo a la vez que tomo el sol.",
-    "Leo una vez que tomo el sol.",
-    "Leo antes de que tomo el sol.",
-    "Leo a la vez de que tomo el sol."
+    "Viene una ola de calor.",
+    "Viene una olas de calor.",
+    "Viene una asignatura de calor.",
+    "Viene una resaca de calor."
    ],
    "ratt": 0,
-   "why": "A la vez que."
+   "why": "la ola = våg. Rätt form är «ola» (singular)."
   }
  ]
 }

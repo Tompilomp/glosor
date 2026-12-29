@@ -1,959 +1,1235 @@
 {
  "vecka_start": "2027-01-04",
- "tema": "Mat, smaker och måltider",
+ "tema": "Morgonrutiner",
  "ord": [
   {
    "dag": 1,
-   "es": "tapear",
-   "sv": "gå runt och äta tapas",
-   "ton": "Positiv, vardaglig",
-   "reg": "Även 'ir de tapas'. Typiskt i Madrid på helgen, t.ex. i La Latina.",
-   "anv": "Att gå mellan barer och äta små rätter med en dryck. Lika vanligt: 'ir de tapas'. Det är en social aktivitet, mer än en måltid.",
-   "uttal": "[tapeˈaɾ] · ta-pe-AR",
-   "bojning": "Regelbundet -ar-verb: tapeo, tapeas, tapeáis; tapeamos (pret.); tapeábamos; que tapeemos; tapeado.",
-   "ex": "El domingo nos fuimos a ___ por La Latina.",
-   "svar": "tapear",
-   "exSv": "I söndags gick vi runt och åt tapas i La Latina.",
+   "es": "madrugar",
+   "sv": "gå upp tidigt",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att gå upp tidigt på morgonen. Tidiga morgontimmarna heter la madrugada.",
+   "uttal": "[maðɾuˈɣaɾ] · ma-dru-GAR",
+   "bojning": "Presens: madrugo, madrugas, madruga, madrugamos, madrugáis, madrugan. Preteritum: madrugué, madrugaste, madrugó, madrugamos, madrugasteis, madrugaron. Particip: madrugado. Konjunktiv: que madrugue.",
+   "ex": "Mañana tengo que ___.",
+   "svar": "madrugar",
+   "exSv": "I morgon måste jag gå upp tidigt.",
+   "x": [
+    "trasnochar",
+    "estrenar"
+   ],
    "acc": [
-    "tapear"
+    "madrugar"
    ],
    "prov": [
     {
-     "sit": "Du föreslår att ni går och äter tapas.",
+     "sit": "Säg på spanska: ”Bagare går upp väldigt tidigt.”",
      "opts": [
-      "¿Vamos a tapear esta noche?",
-      "¿Vamos a tapeamos esta noche?",
-      "¿Vamos de tapear esta noche?"
+      "Los panaderos madrugan muchísimo.",
+      "Los panaderos madrugo muchísimo.",
+      "Los panaderos brindan muchísimo."
      ],
      "ratt": 0,
-     "why": "Ir a + infinitiv; eller ir de tapas."
+     "why": "madrugar = gå upp tidigt. Rätt form är «madrugan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du berättar vad ni gjorde i helgen.",
+     "sit": "Säg på spanska: ”Min flickvän avskyr att gå upp tidigt.”",
      "opts": [
-      "El sábado estuvimos tapeando por el centro.",
-      "El sábado estuvimos tapeado por el centro.",
-      "El sábado estuvimos a tapear por el centro todo."
+      "Mi novia odia madrugar.",
+      "Mi novia odia madrugando.",
+      "Mi novia odia estrenar."
      ],
      "ratt": 0,
-     "why": "Estar + gerundium: tapeando."
+     "why": "madrugar = gå upp tidigt. Rätt form är «madrugar» (infinitiv)."
     },
     {
-     "sit": "Du säger att det är din favoritgrej i Madrid.",
+     "sit": "Säg på spanska: ”I morgon måste jag gå upp tidigt.”",
      "opts": [
-      "Lo que más me gusta de Madrid es ir de tapas.",
-      "Lo que más me gusta de Madrid es ir a tapas.",
-      "Lo que más me gusta de Madrid es ir de tapeo las tapas."
+      "Mañana tengo que madrugar.",
+      "Mañana tengo que madruga.",
+      "Mañana tengo que trasnochar."
      ],
      "ratt": 0,
-     "why": "Uttrycket är ir de tapas."
+     "why": "madrugar = gå upp tidigt. Rätt form är «madrugar» (infinitiv)."
     },
     {
-     "sit": "Ni blev proppmätta av tapas.",
+     "sit": "Säg på spanska: ”Jag går upp tidigt varje dag för att åka till jobbet.”",
      "opts": [
-      "Tapeando nos pusimos las botas.",
-      "Tapeando pusimos las botas.",
-      "Tapeando nos pusimos los botas."
+      "Madrugo todos los días para ir al trabajo.",
+      "Madrugáis todos los días para ir al trabajo.",
+      "Estreno todos los días para ir al trabajo."
      ],
      "ratt": 0,
-     "why": "Ponerse las botas (vecka 2)."
+     "why": "madrugar = gå upp tidigt. Rätt form är «madrugo» (presens, yo)."
     },
     {
-     "sit": "Du ber vännerna följa med.",
+     "sit": "Säg på spanska: ”I går gick vi upp tidigt för att ta tåget.”",
      "opts": [
-      "Venid a tapear con nosotros.",
-      "Venís a tapear con nosotros.",
-      "Venid de tapear con nosotros."
+      "Ayer madrugamos para coger el tren.",
+      "Ayer madrugo para coger el tren.",
+      "Ayer brindamos para coger el tren."
      ],
      "ratt": 0,
-     "why": "Imperativ vosotros: venid."
+     "why": "madrugar = gå upp tidigt. Rätt form är «madrugamos» (presens (nosotros) eller preteritum (nosotros))."
     }
    ],
    "exempel": [
     {
-     "ex": "En Granada da gusto ___ porque la tapa es gratis.",
-     "svar": "tapear",
-     "exSv": "I Granada är det härligt att gå runt och äta tapas, eftersom tapasen är gratis."
+     "ex": "___ todos los días para ir al trabajo.",
+     "svar": "Madrugo",
+     "exSv": "Jag går upp tidigt varje dag för att åka till jobbet.",
+     "x": [
+      "Estreno",
+      "Trasnocho"
+     ]
     },
     {
-     "ex": "¿Nos vamos a ___ por el centro?",
-     "svar": "tapear",
-     "exSv": "Ska vi gå ut och äta tapas i centrum?"
+     "ex": "¿Por qué ___ los domingos?",
+     "svar": "madrugas",
+     "exSv": "Varför går du upp tidigt på söndagar?",
+     "x": [
+      "estrenas",
+      "brindas"
+     ]
     },
     {
-     "ex": "Los viernes salimos a ___ con los compañeros.",
-     "svar": "tapear",
-     "exSv": "På fredagar går vi ut och äter tapas med kollegorna."
+     "ex": "Ayer ___ para coger el tren.",
+     "svar": "madrugamos",
+     "exSv": "I går gick vi upp tidigt för att ta tåget.",
+     "x": [
+      "brindamos",
+      "estrenamos"
+     ]
     },
     {
-     "ex": "En León se ___ genial y barato.",
-     "svar": "tapea",
-     "exSv": "I León äter man tapas jättegott och billigt."
+     "ex": "Mi novia odia ___.",
+     "svar": "madrugar",
+     "exSv": "Min flickvän avskyr att gå upp tidigt.",
+     "x": [
+      "estrenar",
+      "trasnochar"
+     ]
     },
     {
-     "ex": "Ayer estuvimos ___ por la calle Laurel en Logroño.",
-     "svar": "tapeando",
-     "exSv": "I går gick vi runt och åt tapas på calle Laurel i Logroño."
+     "ex": "Hoy he ___ mucho y tengo sueño.",
+     "svar": "madrugado",
+     "exSv": "I dag har jag gått upp jättetidigt och är sömnig.",
+     "x": [
+      "espabilado",
+      "estrenado"
+     ]
     },
     {
-     "ex": "¿Cenamos en casa o salimos a ___?",
-     "svar": "tapear",
-     "exSv": "Äter vi middag hemma eller går vi ut och äter tapas?"
+     "ex": "Los panaderos ___ muchísimo.",
+     "svar": "madrugan",
+     "exSv": "Bagare går upp väldigt tidigt.",
+     "x": [
+      "brindan",
+      "estrenan"
+     ]
     },
     {
-     "ex": "Cuando vienes a Madrid, te llevo a ___ por La Latina.",
-     "svar": "tapear",
-     "exSv": "När du kommer till Madrid tar jag dig ut på tapas i La Latina."
+     "ex": "De pequeño ___ para ver dibujos.",
+     "svar": "madrugaba",
+     "exSv": "När jag var liten gick jag upp tidigt för att se tecknat.",
+     "x": [
+      "brindaba",
+      "trasnochaba"
+     ]
     },
     {
-     "ex": "Mis padres ___ todos los domingos antes de comer.",
-     "svar": "tapean",
-     "exSv": "Mina föräldrar äter tapas varje söndag före lunch."
+     "ex": "No ___ mañana, es fiesta.",
+     "svar": "madrugues",
+     "exSv": "Gå inte upp tidigt i morgon, det är helgdag.",
+     "x": [
+      "brindes",
+      "estrenes"
+     ]
     },
     {
-     "ex": "Nos encanta ___ en vez de sentarnos a cenar.",
-     "svar": "tapear",
-     "exSv": "Vi älskar att äta tapas i stället för att sätta oss och äta middag."
+     "ex": "El lunes ___ para ir al gimnasio.",
+     "svar": "madrugaré",
+     "exSv": "På måndag ska jag gå upp tidigt för att gå till gymmet.",
+     "x": [
+      "brindaré",
+      "trasnocharé"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "de rechupete",
-   "sv": "jättegott, smaskigt",
-   "ton": "Positiv, vardaglig",
-   "reg": "Lite gammaldags och gulligt; säger farmor och barn, men alla förstår.",
-   "anv": "Vardagligt uttryck för att något är väldigt gott: 'está de rechupete'. Det har en mysig, hemtrevlig ton och passar särskilt om hemlagad mat.",
-   "uttal": "[de retʃuˈpete] · de re-tju-PE-te",
-   "bojning": "Oböjligt uttryck: está de rechupete, estaban de rechupete.",
-   "ex": "Las croquetas de tu madre están ___.",
-   "svar": "de rechupete",
-   "exSv": "Din mammas kroketter är jättegoda.",
+   "es": "el despertador",
+   "sv": "väckarklocka",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Poner el despertador = ställa klockan. Verbet är despertar, väcka.",
+   "uttal": "[el despeɾtaˈðoɾ] · el des-per-ta-DOR",
+   "bojning": "Substantiv, maskulinum: el despertador, los despertadores.",
+   "ex": "He puesto el ___ a las seis.",
+   "svar": "despertador",
+   "exSv": "Jag har ställt klockan på sex.",
+   "x": [
+    "deseo",
+    "cepillo"
+   ],
    "acc": [
-    "de rechupete"
+    "despertador"
    ],
    "prov": [
     {
-     "sit": "Du berömmer din svärmors kroketter.",
+     "sit": "Säg på spanska: ”Jag har tre väckarklockor och kommer ändå sent.”",
      "opts": [
-      "Las croquetas están de rechupete.",
-      "Las croquetas son de rechupete.",
-      "Las croquetas están rechupetes."
+      "Tengo tres despertadores y aun así llego tarde.",
+      "Tengo tres despertador y aun así llego tarde.",
+      "Tengo tres deseos y aun así llego tarde."
      ],
      "ratt": 0,
-     "why": "Estar de rechupete, oböjligt."
+     "why": "el despertador = väckarklocka. Rätt form är «despertadores» (plural)."
     },
     {
-     "sit": "Du säger att middagen var jättegod.",
+     "sit": "Säg på spanska: ”Jag använder mobilen som väckarklocka.”",
      "opts": [
-      "La cena estuvo de rechupete.",
-      "La cena fue rechupete.",
-      "La cena estuvo de rechupetes."
+      "Uso el móvil como despertador.",
+      "Uso el móvil como despertadores.",
+      "Uso el móvil como cepillo."
      ],
      "ratt": 0,
-     "why": "Oböjligt, med de."
+     "why": "el despertador = väckarklocka. Rätt form är «despertador» (singular)."
     },
     {
-     "sit": "Du beskriver mammas paella i ett chattmeddelande.",
+     "sit": "Säg på spanska: ”Gamla väckarklockor låter mycket.”",
      "opts": [
-      "La paella de mi madre, de rechupete 😋",
-      "La paella de mi madre, al rechupete 😋",
-      "La paella de mi madre, de rechupeta 😋"
+      "Los despertadores antiguos hacen mucho ruido.",
+      "Los despertador antiguos hacen mucho ruido.",
+      "Los cepillos antiguos hacen mucho ruido."
      ],
      "ratt": 0,
-     "why": "Fast uttryck de rechupete."
+     "why": "el despertador = väckarklocka. Rätt form är «despertadores» (plural)."
     },
     {
-     "sit": "Du vill vara mer formell inför en kock.",
+     "sit": "Säg på spanska: ”Hur dags ringer din väckarklocka?”",
      "opts": [
-      "Estaba exquisito, de verdad.",
-      "Estaba de rechupete, señor chef, exquisitamente.",
-      "Estaba exquisita el plato, de verdad."
+      "¿A qué hora te suena el despertador?",
+      "¿A qué hora te suena el despertadores?",
+      "¿A qué hora te suena el cepillo?"
      ],
      "ratt": 0,
-     "why": "Formellt passar exquisito bättre; de rechupete är vardagligt."
+     "why": "el despertador = väckarklocka. Rätt form är «despertador» (singular)."
     },
     {
-     "sit": "Trettondagskakan var supergod.",
+     "sit": "Säg på spanska: ”Jag avskyr ljudet av väckarklockan.”",
      "opts": [
-      "El roscón estaba de rechupete.",
-      "El roscón estaba de rechupeto.",
-      "El roscón era de rechupete ayer."
+      "Odio el sonido del despertador.",
+      "Odio el sonido del despertadores.",
+      "Odio el sonido del cepillo."
      ],
      "ratt": 0,
-     "why": "Roscón (vecka 3); estar de rechupete."
+     "why": "el despertador = väckarklocka. Rätt form är «despertador» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Esta tortilla te ha salido ___.",
-     "svar": "de rechupete",
-     "exSv": "Den här tortillan blev jättegod."
+     "ex": "No he oído el ___.",
+     "svar": "despertador",
+     "exSv": "Jag hörde inte väckarklockan.",
+     "x": [
+      "deseo",
+      "cepillo"
+     ]
     },
     {
-     "ex": "El cocido de mi abuela está de ___.",
-     "svar": "rechupete",
-     "exSv": "Mormors gryta är så god."
+     "ex": "Odio el sonido del ___.",
+     "svar": "despertador",
+     "exSv": "Jag avskyr ljudet av väckarklockan.",
+     "x": [
+      "cepillo",
+      "deseo"
+     ]
     },
     {
-     "ex": "Esta paella está ___.",
-     "svar": "de rechupete",
-     "exSv": "Den här paellan är jättegod."
+     "ex": "¿A qué hora te suena el ___?",
+     "svar": "despertador",
+     "exSv": "Hur dags ringer din väckarklocka?",
+     "x": [
+      "cepillo",
+      "deseo"
+     ]
     },
     {
-     "ex": "Las torrijas de mi abuela están de ___.",
-     "svar": "rechupete",
-     "exSv": "Mormors fattiga riddare är så goda."
+     "ex": "Tengo tres ___ y aun así llego tarde.",
+     "svar": "despertadores",
+     "exSv": "Jag har tre väckarklockor och kommer ändå sent.",
+     "x": [
+      "deseos",
+      "cepillos"
+     ]
     },
     {
-     "ex": "Ese restaurante tiene unos callos ___.",
-     "svar": "de rechupete",
-     "exSv": "Den restaurangen har en smaskig callos."
+     "ex": "Uso el móvil como ___.",
+     "svar": "despertador",
+     "exSv": "Jag använder mobilen som väckarklocka.",
+     "x": [
+      "cepillo",
+      "deseo"
+     ]
     },
     {
-     "ex": "¡Qué bueno! Te ha salido ___.",
-     "svar": "de rechupete",
-     "exSv": "Vad gott! Det blev jättegott."
+     "ex": "Apagué el ___ y me volví a dormir.",
+     "svar": "despertador",
+     "exSv": "Jag stängde av väckarklockan och somnade om.",
+     "x": [
+      "cepillo",
+      "deseo"
+     ]
     },
     {
-     "ex": "El jamón que trajiste estaba de ___.",
-     "svar": "rechupete",
-     "exSv": "Skinkan du hade med var så god."
+     "ex": "Los sábados no pongo el ___.",
+     "svar": "despertador",
+     "exSv": "På lördagar ställer jag inte klockan.",
+     "x": [
+      "cepillo",
+      "deseo"
+     ]
     },
     {
-     "ex": "Mi madre hace un arroz con leche ___.",
-     "svar": "de rechupete",
-     "exSv": "Mamma gör en jättegod risgrynsgröt."
+     "ex": "Mi gato es mi ___.",
+     "svar": "despertador",
+     "exSv": "Min katt är min väckarklocka.",
+     "x": [
+      "cepillo",
+      "deseo"
+     ]
     },
     {
-     "ex": "Las gambas a la plancha estaban ___.",
-     "svar": "de rechupete",
-     "exSv": "De grillade räkorna var smaskiga."
+     "ex": "Los ___ antiguos hacen mucho ruido.",
+     "svar": "despertadores",
+     "exSv": "Gamla väckarklockor låter mycket.",
+     "x": [
+      "cepillos",
+      "deseos"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "soso",
-   "sv": "smaklös, osaltad; tråkig (person)",
-   "ton": "Negativ",
-   "reg": "Om mat: saknar salt/smak. Om person: tråkig, utan gnista.",
-   "anv": "Om mat betyder det att den saknar salt eller smak. Om en person betyder det tråkig och utan gnista: 'es muy soso'. Motsatsen om mat är 'salado' (för salt).",
-   "uttal": "[ˈsoso] · SO-so",
-   "bojning": "Adjektiv: soso, sosa, sosos, sosas.",
-   "ex": "Al guiso le falta sal, está un poco ___.",
-   "svar": "soso",
-   "exSv": "Grytan behöver salt, den är lite smaklös.",
+   "es": "espabilarse",
+   "sv": "vakna till, skärpa sig",
+   "ton": "Neutral, vardaglig",
+   "reg": "",
+   "anv": "Att bli klarvaken, eller att skynda sig och ta tag i saker. ¡Espabila! = skärp dig, skynda på!",
+   "uttal": "[espaβiˈlaɾse] · es-pa-bi-LAR-se",
+   "bojning": "Presens: me espabilo, te espabilas, se espabila, nos espabilamos, os espabiláis, se espabilan. Preteritum: me espabilé, te espabilaste, se espabiló, nos espabilamos, os espabilasteis, se espabilaron. Particip: espabilado. Konjunktiv: que me espabile.",
+   "ex": "Necesito un café para ___.",
+   "svar": "espabilarme",
+   "exSv": "Jag behöver en kaffe för att vakna till.",
+   "x": [
+    "arreglarme",
+    "abrigarme"
+   ],
    "acc": [
-    "soso"
+    "espabilarme"
    ],
    "prov": [
     {
-     "sit": "Soppan behöver salt.",
+     "sit": "Säg på spanska: ”Om du inte skyndar dig missar vi tåget.”",
      "opts": [
-      "La sopa está sosa.",
-      "La sopa está soso.",
-      "La sopa es sosa hoy."
+      "Si no te espabilas, perdemos el tren.",
+      "Si no se espabila, perdemos el tren.",
+      "Si no te abrigas, perdemos el tren."
      ],
      "ratt": 0,
-     "why": "Kongruens: la sopa → sosa; tillfälligt: estar."
+     "why": "espabilarse = vakna till, skärpa sig. Rätt form är «te espabilas» (presens, tú)."
     },
     {
-     "sit": "Din väns nya pojkvän är tråkig.",
+     "sit": "Säg på spanska: ”Min bror vaknar inte till utan musik.”",
      "opts": [
-      "Su novio es un soso.",
-      "Su novio está un soso.",
-      "Su novio es un sosa."
+      "Mi hermano no se espabila sin música.",
+      "Mi hermano no os espabiláis sin música.",
+      "Mi hermano no se arregla sin música."
      ],
      "ratt": 0,
-     "why": "Om personlighet: ser un soso."
+     "why": "espabilarse = vakna till, skärpa sig. Rätt form är «se espabila» (presens, él/ella)."
     },
     {
-     "sit": "Du säger att maten är för salt, inte smaklös.",
+     "sit": "Säg på spanska: ”I går vaknade jag till klockan elva.”",
      "opts": [
-      "No está soso, está salado.",
-      "No está soso, está salada el guiso.",
-      "No es soso, está salado mañana."
+      "Ayer me espabilé a las once.",
+      "Ayer se espabiló a las once.",
+      "Ayer me arreglé a las once."
      ],
      "ratt": 0,
-     "why": "Motsatsen till soso är salado."
+     "why": "espabilarse = vakna till, skärpa sig. Rätt form är «me espabilé» (preteritum, yo)."
     },
     {
-     "sit": "Du förklarar varför du blev sur på restaurangen.",
+     "sit": "Säg på spanska: ”Jag håller på att vakna till, ge mig fem minuter.”",
      "opts": [
-      "Me mosqueé porque la comida estaba sosísima.",
-      "Me mosqueé porque la comida estaba sososísima.",
-      "Me mosqueé porque la comida era sosísimo."
+      "Estoy espabilándome, dame cinco minutos.",
+      "Estoy espabilarse, dame cinco minutos.",
+      "Estoy arreglándome, dame cinco minutos."
      ],
      "ratt": 0,
-     "why": "Superlativ sosísima; mosquearse (vecka 1)."
+     "why": "espabilarse = vakna till, skärpa sig. Rätt form är «espabilándome» (gerundium)."
     },
     {
-     "sit": "Du ber om salt.",
+     "sit": "Säg på spanska: ”Vi tvättar ansiktet för att vakna till.”",
      "opts": [
-      "¿Me pasas la sal? Esto está un poco soso.",
-      "¿Me pasas el sal? Esto está un poco soso.",
-      "¿Me pasas la sal? Esto está un poco sosa."
+      "Nos lavamos la cara para espabilarnos.",
+      "Nos lavamos la cara para me espabilo.",
+      "Nos lavamos la cara para abrigarnos."
      ],
      "ratt": 0,
-     "why": "La sal är femininum; esto är neutrum → soso."
+     "why": "espabilarse = vakna till, skärpa sig. Rätt form är «espabilarnos» (infinitiv)."
     }
    ],
    "exempel": [
     {
-     "ex": "La sopa está un poco ___, pásame la sal.",
-     "svar": "sosa",
-     "exSv": "Soppan är lite smaklös, skicka saltet."
+     "ex": "___ con una ducha fría.",
+     "svar": "Me espabilo",
+     "exSv": "Jag piggnar till med en kall dusch.",
+     "x": [
+      "Me arreglo",
+      "Me abrigo"
+     ]
     },
     {
-     "ex": "Su novio es majo, pero un poco ___.",
-     "svar": "soso",
-     "exSv": "Hennes kille är trevlig men lite tråkig."
+     "ex": "Si no ___, perdemos el tren.",
+     "svar": "te espabilas",
+     "exSv": "Om du inte skyndar dig missar vi tåget.",
+     "x": [
+      "te abrigas",
+      "te arreglas"
+     ]
     },
     {
-     "ex": "Este pan es muy ___, no sabe a nada.",
-     "svar": "soso",
-     "exSv": "Det här brödet är väldigt smaklöst, det smakar ingenting."
+     "ex": "Todavía no me he ___.",
+     "svar": "espabilado",
+     "exSv": "Jag har inte vaknat till än.",
+     "x": [
+      "estrenado",
+      "abrigado"
+     ]
     },
     {
-     "ex": "La fiesta fue un poco ___, nadie bailaba.",
-     "svar": "sosa",
-     "exSv": "Festen var lite tråkig, ingen dansade."
+     "ex": "Los niños ___ rápido los sábados.",
+     "svar": "se espabilan",
+     "exSv": "Barnen vaknar till snabbt på lördagar.",
+     "x": [
+      "se abrigan",
+      "se arreglan"
+     ]
     },
     {
-     "ex": "No seas ___ y ven a cantar con nosotros.",
-     "svar": "soso",
-     "exSv": "Var inte så tråkig, kom och sjung med oss."
+     "ex": "Tuvo que ___ cuando se fue a vivir solo.",
+     "svar": "espabilarse",
+     "exSv": "Han fick lära sig klara sig när han flyttade hemifrån.",
+     "x": [
+      "arreglarse",
+      "abrigarse"
+     ]
     },
     {
-     "ex": "Las patatas están ___, echa más sal.",
-     "svar": "sosas",
-     "exSv": "Potatisen är osaltad, salta mer."
+     "ex": "Ayer ___ a las once.",
+     "svar": "me espabilé",
+     "exSv": "I går vaknade jag till klockan elva.",
+     "x": [
+      "me arreglé",
+      "me abrigué"
+     ]
     },
     {
-     "ex": "Su nueva novia es guapa pero un poco ___.",
-     "svar": "sosa",
-     "exSv": "Hans nya flickvän är snygg men lite tråkig."
+     "ex": "Nos lavamos la cara para ___.",
+     "svar": "espabilarnos",
+     "exSv": "Vi tvättar ansiktet för att vakna till.",
+     "x": [
+      "abrigarnos",
+      "arreglarnos"
+     ]
     },
     {
-     "ex": "La comida del hospital siempre está ___.",
-     "svar": "sosa",
-     "exSv": "Sjukhusmaten är alltid smaklös."
+     "ex": "Estoy ___, dame cinco minutos.",
+     "svar": "espabilándome",
+     "exSv": "Jag håller på att vakna till, ge mig fem minuter.",
+     "x": [
+      "arreglándome",
+      "abrigándome"
+     ]
     },
     {
-     "ex": "¡Qué chiste más ___!",
-     "svar": "soso",
-     "exSv": "Vilket tråkigt skämt!"
+     "ex": "Mi hermano no ___ sin música.",
+     "svar": "se espabila",
+     "exSv": "Min bror vaknar inte till utan musik.",
+     "x": [
+      "se arregla",
+      "se abriga"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "el táper",
-   "sv": "matlåda (plastburk)",
-   "ton": "Neutral, vardaglig",
-   "reg": "Från Tupperware; RAE godkänner stavningen 'táper'. 'Llevar táper' till jobbet.",
-   "anv": "Matlåda av plast. I Spanien tar många med 'el táper' till jobbet. Familjer skickar hem gäster med mat 'en un táper'. RAE rekommenderar stavningen táper.",
-   "uttal": "[ˈtapeɾ] · TA-per",
-   "bojning": "Substantiv, maskulinum: el táper, los tápers.",
-   "ex": "Mi madre siempre me da un ___ con lentejas.",
-   "svar": "táper",
-   "exSv": "Min mamma ger mig alltid en matlåda med linser.",
+   "es": "despeinado",
+   "sv": "rufsig i håret",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Beskriver ett okammat hår eller en rufsig person. Motsatsen är peinado.",
+   "uttal": "[despei̯ˈnaðo] · des-pei-NA-do",
+   "bojning": "Adjektiv: despeinado, despeinada, despeinados, despeinadas.",
+   "ex": "Mi hermano sale siempre ___.",
+   "svar": "despeinado",
+   "exSv": "Min bror går alltid ut rufsig i håret.",
+   "x": [
+    "ilusionado",
+    "barato"
+   ],
    "acc": [
-    "táper",
-    "taper",
-    "el táper",
-    "el taper"
+    "despeinado"
    ],
    "prov": [
     {
-     "sit": "Du tar med matlåda till jobbet.",
+     "sit": "Säg på spanska: ”Pappa vaknar väldigt rufsig.”",
      "opts": [
-      "Llevo táper al curro todos los días.",
-      "Llevo la táper al curro todos los días.",
-      "Llevo táperes al curro todos los días."
+      "Mi padre se despierta muy despeinado.",
+      "Mi padre se despierta muy despeinados.",
+      "Mi padre se despierta muy ilusionado."
      ],
      "ratt": 0,
-     "why": "Maskulinum; plural tápers."
+     "why": "despeinado = rufsig i håret. Rätt form är «despeinado» (singular)."
     },
     {
-     "sit": "Din svärmor skickar hem mat.",
+     "sit": "Säg på spanska: ”På bilden är Pablo rufsig.”",
      "opts": [
-      "Mi suegra siempre nos manda a casa con tápers.",
-      "Mi suegra siempre nos manda a casa con táperes.",
-      "Mi suegra siempre nos manda a casa con las táper."
+      "En la foto Pablo sale despeinado.",
+      "En la foto Pablo sale despeinados.",
+      "En la foto Pablo sale ilusionado."
      ],
      "ratt": 0,
-     "why": "Pluralen är tápers."
+     "why": "despeinado = rufsig i håret. Rätt form är «despeinado» (singular)."
     },
     {
-     "sit": "Du ber att få resterna i en låda.",
+     "sit": "Säg på spanska: ”Till och med rufsig i håret är Ana snygg.”",
      "opts": [
-      "¿Me lo pones en un táper?",
-      "¿Me lo pones en una táper?",
-      "¿Me la pones en un táper el guiso?"
+      "Hasta despeinada, Ana es guapa.",
+      "Hasta despeinados, Ana es guapa.",
+      "Hasta ilusionada, Ana es guapa."
      ],
      "ratt": 0,
-     "why": "Lo syftar på maten; un táper."
+     "why": "despeinado = rufsig i håret. Rätt form är «despeinada» (singular)."
     },
     {
-     "sit": "Du kan inte hitta locket.",
+     "sit": "Säg på spanska: ”Mina döttrar går rufsiga till skolan.”",
      "opts": [
-      "No encuentro la tapa del táper.",
-      "No encuentro el tapa del táper.",
-      "No encuentro la tapa de la táper."
+      "Mis hijas van despeinadas al colegio.",
+      "Mis hijas van despeinado al colegio.",
+      "Mis hijas van ilusionadas al colegio."
      ],
      "ratt": 0,
-     "why": "La tapa, el táper."
+     "why": "despeinado = rufsig i håret. Rätt form är «despeinadas» (plural)."
     },
     {
-     "sit": "Svärmor skämmer bort dig med matlådor.",
+     "sit": "Säg på spanska: ”Sångaren har rufsigt hår med flit.”",
      "opts": [
-      "Mi suegra me mima con tápers de cocido.",
-      "Mi suegra me mima con tápers del cocida.",
-      "Mi suegra me mimas con tápers de cocido."
+      "El cantante lleva el pelo despeinado a propósito.",
+      "El cantante lleva el pelo despeinados a propósito.",
+      "El cantante lleva el pelo ilusionado a propósito."
      ],
      "ratt": 0,
-     "why": "Mimar (vecka 1) i tredje person: mima."
+     "why": "despeinado = rufsig i håret. Rätt form är «despeinado» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Me llevo un ___ con macarrones al curro.",
-     "svar": "táper",
-     "exSv": "Jag tar med en matlåda med makaroner till jobbet."
+     "ex": "Marta llegó ___ por el viento.",
+     "svar": "despeinada",
+     "exSv": "Marta kom fram rufsig av blåsten.",
+     "x": [
+      "ilusionada",
+      "cansada"
+     ]
     },
     {
-     "ex": "Devuélveme los ___, que ya no me quedan.",
-     "svar": "táperes",
-     "exSv": "Ge tillbaka matlådorna, jag har inga kvar."
+     "ex": "Los niños están ___.",
+     "svar": "despeinados",
+     "exSv": "Barnen är rufsiga i håret.",
+     "x": [
+      "ilusionados",
+      "lentos"
+     ]
     },
     {
-     "ex": "Siempre me olvido el ___ en la oficina.",
-     "svar": "táper",
-     "exSv": "Jag glömmer alltid matlådan på kontoret."
+     "ex": "Tienes el pelo ___.",
+     "svar": "despeinado",
+     "exSv": "Du är rufsig i håret.",
+     "x": [
+      "ilusionado",
+      "alto"
+     ]
     },
     {
-     "ex": "Mete las sobras en un ___ y nos las comemos mañana.",
-     "svar": "táper",
-     "exSv": "Lägg resterna i en matlåda så äter vi dem i morgon."
+     "ex": "El cantante lleva el pelo ___ a propósito.",
+     "svar": "despeinado",
+     "exSv": "Sångaren har rufsigt hår med flit.",
+     "x": [
+      "ilusionado",
+      "alto"
+     ]
     },
     {
-     "ex": "Mi madre me prepara ___ para toda la semana.",
-     "svar": "táperes",
-     "exSv": "Mamma gör matlådor åt mig för hela veckan."
+     "ex": "Mis hijas van ___ al colegio.",
+     "svar": "despeinadas",
+     "exSv": "Mina döttrar går rufsiga till skolan.",
+     "x": [
+      "ilusionadas",
+      "cansadas"
+     ]
     },
     {
-     "ex": "Este ___ no cierra bien y se ha salido la salsa.",
-     "svar": "táper",
-     "exSv": "Den här matlådan stänger inte ordentligt och såsen har läckt ut."
+     "ex": "Hasta ___, Ana es guapa.",
+     "svar": "despeinada",
+     "exSv": "Till och med rufsig i håret är Ana snygg.",
+     "x": [
+      "ilusionada",
+      "lenta"
+     ]
     },
     {
-     "ex": "En mi curro todos comemos de ___.",
-     "svar": "táper",
-     "exSv": "På mitt jobb äter alla matlåda."
+     "ex": "Mi padre se despierta muy ___.",
+     "svar": "despeinado",
+     "exSv": "Pappa vaknar väldigt rufsig.",
+     "x": [
+      "ilusionado",
+      "alto"
+     ]
     },
     {
-     "ex": "¿Me devuelves el ___ de las croquetas?",
-     "svar": "táper",
-     "exSv": "Kan du ge tillbaka matlådan från kroketterna?"
+     "ex": "En la foto Pablo sale ___.",
+     "svar": "despeinado",
+     "exSv": "På bilden är Pablo rufsig.",
+     "x": [
+      "ilusionado",
+      "barato"
+     ]
     },
     {
-     "ex": "Llevo un ___ de ensalada para la playa.",
-     "svar": "táper",
-     "exSv": "Jag tar med en matlåda med sallad till stranden."
+     "ex": "Las actrices salieron ___ del agua.",
+     "svar": "despeinadas",
+     "exSv": "Skådespelerskorna kom upp rufsiga ur vattnet.",
+     "x": [
+      "ilusionadas",
+      "lentas"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "rebozar",
-   "sv": "panera, doppa i smet",
+   "es": "arreglarse",
+   "sv": "göra sig i ordning",
    "ton": "Neutral",
-   "reg": "Typiskt calamares rebozados; 'rebozado' som substantiv om paneringen.",
-   "anv": "Att doppa i mjöl och ägg (eller smet) innan man friterar: 'calamares rebozados'. Skämtsamt: 'rebozarse en el barro' (rulla sig i leran).",
-   "uttal": "[reβoˈθaɾ] · re-bo-THAR",
-   "bojning": "Regelbundet -ar-verb med z→c före e: rebozo, rebozas; rebocé (pret. jag); que reboce; rebozado.",
-   "ex": "Primero hay que ___ el pescado en harina y huevo.",
-   "svar": "rebozar",
-   "exSv": "Först måste man panera fisken i mjöl och ägg.",
+   "reg": "",
+   "anv": "Att klä sig, fixa håret och göra sig fin. Arreglar utan se betyder laga eller ordna.",
+   "uttal": "[areˈɣlaɾse] · a-rre-GLAR-se",
+   "bojning": "Presens: me arreglo, te arreglas, se arregla, nos arreglamos, os arregláis, se arreglan. Preteritum: me arreglé, te arreglaste, se arregló, nos arreglamos, os arreglasteis, se arreglaron. Particip: arreglado. Konjunktiv: que me arregle.",
+   "ex": "___ en diez minutos.",
+   "svar": "Me arreglo",
+   "exSv": "Jag gör mig i ordning på tio minuter.",
+   "x": [
+    "Me abrigo",
+    "Me espabilo"
+   ],
    "acc": [
-    "rebozar"
+    "me arreglo"
    ],
    "prov": [
     {
-     "sit": "Du förklarar hur man gör calamares.",
+     "sit": "Säg på spanska: ”Vi gör oss i ordning och går ut och äter.”",
      "opts": [
-      "Rebozas los calamares y los fríes.",
-      "Rebozas los calamares y los freís tú.",
-      "Rebozes los calamares y los fríes."
+      "Nos arreglamos y salimos a cenar.",
+      "Me arreglo y salimos a cenar.",
+      "Nos abrigamos y salimos a cenar."
      ],
      "ratt": 0,
-     "why": "Tú: rebozas, fríes."
+     "why": "arreglarse = göra sig i ordning. Rätt form är «nos arreglamos» (presens (nosotros) eller preteritum (nosotros))."
     },
     {
-     "sit": "Du panerade fisken i går.",
+     "sit": "Säg på spanska: ”I går gjorde jag mig i ordning till ingen nytta.”",
      "opts": [
-      "Ayer rebocé el pescado.",
-      "Ayer rebozé el pescado.",
-      "Ayer reboza el pescado."
+      "Ayer me arreglé para nada.",
+      "Ayer te arreglaste para nada.",
+      "Ayer me abrigué para nada."
      ],
      "ratt": 0,
-     "why": "z blir c före é: rebocé."
+     "why": "arreglarse = göra sig i ordning. Rätt form är «me arreglé» (preteritum, yo)."
     },
     {
-     "sit": "Din flickvän ber dig panera köttet.",
+     "sit": "Säg på spanska: ”I dag har jag inte gjort mig i ordning eftersom jag jobbar hemifrån.”",
      "opts": [
-      "Rebózame la carne, porfa.",
-      "Rebozame la carne, porfa.",
-      "Rebócame la carne, porfa."
+      "Hoy no me he arreglado porque trabajo en casa.",
+      "Hoy no me he arreglando porque trabajo en casa.",
+      "Hoy no me he espabilado porque trabajo en casa."
      ],
      "ratt": 0,
-     "why": "Imperativ med pronomen får accent: rebózame; z behålls före a."
+     "why": "arreglarse = göra sig i ordning. Rätt form är «arreglado» (particip)."
     },
     {
-     "sit": "Du beställer friterad bläckfisk.",
+     "sit": "Säg på spanska: ”Ana gör sig jättefin när hon ska ut.”",
      "opts": [
-      "Una ración de calamares rebozados, por favor.",
-      "Una ración de calamares rebozadas, por favor.",
-      "Una ración de calamares rebozando, por favor."
+      "Ana se arregla mucho para salir.",
+      "Ana me arreglo mucho para salir.",
+      "Ana se abriga mucho para salir."
      ],
      "ratt": 0,
-     "why": "Calamares är maskulint plural: rebozados."
+     "why": "arreglarse = göra sig i ordning. Rätt form är «se arregla» (presens, él/ella)."
     },
     {
-     "sit": "Du vill att hon panerar, medan du hellre grillar.",
+     "sit": "Säg på spanska: ”Jag gör mig i ordning på tio minuter.”",
      "opts": [
-      "Tú quieres rebozarlo, mientras que yo prefiero la plancha.",
-      "Tú quieres rebozarlo, mientras yo que prefiero la plancha.",
-      "Tú quieres rebozándolo, mientras que yo prefiero la plancha."
+      "Me arreglo en diez minutos.",
+      "Nos arreglamos en diez minutos.",
+      "Me abrigo en diez minutos."
      ],
      "ratt": 0,
-     "why": "Mientras que = medan; querer + infinitiv."
+     "why": "arreglarse = göra sig i ordning. Rätt form är «me arreglo» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi madre siempre ___ los calamares.",
-     "svar": "reboza",
-     "exSv": "Mamma panerar alltid bläckfisken."
+     "ex": "¿Cuánto tardas en ___?",
+     "svar": "arreglarte",
+     "exSv": "Hur lång tid tar det för dig att göra dig i ordning?",
+     "x": [
+      "espabilarte",
+      "abrigarte"
+     ]
     },
     {
-     "ex": "Me encantan las berenjenas ___.",
-     "svar": "rebozadas",
-     "exSv": "Jag älskar friterad aubergine."
+     "ex": "Ana ___ mucho para salir.",
+     "svar": "se arregla",
+     "exSv": "Ana gör sig jättefin när hon ska ut.",
+     "x": [
+      "se abriga",
+      "se espabila"
+     ]
     },
     {
-     "ex": "Hay que ___ la carne en pan rallado.",
-     "svar": "rebozar",
-     "exSv": "Man måste panera köttet i ströbröd."
+     "ex": "Estoy ___, bajo enseguida.",
+     "svar": "arreglándome",
+     "exSv": "Jag håller på att göra mig i ordning, jag kommer ner strax.",
+     "x": [
+      "espabilándome",
+      "abrigándome"
+     ]
     },
     {
-     "ex": "¿Me ayudas a ___ los calamares?",
-     "svar": "rebozar",
-     "exSv": "Kan du hjälpa mig att panera bläckfisken?"
+     "ex": "Hoy no me he ___ porque trabajo en casa.",
+     "svar": "arreglado",
+     "exSv": "I dag har jag inte gjort mig i ordning eftersom jag jobbar hemifrån.",
+     "x": [
+      "espabilado",
+      "estrenado"
+     ]
     },
     {
-     "ex": "Mi abuela ___ el bacalao como nadie.",
-     "svar": "reboza",
-     "exSv": "Mormor panerar torsken som ingen annan."
+     "ex": "___ y salimos a cenar.",
+     "svar": "Nos arreglamos",
+     "exSv": "Vi gör oss i ordning och går ut och äter.",
+     "x": [
+      "Nos abrigamos",
+      "Nos espabilamos"
+     ]
     },
     {
-     "ex": "Los boquerones ___ son típicos de Málaga.",
-     "svar": "rebozados",
-     "exSv": "Friterade boquerones är typiska för Málaga."
+     "ex": "Mis hermanas ___ juntas.",
+     "svar": "se arreglan",
+     "exSv": "Mina systrar gör sig i ordning tillsammans.",
+     "x": [
+      "se abrigan",
+      "se espabilan"
+     ]
     },
     {
-     "ex": "Primero ___ el pollo y luego lo fríes.",
-     "svar": "rebozas",
-     "exSv": "Först panerar du kycklingen och sedan friterar du den."
+     "ex": "Ayer ___ para nada.",
+     "svar": "me arreglé",
+     "exSv": "I går gjorde jag mig i ordning till ingen nytta.",
+     "x": [
+      "me abrigué",
+      "me espabilé"
+     ]
     },
     {
-     "ex": "He ___ las croquetas con huevo y pan rallado.",
-     "svar": "rebozado",
-     "exSv": "Jag har panerat kroketterna i ägg och ströbröd."
+     "ex": "Antes ___ más para ir a la oficina.",
+     "svar": "se arreglaba",
+     "exSv": "Förr gjorde hon sig finare för att gå till kontoret.",
+     "x": [
+      "se espabilaba",
+      "se abrigaba"
+     ]
     },
     {
-     "ex": "No me gusta la comida ___, es muy pesada.",
-     "svar": "rebozada",
-     "exSv": "Jag gillar inte panerad mat, den är så tung."
+     "ex": "No ___ tanto, vamos al súper.",
+     "svar": "te arregles",
+     "exSv": "Gör dig inte så fin, vi ska till mataffären.",
+     "x": [
+      "te espabiles",
+      "te abrigues"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "a fuego lento",
-   "sv": "på låg värme, långsamt",
+   "es": "el cepillo",
+   "sv": "borste",
    "ton": "Neutral",
-   "reg": "Även bildligt: något som utvecklas långsamt.",
-   "anv": "Matlagningsuttryck: koka eller steka på låg värme länge. Bildligt om något som får mogna i lugn takt: 'una relación a fuego lento'. Motsats: a fuego vivo/fuerte.",
-   "uttal": "[a ˈfweɣo ˈlento] · a FUE-go LEN-to",
-   "bojning": "Oböjligt uttryck.",
-   "ex": "El cocido tiene que hacerse ___ durante tres horas.",
-   "svar": "a fuego lento",
-   "exSv": "Grytan måste koka på låg värme i tre timmar.",
+   "reg": "",
+   "anv": "El cepillo de dientes = tandborste. Cepillarse los dientes = borsta tänderna.",
+   "uttal": "[el θeˈpiʎo] · el ce-PI-llo (z och mjukt c som engelskt th, ll som svenskt j)",
+   "bojning": "Substantiv, maskulinum: el cepillo, los cepillos.",
+   "ex": "He olvidado el ___ de dientes.",
+   "svar": "cepillo",
+   "exSv": "Jag har glömt tandborsten.",
+   "x": [
+    "deseo",
+    "despertador"
+   ],
    "acc": [
-    "a fuego lento"
+    "cepillo"
    ],
    "prov": [
     {
-     "sit": "Du förklarar hur man gör grytan.",
+     "sit": "Säg på spanska: ”På hotellet får man en borste.”",
      "opts": [
-      "Déjalo a fuego lento dos horas.",
-      "Déjalo en fuego lento dos horas.",
-      "Déjalo al fuego lento dos horas."
+      "En el hotel te dan un cepillo.",
+      "En el hotel te dan un cepillos.",
+      "En el hotel te dan un despertador."
      ],
      "ratt": 0,
-     "why": "Fast uttryck: a fuego lento."
+     "why": "el cepillo = borste. Rätt form är «cepillo» (singular)."
     },
     {
-     "sit": "Du ska bryna köttet snabbt först.",
+     "sit": "Säg på spanska: ”Den blå borsten är min.”",
      "opts": [
-      "Primero a fuego fuerte y luego a fuego lento.",
-      "Primero a fuego lento y luego a fuego rápido.",
-      "Primero en fuego fuerte y luego en fuego lento."
+      "El cepillo azul es el mío.",
+      "El cepillos azul es el mío.",
+      "El deseo azul es el mío."
      ],
      "ratt": 0,
-     "why": "Motsats: a fuego fuerte/vivo."
+     "why": "el cepillo = borste. Rätt form är «cepillo» (singular)."
     },
     {
-     "sit": "Om ert förhållande som växte långsamt.",
+     "sit": "Säg på spanska: ”Jag behöver en ny borste.”",
      "opts": [
-      "Lo nuestro fue a fuego lento.",
-      "Lo nuestro fue al fuego lento.",
-      "Lo nuestro fue a fuego lenta."
+      "Necesito un cepillo nuevo.",
+      "Necesito un cepillos nuevo.",
+      "Necesito un despertador nuevo."
      ],
      "ratt": 0,
-     "why": "Bildligt, samma oböjliga uttryck."
+     "why": "el cepillo = borste. Rätt form är «cepillo» (singular)."
     },
     {
-     "sit": "Du säger åt henne att sänka värmen.",
+     "sit": "Säg på spanska: ”Den här borsten är för hård.”",
      "opts": [
-      "Baja el fuego, que esto va a fuego lento.",
-      "Baja la fuego, que esto va a fuego lento.",
-      "Baja el fuego, que esto va en fuego lento."
+      "Este cepillo es demasiado duro.",
+      "Este cepillos es demasiado duro.",
+      "Este deseo es demasiado duro."
      ],
      "ratt": 0,
-     "why": "El fuego (maskulinum)."
+     "why": "el cepillo = borste. Rätt form är «cepillo» (singular)."
     },
     {
-     "sit": "Du ältar ett problem långsamt.",
+     "sit": "Säg på spanska: ”Det finns två borstar i badrummet.”",
      "opts": [
-      "Le estoy dando vueltas a fuego lento.",
-      "Le estoy dando vueltas en fuego lento.",
-      "Estoy dando vueltas a fuego lento le."
+      "Hay dos cepillos en el baño.",
+      "Hay dos cepillo en el baño.",
+      "Hay dos deseos en el baño."
      ],
      "ratt": 0,
-     "why": "Darle vueltas (vecka 1); pronomenet före eller fäst vid gerundiet."
+     "why": "el cepillo = borste. Rätt form är «cepillos» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Deja las lentejas a ___ lento una hora.",
-     "svar": "fuego",
-     "exSv": "Låt linserna puttra på låg värme i en timme."
+     "ex": "¿Me dejas tu ___ del pelo?",
+     "svar": "cepillo",
+     "exSv": "Får jag låna din hårborste?",
+     "x": [
+      "despertador",
+      "deseo"
+     ]
     },
     {
-     "ex": "La salsa se hace a fuego ___, sin prisas.",
-     "svar": "lento",
-     "exSv": "Såsen görs på låg värme, utan stress."
+     "ex": "Necesito un ___ nuevo.",
+     "svar": "cepillo",
+     "exSv": "Jag behöver en ny borste.",
+     "x": [
+      "despertador",
+      "deseo"
+     ]
     },
     {
-     "ex": "El estofado se hace a fuego ___.",
-     "svar": "lento",
-     "exSv": "Grytan lagas på låg värme."
+     "ex": "Hay dos ___ en el baño.",
+     "svar": "cepillos",
+     "exSv": "Det finns två borstar i badrummet.",
+     "x": [
+      "deseos",
+      "despertadores"
+     ]
     },
     {
-     "ex": "Cocina la cebolla a fuego ___ hasta que esté dorada.",
-     "svar": "lento",
-     "exSv": "Fräs löken på låg värme tills den är gyllene."
+     "ex": "Este ___ es demasiado duro.",
+     "svar": "cepillo",
+     "exSv": "Den här borsten är för hård.",
+     "x": [
+      "deseo",
+      "despertador"
+     ]
     },
     {
-     "ex": "Las cosas buenas se hacen a ___ lento.",
-     "svar": "fuego",
-     "exSv": "Bra saker tar tid."
+     "ex": "En el hotel te dan un ___.",
+     "svar": "cepillo",
+     "exSv": "På hotellet får man en borste.",
+     "x": [
+      "despertador",
+      "deseo"
+     ]
     },
     {
-     "ex": "Deja la salsa a ___ lento veinte minutos.",
-     "svar": "fuego",
-     "exSv": "Låt såsen puttra på låg värme i tjugo minuter."
+     "ex": "Los ___ eléctricos son caros.",
+     "svar": "cepillos",
+     "exSv": "Elektriska borstar är dyra.",
+     "x": [
+      "despertadores",
+      "deseos"
+     ]
     },
     {
-     "ex": "El rabo de toro se cocina a fuego ___ durante horas.",
-     "svar": "lento",
-     "exSv": "Oxsvansen lagas på låg värme i flera timmar."
+     "ex": "Limpio los zapatos con un ___.",
+     "svar": "cepillo",
+     "exSv": "Jag putsar skorna med en borste.",
+     "x": [
+      "despertador",
+      "deseo"
+     ]
     },
     {
-     "ex": "Pon el arroz a ___ lento y tápalo.",
-     "svar": "fuego",
-     "exSv": "Sätt riset på låg värme och lägg på locket."
+     "ex": "El ___ azul es el mío.",
+     "svar": "cepillo",
+     "exSv": "Den blå borsten är min.",
+     "x": [
+      "deseo",
+      "despertador"
+     ]
     },
     {
-     "ex": "Las alubias quedan mejor hechas a fuego ___.",
-     "svar": "lento",
-     "exSv": "Bönorna blir bättre när de kokas på låg värme."
+     "ex": "Hay que cambiar los ___ cada tres meses.",
+     "svar": "cepillos",
+     "exSv": "Man ska byta borstar var tredje månad.",
+     "x": [
+      "despertadores",
+      "deseos"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "el picoteo",
-   "sv": "plockmat, småätande",
-   "ton": "Positiv, vardaglig",
-   "reg": "Även verbet picotear (småäta).",
-   "anv": "Plockmat: små saker att äta medan man pratar, t.ex. ost, skinka och oliver. 'Hacer una cena de picoteo' = middag med plockmat. Verbet picotear = småäta mellan måltiderna.",
-   "uttal": "[pikoˈteo] · pi-ko-TE-o",
-   "bojning": "Substantiv, maskulinum: el picoteo. Verbet picotear: picoteo, picoteas; picoteé.",
-   "ex": "Esta noche no cocino, hacemos un ___ con queso y jamón.",
-   "svar": "picoteo",
-   "exSv": "I kväll lagar jag ingen mat, vi kör plockmat med ost och skinka.",
+   "es": "abrigarse",
+   "sv": "klä sig varmt",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att ta på sig varma kläder. Un abrigo är en kappa eller rock.",
+   "uttal": "[aβɾiˈɣaɾse] · a-bri-GAR-se",
+   "bojning": "Presens: me abrigo, te abrigas, se abriga, nos abrigamos, os abrigáis, se abrigan. Preteritum: me abrigué, te abrigaste, se abrigó, nos abrigamos, os abrigasteis, se abrigaron. Particip: abrigado. Konjunktiv: que me abrigue.",
+   "ex": "Hace frío, hay que ___.",
+   "svar": "abrigarse",
+   "exSv": "Det är kallt, man måste klä sig varmt.",
+   "x": [
+    "espabilarse",
+    "arreglarse"
+   ],
    "acc": [
-    "picoteo",
-    "el picoteo"
+    "abrigarse"
    ],
    "prov": [
     {
-     "sit": "Du föreslår plockmat i kväll.",
+     "sit": "Säg på spanska: ”Min mamma klädde sig alltid för varmt.”",
      "opts": [
-      "¿Hacemos una cena de picoteo?",
-      "¿Hacemos una cena de picoteos?",
-      "¿Hacemos un cena de picoteo?"
+      "Mi madre siempre se abrigaba demasiado.",
+      "Mi madre siempre nos abrigábamos demasiado.",
+      "Mi madre siempre se espabilaba demasiado."
      ],
      "ratt": 0,
-     "why": "Una cena de picoteo, singular."
+     "why": "abrigarse = klä sig varmt. Rätt form är «se abrigaba» (imperfekt, él/ella)."
     },
     {
-     "sit": "Du småäter hela dagen.",
+     "sit": "Säg på spanska: ”Svenskar klär sig varmt.”",
      "opts": [
-      "Me paso el día picoteando.",
-      "Me paso el día picoteado.",
-      "Me paso el día a picotear todo."
+      "Los suecos se abrigan bien.",
+      "Los suecos se abriga bien.",
+      "Los suecos se espabilan bien."
      ],
      "ratt": 0,
-     "why": "Pasarse el día + gerundium."
+     "why": "abrigarse = klä sig varmt. Rätt form är «se abrigan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Du tar fram plockmat till gästerna.",
+     "sit": "Säg på spanska: ”Jag har inte klätt mig tillräckligt varmt.”",
      "opts": [
-      "He preparado algo de picoteo para empezar.",
-      "He preparado alguna de picoteo para empezar.",
-      "He preparado algo del picoteo para empezar siempre."
+      "No me he abrigado bastante.",
+      "No me he abrigando bastante.",
+      "No me he espabilado bastante."
      ],
      "ratt": 0,
-     "why": "Algo de picoteo."
+     "why": "abrigarse = klä sig varmt. Rätt form är «abrigado» (particip)."
     },
     {
-     "sit": "Du har ätit för mycket plockmat.",
+     "sit": "Säg på spanska: ”Det är kallt, man måste klä sig varmt.”",
      "opts": [
-      "Con tanto picoteo ya no tengo hambre.",
-      "Con tanta picoteo ya no tengo hambre.",
-      "Con tanto picoteo ya no estoy hambre."
+      "Hace frío, hay que abrigarse.",
+      "Hace frío, hay que me abrigo.",
+      "Hace frío, hay que espabilarse."
      ],
      "ratt": 0,
-     "why": "Tanto + maskulinum; tener hambre."
+     "why": "abrigarse = klä sig varmt. Rätt form är «abrigarse» (infinitiv)."
     },
     {
-     "sit": "Picoteo innan ni går på tapas.",
+     "sit": "Säg på spanska: ”På vintern klär jag mig varmt.”",
      "opts": [
-      "Un poco de picoteo y luego nos vamos a tapear.",
-      "Un poco de picoteo y luego nos vamos a tapeando.",
-      "Un poco del picoteo y luego vamos de tapear."
+      "En invierno me abrigo mucho.",
+      "En invierno nos abrigamos mucho.",
+      "En invierno me espabilo mucho."
      ],
      "ratt": 0,
-     "why": "Irse a + infinitiv."
+     "why": "abrigarse = klä sig varmt. Rätt form är «me abrigo» (presens, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Para la fiesta pondremos algo de ___.",
-     "svar": "picoteo",
-     "exSv": "Till festen ställer vi fram lite plockmat."
+     "ex": "En invierno ___ mucho.",
+     "svar": "me abrigo",
+     "exSv": "På vintern klär jag mig varmt.",
+     "x": [
+      "me espabilo",
+      "me arreglo"
+     ]
     },
     {
-     "ex": "Con tanto ___ ya no tengo hambre para cenar.",
-     "svar": "picoteo",
-     "exSv": "Med allt småätande är jag inte hungrig till middag."
+     "ex": "Si no ___, vas a coger frío.",
+     "svar": "te abrigas",
+     "exSv": "Om du inte klär dig varmt kommer du att bli förkyld.",
+     "x": [
+      "te arreglas",
+      "te espabilas"
+     ]
     },
     {
-     "ex": "Para ver el partido, un poco de ___.",
-     "svar": "picoteo",
-     "exSv": "För att titta på matchen, lite plockmat."
+     "ex": "Los suecos ___ bien.",
+     "svar": "se abrigan",
+     "exSv": "Svenskar klär sig varmt.",
+     "x": [
+      "se espabilan",
+      "se arreglan"
+     ]
     },
     {
-     "ex": "El ___ entre horas engorda mucho.",
-     "svar": "picoteo",
-     "exSv": "Småätande mellan målen gör att man går upp i vikt."
+     "ex": "No me he ___ bastante.",
+     "svar": "abrigado",
+     "exSv": "Jag har inte klätt mig tillräckligt varmt.",
+     "x": [
+      "espabilado",
+      "arreglado"
+     ]
     },
     {
-     "ex": "En la boda hubo un ___ antes de la cena.",
-     "svar": "picoteo",
-     "exSv": "På bröllopet var det plockmat före middagen."
+     "ex": "___ y salimos a la nieve.",
+     "svar": "Nos abrigamos",
+     "exSv": "Vi klädde oss varmt och gick ut i snön.",
+     "x": [
+      "Nos espabilamos",
+      "Nos arreglamos"
+     ]
     },
     {
-     "ex": "Prepara algo de ___: aceitunas, queso, patatas...",
-     "svar": "picoteo",
-     "exSv": "Fixa lite plockmat: oliver, ost, chips ..."
+     "ex": "Mi madre siempre ___ demasiado.",
+     "svar": "se abrigaba",
+     "exSv": "Min mamma klädde sig alltid för varmt.",
+     "x": [
+      "se espabilaba",
+      "se arreglaba"
+     ]
     },
     {
-     "ex": "Con el ___ del aperitivo ya estoy lleno.",
-     "svar": "picoteo",
-     "exSv": "Med plockmaten till aperitifen är jag redan mätt."
+     "ex": "___ con dos jerséis.",
+     "svar": "Me abrigué",
+     "exSv": "Jag klädde mig varmt med två tröjor.",
+     "x": [
+      "Me arreglé",
+      "Me espabilé"
+     ]
     },
     {
-     "ex": "Los domingos por la noche hacemos ___ en vez de cenar.",
-     "svar": "picoteo",
-     "exSv": "På söndagskvällar äter vi plockmat i stället för middag."
+     "ex": "Quiero que ___ bien esta noche.",
+     "svar": "te abrigues",
+     "exSv": "Jag vill att du klär dig varmt i kväll.",
+     "x": [
+      "te arregles",
+      "te espabiles"
+     ]
     },
     {
-     "ex": "Me encanta un buen ___ con vermú.",
-     "svar": "picoteo",
-     "exSv": "Jag älskar lite god plockmat med vermouth."
+     "ex": "Sal ya, pero sin olvidar ___.",
+     "svar": "abrigarte",
+     "exSv": "Gå ut nu, men glöm inte att klä dig varmt.",
+     "x": [
+      "espabilarte",
+      "arreglarte"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "siempre y cuando",
-   "sv": "förutsatt att (+ subjunktiv)",
-   "ex": "Cocino yo, ___ friegues tú.",
-   "svar": "siempre y cuando",
-   "exSv": "Jag lagar maten, förutsatt att du diskar.",
+   "es": "entonces",
+   "sv": "då, i så fall",
+   "ex": "Si no vienes, ___ me quedo en casa.",
+   "svar": "entonces",
+   "exSv": "Om du inte kommer, då stannar jag hemma.",
    "acc": [
-    "siempre y cuando"
+    "entonces"
    ]
   },
   {
-   "es": "por lo tanto",
-   "sv": "alltså, därför",
-   "ex": "El guiso está soso; ___, hay que echarle sal.",
-   "svar": "por lo tanto",
-   "exSv": "Grytan är smaklös; alltså måste man salta den.",
+   "es": "todavía",
+   "sv": "fortfarande, ännu",
+   "ex": "___ no he comido.",
+   "svar": "Todavía",
+   "exSv": "Jag har inte ätit än.",
    "acc": [
-    "por lo tanto"
+    "todavía"
    ]
   },
   {
-   "es": "mientras que",
-   "sv": "medan, däremot",
-   "ex": "A mí me encanta rebozar todo, ___ ella lo prefiere a la plancha.",
-   "svar": "mientras que",
-   "exSv": "Jag älskar att panera allt, medan hon föredrar det stekt på plattan.",
+   "es": "incluso",
+   "sv": "till och med",
+   "ex": "Le gusta a todos, ___ a mi padre.",
+   "svar": "incluso",
+   "exSv": "Alla gillar det, till och med min pappa.",
    "acc": [
-    "mientras que"
+    "incluso"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Ni går mellan barer och äter små rätter.",
+   "sit": "Säg på spanska: ”Min katt är min väckarklocka.”",
    "opts": [
-    "Nos vamos a tapear.",
-    "Nos vamos a rebozar.",
-    "Nos vamos a fuego lento.",
-    "Nos vamos a un táper."
+    "Mi gato es mi despertador.",
+    "Mi gato es mi despertadores.",
+    "Mi gato es mi cepillo.",
+    "Mi gato es mi deseo."
    ],
    "ratt": 0,
-   "why": "Tapear = gå runt och äta tapas."
+   "why": "el despertador = väckarklocka. Rätt form är «despertador» (singular)."
   },
   {
-   "sit": "Mammas kroketter är jättegoda.",
+   "sit": "Säg på spanska: ”Varför går du upp tidigt på söndagar?”",
    "opts": [
-    "Están de rechupete.",
-    "Están sosas.",
-    "Están a fuego lento.",
-    "Están de picoteo."
+    "¿Por qué madrugas los domingos?",
+    "¿Por qué madrugáis los domingos?",
+    "¿Por qué estrenas los domingos?",
+    "¿Por qué madrugamos los domingos?"
    ],
    "ratt": 0,
-   "why": "De rechupete = jättegott."
+   "why": "madrugar = gå upp tidigt. Rätt form är «madrugas» (presens, tú)."
   },
   {
-   "sit": "Soppan behöver salt.",
+   "sit": "Säg på spanska: ”Jag putsar skorna med en borste.”",
    "opts": [
-    "Está sosa.",
-    "Está de rechupete.",
-    "Está rebozada.",
-    "Está de táper."
+    "Limpio los zapatos con un cepillo.",
+    "Limpio los zapatos con un cepillos.",
+    "Limpio los zapatos con un despertador.",
+    "Limpio los zapatos con un deseo."
    ],
    "ratt": 0,
-   "why": "Soso/sosa = smaklös."
+   "why": "el cepillo = borste. Rätt form är «cepillo» (singular)."
   },
   {
-   "sit": "Du tar med lunch i en burk till jobbet.",
+   "sit": "Säg på spanska: ”Min bror går alltid ut rufsig i håret.”",
    "opts": [
-    "Llevo táper.",
-    "Llevo picoteo de cristal.",
-    "Llevo fuego lento.",
-    "Llevo rechupete."
+    "Mi hermano sale siempre despeinado.",
+    "Mi hermano sale siempre despeinados.",
+    "Mi hermano sale siempre ilusionado.",
+    "Mi hermano sale siempre despeinadas."
    ],
    "ratt": 0,
-   "why": "Matlåda = el táper."
+   "why": "despeinado = rufsig i håret. Rätt form är «despeinado» (singular)."
   },
   {
-   "sit": "Du doppar bläckfisken i mjöl och ägg.",
+   "sit": "Säg på spanska: ”I dag har jag gått upp jättetidigt och är sömnig.”",
    "opts": [
-    "Rebozo los calamares.",
-    "Tapeo los calamares.",
-    "Soseo los calamares.",
-    "Picoteo los calamares en harina."
+    "Hoy he madrugado mucho y tengo sueño.",
+    "Hoy he madrugando mucho y tengo sueño.",
+    "Hoy he espabilado mucho y tengo sueño.",
+    "Hoy he madrugar mucho y tengo sueño."
    ],
    "ratt": 0,
-   "why": "Panera = rebozar."
+   "why": "madrugar = gå upp tidigt. Rätt form är «madrugado» (particip)."
   },
   {
-   "sit": "Grytan ska puttra i tre timmar.",
+   "sit": "Säg på spanska: ”Han fick lära sig klara sig när han flyttade hemifrån.”",
    "opts": [
-    "El cocido va a fuego lento.",
-    "El cocido va de rechupete tres horas.",
-    "El cocido va rebozado tres horas.",
-    "El cocido va de tapeo tres horas."
+    "Tuvo que espabilarse cuando se fue a vivir solo.",
+    "Tuvo que me espabilo cuando se fue a vivir solo.",
+    "Tuvo que arreglarse cuando se fue a vivir solo.",
+    "Tuvo que se espabila cuando se fue a vivir solo."
    ],
    "ratt": 0,
-   "why": "A fuego lento = på låg värme."
+   "why": "espabilarse = vakna till, skärpa sig. Rätt form är «espabilarse» (infinitiv)."
   },
   {
-   "sit": "Ni äter ost, skinka och oliver i soffan.",
+   "sit": "Säg på spanska: ”Elektriska borstar är dyra.”",
    "opts": [
-    "Cenamos de picoteo.",
-    "Cenamos de táper en el sofá con rebozado.",
-    "Cenamos a fuego lento.",
-    "Cenamos de soso."
+    "Los cepillos eléctricos son caros.",
+    "Los cepillo eléctricos son caros.",
+    "Los despertadores eléctricos son caros.",
+    "Los deseos eléctricos son caros."
    ],
    "ratt": 0,
-   "why": "Plockmat = picoteo."
+   "why": "el cepillo = borste. Rätt form är «cepillos» (plural)."
   },
   {
-   "sit": "Grytan är smaklös, alltså behöver den salt.",
+   "sit": "Säg på spanska: ”Barnen är rufsiga i håret.”",
    "opts": [
-    "Está soso; por lo tanto, le echo sal.",
-    "Está de rechupete; por lo tanto, le echo sal.",
-    "Está tapeado; por lo tanto, le echo sal.",
-    "Está a fuego lento; por lo tanto, le echo sal."
+    "Los niños están despeinados.",
+    "Los niños están despeinado.",
+    "Los niños están ilusionados.",
+    "Los niños están despeinada."
    ],
    "ratt": 0,
-   "why": "Por lo tanto = alltså; smaklös = soso."
+   "why": "despeinado = rufsig i håret. Rätt form är «despeinados» (plural)."
   },
   {
-   "sit": "Du lagar mat förutsatt att hon diskar.",
+   "sit": "Säg på spanska: ”Vi klädde oss varmt och gick ut i snön.”",
    "opts": [
-    "Cocino yo, siempre y cuando friegues tú.",
-    "Cocino yo, siempre y cuando friegas tú.",
-    "Tapeo yo, siempre y cuando friegues tú.",
-    "Rebozo yo, siempre y cuando friegas tú."
+    "Nos abrigamos y salimos a la nieve.",
+    "Se abriga y salimos a la nieve.",
+    "Nos espabilamos y salimos a la nieve.",
+    "Te abrigas y salimos a la nieve."
    ],
    "ratt": 0,
-   "why": "Siempre y cuando + subjunktiv (friegues)."
+   "why": "abrigarse = klä sig varmt. Rätt form är «nos abrigamos» (presens (nosotros) eller preteritum (nosotros))."
   },
   {
-   "sit": "Ni åt er proppmätta på tapasrundan.",
+   "sit": "Säg på spanska: ”Jag vill att du klär dig varmt i kväll.”",
    "opts": [
-    "Tapeando nos pusimos las botas.",
-    "Rebozando nos pusimos las botas.",
-    "A fuego lento nos pusimos las botas.",
-    "Sosos nos pusimos las botas."
+    "Quiero que te abrigues bien esta noche.",
+    "Quiero que se abrigue bien esta noche.",
+    "Quiero que te arregles bien esta noche.",
+    "Quiero que nos abriguemos bien esta noche."
    ],
    "ratt": 0,
-   "why": "Tapear + ponerse las botas (vecka 2)."
+   "why": "abrigarse = klä sig varmt. Rätt form är «te abrigues» (konjunktiv, tú)."
   }
  ]
 }

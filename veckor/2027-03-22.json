@@ -1,969 +1,1235 @@
 {
  "vecka_start": "2027-03-22",
- "tema": "Semana Santa (påsk i Spanien)",
+ "tema": "I trafiken",
  "ord": [
   {
    "dag": 1,
-   "es": "la procesión",
-   "sv": "procession",
+   "es": "aparcar",
+   "sv": "parkera",
    "ton": "Neutral",
-   "reg": "Semana Santa är som störst i Andalusien (Sevilla, Málaga).",
-   "anv": "Religiöst tåg genom gatorna under Semana Santa. Man 've las procesiones' eller 'sale en procesión'. Ordspråk: 'la procesión va por dentro' = man lider i tysthet.",
-   "uttal": "[pɾoθeˈsjon] · pro-the-SJON",
-   "bojning": "Substantiv, femininum: la procesión, las procesiones (accenten försvinner i plural).",
-   "ex": "En Sevilla vimos una ___ a las tres de la mañana.",
-   "svar": "procesión",
-   "exSv": "I Sevilla såg vi en procession klockan tre på natten.",
+   "reg": "",
+   "anv": "Ordet för parkera i Spanien. En parkering är un aparcamiento eller un parking.",
+   "uttal": "[apaɾˈkaɾ] · a-par-CAR",
+   "bojning": "Presens: aparco, aparcas, aparca, aparcamos, aparcáis, aparcan. Preteritum: aparqué, aparcaste, aparcó, aparcamos, aparcasteis, aparcaron. Particip: aparcado. Konjunktiv: que aparque.",
+   "ex": "No hay sitio para ___.",
+   "svar": "aparcar",
+   "exSv": "Det finns ingen plats att parkera på.",
+   "x": [
+    "contratar",
+    "entregar"
+   ],
    "acc": [
-    "procesión",
-    "procesion",
-    "la procesión",
-    "la procesion"
+    "aparcar"
    ],
    "prov": [
     {
-     "sit": "Ni såg processionerna i Sevilla.",
+     "sit": "Säg på spanska: ”Jag parkerar alltid på samma gata.”",
      "opts": [
-      "Vimos las procesiones en Sevilla.",
-      "Vimos los procesiones en Sevilla.",
-      "Vimos las procesiónes en Sevilla."
+      "Aparco siempre en la misma calle.",
+      "Aparcan siempre en la misma calle.",
+      "Reservo siempre en la misma calle."
      ],
      "ratt": 0,
-     "why": "Plural utan accent, femininum."
+     "why": "aparcar = parkera. Rätt form är «aparco» (presens, yo)."
     },
     {
-     "sit": "Han verkar lugn men lider inombords.",
+     "sit": "Säg på spanska: ”Parkera inte där, du får böter.”",
      "opts": [
-      "Parece tranquilo, pero la procesión va por dentro.",
-      "Parece tranquilo, pero la procesión va dentro.",
-      "Parece tranquilo, pero el procesión va por dentro."
+      "No aparques ahí, te multan.",
+      "No aparquen ahí, te multan.",
+      "No tosas ahí, te multan."
      ],
      "ratt": 0,
-     "why": "Fast ordspråk."
+     "why": "aparcar = parkera. Rätt form är «aparques» (konjunktiv, tú)."
     },
     {
-     "sit": "Processionen går förbi klockan nio.",
+     "sit": "Säg på spanska: ”Förr parkerade vi gratis.”",
      "opts": [
-      "La procesión pasa a las nueve.",
-      "La procesión pase a las nueve.",
-      "El procesión pasa a las nueve."
+      "Antes aparcábamos gratis.",
+      "Antes aparcaban gratis.",
+      "Antes facturábamos gratis."
      ],
      "ratt": 0,
-     "why": "Indikativ, femininum."
+     "why": "aparcar = parkera. Rätt form är «aparcábamos» (imperfekt, nosotros)."
     },
     {
-     "sit": "Det var så mycket folk att ni knappt såg.",
+     "sit": "Säg på spanska: ”Min syster parkerar uselt.”",
      "opts": [
-      "Apenas vimos la procesión.",
-      "Apenas vemos la procesión ayer.",
-      "Apenas vimos el procesión."
+      "Mi hermana aparca fatal.",
+      "Mi hermana aparco fatal.",
+      "Mi hermana cotillea fatal."
      ],
      "ratt": 0,
-     "why": "Apenas."
+     "why": "aparcar = parkera. Rätt form är «aparca» (presens, él/ella)."
     },
     {
-     "sit": "Du ältar i tysthet.",
+     "sit": "Säg på spanska: ”Han parkerar, han kommer upp strax.”",
      "opts": [
-      "Le doy vueltas en silencio; la procesión va por dentro.",
-      "Doy vueltas en silencio; la procesión va por dentro.",
-      "Le doy vueltas en silencio; el procesión va por dentro."
+      "Está aparcando, ya sube.",
+      "Está aparcar, ya sube.",
+      "Está abrazando, ya sube."
      ],
      "ratt": 0,
-     "why": "Darle vueltas (vecka 1)."
+     "why": "aparcar = parkera. Rätt form är «aparcando» (gerundium)."
     }
    ],
    "exempel": [
     {
-     "ex": "La ___ pasa por nuestra calle a medianoche.",
-     "svar": "procesión",
-     "exSv": "Processionen går förbi vår gata vid midnatt."
+     "ex": "___ siempre en la misma calle.",
+     "svar": "Aparco",
+     "exSv": "Jag parkerar alltid på samma gata.",
+     "x": [
+      "Reservo",
+      "Facturo"
+     ]
     },
     {
-     "ex": "En Semana Santa hay ___ todos los días.",
-     "svar": "procesiones",
-     "exSv": "Under påskveckan är det processioner varje dag."
+     "ex": "¿Dónde has ___?",
+     "svar": "aparcado",
+     "exSv": "Var har du parkerat?",
+     "x": [
+      "facturado",
+      "desahogado"
+     ]
     },
     {
-     "ex": "La ___ del Jueves Santo dura seis horas.",
-     "svar": "procesión",
-     "exSv": "Processionen på skärtorsdagen pågår i sex timmar."
+     "ex": "Ayer ___ lejos del centro.",
+     "svar": "aparqué",
+     "exSv": "I går parkerade jag långt från centrum.",
+     "x": [
+      "conté",
+      "susurré"
+     ]
     },
     {
-     "ex": "Nos quedamos sin sitio para ver la ___.",
-     "svar": "procesión",
-     "exSv": "Vi fick ingen plats att se processionen från."
+     "ex": "Mi hermana ___ fatal.",
+     "svar": "aparca",
+     "exSv": "Min syster parkerar uselt.",
+     "x": [
+      "cotillea",
+      "charla"
+     ]
     },
     {
-     "ex": "La ___ se suspendió por la lluvia.",
-     "svar": "procesión",
-     "exSv": "Processionen ställdes in på grund av regnet."
+     "ex": "Está ___, ya sube.",
+     "svar": "aparcando",
+     "exSv": "Han parkerar, han kommer upp strax.",
+     "x": [
+      "abrazando",
+      "conduciendo"
+     ]
     },
     {
-     "ex": "Mi abuela no se pierde ninguna ___.",
-     "svar": "procesión",
-     "exSv": "Mormor missar aldrig en procession."
+     "ex": "No ___ ahí, te multan.",
+     "svar": "aparques",
+     "exSv": "Parkera inte där, du får böter.",
+     "x": [
+      "tosas",
+      "reserves"
+     ]
     },
     {
-     "ex": "Las ___ de Sevilla son famosas en todo el mundo.",
-     "svar": "procesiones",
-     "exSv": "Processionerna i Sevilla är kända över hela världen."
+     "ex": "Los vecinos ___ en la acera.",
+     "svar": "aparcan",
+     "exSv": "Grannarna parkerar på trottoaren.",
+     "x": [
+      "descansan",
+      "susurran"
+     ]
     },
     {
-     "ex": "Durante la ___ no se puede cruzar la calle.",
-     "svar": "procesión",
-     "exSv": "Under processionen får man inte korsa gatan."
+     "ex": "Antes ___ gratis.",
+     "svar": "aparcábamos",
+     "exSv": "Förr parkerade vi gratis.",
+     "x": [
+      "facturábamos",
+      "contratábamos"
+     ]
     },
     {
-     "ex": "Vimos la ___ desde el balcón de mis tíos.",
-     "svar": "procesión",
-     "exSv": "Vi såg processionen från min farbrors balkong."
+     "ex": "Si ___ aquí, pagas dos euros.",
+     "svar": "aparcas",
+     "exSv": "Om du parkerar här betalar du två euro.",
+     "x": [
+      "cotilleas",
+      "entregas"
+     ]
     }
    ]
   },
   {
    "dag": 2,
-   "es": "el paso",
-   "sv": "processionsfigur (bärbar altarbild)",
-   "ton": "Neutral",
-   "reg": "Bärs av costaleros; även 'el paso de la Virgen'.",
-   "anv": "Den stora, tunga plattformen med religiösa figurer som bärs i processionen. Bärarna heter costaleros. 'Paso' betyder också steg.",
-   "uttal": "[ˈpaso] · PA-so",
-   "bojning": "Substantiv, maskulinum: el paso, los pasos.",
-   "ex": "Los costaleros llevan el ___ sobre los hombros.",
-   "svar": "paso",
-   "exSv": "Bärarna bär processionsfiguren på axlarna.",
+   "es": "el atasco",
+   "sv": "bilkö, trafikstockning",
+   "ton": "Negativ",
+   "reg": "",
+   "anv": "Ordet för bilkö i Spanien. Pillar un atasco = fastna i en bilkö. Kan också vara stopp i avloppet.",
+   "uttal": "[el aˈtasko] · el a-TAS-co",
+   "bojning": "Substantiv, maskulinum: el atasco, los atascos.",
+   "ex": "Hay un ___ en la autopista.",
+   "svar": "atasco",
+   "exSv": "Det är bilkö på motorvägen.",
+   "x": [
+    "billete",
+    "horario"
+   ],
    "acc": [
-    "paso",
-    "el paso"
+    "atasco"
    ],
    "prov": [
     {
-     "sit": "Bärarna bär figuren.",
+     "sit": "Säg på spanska: ”Motorcykeln märker inte av bilkön.”",
      "opts": [
-      "Los costaleros llevan el paso.",
-      "Los costaleros llevan la pasa.",
-      "Los costaleros lleva el paso."
+      "La moto no nota el atasco.",
+      "La moto no nota el atascos.",
+      "La moto no nota el horario."
      ],
      "ratt": 0,
-     "why": "El paso; plural verb."
+     "why": "el atasco = bilkö, trafikstockning. Rätt form är «atasco» (singular)."
     },
     {
-     "sit": "Figuren väger flera ton.",
+     "sit": "Säg på spanska: ”Jag avskyr bilköerna i Madrid.”",
      "opts": [
-      "El paso pesa varias toneladas.",
-      "El paso pesan varias toneladas.",
-      "La paso pesa varias toneladas."
+      "Odio los atascos de Madrid.",
+      "Odio los atasco de Madrid.",
+      "Odio los rumores de Madrid."
      ],
      "ratt": 0,
-     "why": "Singular."
+     "why": "el atasco = bilkö, trafikstockning. Rätt form är «atascos» (plural)."
     },
     {
-     "sit": "Ni väntade två timmar på figuren.",
+     "sit": "Säg på spanska: ”På måndagar är det alltid bilköer.”",
      "opts": [
-      "Esperamos dos horas a que pasara el paso.",
-      "Esperamos dos horas a que pasa el paso.",
-      "Esperamos dos horas que pasara el paso."
+      "Los lunes siempre hay atascos.",
+      "Los lunes siempre hay atasco.",
+      "Los lunes siempre hay chistes."
      ],
      "ratt": 0,
-     "why": "Esperar a que + subjunktiv."
+     "why": "el atasco = bilkö, trafikstockning. Rätt form är «atascos» (plural)."
     },
     {
-     "sit": "Det var mycket folk.",
+     "sit": "Säg på spanska: ”Jag åker tidigt för att undvika bilköerna.”",
      "opts": [
-      "Había mucha gente para ver el paso.",
-      "Habían mucha gente para ver el paso.",
-      "Había mucho gente para ver el paso."
+      "Salgo pronto para evitar los atascos.",
+      "Salgo pronto para evitar los atasco.",
+      "Salgo pronto para evitar los billetes."
      ],
      "ratt": 0,
-     "why": "Opersonligt había."
+     "why": "el atasco = bilkö, trafikstockning. Rätt form är «atascos» (plural)."
     },
     {
-     "sit": "Steg för steg (annan betydelse).",
+     "sit": "Säg på spanska: ”Det är bilkö på motorvägen.”",
      "opts": [
-      "Paso a paso, lo vamos a conseguir.",
-      "Paso por paso a, lo vamos a conseguir.",
-      "Pasos a pasos, lo vamos a conseguir."
+      "Hay un atasco en la autopista.",
+      "Hay un atascos en la autopista.",
+      "Hay un billete en la autopista."
      ],
      "ratt": 0,
-     "why": "Paso a paso."
+     "why": "el atasco = bilkö, trafikstockning. Rätt form är «atasco» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Cuando sale el ___, todo el mundo se calla.",
-     "svar": "paso",
-     "exSv": "När processionsfiguren kommer ut tystnar alla."
+     "ex": "Hemos pillado un ___.",
+     "svar": "atasco",
+     "exSv": "Vi har fastnat i en bilkö.",
+     "x": [
+      "horario",
+      "sueldo"
+     ]
     },
     {
-     "ex": "Ese ___ pesa más de dos toneladas.",
-     "svar": "paso",
-     "exSv": "Den där processionsfiguren väger över två ton."
+     "ex": "Salgo pronto para evitar los ___.",
+     "svar": "atascos",
+     "exSv": "Jag åker tidigt för att undvika bilköerna.",
+     "x": [
+      "billetes",
+      "sueldos"
+     ]
     },
     {
-     "ex": "El ___ de la Virgen lleva cientos de velas.",
-     "svar": "paso",
-     "exSv": "Madonnans processionsfigur har hundratals ljus."
+     "ex": "El ___ duró dos horas.",
+     "svar": "atasco",
+     "exSv": "Bilkön varade i två timmar.",
+     "x": [
+      "equipaje",
+      "chiste"
+     ]
     },
     {
-     "ex": "Los costaleros mueven el ___ al ritmo de la música.",
-     "svar": "paso",
-     "exSv": "Bärarna rör processionsfiguren i takt med musiken."
+     "ex": "Llego tarde por el ___.",
+     "svar": "atasco",
+     "exSv": "Jag blir sen på grund av bilkön.",
+     "x": [
+      "rumor",
+      "horario"
+     ]
     },
     {
-     "ex": "Este año salen doce ___ en Málaga.",
-     "svar": "pasos",
-     "exSv": "I år går tolv processionsfigurer ut i Málaga."
+     "ex": "Los lunes siempre hay ___.",
+     "svar": "atascos",
+     "exSv": "På måndagar är det alltid bilköer.",
+     "x": [
+      "chistes",
+      "horarios"
+     ]
     },
     {
-     "ex": "El ___ no cabía por la puerta de la iglesia.",
-     "svar": "paso",
-     "exSv": "Processionsfiguren fick inte plats genom kyrkdörren."
+     "ex": "Estoy en un ___, te escribo luego.",
+     "svar": "atasco",
+     "exSv": "Jag sitter i en bilkö, jag skriver till dig sen.",
+     "x": [
+      "rumor",
+      "billete"
+     ]
     },
     {
-     "ex": "La gente aplaudió cuando el ___ salió del templo.",
-     "svar": "paso",
-     "exSv": "Folk applåderade när processionsfiguren kom ut ur kyrkan."
+     "ex": "Odio los ___ de Madrid.",
+     "svar": "atascos",
+     "exSv": "Jag avskyr bilköerna i Madrid.",
+     "x": [
+      "rumores",
+      "equipajes"
+     ]
     },
     {
-     "ex": "Mi tío lleva el ___ desde hace veinte años.",
-     "svar": "paso",
-     "exSv": "Min farbror har burit processionsfiguren i tjugo år."
+     "ex": "El accidente causó un ___ enorme.",
+     "svar": "atasco",
+     "exSv": "Olyckan orsakade en enorm bilkö.",
+     "x": [
+      "sueldo",
+      "equipaje"
+     ]
     },
     {
-     "ex": "Los ___ de Semana Santa son obras de arte.",
-     "svar": "pasos",
-     "exSv": "Påskens processionsfigurer är konstverk."
+     "ex": "La moto no nota el ___.",
+     "svar": "atasco",
+     "exSv": "Motorcykeln märker inte av bilkön.",
+     "x": [
+      "horario",
+      "rumor"
+     ]
     }
    ]
   },
   {
    "dag": 3,
-   "es": "el nazareno",
-   "sv": "botgörare i spetsig huva",
+   "es": "conducir",
+   "sv": "köra (bil)",
    "ton": "Neutral",
-   "reg": "Går i processionen med huva (capirote) och ljus.",
-   "anv": "Botgöraren i lång tunika och spetsig huva (el capirote) som går i processionerna. För svenskar kan dräkten påminna om annat, men i Spanien är den enbart religiös.",
-   "uttal": "[naθaˈɾeno] · na-tha-RE-no",
-   "bojning": "Substantiv: el nazareno, los nazarenos.",
-   "ex": "Los ___ llevan capirote y una vela.",
-   "svar": "nazarenos",
-   "exSv": "Botgörarna har spetsig huva och ett ljus.",
+   "reg": "",
+   "anv": "Ordet för att köra bil i Spanien. Körkortet heter el carné de conducir.",
+   "uttal": "[konduˈθiɾ] · con-du-CIR (z och mjukt c som engelskt th)",
+   "bojning": "Presens: conduzco, conduces, conduce, conducimos, conducís, conducen. Preteritum: conduje, condujiste, condujo, condujimos, condujisteis, condujeron. Particip: conducido. Konjunktiv: que conduzca.",
+   "ex": "No me gusta ___ de noche.",
+   "svar": "conducir",
+   "exSv": "Jag tycker inte om att köra på natten.",
+   "x": [
+    "charlar",
+    "currar"
+   ],
    "acc": [
-    "nazarenos",
-    "el nazareno"
+    "conducir"
    ],
    "prov": [
     {
-     "sit": "Botgörarna bär spetsiga huvor.",
+     "sit": "Säg på spanska: ”Om du kör, drick inte.”",
      "opts": [
-      "Los nazarenos llevan capirote.",
-      "Los nazarenos lleva capirote.",
-      "Las nazarenos llevan capirote."
+      "Si conduces, no bebas.",
+      "Si conduce, no bebas.",
+      "Si charlas, no bebas."
      ],
      "ratt": 0,
-     "why": "Plural verb."
+     "why": "conducir = köra (bil). Rätt form är «conduces» (presens, tú)."
     },
     {
-     "sit": "Din svåger går som botgörare.",
+     "sit": "Säg på spanska: ”Min morfar körde taxi.”",
      "opts": [
-      "Mi cuñado sale de nazareno.",
-      "Mi cuñado sale como de nazareno.",
-      "Mi cuñado está de nazareno sale."
+      "Mi abuelo conducía un taxi.",
+      "Mi abuelo conducíais un taxi.",
+      "Mi abuelo dolía un taxi."
      ],
      "ratt": 0,
-     "why": "Salir de nazareno."
+     "why": "conducir = köra (bil). Rätt form är «conducía» (imperfekt (yo) eller imperfekt (él/ella))."
     },
     {
-     "sit": "Det var hundratals botgörare.",
+     "sit": "Säg på spanska: ”I går körde jag i sex timmar.”",
      "opts": [
-      "Había cientos de nazarenos.",
-      "Habían cientos de nazarenos.",
-      "Había cientas de nazarenos."
+      "Ayer conduje seis horas.",
+      "Ayer condujisteis seis horas.",
+      "Ayer frené seis horas."
      ],
      "ratt": 0,
-     "why": "Opersonligt; cientos."
+     "why": "conducir = köra (bil). Rätt form är «conduje» (preteritum, yo)."
     },
     {
-     "sit": "Barnen ber botgörarna om vax.",
+     "sit": "Säg på spanska: ”Vem kör i dag?”",
      "opts": [
-      "Los niños piden cera a los nazarenos.",
-      "Los niños piden cera de los nazarenos a.",
-      "Los niños pidan cera a los nazarenos."
+      "¿Quién conduce hoy?",
+      "¿Quién conducís hoy?",
+      "¿Quién aparca hoy?"
      ],
      "ratt": 0,
-     "why": "Pedir algo a alguien."
+     "why": "conducir = köra (bil). Rätt form är «conduce» (presens, él/ella)."
     },
     {
-     "sit": "Han gick som botgörare i fem timmar.",
+     "sit": "Säg på spanska: ”Mina föräldrar körde till Cádiz.”",
      "opts": [
-      "Estuvo cinco horas de nazareno.",
-      "Era cinco horas de nazareno una vez.",
-      "Estuvo cinco horas de nazarena."
+      "Mis padres condujeron hasta Cádiz.",
+      "Mis padres condujo hasta Cádiz.",
+      "Mis padres aterrizaron hasta Cádiz."
      ],
      "ratt": 0,
-     "why": "Avgränsat: estuvo."
+     "why": "conducir = köra (bil). Rätt form är «condujeron» (preteritum, ellos/ellas)."
     }
    ],
    "exempel": [
     {
-     "ex": "Mi primo sale de ___ cada año.",
-     "svar": "nazareno",
-     "exSv": "Min kusin går som botgörare varje år."
+     "ex": "___ con cuidado.",
+     "svar": "Conduzco",
+     "exSv": "Jag kör försiktigt.",
+     "x": [
+      "Facturo",
+      "Toso"
+     ]
     },
     {
-     "ex": "Los ___ caminan descalzos en algunas cofradías.",
-     "svar": "nazarenos",
-     "exSv": "Botgörarna går barfota i vissa brödraskap."
+     "ex": "¿Quién ___ hoy?",
+     "svar": "conduce",
+     "exSv": "Vem kör i dag?",
+     "x": [
+      "aparca",
+      "reserva"
+     ]
     },
     {
-     "ex": "El ___ llevaba una túnica morada.",
-     "svar": "nazareno",
-     "exSv": "Botgöraren bar en lila kåpa."
+     "ex": "Ayer ___ seis horas.",
+     "svar": "conduje",
+     "exSv": "I går körde jag i sex timmar.",
+     "x": [
+      "frené",
+      "entregué"
+     ]
     },
     {
-     "ex": "Miles de ___ desfilan en Sevilla.",
-     "svar": "nazarenos",
-     "exSv": "Tusentals botgörare går i procession i Sevilla."
+     "ex": "Nunca he ___ en Madrid.",
+     "svar": "conducido",
+     "exSv": "Jag har aldrig kört i Madrid.",
+     "x": [
+      "entregado",
+      "reservado"
+     ]
     },
     {
-     "ex": "Los niños vestidos de ___ reparten caramelos.",
-     "svar": "nazareno",
-     "exSv": "Barnen klädda som botgörare delar ut godis."
+     "ex": "Mi abuelo ___ un taxi.",
+     "svar": "conducía",
+     "exSv": "Min morfar körde taxi.",
+     "x": [
+      "dolía",
+      "contaba"
+     ]
     },
     {
-     "ex": "Mi primo salió de ___ por primera vez este año.",
-     "svar": "nazareno",
-     "exSv": "Min kusin gick som botgörare för första gången i år."
+     "ex": "Los jóvenes ___ rápido.",
+     "svar": "conducen",
+     "exSv": "Ungdomarna kör fort.",
+     "x": [
+      "aparcan",
+      "contratan"
+     ]
     },
     {
-     "ex": "Los ___ caminan en silencio.",
-     "svar": "nazarenos",
-     "exSv": "Botgörarna går under tystnad."
+     "ex": "Está ___, no puede hablar.",
+     "svar": "conduciendo",
+     "exSv": "Hon kör, hon kan inte prata.",
+     "x": [
+      "contratando",
+      "cotilleando"
+     ]
     },
     {
-     "ex": "El capirote del ___ es muy alto.",
-     "svar": "nazareno",
-     "exSv": "Botgörarens spetsiga huva är väldigt hög."
+     "ex": "Si ___, no bebas.",
+     "svar": "conduces",
+     "exSv": "Om du kör, drick inte.",
+     "x": [
+      "charlas",
+      "entregas"
+     ]
     },
     {
-     "ex": "Mi abuelo fue ___ toda su vida.",
-     "svar": "nazareno",
-     "exSv": "Morfar var botgörare hela sitt liv."
+     "ex": "Mis padres ___ hasta Cádiz.",
+     "svar": "condujeron",
+     "exSv": "Mina föräldrar körde till Cádiz.",
+     "x": [
+      "aterrizaron",
+      "tosieron"
+     ]
     }
    ]
   },
   {
    "dag": 4,
-   "es": "la torrija",
-   "sv": "påskfattiga riddare",
-   "ton": "Positiv",
-   "reg": "Klassisk påskdessert i Spanien.",
-   "anv": "Bröd som doppas i mjölk eller vin, steks och täcks med socker och kanel. Den klassiska desserten under Semana Santa.",
-   "uttal": "[toˈrixa] · to-RRI-cha",
-   "bojning": "Substantiv, femininum: la torrija, las torrijas.",
-   "ex": "Mi abuela hace las mejores ___ de Madrid.",
-   "svar": "torrijas",
-   "exSv": "Min farmor gör Madrids bästa påskfattiga riddare.",
+   "es": "estrecho",
+   "sv": "smal, trång",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Om gator, kläder och utrymmen. Motsatsen är ancho. Om personer används delgado.",
+   "uttal": "[esˈtɾetʃo] · es-TRE-cho",
+   "bojning": "Adjektiv: estrecho, estrecha, estrechos, estrechas.",
+   "ex": "Esta calle es muy ___.",
+   "svar": "estrecha",
+   "exSv": "Den här gatan är väldigt smal.",
+   "x": [
+    "acogedora",
+    "resfriada"
+   ],
    "acc": [
-    "torrijas",
-    "la torrija"
+    "estrecha"
    ],
    "prov": [
     {
-     "sit": "Farmor gör torrijas.",
+     "sit": "Säg på spanska: ”Trappan är smal och mörk.”",
      "opts": [
-      "Mi abuela hace torrijas.",
-      "Mi abuela hace torrijos.",
-      "Mi abuela hacen torrijas."
+      "La escalera es estrecha y oscura.",
+      "La escalera es estrechas y oscura.",
+      "La escalera es callada y oscura."
      ],
      "ratt": 0,
-     "why": "Femininum."
+     "why": "estrecho = smal, trång. Rätt form är «estrecha» (singular)."
     },
     {
-     "sit": "De var jättegoda.",
+     "sit": "Säg på spanska: ”Gatorna i Toledo är smala.”",
      "opts": [
-      "Las torrijas estaban de rechupete.",
-      "Las torrijas eran de rechupete ayer.",
-      "Los torrijas estaban de rechupete."
+      "Las calles de Toledo son estrechas.",
+      "Las calles de Toledo son estrecha.",
+      "Las calles de Toledo son calladas."
      ],
      "ratt": 0,
-     "why": "De rechupete (vecka 4)."
+     "why": "estrecho = smal, trång. Rätt form är «estrechas» (plural)."
     },
     {
-     "sit": "Ni åt er proppmätta.",
+     "sit": "Säg på spanska: ”Bron är för smal för två bilar.”",
      "opts": [
-      "Nos pusimos las botas con las torrijas.",
-      "Pusimos las botas con las torrijas.",
-      "Nos pusimos los botas con las torrijas."
+      "El puente es estrecho para dos coches.",
+      "El puente es estrechas para dos coches.",
+      "El puente es exigente para dos coches."
      ],
      "ratt": 0,
-     "why": "Ponerse las botas (vecka 2)."
+     "why": "estrecho = smal, trång. Rätt form är «estrecho» (singular)."
     },
     {
-     "sit": "Enligt receptet doppar man brödet i mjölk.",
+     "sit": "Säg på spanska: ”Den här gatan är väldigt smal.”",
      "opts": [
-      "Según la receta, se mojan en leche.",
-      "Según la receta, se moja en leche las torrijas.",
-      "Según el receta, se mojan en leche."
+      "Esta calle es muy estrecha.",
+      "Esta calle es muy estrechas.",
+      "Esta calle es muy acogedora."
      ],
      "ratt": 0,
-     "why": "Receta (vecka 13)."
+     "why": "estrecho = smal, trång. Rätt form är «estrecha» (singular)."
     },
     {
-     "sit": "Ni gjorde dem precis som farmor.",
+     "sit": "Säg på spanska: ”Flygplansstolarna är trånga.”",
      "opts": [
-      "Las hicimos tal y como las hace la abuela.",
-      "Las hicimos tal y como los hace la abuela.",
-      "Los hicimos tal y como las hace la abuela."
+      "Los asientos del avión son estrechos.",
+      "Los asientos del avión son estrecha.",
+      "Los asientos del avión son orgullosos."
      ],
      "ratt": 0,
-     "why": "Tal y como; las = torrijas."
+     "why": "estrecho = smal, trång. Rätt form är «estrechos» (plural)."
     }
    ],
    "exempel": [
     {
-     "ex": "Las ___ se hacen con pan del día anterior.",
-     "svar": "torrijas",
-     "exSv": "Fattiga riddare görs på bröd från dagen innan."
+     "ex": "El pasillo es ___.",
+     "svar": "estrecho",
+     "exSv": "Korridoren är trång.",
+     "x": [
+      "callado",
+      "acogedor"
+     ]
     },
     {
-     "ex": "¿Te pongo otra ___?",
-     "svar": "torrija",
-     "exSv": "Vill du ha en fattig riddare till?"
+     "ex": "Estos vaqueros son demasiado ___.",
+     "svar": "estrechos",
+     "exSv": "De här jeansen är för trånga.",
+     "x": [
+      "resfriados",
+      "exigentes"
+     ]
     },
     {
-     "ex": "En Semana Santa las pastelerías venden ___.",
-     "svar": "torrijas",
-     "exSv": "Under påskveckan säljer konditorierna fattiga riddare."
+     "ex": "La escalera es ___ y oscura.",
+     "svar": "estrecha",
+     "exSv": "Trappan är smal och mörk.",
+     "x": [
+      "callada",
+      "acogedora"
+     ]
     },
     {
-     "ex": "Esta ___ está empapada en leche y canela.",
-     "svar": "torrija",
-     "exSv": "Den här fattiga riddaren är indränkt i mjölk och kanel."
+     "ex": "Las aceras del centro son ___.",
+     "svar": "estrechas",
+     "exSv": "Trottoarerna i centrum är smala.",
+     "x": [
+      "acogedoras",
+      "calladas"
+     ]
     },
     {
-     "ex": "Me comí tres ___ y ahora me duele la tripa.",
-     "svar": "torrijas",
-     "exSv": "Jag åt tre fattiga riddare och nu har jag ont i magen."
+     "ex": "El puente es ___ para dos coches.",
+     "svar": "estrecho",
+     "exSv": "Bron är för smal för två bilar.",
+     "x": [
+      "exigente",
+      "acogedor"
+     ]
     },
     {
-     "ex": "Mi suegra hace ___ con vino.",
-     "svar": "torrijas",
-     "exSv": "Min svärmor gör fattiga riddare med vin."
+     "ex": "Los asientos del avión son ___.",
+     "svar": "estrechos",
+     "exSv": "Flygplansstolarna är trånga.",
+     "x": [
+      "orgullosos",
+      "acogedores"
+     ]
     },
     {
-     "ex": "La ___ es el dulce típico de Semana Santa.",
-     "svar": "torrija",
-     "exSv": "Fattig riddare är den typiska påsksötsaken."
+     "ex": "La cama me queda ___.",
+     "svar": "estrecha",
+     "exSv": "Sängen är för smal för mig.",
+     "x": [
+      "callada",
+      "orgullosa"
+     ]
     },
     {
-     "ex": "¿Me enseñas a hacer ___?",
-     "svar": "torrijas",
-     "exSv": "Kan du lära mig göra fattiga riddare?"
+     "ex": "Vivimos en un piso ___.",
+     "svar": "estrecho",
+     "exSv": "Vi bor i en trång lägenhet.",
+     "x": [
+      "resfriado",
+      "orgulloso"
+     ]
     },
     {
-     "ex": "Las ___ de esta panadería son las mejores de Madrid.",
-     "svar": "torrijas",
-     "exSv": "Fattiga riddarna på det här bageriet är de bästa i Madrid."
+     "ex": "Las calles de Toledo son ___.",
+     "svar": "estrechas",
+     "exSv": "Gatorna i Toledo är smala.",
+     "x": [
+      "calladas",
+      "acogedoras"
+     ]
     }
    ]
   },
   {
    "dag": 5,
-   "es": "la saeta",
-   "sv": "saeta (flamencosång under processionen)",
-   "ton": "Positiv",
-   "reg": "Sjungs spontant från en balkong när figuren passerar.",
-   "anv": "Kort, intensiv flamencosång som någon sjunger från en balkong när processionsfiguren passerar. Typiskt för Andalusien. Bokstavligen 'pil'.",
-   "uttal": "[saˈeta] · sa-E-ta",
-   "bojning": "Substantiv, femininum: la saeta, las saetas.",
-   "ex": "Una mujer cantó una ___ desde el balcón.",
-   "svar": "saeta",
-   "exSv": "En kvinna sjöng en saeta från balkongen.",
+   "es": "frenar",
+   "sv": "bromsa",
+   "ton": "Neutral",
+   "reg": "",
+   "anv": "Att bromsa. Bromsen heter el freno.",
+   "uttal": "[fɾeˈnaɾ] · fre-NAR",
+   "bojning": "Presens: freno, frenas, frena, frenamos, frenáis, frenan. Preteritum: frené, frenaste, frenó, frenamos, frenasteis, frenaron. Particip: frenado. Konjunktiv: que frene.",
+   "ex": "Tuve que ___ de golpe.",
+   "svar": "frenar",
+   "exSv": "Jag fick tvärbromsa.",
+   "x": [
+    "currar",
+    "conducir"
+   ],
    "acc": [
-    "saeta",
-    "la saeta"
+    "frenar"
    ],
    "prov": [
     {
-     "sit": "En kvinna sjöng från balkongen.",
+     "sit": "Säg på spanska: ”Jag fick tvärbromsa.”",
      "opts": [
-      "Una mujer cantó una saeta.",
-      "Una mujer cantó un saeto.",
-      "Una mujer cantaba una saeta ayer una vez."
+      "Tuve que frenar de golpe.",
+      "Tuve que frena de golpe.",
+      "Tuve que currar de golpe."
      ],
      "ratt": 0,
-     "why": "Femininum; preteritum."
+     "why": "frenar = bromsa. Rätt form är «frenar» (infinitiv)."
     },
     {
-     "sit": "Du fick gåshud.",
+     "sit": "Säg på spanska: ”Bilarna bromsar när det är fartkamera.”",
      "opts": [
-      "Con la saeta se me puso la piel de gallina.",
-      "Con la saeta se me puso la piel de gallo.",
-      "Con la saeta me puse la piel de gallina."
+      "Los coches frenan cuando hay radar.",
+      "Los coches frena cuando hay radar.",
+      "Los coches reservan cuando hay radar."
      ],
      "ratt": 0,
-     "why": "Ponérsele a uno la piel de gallina."
+     "why": "frenar = bromsa. Rätt form är «frenan» (presens, ellos/ellas)."
     },
     {
-     "sit": "Det är typiskt för Andalusien.",
+     "sit": "Säg på spanska: ”Bilen bromsar inte bra.”",
      "opts": [
-      "La saeta es típica de Andalucía.",
-      "La saeta está típica de Andalucía.",
-      "El saeta es típico de Andalucía."
+      "El coche no frena bien.",
+      "El coche no frenáis bien.",
+      "El coche no entrega bien."
      ],
      "ratt": 0,
-     "why": "Ser típico."
+     "why": "frenar = bromsa. Rätt form är «frena» (presens, él/ella)."
     },
     {
-     "sit": "Folk tystnar under sången.",
+     "sit": "Säg på spanska: ”Bromsa, det är ett trafikljus.”",
      "opts": [
-      "Durante la saeta todo el mundo se calla.",
-      "Durante la saeta todo el mundo se callan.",
-      "Durante la saeta todo el mundo calla se."
+      "Frena, que hay un semáforo.",
+      "Frenáis, que hay un semáforo.",
+      "Cotillea, que hay un semáforo."
      ],
      "ratt": 0,
-     "why": "Todo el mundo + singular."
+     "why": "frenar = bromsa. Rätt form är «frena» (presens, él/ella)."
     },
     {
-     "sit": "Ni hörde knappt sången.",
+     "sit": "Säg på spanska: ”Bromsa inte på isen.”",
      "opts": [
-      "Apenas oímos la saeta.",
-      "Apenas oyemos la saeta.",
-      "Apenas oímos el saeta."
+      "No frenes en el hielo.",
+      "No frenemos en el hielo.",
+      "No cotillees en el hielo."
      ],
      "ratt": 0,
-     "why": "Preteritum: oímos."
+     "why": "frenar = bromsa. Rätt form är «frenes» (konjunktiv, tú)."
     }
    ],
    "exempel": [
     {
-     "ex": "Se me puso la piel de gallina con la ___.",
-     "svar": "saeta",
-     "exSv": "Jag fick gåshud av sången."
+     "ex": "___, que hay un semáforo.",
+     "svar": "Frena",
+     "exSv": "Bromsa, det är ett trafikljus.",
+     "x": [
+      "Cotillea",
+      "Cruza"
+     ]
     },
     {
-     "ex": "Cantar una ___ es muy difícil.",
-     "svar": "saeta",
-     "exSv": "Att sjunga en saeta är väldigt svårt."
+     "ex": "El coche no ___ bien.",
+     "svar": "frena",
+     "exSv": "Bilen bromsar inte bra.",
+     "x": [
+      "entrega",
+      "cotillea"
+     ]
     },
     {
-     "ex": "Un gitano cantó una ___ al paso de la Virgen.",
-     "svar": "saeta",
-     "exSv": "En rom sjöng en saeta när Madonnan passerade."
+     "ex": "Siempre ___ antes de la curva.",
+     "svar": "freno",
+     "exSv": "Jag bromsar alltid före kurvan.",
+     "x": [
+      "cuento",
+      "facturo"
+     ]
     },
     {
-     "ex": "La ___ hizo llorar a mi abuela.",
-     "svar": "saeta",
-     "exSv": "Saetan fick mormor att gråta."
+     "ex": "Ayer un taxi ___ delante de mí.",
+     "svar": "frenó",
+     "exSv": "I går bromsade en taxi framför mig.",
+     "x": [
+      "contó",
+      "descansó"
+     ]
     },
     {
-     "ex": "Todo el mundo se calló para escuchar la ___.",
-     "svar": "saeta",
-     "exSv": "Alla tystnade för att lyssna på saetan."
+     "ex": "¿Por qué ___ tanto?",
+     "svar": "frenas",
+     "exSv": "Varför bromsar du så mycket?",
+     "x": [
+      "cotilleas",
+      "aterrizas"
+     ]
     },
     {
-     "ex": "Las ___ son típicas de Andalucía.",
-     "svar": "saetas",
-     "exSv": "Saetor är typiska för Andalusien."
+     "ex": "Los coches ___ cuando hay radar.",
+     "svar": "frenan",
+     "exSv": "Bilarna bromsar när det är fartkamera.",
+     "x": [
+      "reservan",
+      "aterrizan"
+     ]
     },
     {
-     "ex": "Antonio Machado escribió sobre la ___.",
-     "svar": "saeta",
-     "exSv": "Antonio Machado skrev om saetan."
+     "ex": "He ___ justo a tiempo.",
+     "svar": "frenado",
+     "exSv": "Jag har bromsat precis i tid.",
+     "x": [
+      "cruzado",
+      "mareado"
+     ]
     },
     {
-     "ex": "Mi tía canta ___ desde muy pequeña.",
-     "svar": "saetas",
-     "exSv": "Min faster har sjungit saetor sedan hon var liten."
+     "ex": "Iba ___ poco a poco.",
+     "svar": "frenando",
+     "exSv": "Han bromsade in så smått.",
+     "x": [
+      "facturando",
+      "aterrizando"
+     ]
     },
     {
-     "ex": "Se oyó una ___ desde una ventana.",
-     "svar": "saeta",
-     "exSv": "Man hörde en saeta från ett fönster."
+     "ex": "No ___ en el hielo.",
+     "svar": "frenes",
+     "exSv": "Bromsa inte på isen.",
+     "x": [
+      "cotillees",
+      "susurres"
+     ]
     }
    ]
   },
   {
    "dag": 6,
-   "es": "la operación salida",
-   "sv": "storutflykten (trafikrusningen inför ledighet)",
+   "es": "la acera",
+   "sv": "trottoar",
    "ton": "Neutral",
-   "reg": "DGT (trafikverket) använder termen inför påsk och sommar.",
-   "anv": "Den stora trafikrusningen när alla lämnar städerna inför påsk, långhelger eller sommarlov. Motsats: 'la operación retorno' (hemresan).",
-   "uttal": "[opeɾaˈθjon saˈliða] · o-pe-ra-THJON sa-LI-da",
-   "bojning": "Substantiv, femininum: la operación salida.",
-   "ex": "Con la ___ hay atascos en todas las autovías.",
-   "svar": "operación salida",
-   "exSv": "Med påskrusningen är det köer på alla motorvägar.",
+   "reg": "",
+   "anv": "Ordet för trottoar i Spanien. Vägen bredvid heter la calzada.",
+   "uttal": "[la aˈθeɾa] · la a-CE-ra (z och mjukt c som engelskt th)",
+   "bojning": "Substantiv, femininum: la acera, las aceras.",
+   "ex": "Camina por la ___.",
+   "svar": "acera",
+   "exSv": "Gå på trottoaren.",
+   "x": [
+    "pastilla",
+    "herida"
+   ],
    "acc": [
-    "operación salida",
-    "operacion salida",
-    "la operación salida",
-    "la operacion salida"
+    "acera"
    ],
    "prov": [
     {
-     "sit": "Det är köer på grund av rusningen.",
+     "sit": "Säg på spanska: ”Jag väntar på dig på andra sidan gatan.”",
      "opts": [
-      "Con la operación salida hay atascos.",
-      "Con el operación salida hay atascos.",
-      "Con la operación salida hay atasco de."
+      "Te espero en la otra acera.",
+      "Te espero en la otra aceras.",
+      "Te espero en la otra herida."
      ],
      "ratt": 0,
-     "why": "Femininum; atasco (vecka 8)."
+     "why": "la acera = trottoar. Rätt form är «acera» (singular)."
     },
     {
-     "sit": "Ni åker tidigt för att undvika rusningen.",
+     "sit": "Säg på spanska: ”Trottoaren är väldigt smal.”",
      "opts": [
-      "Salimos pronto para evitar la operación salida.",
-      "Salimos pronto para evitar a la operación salida.",
-      "Salimos pronto por evitar la operación salida."
+      "La acera es muy estrecha.",
+      "La aceras es muy estrecha.",
+      "La herida es muy estrecha."
      ],
      "ratt": 0,
-     "why": "Para = syfte."
+     "why": "la acera = trottoar. Rätt form är «acera» (singular)."
     },
     {
-     "sit": "Hemresan.",
+     "sit": "Säg på spanska: ”Det finns en uteservering på trottoaren.”",
      "opts": [
-      "El domingo es la operación retorno.",
-      "El domingo está la operación retorno.",
-      "El domingo es el operación retorno."
+      "Hay una terraza en la acera.",
+      "Hay una terraza en la aceras.",
+      "Hay una terraza en la pena."
      ],
      "ratt": 0,
-     "why": "Händelse: ser."
+     "why": "la acera = trottoar. Rätt form är «acera» (singular)."
     },
     {
-     "sit": "Ni gick upp tidigt.",
+     "sit": "Säg på spanska: ”Gå på trottoaren.”",
      "opts": [
-      "Madrugamos por la operación salida.",
-      "Nos madrugamos por la operación salida.",
-      "Madrugamos para la operación salida por."
+      "Camina por la acera.",
+      "Camina por la aceras.",
+      "Camina por la pastilla."
      ],
      "ratt": 0,
-     "why": "Madrugar (vecka 10) inte reflexivt."
+     "why": "la acera = trottoar. Rätt form är «acera» (singular)."
     },
     {
-     "sit": "Trafikverket varnar.",
+     "sit": "Säg på spanska: ”Elsparkcyklar får inte åka på trottoaren.”",
      "opts": [
-      "La DGT avisa de la operación salida.",
-      "La DGT avisa la operación salida de.",
-      "El DGT avisa de la operación salida."
+      "Los patinetes no pueden ir por la acera.",
+      "Los patinetes no pueden ir por la aceras.",
+      "Los patinetes no pueden ir por la pena."
      ],
      "ratt": 0,
-     "why": "Avisar de algo."
+     "why": "la acera = trottoar. Rätt form är «acera» (singular)."
     }
    ],
    "exempel": [
     {
-     "ex": "Salimos el martes para evitar la ___ salida.",
-     "svar": "operación",
-     "exSv": "Vi åker på tisdagen för att undvika storutflykten."
+     "ex": "La ___ es muy estrecha.",
+     "svar": "acera",
+     "exSv": "Trottoaren är väldigt smal.",
+     "x": [
+      "herida",
+      "pastilla"
+     ]
     },
     {
-     "ex": "La DGT prepara la operación ___ de verano.",
-     "svar": "salida",
-     "exSv": "Trafikverket förbereder sommarens storutflykt."
+     "ex": "Han aparcado en la ___.",
+     "svar": "acera",
+     "exSv": "De har parkerat på trottoaren.",
+     "x": [
+      "pena",
+      "vergüenza"
+     ]
     },
     {
-     "ex": "La ___ salida empieza el miércoles por la tarde.",
-     "svar": "operación",
-     "exSv": "Storutflykten börjar på onsdagseftermiddagen."
+     "ex": "Hay una terraza en la ___.",
+     "svar": "acera",
+     "exSv": "Det finns en uteservering på trottoaren.",
+     "x": [
+      "pena",
+      "pastilla"
+     ]
     },
     {
-     "ex": "Con la operación ___ las autopistas están colapsadas.",
-     "svar": "salida",
-     "exSv": "Med storutflykten är motorvägarna helt igenkorkade."
+     "ex": "Las ___ están llenas de hojas.",
+     "svar": "aceras",
+     "exSv": "Trottoarerna är fulla av löv.",
+     "x": [
+      "pastillas",
+      "vergüenzas"
+     ]
     },
     {
-     "ex": "La DGT espera millones de viajes en esta ___ salida.",
-     "svar": "operación",
-     "exSv": "Trafikmyndigheten räknar med miljontals resor under storutflykten."
+     "ex": "Los patinetes no pueden ir por la ___.",
+     "svar": "acera",
+     "exSv": "Elsparkcyklar får inte åka på trottoaren.",
+     "x": [
+      "pena",
+      "herida"
+     ]
     },
     {
-     "ex": "Salimos antes de la ___ salida para no pillar atascos.",
-     "svar": "operación",
-     "exSv": "Vi åker före storutflykten för att slippa köerna."
+     "ex": "Te espero en la otra ___.",
+     "svar": "acera",
+     "exSv": "Jag väntar på dig på andra sidan gatan.",
+     "x": [
+      "herida",
+      "pena"
+     ]
     },
     {
-     "ex": "En la operación ___ de agosto todo el mundo se va a la playa.",
-     "svar": "salida",
-     "exSv": "Under storutflykten i augusti åker alla till stranden."
+     "ex": "Están arreglando las ___.",
+     "svar": "aceras",
+     "exSv": "De håller på att laga trottoarerna.",
+     "x": [
+      "pastillas",
+      "penas"
+     ]
     },
     {
-     "ex": "Hay controles de tráfico durante la ___ salida.",
-     "svar": "operación",
-     "exSv": "Det är trafikkontroller under storutflykten."
+     "ex": "Me caí en la ___.",
+     "svar": "acera",
+     "exSv": "Jag ramlade på trottoaren.",
+     "x": [
+      "pastilla",
+      "pena"
+     ]
     },
     {
-     "ex": "La operación ___ terminó sin accidentes graves.",
-     "svar": "salida",
-     "exSv": "Storutflykten slutade utan allvarliga olyckor."
+     "ex": "El bar está en la ___ de enfrente.",
+     "svar": "acera",
+     "exSv": "Baren ligger på trottoaren mitt emot.",
+     "x": [
+      "pena",
+      "vergüenza"
+     ]
     }
    ]
   },
   {
    "dag": 7,
-   "es": "la cofradía",
-   "sv": "brödraskap (som ordnar processionen)",
+   "es": "cruzar",
+   "sv": "korsa, gå över",
    "ton": "Neutral",
-   "reg": "Även 'hermandad'; medlemmar = cofrades.",
-   "anv": "Religiöst brödraskap som organiserar en procession och bär sin figur. Medlemmarna kallas cofrades. Ofta ett familjearv i Andalusien.",
-   "uttal": "[kofɾaˈði.a] · ko-fra-DI-a",
-   "bojning": "Substantiv, femininum: la cofradía, las cofradías. Medlem: el/la cofrade.",
-   "ex": "Mi suegro es de una ___ desde niño.",
-   "svar": "cofradía",
-   "exSv": "Min svärfar har varit med i ett brödraskap sedan han var barn.",
+   "reg": "",
+   "anv": "Cruzar la calle = gå över gatan. Cruzarse con alguien = möta någon i förbifarten.",
+   "uttal": "[kɾuˈθaɾ] · cru-ZAR (z och mjukt c som engelskt th)",
+   "bojning": "Presens: cruzo, cruzas, cruza, cruzamos, cruzáis, cruzan. Preteritum: crucé, cruzaste, cruzó, cruzamos, cruzasteis, cruzaron. Particip: cruzado. Konjunktiv: que cruce.",
+   "ex": "Mira antes de ___ la calle.",
+   "svar": "cruzar",
+   "exSv": "Titta innan du går över gatan.",
+   "x": [
+    "currar",
+    "reservar"
+   ],
    "acc": [
-    "cofradía",
-    "cofradia",
-    "la cofradía",
-    "la cofradia"
+    "cruzar"
    ],
    "prov": [
     {
-     "sit": "Din svärfar är med i ett brödraskap.",
+     "sit": "Säg på spanska: ”Har du gått över bron?”",
      "opts": [
-      "Mi suegro es de una cofradía.",
-      "Mi suegro está de una cofradía.",
-      "Mi suegro es de un cofradío."
+      "¿Has cruzado el puente?",
+      "¿Has cruzar el puente?",
+      "¿Has enfadado el puente?"
      ],
      "ratt": 0,
-     "why": "Ser de una cofradía."
+     "why": "cruzar = korsa, gå över. Rätt form är «cruzado» (particip)."
     },
     {
-     "sit": "Det finns många brödraskap i Sevilla.",
+     "sit": "Säg på spanska: ”Titta innan du går över gatan.”",
      "opts": [
-      "En Sevilla hay muchísimas cofradías.",
-      "En Sevilla están muchísimas cofradías.",
-      "En Sevilla hay muchísimos cofradías."
+      "Mira antes de cruzar la calle.",
+      "Mira antes de cruza la calle.",
+      "Mira antes de currar la calle."
      ],
      "ratt": 0,
-     "why": "Hay + femininum."
+     "why": "cruzar = korsa, gå över. Rätt form är «cruzar» (infinitiv)."
     },
     {
-     "sit": "Han är medlem.",
+     "sit": "Säg på spanska: ”Varje dag gick vi över floden.”",
      "opts": [
-      "Es cofrade.",
-      "Es cofrado.",
-      "Está cofrade."
+      "Cada día cruzábamos el río.",
+      "Cada día cruzaban el río.",
+      "Cada día descansábamos el río."
      ],
      "ratt": 0,
-     "why": "Cofrade, oböjligt i genus."
+     "why": "cruzar = korsa, gå över. Rätt form är «cruzábamos» (imperfekt, nosotros)."
     },
     {
-     "sit": "Brödraskapet bär figuren.",
+     "sit": "Säg på spanska: ”Om du går över här kommer du fram snabbare.”",
      "opts": [
-      "La cofradía saca el paso.",
-      "La cofradía saca la pasa.",
-      "La cofradía sacan el paso."
+      "Si cruzas aquí, llegas antes.",
+      "Si cruzo aquí, llegas antes.",
+      "Si frenas aquí, llegas antes."
      ],
      "ratt": 0,
-     "why": "Paso (samma vecka)."
+     "why": "cruzar = korsa, gå över. Rätt form är «cruzas» (presens, tú)."
     },
     {
-     "sit": "Enligt brödraskapet börjar det kl. 20.",
+     "sit": "Säg på spanska: ”I går passerade jag gränsen.”",
      "opts": [
-      "Según la cofradía, empieza a las ocho.",
-      "Según la cofradía, empiece a las ocho.",
-      "Según el cofradía, empieza a las ocho."
+      "Ayer crucé la frontera.",
+      "Ayer cruzamos la frontera.",
+      "Ayer aparqué la frontera."
      ],
      "ratt": 0,
-     "why": "Según + indikativ."
+     "why": "cruzar = korsa, gå över. Rätt form är «crucé» (preteritum, yo)."
     }
    ],
    "exempel": [
     {
-     "ex": "Cada ___ tiene su propio paso.",
-     "svar": "cofradía",
-     "exSv": "Varje brödraskap har sin egen processionsfigur."
+     "ex": "___ el parque para ir al trabajo.",
+     "svar": "Cruzo",
+     "exSv": "Jag går genom parken till jobbet.",
+     "x": [
+      "Duelo",
+      "Susurro"
+     ]
     },
     {
-     "ex": "Las ___ ensayan durante meses.",
-     "svar": "cofradías",
-     "exSv": "Brödraskapen övar i flera månader."
+     "ex": "El gato ___ la carretera.",
+     "svar": "cruzó",
+     "exSv": "Katten sprang över vägen.",
+     "x": [
+      "curró",
+      "condujo"
+     ]
     },
     {
-     "ex": "La ___ prepara la procesión todo el año.",
-     "svar": "cofradía",
-     "exSv": "Brödraskapet förbereder processionen hela året."
+     "ex": "¿Has ___ el puente?",
+     "svar": "cruzado",
+     "exSv": "Har du gått över bron?",
+     "x": [
+      "enfadado",
+      "currado"
+     ]
     },
     {
-     "ex": "Me he apuntado a una ___ de mi barrio.",
-     "svar": "cofradía",
-     "exSv": "Jag har gått med i ett brödraskap i mitt kvarter."
+     "ex": "Los niños ___ por el paso de cebra.",
+     "svar": "cruzan",
+     "exSv": "Barnen går över vid övergångsstället.",
+     "x": [
+      "conducen",
+      "facturan"
+     ]
     },
     {
-     "ex": "La ___ tiene más de trescientos años.",
-     "svar": "cofradía",
-     "exSv": "Brödraskapet är över trehundra år gammalt."
+     "ex": "Ayer ___ la frontera.",
+     "svar": "crucé",
+     "exSv": "I går passerade jag gränsen.",
+     "x": [
+      "aparqué",
+      "frené"
+     ]
     },
     {
-     "ex": "Cada ___ tiene su color de túnica.",
-     "svar": "cofradía",
-     "exSv": "Varje brödraskap har sin färg på kåpan."
+     "ex": "No ___ en rojo.",
+     "svar": "cruces",
+     "exSv": "Gå inte mot rött.",
+     "x": [
+      "cuentes",
+      "entregues"
+     ]
     },
     {
-     "ex": "En Sevilla hay decenas de ___.",
-     "svar": "cofradías",
-     "exSv": "I Sevilla finns det dussintals brödraskap."
+     "ex": "Está ___ la plaza.",
+     "svar": "cruzando",
+     "exSv": "Hon går över torget.",
+     "x": [
+      "conduciendo",
+      "contratando"
+     ]
     },
     {
-     "ex": "Los miembros de la ___ se llaman cofrades.",
-     "svar": "cofradía",
-     "exSv": "Medlemmarna i brödraskapet kallas cofrades."
+     "ex": "Cada día ___ el río.",
+     "svar": "cruzábamos",
+     "exSv": "Varje dag gick vi över floden.",
+     "x": [
+      "descansábamos",
+      "conducíamos"
+     ]
     },
     {
-     "ex": "Mi padre es el hermano mayor de la ___.",
-     "svar": "cofradía",
-     "exSv": "Pappa är ordförande i brödraskapet."
+     "ex": "Si ___ aquí, llegas antes.",
+     "svar": "cruzas",
+     "exSv": "Om du går över här kommer du fram snabbare.",
+     "x": [
+      "frenas",
+      "facturas"
+     ]
     }
    ]
   }
  ],
  "bind": [
   {
-   "es": "según",
-   "sv": "enligt",
-   "ex": "___ mi suegra, las mejores torrijas son las suyas.",
-   "svar": "Según",
-   "exSv": "Enligt min svärmor är de bästa torrijas hennes egna.",
+   "es": "sino",
+   "sv": "utan",
+   "ex": "No es sueco, ___ noruego.",
+   "svar": "sino",
+   "exSv": "Han är inte svensk utan norsk.",
    "acc": [
-    "según",
-    "segun"
+    "sino"
    ]
   },
   {
-   "es": "tal y como",
-   "sv": "precis som",
-   "ex": "Lo hicimos ___ dice la receta.",
-   "svar": "tal y como",
-   "exSv": "Vi gjorde det precis som receptet säger.",
+   "es": "enseguida",
+   "sv": "genast, strax",
+   "ex": "Espera, vuelvo ___.",
+   "svar": "enseguida",
+   "exSv": "Vänta, jag kommer strax tillbaka.",
    "acc": [
-    "tal y como"
+    "enseguida"
    ]
   },
   {
-   "es": "apenas",
-   "sv": "knappt",
-   "ex": "Había tanta gente que ___ vimos el paso.",
-   "svar": "apenas",
-   "exSv": "Det var så mycket folk att vi knappt såg processionsfiguren.",
+   "es": "casi",
+   "sv": "nästan",
+   "ex": "___ pierdo el tren.",
+   "svar": "Casi",
+   "exSv": "Jag höll nästan på att missa tåget.",
    "acc": [
-    "apenas"
+    "casi"
    ]
   }
  ],
  "vecko": [
   {
-   "sit": "Religiösa tåg går genom gatorna.",
+   "sit": "Säg på spanska: ”Gå inte mot rött.”",
    "opts": [
-    "Salen las procesiones.",
-    "Salen las torrijas.",
-    "Salen las saetas de paso.",
-    "Salen las cofradías de torrija."
+    "No cruces en rojo.",
+    "No crucen en rojo.",
+    "No cuentes en rojo.",
+    "No crucemos en rojo."
    ],
    "ratt": 0,
-   "why": "Procession = procesión."
+   "why": "cruzar = korsa, gå över. Rätt form är «cruces» (konjunktiv, tú)."
   },
   {
-   "sit": "Tunga plattformen bärs av costaleros.",
+   "sit": "Säg på spanska: ”Var har du parkerat?”",
    "opts": [
-    "Llevan el paso.",
-    "Llevan la saeta.",
-    "Llevan la torrija.",
-    "Llevan la operación salida."
+    "¿Dónde has aparcado?",
+    "¿Dónde has aparcar?",
+    "¿Dónde has facturado?",
+    "¿Dónde has aparcando?"
    ],
    "ratt": 0,
-   "why": "Processionsfigur = paso."
+   "why": "aparcar = parkera. Rätt form är «aparcado» (particip)."
   },
   {
-   "sit": "Botgörarna i spetsig huva.",
+   "sit": "Säg på spanska: ”Jag tycker inte om att köra på natten.”",
    "opts": [
-    "Los nazarenos.",
-    "Las torrijas.",
-    "Las saetas.",
-    "Los pasos de capirote."
+    "No me gusta conducir de noche.",
+    "No me gusta conduciendo de noche.",
+    "No me gusta charlar de noche.",
+    "No me gusta conduce de noche."
    ],
    "ratt": 0,
-   "why": "Botgörare = nazarenos."
+   "why": "conducir = köra (bil). Rätt form är «conducir» (infinitiv)."
   },
   {
-   "sit": "Den söta påskdesserten.",
+   "sit": "Säg på spanska: ”Vi har fastnat i en bilkö.”",
    "opts": [
-    "Las torrijas.",
-    "Las saetas.",
-    "Los nazarenos.",
-    "Las cofradías."
+    "Hemos pillado un atasco.",
+    "Hemos pillado un atascos.",
+    "Hemos pillado un horario.",
+    "Hemos pillado un sueldo."
    ],
    "ratt": 0,
-   "why": "Dessert = torrija."
+   "why": "el atasco = bilkö, trafikstockning. Rätt form är «atasco» (singular)."
   },
   {
-   "sit": "Någon sjunger från balkongen.",
+   "sit": "Säg på spanska: ”Det finns ingen plats att parkera på.”",
    "opts": [
-    "Canta una saeta.",
-    "Canta una torrija.",
-    "Canta un paso.",
-    "Canta una cofradía."
+    "No hay sitio para aparcar.",
+    "No hay sitio para aparcando.",
+    "No hay sitio para contratar.",
+    "No hay sitio para aparca."
    ],
    "ratt": 0,
-   "why": "Sången = saeta."
+   "why": "aparcar = parkera. Rätt form är «aparcar» (infinitiv)."
   },
   {
-   "sit": "Alla lämnar staden samtidigt.",
+   "sit": "Säg på spanska: ”Jag kör försiktigt.”",
    "opts": [
-    "Es la operación salida.",
-    "Es la cofradía.",
-    "Es el paso.",
-    "Es la saeta."
+    "Conduzco con cuidado.",
+    "Conducimos con cuidado.",
+    "Facturo con cuidado.",
+    "Conduces con cuidado."
    ],
    "ratt": 0,
-   "why": "Storutflykten = operación salida."
+   "why": "conducir = köra (bil). Rätt form är «conduzco» (presens, yo)."
   },
   {
-   "sit": "Svärfar är med i ett brödraskap.",
+   "sit": "Säg på spanska: ”De har parkerat på trottoaren.”",
    "opts": [
-    "Es de una cofradía.",
-    "Es de una torrija.",
-    "Es de una saeta.",
-    "Es de una operación salida."
+    "Han aparcado en la acera.",
+    "Han aparcado en la aceras.",
+    "Han aparcado en la pena.",
+    "Han aparcado en la vergüenza."
    ],
    "ratt": 0,
-   "why": "Brödraskap = cofradía."
+   "why": "la acera = trottoar. Rätt form är «acera» (singular)."
   },
   {
-   "sit": "Enligt svärmor är hennes torrijas bäst.",
+   "sit": "Säg på spanska: ”Jag har bromsat precis i tid.”",
    "opts": [
-    "Según mi suegra, sus torrijas son las mejores.",
-    "Según mi suegra, sus saetas son las mejores torrijas.",
-    "Según mi suegra, sus pasos son las mejores.",
-    "Según mi suegra, sus nazarenos son las mejores."
+    "He frenado justo a tiempo.",
+    "He frenando justo a tiempo.",
+    "He cruzado justo a tiempo.",
+    "He frenar justo a tiempo."
    ],
    "ratt": 0,
-   "why": "Según = enligt."
+   "why": "frenar = bromsa. Rätt form är «frenado» (particip)."
   },
   {
-   "sit": "Ni gjorde precis som receptet.",
+   "sit": "Säg på spanska: ”Sängen är för smal för mig.”",
    "opts": [
-    "Lo hicimos tal y como dice la receta.",
-    "Lo hicimos tal y como dice la saeta.",
-    "Lo hicimos tal y como dice el paso.",
-    "Lo hicimos tal y como dice la cofradía de receta."
+    "La cama me queda estrecha.",
+    "La cama me queda estrechos.",
+    "La cama me queda callada.",
+    "La cama me queda estrechas."
    ],
    "ratt": 0,
-   "why": "Tal y como = precis som."
+   "why": "estrecho = smal, trång. Rätt form är «estrecha» (singular)."
   },
   {
-   "sit": "Ni såg knappt processionen.",
+   "sit": "Säg på spanska: ”Korridoren är trång.”",
    "opts": [
-    "Apenas vimos la procesión.",
-    "Apenas vimos la torrija.",
-    "Apenas comimos la procesión.",
-    "Apenas cantamos la procesión."
+    "El pasillo es estrecho.",
+    "El pasillo es estrechos.",
+    "El pasillo es callado.",
+    "El pasillo es estrechas."
    ],
    "ratt": 0,
-   "why": "Apenas = knappt."
+   "why": "estrecho = smal, trång. Rätt form är «estrecho» (singular)."
   }
  ]
 }
